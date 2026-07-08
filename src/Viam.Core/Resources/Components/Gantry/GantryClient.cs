@@ -117,12 +117,12 @@ namespace Viam.Core.Resources.Components.Gantry
             {
                 Logger.LogMethodInvocationStart(parameters: [Name, positions, speeds]);
                 await Client.MoveToPositionAsync(new MoveToPositionRequest()
-                        {
-                            Name = Name,
-                            PositionsMm = { positions },
-                            SpeedsMmPerSec = { speeds },
-                            Extra = extra
-                        },
+                {
+                    Name = Name,
+                    PositionsMm = { positions },
+                    SpeedsMmPerSec = { speeds },
+                    Extra = extra
+                },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);

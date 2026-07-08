@@ -165,7 +165,7 @@ namespace Viam.Core.Resources.Components.Camera
                     Logger.LogMethodInvocationSuccess();
                     return response;
                 }
-                Logger.LogMethodInvocationSuccess(results: null); 
+                Logger.LogMethodInvocationSuccess(results: null);
                 return null;
             }
             catch (Exception ex)

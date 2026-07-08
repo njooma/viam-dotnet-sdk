@@ -138,11 +138,11 @@ namespace Viam.Core.Resources.Components.Arm
                 Logger.LogMethodInvocationStart(parameters: [Name, jointPositions]);
                 await Client
                     .MoveToJointPositionsAsync(new MoveToJointPositionsRequest()
-                        {
-                            Name = Name,
-                            Positions = jointPositions,
-                            Extra = extra
-                        },
+                    {
+                        Name = Name,
+                        Positions = jointPositions,
+                        Extra = extra
+                    },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);

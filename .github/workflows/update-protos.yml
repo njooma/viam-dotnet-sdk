@@ -1,0 +1,270 @@
+name: Update Protos + Open PR
+
+on:
+  workflow_dispatch:
+    inputs:
+      api_version:
+        description: "The version number of the API in buf.build, including the `v`"
+        type: string
+        required: true
+  repository_dispatch:
+    types:
+      - protos-updated
+
+jobs:
+  update-protos:
+    if: github.repository_owner == 'viamrobotics'
+    runs-on: ubuntu-latest
+    env:
+      API_VERSION: ${{ inputs.api_version || github.event.client_payload.tag }}
+    permissions:
+      id-token: write
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v6
+        with:
+          token: ${{ secrets.REPO_READ_TOKEN }}
+
+      - uses: bufbuild/buf-setup-action@v1
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            9.0.x
+
+      - name: prune origin
+        run: git remote prune origin
+
+      - name: Create branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -b workflow/update-protos
+
+      - name: Update API version
+        run: |
+          sed -i "s|public const string ApiVersion = \"[^\"]*\";|public const string ApiVersion = \"${API_VERSION}\";|" src/Viam.Core/ApiInfo.cs
+
+      - name: Generate new protos
+        run: make buf
+
+      - name: Commit API version update
+        run: |
+          git add src/Viam.Core/ApiInfo.cs
+          git add src/Viam.Core/Proto
+          git diff --cached --quiet || git commit -m "[WORKFLOW] Update API version to ${{ env.API_VERSION }}"
+
+      - name: Install OpenCode CLI
+        run: |
+          curl -fsSL https://opencode.ai/install | bash
+          echo "$HOME/.opencode/bin" >> $GITHUB_PATH
+
+      - name: Update C# Wrappers with OpenCode CLI
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          cat > /tmp/opencode_prompt.txt << 'PROMPT_EOF'
+            The Viam protobuf definitions have been regenerated into C# under `src/Viam.Core/Proto/`
+            and committed in the previous commit. Update the hand-written C# wrapper classes to reflect
+            ONLY those proto changes.
+
+            ## IMPORTANT: Use git to identify what changed
+            The regenerated protos are already committed. Run:
+              `git diff HEAD~1 HEAD -- src/Viam.Core/Proto`
+            to see exactly which generated files changed (new / removed / modified RPCs and message fields).
+            DO NOT read through every generated file — inspect ONLY the diff. If the diff is empty, make
+            no changes.
+
+            ## Context
+            This repository wraps Viam's gRPC API in idiomatic C#. Generated protos live in
+            `src/Viam.Core/Proto/` (namespaces like `Viam.Component.Arm.V1`, `Viam.Service.Vision.V1`) and
+            ARE committed to the repo. The hand-written wrappers you maintain live in:
+              - Components: `src/Viam.Core/Resources/Components/<Name>/`
+              - Services:   `src/Viam.Core/Resources/Services/<Name>/`
+              - App-plane:  `src/Viam.Core/App/`
+            Do NOT edit anything under `src/Viam.Core/Proto/` — it is generated.
+
+            ## Component wrappers
+            Each component folder `src/Viam.Core/Resources/Components/<Name>/` contains three files.
+
+            1) `I<Name>.cs` — the semantic interface plus an empty marker interface. One method per RPC,
+               returning `ValueTask` / `ValueTask<T>`; project multi-field responses to C# tuples; RPC-backed
+               methods end with `Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default`
+               (omit `extra` only when the proto request has no `extra` field):
+               ```csharp
+               namespace Viam.Core.Resources.Components.<Name>
+               {
+                   public interface I<Name> : IComponentBase
+                   {
+                       ValueTask<Pose> GetEndPosition(Struct? extra = null,
+                           TimeSpan? timeout = null, CancellationToken cancellationToken = default);
+                   }
+
+                   public interface I<Name>Client : I<Name>;
+               }
+               ```
+
+            2) `<Name>Client.cs` — the client wrapper (outgoing gRPC calls). Extends
+               `ComponentBase<<Name>Client, <ProtoNs>.<Name>Service.<Name>ServiceClient>`, implements
+               `I<Name>Client, IComponentClient<I<Name>Client>`, and provides `SubType`, `FromMachine`,
+               `FromDependencies`, `StopResource`, `LastReconfigured`. Because this namespace ALSO defines a
+               `<Name>Service` (file 3), the generated client MUST be referenced fully qualified:
+               ```csharp
+               public class <Name>Client(ViamResourceName resourceName, ViamChannel channel, ILogger<<Name>Client> logger)
+                   : ComponentBase<<Name>Client, Component.<Name>.V1.<Name>Service.<Name>ServiceClient>(
+                         resourceName, new Component.<Name>.V1.<Name>Service.<Name>ServiceClient(channel), logger),
+                     I<Name>Client, IComponentClient<I<Name>Client>
+               {
+                   public static SubType SubType = SubType.FromRdkComponent("<rdk_subtype>");
+                   public override DateTime? LastReconfigured => null;
+                   public override ValueTask StopResource() => Stop();   // or `new ValueTask()` if there is no Stop RPC
+
+                   public static async Task<I<Name>Client> FromMachine(IMachineClient client, string name,
+                       TimeSpan? timeout = null, CancellationToken token = default)
+                       => await client.GetComponent<I<Name>Client>(new ViamResourceName(SubType, name), timeout, token);
+
+                   public static I<Name>Client FromDependencies(Dependencies dependencies, string name)
+                   { /* copy the dict-lookup + cast pattern from an existing client, e.g. ArmClient */ }
+               }
+               ```
+               Every RPC method follows this exact envelope:
+               ```csharp
+               public async ValueTask<Pose> GetEndPosition(Struct? extra = null,
+                   TimeSpan? timeout = null, CancellationToken cancellationToken = default)
+               {
+                   ThrowIfDisposed();
+                   try
+                   {
+                       Logger.LogMethodInvocationStart(parameters: [Name]);
+                       var res = await Client.GetEndPositionAsync(
+                               new GetEndPositionRequest() { Name = Name, Extra = extra },
+                               deadline: timeout.ToDeadline(),
+                               cancellationToken: cancellationToken)
+                           .ConfigureAwait(false);
+                       Logger.LogMethodInvocationSuccess(results: res.Pose);
+                       return res.Pose;              // repeated field -> .ToArray(); multiple fields -> tuple
+                   }
+                   catch (Exception ex) { Logger.LogMethodInvocationFailure(ex); throw; }
+               }
+               ```
+               - `Name` is the resource name; assign `extra` straight to `request.Extra`.
+               - `timeout.ToDeadline()` and other helpers live in `src/Viam.Contracts/GrpcExtensions.cs`.
+               - Get request/response short names via a file-level `using Viam.Component.<Name>.V1;`
+                 (add a `using X = ...;` alias to resolve any name clash, as `VisionServiceClient.cs` does).
+
+            3) `<Name>Service.cs` — `internal` server side used by the module host. Subclasses the generated
+               `<ProtoNs>.<Name>Service.<Name>ServiceBase`, implements `IComponentServiceBase`, and overrides
+               one method per RPC, pulling the user resource from `context.UserState["resource"]`:
+               ```csharp
+               internal class <Name>Service(ILogger<<Name>Service> logger)
+                   : Component.<Name>.V1.<Name>Service.<Name>ServiceBase, IComponentServiceBase
+               {
+                   public static Service ServiceName => Service.<Name>Service;
+                   public static SubType SubType { get; } = SubType.<Name>;
+
+                   public override async Task<GetEndPositionResponse> GetEndPosition(
+                       GetEndPositionRequest request, ServerCallContext context)
+                   {
+                       var resource = (I<Name>)context.UserState["resource"];
+                       var pose = await resource.GetEndPosition(request.Extra,
+                           context.Deadline - DateTime.UtcNow, context.CancellationToken).ConfigureAwait(false);
+                       return new GetEndPositionResponse() { Pose = pose };
+                   }
+               }
+               ```
+
+            ## Service wrappers (`src/Viam.Core/Resources/Services/<Name>/`)
+            Same shape as components, but: extend `ServiceBase<...>` (not `ComponentBase`), return `Task<T>`
+            (not `ValueTask`), use `SubType.FromRdkService("<name>")`, implement `IServiceClient<I<Name>Client>`
+            (no `FromDependencies` requirement), and there is NO `StopResource` / `DoCommand`. Most services have
+            only `I<Name>.cs` + `<Name>Client.cs` (no server-side file yet) — mirror `Services/VisionService/`.
+
+            ## App-plane clients (`src/Viam.Core/App/<Name>Client.cs`)
+            These are NOT machine resources. The constructor takes a generated gRPC client directly (e.g.
+            `public class BillingClient(BillingService.BillingServiceClient client)`) — no `SubType`,
+            `ResourceName`, or `FromMachine`. Methods return `ValueTask<T>`, often the raw proto response. If
+            you add one, also add a `Create<Name>Client()` factory in `src/Viam.Core/Clients/ViamClientBase.cs`.
+
+            ## Registration — REQUIRED only when adding a brand-new component/service
+            Nothing is auto-discovered; each list is hand-maintained. For a NEW resource, update ALL of:
+            1. `src/Viam.Core/Clients/MachineClientBase.cs` — add a `using` for the new namespace and a
+               `case "<rdk_subtype>":` in `RegisterResources` (snake_case subtype, e.g. `"movement_sensor"`) doing
+               `_resources.TryAdd(resourceName, () => new <Name>Client(resourceName, _channel, _loggerFactory.CreateLogger<<Name>Client>()));`
+            2. `src/Viam.Core/Resources/Service.cs` — add
+               `public static Service <Name>Service => new("viam.component.<name>.v1.<Name>Service");`
+               and `{ typeof(I<Name>), <Name>Service }` to `_serviceMap` (plus a `using`).
+            3. `src/Viam.Contracts/Resources/Registry.cs` — optionally add `public static SubType <Name> = FromRdkComponent("<rdk_subtype>");`.
+            4. `src/Viam.ModularResources/ModuleBuilder.cs` — add a `using` and `RegisterService<<Name>Service>();` in the constructor.
+
+            ## Naming
+            Folder = PascalCase (`MovementSensor`); RDK subtype string = snake_case (`movement_sensor`); proto
+            namespace = `Viam.Component.<Name>.V1`; the FQN in `Service.cs` drops separators
+            (`viam.component.movementsensor.v1.MovementSensorService`).
+
+            ## Output requirements
+            - Change ONLY what the proto diff requires: new RPC -> add to interface + client + (if present) server;
+              modified RPC -> update signatures and request/response handling; removed RPC -> delete from all three.
+            - Match the existing files exactly (the envelope above, the logging calls, fully-qualified gRPC client refs).
+            - Do NOT edit `src/Viam.Core/Proto/`. Do NOT create a wrapper for a proto that doesn't already have one
+              unless the diff introduces a clearly new component/service that should be wrapped.
+            - Do NOT add or change tests. The tests under `test/ViamSdk.Test/` are LIVE integration tests (NUnit,
+              no mocking, real machine via env vars), so there is no unit-test template to generate. Only touch a
+              test if a signature change breaks its compilation.
+
+            ## Verification
+            Confirm every added / changed / removed RPC in the diff is reflected in `I<Name>.cs`, `<Name>Client.cs`,
+            and (if present) `<Name>Service.cs`; and for any NEW component/service, that all four registration
+            lists above are updated.
+          PROMPT_EOF
+
+          opencode run --model anthropic/claude-sonnet-4-6 --agent build "$(cat /tmp/opencode_prompt.txt)"
+
+      - name: Commit C# wrapper updates
+        run: |
+          git add src/ test/
+          git diff --cached --quiet || git commit -m "[WORKFLOW] Update C# wrappers for API ${{ env.API_VERSION }}"
+
+      - name: Format
+        # Formatting problems must not block the PR: open it anyway so people can fix issues.
+        # A separate format-check workflow enforces formatting before merge.
+        continue-on-error: true
+        run: make format
+
+      - name: Commit formatting changes
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "[WORKFLOW] Apply formatting"
+
+      - name: Push branch and open PR
+        env:
+          GH_TOKEN: ${{ secrets.GIT_ACCESS_TOKEN }}
+        run: |
+          git push --force origin workflow/update-protos
+          gh pr create \
+            --base main \
+            --head workflow/update-protos \
+            --title "Automated Protos Update" \
+            --body "This is an auto-generated PR to update proto definitions. Check the commits to see which repos and commits are responsible for the changes" \
+            --reviewer njooma \
+            || gh pr edit workflow/update-protos \
+              --title "Automated Protos Update" \
+              --body "This is an auto-generated PR to update proto definitions. Check the commits to see which repos and commits are responsible for the changes"
+
+      - name: Notify slack of failure
+        uses: slackapi/slack-github-action@v3
+        if: ${{ failure() }}
+        with:
+          webhook: ${{ secrets.SLACK_TEAM_SDK_WEBHOOK_URL }}
+          webhook-type: incoming-webhook
+          payload: |
+            {
+              "text": ".NET SDK update protos job has failed",
+              "username": ".NET SDK",
+              "icon_url": "https://media.tenor.com/bZMubztJxGkAAAAe/charlie-brown-walking-charlie-brown.png"
+            }

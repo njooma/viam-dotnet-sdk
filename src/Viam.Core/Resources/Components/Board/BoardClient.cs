@@ -112,12 +112,12 @@ namespace Viam.Core.Resources.Components.Board
             {
                 Logger.LogMethodInvocationStart(parameters: [Name, mode, Duration.FromTimeSpan(duration)]);
                 await Client.SetPowerModeAsync(new SetPowerModeRequest()
-                        {
-                            Name = Name,
-                            PowerMode = mode,
-                            Duration = Duration.FromTimeSpan(duration),
-                            Extra = extra
-                        },
+                {
+                    Name = Name,
+                    PowerMode = mode,
+                    Duration = Duration.FromTimeSpan(duration),
+                    Extra = extra
+                },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);
@@ -318,7 +318,7 @@ namespace Viam.Core.Resources.Components.Board
                 _logger.LogMethodInvocationStart(parameters: [_boardClient.Name, _name, value]);
                 await _boardClient.Client.SetGPIOAsync(
                         new SetGPIORequest()
-                            { Name = _boardClient.Name, Pin = _name, High = value, Extra = extra },
+                        { Name = _boardClient.Name, Pin = _name, High = value, Extra = extra },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);
@@ -364,12 +364,12 @@ namespace Viam.Core.Resources.Components.Board
             {
                 _logger.LogMethodInvocationStart(parameters: [_boardClient.Name, _name, dutyCyclePct]);
                 await _boardClient.Client.SetPWMAsync(new SetPWMRequest()
-                        {
-                            Name = _boardClient.Name,
-                            Pin = _name,
-                            DutyCyclePct = dutyCyclePct,
-                            Extra = extra
-                        },
+                {
+                    Name = _boardClient.Name,
+                    Pin = _name,
+                    DutyCyclePct = dutyCyclePct,
+                    Extra = extra
+                },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);
@@ -415,12 +415,12 @@ namespace Viam.Core.Resources.Components.Board
             {
                 _logger.LogMethodInvocationStart(parameters: [_boardClient.Name, _name, frequencyHz]);
                 await _boardClient.Client.SetPWMFrequencyAsync(new SetPWMFrequencyRequest()
-                        {
-                            Name = _boardClient.Name,
-                            Pin = _name,
-                            FrequencyHz = frequencyHz,
-                            Extra = extra
-                        },
+                {
+                    Name = _boardClient.Name,
+                    Pin = _name,
+                    FrequencyHz = frequencyHz,
+                    Extra = extra
+                },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);

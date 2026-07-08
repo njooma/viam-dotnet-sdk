@@ -468,10 +468,10 @@ namespace Viam.Serialization.Analyzer
                     }
                     break;
                 default:
-                {
-                    sb.AppendLine($"{indent}        // Unsupported type: {typeShape.Type.Name}");
-                    break;
-                }
+                    {
+                        sb.AppendLine($"{indent}        // Unsupported type: {typeShape.Type.Name}");
+                        break;
+                    }
             }
         }
 
@@ -560,10 +560,10 @@ namespace Viam.Serialization.Analyzer
                     }
                     break;
                 default:
-                {
-                    sb.AppendLine($"{indent}        // Unsupported type: {typeShape.Type.Name}");
-                    break;
-                }
+                    {
+                        sb.AppendLine($"{indent}        // Unsupported type: {typeShape.Type.Name}");
+                        break;
+                    }
             }
         }
 

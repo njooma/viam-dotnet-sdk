@@ -30,8 +30,8 @@ namespace Viam.Core.Resources.Services.VisionService
         public override DateTime? LastReconfigured { get; }
 
         public static async Task<IVisionServiceClient> FromMachine(
-            IMachineClient client, 
-            string name, 
+            IMachineClient client,
+            string name,
             TimeSpan? timeout = null,
             CancellationToken token = default)
         {
@@ -193,7 +193,7 @@ namespace Viam.Core.Resources.Services.VisionService
 
         public async Task<PointCloudObject[]> GetObjectPointClouds(
             string cameraName,
-            MimeType mimeType, 
+            MimeType mimeType,
             Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default)

@@ -43,7 +43,7 @@ namespace Viam.ModularResources.Logging
             {
                 await machineClient.LogAsync(items, ct).ConfigureAwait(false);
             }
-            catch(Exception ex)
+            catch (Exception ex)
             {
                 // Swallow to avoid crashing the host. Consider a retry/backoff strategy and metrics.
                 Console.WriteLine($"Failed to send logs: {ex}");

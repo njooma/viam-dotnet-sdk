@@ -11,12 +11,12 @@ namespace Viam.Contracts.Resources
         }
 
         public ResourceName ToResourceName() => new()
-            {
-                Name = Name,
-                Namespace = SubType.Namespace,
-                Type = SubType.ResourceType,
-                Subtype = SubType.ResourceSubType
-            };
+        {
+            Name = Name,
+            Namespace = SubType.Namespace,
+            Type = SubType.ResourceType,
+            Subtype = SubType.ResourceSubType
+        };
 
         // Implicit operator to convert from ViamResource to ResourceName
         public static implicit operator ResourceName(ViamResourceName viamResource) => new()

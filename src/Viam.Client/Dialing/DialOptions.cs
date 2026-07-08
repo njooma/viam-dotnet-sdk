@@ -44,9 +44,9 @@ namespace Viam.Client.Dialing
                 Insecure,
                 false,
                 Credentials,
-                ConnectTimeout, 
-                KeepAlivePingPolicy, 
-                KeepAlivePingDelay, 
+                ConnectTimeout,
+                KeepAlivePingPolicy,
+                KeepAlivePingDelay,
                 KeepAlivePingTimeout);
 
         public static DialOptions FromAddress(string machineAddress) =>

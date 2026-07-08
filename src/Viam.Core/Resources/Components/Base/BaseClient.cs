@@ -120,12 +120,12 @@ namespace Viam.Core.Resources.Components.Base
             {
                 Logger.LogMethodInvocationStart(parameters: [Name, angle, velocity]);
                 await Client.SpinAsync(new SpinRequest()
-                        {
-                            Name = Name,
-                            AngleDeg = angle,
-                            DegsPerSec = velocity,
-                            Extra = extra
-                        },
+                {
+                    Name = Name,
+                    AngleDeg = angle,
+                    DegsPerSec = velocity,
+                    Extra = extra
+                },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);
@@ -152,7 +152,7 @@ namespace Viam.Core.Resources.Components.Base
                 await Client
                     .SetPowerAsync(
                         new SetPowerRequest()
-                            { Name = Name, Linear = linear, Angular = angular, Extra = extra },
+                        { Name = Name, Linear = linear, Angular = angular, Extra = extra },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);
@@ -177,12 +177,12 @@ namespace Viam.Core.Resources.Components.Base
             {
                 Logger.LogMethodInvocationStart(parameters: [Name, linear, angular]);
                 await Client.SetVelocityAsync(new SetVelocityRequest()
-                        {
-                            Name = Name,
-                            Linear = linear,
-                            Angular = angular,
-                            Extra = extra
-                        },
+                {
+                    Name = Name,
+                    Linear = linear,
+                    Angular = angular,
+                    Extra = extra
+                },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);

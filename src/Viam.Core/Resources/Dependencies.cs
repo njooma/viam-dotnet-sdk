@@ -9,7 +9,7 @@ namespace Viam.Core.Resources
         : IDictionary<ViamResourceName, IResourceBase>
     {
 
-        public Dependencies() : this(new Dictionary<ViamResourceName, IResourceBase>()){}
+        public Dependencies() : this(new Dictionary<ViamResourceName, IResourceBase>()) { }
 
         public IEnumerator<KeyValuePair<ViamResourceName, IResourceBase>> GetEnumerator()
         {

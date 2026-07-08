@@ -44,33 +44,33 @@ namespace Viam.Serialization.Analyzer
             switch (node)
             {
                 case StructDeclarationSyntax structDecl:
-                {
-                    var hasAttribute = structDecl.AttributeLists
-                        .SelectMany(attrList => attrList.Attributes)
-                        .Any(attr => attr.Name.ToString() == "StructMappable");
+                    {
+                        var hasAttribute = structDecl.AttributeLists
+                            .SelectMany(attrList => attrList.Attributes)
+                            .Any(attr => attr.Name.ToString() == "StructMappable");
 
-                    if (!hasAttribute) return false;
+                        if (!hasAttribute) return false;
 
-                    if (!structDecl.Modifiers.Any(SyntaxKind.PartialKeyword))
-                        throw new InvalidOperationException(
-                            $"Class '{structDecl.Identifier.Text}' must be marked 'partial' to allow source generation.");
+                        if (!structDecl.Modifiers.Any(SyntaxKind.PartialKeyword))
+                            throw new InvalidOperationException(
+                                $"Class '{structDecl.Identifier.Text}' must be marked 'partial' to allow source generation.");
 
-                    return true;
-                }
+                        return true;
+                    }
                 case ClassDeclarationSyntax classDecl:
-                {
-                    var hasAttribute = classDecl.AttributeLists
-                        .SelectMany(attrList => attrList.Attributes)
-                        .Any(attr => attr.Name.ToString() == "StructMappable");
+                    {
+                        var hasAttribute = classDecl.AttributeLists
+                            .SelectMany(attrList => attrList.Attributes)
+                            .Any(attr => attr.Name.ToString() == "StructMappable");
 
-                    if (!hasAttribute) return false;
+                        if (!hasAttribute) return false;
 
-                    if (!classDecl.Modifiers.Any(SyntaxKind.PartialKeyword))
-                        throw new InvalidOperationException(
-                            $"Class '{classDecl.Identifier.Text}' must be marked 'partial' to allow source generation.");
+                        if (!classDecl.Modifiers.Any(SyntaxKind.PartialKeyword))
+                            throw new InvalidOperationException(
+                                $"Class '{classDecl.Identifier.Text}' must be marked 'partial' to allow source generation.");
 
-                    return true;
-                }
+                        return true;
+                    }
                 default:
                     return false;
             }

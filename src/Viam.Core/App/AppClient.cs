@@ -150,12 +150,12 @@ namespace Viam.Core.App
             CancellationToken cancellationToken = default)
         {
             var result = await client.ListOrganizationMembersAsync(new ListOrganizationMembersRequest()
-                    {
-                        OrganizationId =
+            {
+                OrganizationId =
                             await GetOrganizationId(
                                     cancellationToken)
                                 .ConfigureAwait(false)
-                    },
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
 
@@ -168,13 +168,13 @@ namespace Viam.Core.App
             CancellationToken cancellationToken = default)
         {
             await client.CreateOrganizationInviteAsync(new CreateOrganizationInviteRequest()
-                    {
-                        OrganizationId = await GetOrganizationId(cancellationToken)
+            {
+                OrganizationId = await GetOrganizationId(cancellationToken)
                             .ConfigureAwait(false),
-                        Email = email,
-                        Authorizations = { authorizations },
-                        SendEmailInvite = sendEmailInvite
-                    },
+                Email = email,
+                Authorizations = { authorizations },
+                SendEmailInvite = sendEmailInvite
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
         }
@@ -200,11 +200,11 @@ namespace Viam.Core.App
         public async ValueTask DeleteOrganizationMember(string userId, CancellationToken cancellationToken = default)
         {
             await client.DeleteOrganizationMemberAsync(new DeleteOrganizationMemberRequest()
-                    {
-                        OrganizationId = await GetOrganizationId(cancellationToken)
+            {
+                OrganizationId = await GetOrganizationId(cancellationToken)
                             .ConfigureAwait(false),
-                        UserId = userId
-                    },
+                UserId = userId
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
         }
@@ -212,11 +212,11 @@ namespace Viam.Core.App
         public async ValueTask DeleteOrganizationInvite(string email, CancellationToken cancellationToken = default)
         {
             await client.DeleteOrganizationInviteAsync(new DeleteOrganizationInviteRequest()
-                    {
-                        OrganizationId = await GetOrganizationId()
+            {
+                OrganizationId = await GetOrganizationId()
                             .ConfigureAwait(false),
-                        Email = email
-                    },
+                Email = email
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
         }
@@ -226,12 +226,12 @@ namespace Viam.Core.App
             CancellationToken cancellationToken = default)
         {
             var result = await client.ResendOrganizationInviteAsync(new ResendOrganizationInviteRequest()
-                    {
-                        OrganizationId =
+            {
+                OrganizationId =
                             await GetOrganizationId(cancellationToken)
                                 .ConfigureAwait(false),
-                        Email = email
-                    },
+                Email = email
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
 
@@ -243,12 +243,12 @@ namespace Viam.Core.App
             CancellationToken cancellationToken = default)
         {
             var result = await client.CreateLocationAsync(new CreateLocationRequest()
-                    {
-                        OrganizationId = await GetOrganizationId(cancellationToken)
+            {
+                OrganizationId = await GetOrganizationId(cancellationToken)
                             .ConfigureAwait(false),
-                        Name = name,
-                        ParentLocationId = parentLocationId
-                    },
+                Name = name,
+                ParentLocationId = parentLocationId
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
 
@@ -270,11 +270,11 @@ namespace Viam.Core.App
             CancellationToken cancellationToken = default)
         {
             var result = await client.UpdateLocationAsync(new UpdateLocationRequest()
-                    {
-                        LocationId = locationId,
-                        Name = name,
-                        ParentLocationId = parentLocationId
-                    },
+            {
+                LocationId = locationId,
+                Name = name,
+                ParentLocationId = parentLocationId
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
 
@@ -284,11 +284,11 @@ namespace Viam.Core.App
         public async ValueTask<Location[]> ListLocations(CancellationToken cancellationToken = default)
         {
             var result = await client.ListLocationsAsync(new ListLocationsRequest()
-                    {
-                        OrganizationId =
+            {
+                OrganizationId =
                             await GetOrganizationId(cancellationToken)
                                 .ConfigureAwait(false)
-                    },
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
 
@@ -650,18 +650,18 @@ namespace Viam.Core.App
                 .ConfigureAwait(false);
 
             await client.AddRoleAsync(new AddRoleRequest()
-                    {
-                        Authorization = new Authorization()
-                        {
-                            AuthorizationType = "role",
-                            IdentityId = identityId,
-                            IdentityType = "",
-                            AuthorizationId = $"{resourceType}_{role}",
-                            ResourceType = resourceType,
-                            ResourceId = resourceId,
-                            OrganizationId = orgId
-                        }
-                    },
+            {
+                Authorization = new Authorization()
+                {
+                    AuthorizationType = "role",
+                    IdentityId = identityId,
+                    IdentityType = "",
+                    AuthorizationId = $"{resourceType}_{role}",
+                    ResourceType = resourceType,
+                    ResourceId = resourceId,
+                    OrganizationId = orgId
+                }
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
         }
@@ -684,18 +684,18 @@ namespace Viam.Core.App
                 .ConfigureAwait(false);
 
             await client.RemoveRoleAsync(new RemoveRoleRequest()
-                    {
-                        Authorization = new Authorization()
-                        {
-                            AuthorizationType = "role",
-                            IdentityId = identityId,
-                            IdentityType = "",
-                            AuthorizationId = $"{resourceType}_{role}",
-                            ResourceType = resourceType,
-                            ResourceId = resourceId,
-                            OrganizationId = orgId
-                        }
-                    },
+            {
+                Authorization = new Authorization()
+                {
+                    AuthorizationType = "role",
+                    IdentityId = identityId,
+                    IdentityType = "",
+                    AuthorizationId = $"{resourceType}_{role}",
+                    ResourceType = resourceType,
+                    ResourceId = resourceId,
+                    OrganizationId = orgId
+                }
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
         }
@@ -751,16 +751,16 @@ namespace Viam.Core.App
             CancellationToken cancellationToken = default)
         {
             var result = await client.UpdateModuleAsync(new UpdateModuleRequest()
-                    {
-                        ModuleId = moduleId,
-                        Url = url.ToString(),
-                        Description = description,
-                        Entrypoint = entrypoint,
-                        Visibility = isPublic
+            {
+                ModuleId = moduleId,
+                Url = url.ToString(),
+                Description = description,
+                Entrypoint = entrypoint,
+                Visibility = isPublic
                             ? Visibility.Public
                             : Visibility.Private,
-                        Models = { models }
-                    },
+                Models = { models }
+            },
                     cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
 
@@ -818,10 +818,10 @@ namespace Viam.Core.App
                 .ConfigureAwait(false)));
 
             var result = await client.CreateKeyAsync(new CreateKeyRequest()
-                {
-                    Name = name,
-                    Authorizations = { auths }
-                })
+            {
+                Name = name,
+                Authorizations = { auths }
+            })
                 .ConfigureAwait(false);
 
             return (result.Id, result.Key);

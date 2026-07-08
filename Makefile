@@ -3,6 +3,9 @@ buf:
 	buf generate buf.build/viamrobotics/api --path app,common,component,module,provisioning,robot,service
 	buf generate buf.build/viamrobotics/goutils --template buf.gen.rpc.yaml
 
+format:
+	dotnet format Viam.Net.Sdk.Core.sln --exclude "**/Proto/**"
+
 run_core_client:
 	dotnet run --project examples/Simple/Client http://localhost:8080
 

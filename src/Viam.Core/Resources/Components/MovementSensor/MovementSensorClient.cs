@@ -196,7 +196,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 throw;
             }
         }
-        
+
         public async ValueTask<Orientation> GetOrientation(Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default)
@@ -307,7 +307,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 throw;
             }
         }
-        
+
         public async ValueTask<MapField<string, Value>> GetReadings(Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default)

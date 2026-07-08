@@ -112,7 +112,7 @@ namespace Viam.ModularResources
         public ModuleBuilder RegisterComponent<
             TComponentInterface,
             [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicConstructors | DynamicallyAccessedMemberTypes.PublicProperties)]
-            TComponent>()
+        TComponent>()
             where TComponentInterface : class, IComponentBase
             where TComponent : class, IResourceBase, TComponentInterface, IModularResourceService
         {
@@ -138,7 +138,7 @@ namespace Viam.ModularResources
         private static void RegisterTypeHelper<
                 TComponentInterface,
                 [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicConstructors | DynamicallyAccessedMemberTypes.PublicProperties)]
-                TComponent>
+        TComponent>
             (IServiceProvider services)
             where TComponentInterface : class, IComponentBase
             where TComponent : class, IResourceBase, TComponentInterface, IModularResourceService

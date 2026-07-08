@@ -321,7 +321,7 @@ namespace Viam.Serialization.Analyzer
                                            ? ({AnnotatedActualType})Convert.ChangeType({Name.ToLower()}Raw, typeof({AnnotatedActualType}))
                                            : {(IsNullable ? "null" : "default")},
                        """;
-            public override string Serializer() => $"""            dictionary["{DictionaryKeyName}"] = {Name}{(IsNullable?"?":"")}.ToString();""";
+            public override string Serializer() => $"""            dictionary["{DictionaryKeyName}"] = {Name}{(IsNullable ? "?" : "")}.ToString();""";
         }
 
         private class NullableValueTypeAsStringPropertyInfo(IPropertySymbol property) : PropertyInfoBase(property)
@@ -459,7 +459,7 @@ namespace Viam.Serialization.Analyzer
 
         // TODO: Need to handle simple types, not just complex types
         private class ListTypePropertyInfo(IPropertySymbol property) : PropertyInfoBase(property)
-        {   
+        {
             private protected override string SerializedType => "IEnumerable<object>";
             private ITypeSymbol AnnotatedElementType => ((INamedTypeSymbol)Type).TypeArguments[0];
             private ITypeSymbol ElementType => AnnotatedElementType.WithNullableAnnotation(NullableAnnotation.None);

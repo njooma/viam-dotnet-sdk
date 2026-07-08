@@ -53,7 +53,7 @@ public sealed class ModularSensor(ILogger<ModularSensor> logger, ViamResourceNam
 [StructMappable]
 public partial class Config
 {
-    [JsonPropertyName("bob")] 
+    [JsonPropertyName("bob")]
     public string Name { get; set; } = string.Empty;
     public CfgStruct? NullableStruct { get; set; }
     public CfgStruct Struct { get; set; } = new CfgStruct();

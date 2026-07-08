@@ -16,7 +16,7 @@ namespace Viam.Core.Resources
         public abstract DateTime? LastReconfigured { get; }
 
         public virtual ResourceStatus GetStatus() => ResourceStatus.DefaultCreator(this);
-        
+
         public string Name => ResourceName.Name;
 
         public virtual ValueTask DisposeAsync()

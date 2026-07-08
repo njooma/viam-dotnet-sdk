@@ -18,7 +18,7 @@ namespace Viam.Client.WebRTC
         {
             // Use the default resolver if not our library.
             if (libraryName != LibraryName) return IntPtr.Zero;
-            
+
             var assemblyPath = Path.GetDirectoryName(System.AppContext.BaseDirectory);
             if (assemblyPath == null)
             {
@@ -34,7 +34,8 @@ namespace Viam.Client.WebRTC
             if (OperatingSystem.IsLinux())
             {
                 libraryName += ".so";
-            } else if (OperatingSystem.IsMacOS())
+            }
+            else if (OperatingSystem.IsMacOS())
             {
                 libraryName += ".dylib";
             }
