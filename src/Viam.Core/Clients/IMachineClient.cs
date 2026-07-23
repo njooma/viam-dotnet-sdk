@@ -6,7 +6,7 @@ using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
 using Viam.Common.V1;
-using Viam.Contracts.Resources;
+using Viam.Api.Resources;
 using Viam.Core.Resources;
 using Viam.Robot.V1;
 

@@ -1,6 +1,6 @@
 ﻿using Grpc.Core;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using Viam.Api;
+using Viam.Api.Resources;
 using Viam.Core;
 using Viam.Core.Clients;
 using Viam.Core.Grpc;

@@ -1,9 +1,9 @@
 ﻿using Google.Protobuf.WellKnownTypes;
 using Viam.App.V1;
-using Viam.Contracts.Resources;
+using Viam.Api.Resources;
 using Viam.Core.Resources;
 using Viam.Core.Resources.Components;
-using Model = Viam.Contracts.Resources.Model;
+using Model = Viam.Api.Resources.Model;
 
 namespace Viam.ModularResources
 {

@@ -13,8 +13,8 @@ using System.Threading;
 using System.Threading.Tasks;
 
 using Viam.Common.V1;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using Viam.Api;
+using Viam.Api.Resources;
 using Viam.Core.Logging;
 using Viam.Core.Resources;
 using Viam.Core.Resources.Components.Arm;

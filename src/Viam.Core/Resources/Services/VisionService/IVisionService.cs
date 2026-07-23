@@ -4,7 +4,7 @@ using System.Threading.Tasks;
 using Google.Protobuf.WellKnownTypes;
 using Viam.Common.V1;
 using Viam.Component.Camera.V1;
-using Viam.Contracts;
+using Viam.Api;
 using Viam.Service.Vision.V1;
 
 namespace Viam.Core.Resources.Services.VisionService

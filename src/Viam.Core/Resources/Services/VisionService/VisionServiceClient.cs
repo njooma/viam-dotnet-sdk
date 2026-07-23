@@ -13,8 +13,8 @@ using Viam.Component.Camera.V1;
 using Viam.Core.Clients;
 using Viam.Core.Logging;
 using Viam.Core.Utils;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using Viam.Api;
+using Viam.Api.Resources;
 using Viam.Service.Vision.V1;
 
 using GetPropertiesRequest = Viam.Service.Vision.V1.GetPropertiesRequest;

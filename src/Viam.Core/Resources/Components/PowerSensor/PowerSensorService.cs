@@ -5,8 +5,8 @@ using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Component.Powersensor.V1;
 using Viam.Core.Logging;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using Viam.Api;
+using Viam.Api.Resources;
 
 namespace Viam.Core.Resources.Components.PowerSensor
 {

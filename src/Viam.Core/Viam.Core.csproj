@@ -32,7 +32,7 @@
     <PackageReference Include="System.Text.Json" Version="9.0.5" />
   </ItemGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\Viam.Contracts\Viam.Contracts.csproj" />
+		<ProjectReference Include="..\Viam.Api\Viam.Api.csproj" />
 		<ProjectReference Include="..\Viam.Serialization\Viam.Serialization.csproj" />
 	</ItemGroup>
 </Project>

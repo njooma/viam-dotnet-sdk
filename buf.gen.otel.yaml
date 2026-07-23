@@ -1,0 +1,10 @@
+version: v2
+# The Viam robot API imports OpenTelemetry trace protos (SendTraces / ResourceSpans). The main
+# generation uses base_namespace=Viam, which rejects non-Viam packages, so these imported protos
+# are generated separately with their natural PascalCase namespace (Opentelemetry.Proto.*.V1) —
+# exactly what the generated Robot.cs references.
+managed:
+  enabled: true
+plugins:
+  - remote: buf.build/protocolbuffers/csharp
+    out: src/Viam.Api/Protos

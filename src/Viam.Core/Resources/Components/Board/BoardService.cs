@@ -4,7 +4,7 @@ using System;
 using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Component.Board.V1;
-using Viam.Contracts.Resources;
+using Viam.Api.Resources;
 using Viam.Core.Logging;
 using Viam.Core.Utils;
 

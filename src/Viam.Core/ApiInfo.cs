@@ -1,3 +1,4 @@
+using System.Linq;
 using System.Reflection;
 
 namespace Viam.Core
@@ -9,10 +10,16 @@ namespace Viam.Core
     public static class ApiInfo
     {
         /// <summary>
-        /// The version of the Viam API this SDK was generated against. Updated automatically
-        /// by the update-protos workflow (.github/workflows/update-protos.yml).
+        /// The version of the Viam API (protobuf definitions) this SDK is built against — the
+        /// <c>ViamApiVersion</c> pinned in Viam.Api.csproj (a buf.build vX.Y.Z label or commit hash),
+        /// read from the Viam.Api assembly at runtime and bumped by the update-protos workflow.
+        /// Returns <c>"unknown"</c> if unavailable.
         /// </summary>
-        public const string ApiVersion = "X.Y.Z";
+        public static string ApiVersion { get; } =
+            typeof(Viam.Api.Resources.ViamResourceName).Assembly
+                .GetCustomAttributes<AssemblyMetadataAttribute>()
+                .FirstOrDefault(a => a.Key == "ViamApiVersion")?.Value
+            ?? "unknown";
 
         /// <summary>
         /// The version of this SDK package (from <c>VersionPrefix</c> in Viam.Core.csproj), read

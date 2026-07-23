@@ -4,10 +4,12 @@ using System;
 using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Component.Base.V1;
-using Viam.Contracts;
+using GetPropertiesRequest = Viam.Component.Base.V1.GetPropertiesRequest;
+using GetPropertiesResponse = Viam.Component.Base.V1.GetPropertiesResponse;
+using Viam.Api;
 using Viam.Core.Logging;
 using Google.Protobuf.WellKnownTypes;
-using Viam.Contracts.Resources;
+using Viam.Api.Resources;
 
 namespace Viam.Core.Resources.Components.Base
 {

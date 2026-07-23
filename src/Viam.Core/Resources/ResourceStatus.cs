@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using Viam.Contracts.Resources;
+using Viam.Api.Resources;
 
 namespace Viam.Core.Resources
 {

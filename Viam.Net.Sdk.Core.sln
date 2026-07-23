@@ -46,7 +46,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GitHub Workflows", "GitHub 
 		.github\workflows\license-finder.yml = .github\workflows\license-finder.yml
 	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Viam.Contracts", "src\Viam.Contracts\Viam.Contracts.csproj", "{8E7FAF26-1453-4EE0-9429-21F3319BB1C8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Viam.Api", "src\Viam.Api\Viam.Api.csproj", "{8E7FAF26-1453-4EE0-9429-21F3319BB1C8}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

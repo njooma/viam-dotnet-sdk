@@ -4,8 +4,10 @@ using System;
 using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Component.Encoder.V1;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using GetPropertiesRequest = Viam.Component.Encoder.V1.GetPropertiesRequest;
+using GetPropertiesResponse = Viam.Component.Encoder.V1.GetPropertiesResponse;
+using Viam.Api;
+using Viam.Api.Resources;
 using Viam.Core.Logging;
 using Viam.Core.Utils;
 

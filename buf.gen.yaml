@@ -4,15 +4,15 @@ managed:
   override:
     - file_option: csharp_namespace
       path: stream/v1/stream.proto
-      value: Viam.Core.Proto
+      value: Viam.Api.Proto
     - file_option: csharp_namespace
       path: tagger/v1/tagger.proto
-      value: Viam.Core.Proto
+      value: Viam.Api.Proto
 
 plugins:
   - remote: buf.build/protocolbuffers/csharp
-    out: src/Viam.Core/Proto
+    out: src/Viam.Api/Protos
     opt: base_namespace=Viam
   - remote: buf.build/grpc/csharp
-    out: src/Viam.Core/Proto
+    out: src/Viam.Api/Protos
     opt: base_namespace=Viam

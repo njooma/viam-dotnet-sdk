@@ -1,7 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
-using Viam.Contracts.Resources;
+using Viam.Api.Resources;
 
 namespace Viam.Core.Resources
 {

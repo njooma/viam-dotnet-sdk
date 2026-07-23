@@ -5,8 +5,10 @@ using System.Threading.Tasks;
 using Google.Protobuf.WellKnownTypes;
 using Viam.Common.V1;
 using Viam.Component.Movementsensor.V1;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using GetPropertiesRequest = Viam.Component.Movementsensor.V1.GetPropertiesRequest;
+using GetPropertiesResponse = Viam.Component.Movementsensor.V1.GetPropertiesResponse;
+using Viam.Api;
+using Viam.Api.Resources;
 using Viam.Core.Logging;
 using Viam.Core.Utils;
 

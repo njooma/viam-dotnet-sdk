@@ -4,7 +4,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using Google.Protobuf.WellKnownTypes;
 using Viam.Common.V1;
-using Viam.Contracts;
+using Viam.Api;
 
 namespace Viam.Core.Resources.Components.Servo
 {

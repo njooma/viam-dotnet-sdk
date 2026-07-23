@@ -28,6 +28,6 @@
 
 	<ItemGroup>
 		<ProjectReference Include="..\Viam.Core\Viam.Core.csproj" />
-		<ProjectReference Include="..\Viam.Contracts\Viam.Contracts.csproj" />
+		<ProjectReference Include="..\Viam.Api\Viam.Api.csproj" />
 	</ItemGroup>
 </Project>

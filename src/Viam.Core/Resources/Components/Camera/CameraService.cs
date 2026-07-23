@@ -6,11 +6,13 @@ using System.Threading.Tasks;
 using Google.Protobuf;
 using Viam.Common.V1;
 using Viam.Component.Camera.V1;
+using GetPropertiesRequest = Viam.Component.Camera.V1.GetPropertiesRequest;
+using GetPropertiesResponse = Viam.Component.Camera.V1.GetPropertiesResponse;
 using Viam.Core.Logging;
 using Viam.Core.Utils;
 using Google.Api;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using Viam.Api;
+using Viam.Api.Resources;
 using Google.Protobuf.WellKnownTypes;
 
 

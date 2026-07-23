@@ -3,12 +3,12 @@ using System.Text.Json.Serialization;
 using Google.Protobuf.Collections;
 using Google.Protobuf.WellKnownTypes;
 using Viam.App.V1;
-using Viam.Contracts.Resources;
+using Viam.Api.Resources;
 using Viam.Core.Resources;
 using Viam.Core.Resources.Components.Sensor;
 using Viam.ModularResources;
 using Viam.Serialization;
-using Model = Viam.Contracts.Resources.Model;
+using Model = Viam.Api.Resources.Model;
 
 var builder = ModuleBuilder.FromArgs(args);
 builder.RegisterComponent<ISensor, ModularSensor>();

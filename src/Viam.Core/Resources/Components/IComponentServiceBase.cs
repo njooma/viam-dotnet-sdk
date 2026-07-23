@@ -1,4 +1,4 @@
-﻿using Viam.Contracts.Resources;
+﻿using Viam.Api.Resources;
 
 namespace Viam.Core.Resources.Components
 {

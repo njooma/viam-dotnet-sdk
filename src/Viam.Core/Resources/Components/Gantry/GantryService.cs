@@ -5,8 +5,8 @@ using System.Linq;
 using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Component.Gantry.V1;
-using Viam.Contracts;
-using Viam.Contracts.Resources;
+using Viam.Api;
+using Viam.Api.Resources;
 using Viam.Core.Logging;
 
 namespace Viam.Core.Resources.Components.Gantry
