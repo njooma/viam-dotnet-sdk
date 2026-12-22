@@ -13,6 +13,12 @@ namespace Viam.ModularResources.Logging
     {
         private IExternalScopeProvider _scopeProvider = NullExternalScopeProvider.Instance;
 
+        /// <summary>
+        /// Set while the sink is sending logs to viam-server. Anything logged in that flow (by the gRPC client or the
+        /// machine client) is not forwarded, which would otherwise create more logs to send, indefinitely.
+        /// </summary>
+        internal static readonly AsyncLocal<bool> SuppressForwarding = new();
+
         private readonly Channel<LogEntry> _channel = Channel.CreateBounded<LogEntry>(new BoundedChannelOptions(options.ChannelCapacity)
         {
             SingleReader = true,
@@ -43,7 +49,7 @@ namespace Viam.ModularResources.Logging
             public void Log<TState>(LogLevel logLevel, EventId eventId, TState state,
                 Exception? exception, Func<TState, Exception?, string> formatter)
             {
-                if (!IsEnabled(logLevel)) return;
+                if (!IsEnabled(logLevel) || SuppressForwarding.Value) return;
 
                 // Capture state and scope as dictionaries (keep allocations modest)
                 IReadOnlyDictionary<string, object?>? stateDict = state as IReadOnlyDictionary<string, object?>;

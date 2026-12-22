@@ -60,6 +60,10 @@ namespace Viam.ModularResources.GrpcServices
                 .ConfigureAwait(false);
             _logger.LogDebug("Set parent address to {ParentAddress}", _parentAddress);
 
+            // Connect now, as the Python SDK does, so the module's logs start flowing to viam-server immediately
+            // rather than after the first resource with dependencies is added.
+            await GetMachineClient().ConfigureAwait(false);
+
             var serviceNameToModels = new Dictionary<(string, SubType), ICollection<Model>>();
             var resourceManager = services.GetRequiredService<ResourceManager>();
 
