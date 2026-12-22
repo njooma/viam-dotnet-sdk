@@ -1,5 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 using System;
+using System.Threading;
 using System.Threading.Tasks;
 using Viam.App.Data.V1;
 using Viam.App.Datasync.V1;
@@ -13,6 +14,7 @@ namespace Viam.Core.Clients
         private readonly ILoggerFactory _loggerFactory;
         protected readonly ILogger<ViamClientBase> Logger;
         private readonly ViamChannel _channel;
+        private int _disposed;
 
         protected internal ViamClientBase(ILoggerFactory loggerFactory, ViamChannel channel)
         {
@@ -33,21 +35,17 @@ namespace Viam.Core.Clients
         //public BillingClient CreateBillingClient() => new(_loggerFactory.CreateLogger<BillingClient>(),
         //    new BillingService.BillingServiceClient(_channel));
 
-        public async ValueTask DisposeAsync()
+        /// <summary>
+        /// Close the connection to Viam. The logger factory passed in is owned by the caller and is not disposed.
+        /// </summary>
+        public ValueTask DisposeAsync()
         {
-            await CastAndDispose(_loggerFactory);
-            await CastAndDispose(_channel);
+            if (Interlocked.Exchange(ref _disposed, 1) == 1)
+                return ValueTask.CompletedTask;
 
+            _channel.Dispose();
             GC.SuppressFinalize(this);
-            return;
-
-            static async ValueTask CastAndDispose(IDisposable resource)
-            {
-                if (resource is IAsyncDisposable resourceAsyncDisposable)
-                    await resourceAsyncDisposable.DisposeAsync();
-                else
-                    resource.Dispose();
-            }
+            return ValueTask.CompletedTask;
         }
     }
 }
