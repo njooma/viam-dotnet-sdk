@@ -11,7 +11,11 @@ using grpcRobotService = Viam.Module.V1.ModuleService;
 
 namespace Viam.ModularResources.GrpcServices
 {
-    public class ModuleService(IServiceProvider services, ILoggerFactory loggerFactory, IMachineClientAccessor machineClientAccessor)
+    public class ModuleService(
+        IServiceProvider services,
+        ILoggerFactory loggerFactory,
+        IMachineClientAccessor machineClientAccessor,
+        ModuleArguments? arguments = null)
         : grpcRobotService.ModuleServiceBase
     {
         private static readonly SemaphoreSlim ParentAddressLock = new(1);
@@ -72,8 +76,8 @@ namespace Viam.ModularResources.GrpcServices
         {
             _logger.LogDebug("Calling ready...");
             _logger.LogDebug("Dialing parent...");
-            // We need to force the correct URI scheme so we pre-pend file://
-            await SetParentAddress(new Uri($"file://{request.ParentAddress}")).ConfigureAwait(false);
+            await SetParentAddress(ParseParentAddress(request.ParentAddress, arguments?.TcpMode ?? false))
+                .ConfigureAwait(false);
             _logger.LogDebug("Set parent address to {ParentAddress}", _parentAddress);
 
             var serviceNameToModels = new Dictionary<(string, SubType), ICollection<Model>>();
@@ -180,6 +184,24 @@ namespace Viam.ModularResources.GrpcServices
             var resp = new ValidateConfigResponse();
             resp.Dependencies.AddRange(dependencies);
             return Task.FromResult(resp);
+        }
+
+        /// <summary>
+        /// Convert the parent address viam-server sends in the Ready request into a dialable URI: a Unix socket
+        /// path becomes a <c>file://</c> URI, and a <c>host:port</c> address (TCP mode) becomes <c>http://host:port</c>.
+        /// </summary>
+        internal static Uri ParseParentAddress(string parentAddress, bool tcpMode)
+        {
+            if (string.IsNullOrWhiteSpace(parentAddress))
+                throw new ArgumentException("Parent address is empty", nameof(parentAddress));
+
+            var isPath = !tcpMode && (Path.IsPathRooted(parentAddress) || parentAddress.Contains('\\'));
+            if (isPath)
+                return new Uri(Path.GetFullPath(parentAddress));
+
+            var schemeIndex = parentAddress.IndexOf("://", StringComparison.Ordinal);
+            var hostPort = schemeIndex >= 0 ? parentAddress[(schemeIndex + 3)..] : parentAddress;
+            return new Uri($"http://{hostPort.TrimEnd('/')}");
         }
 
         private static async ValueTask SetParentAddress(Uri parentAddress)

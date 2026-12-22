@@ -50,9 +50,8 @@ namespace Viam.Core.Grpc
 #if NET6_0_OR_GREATER
                 var socketPath = dialOptions.MachineAddress.LocalPath;
                 logger.LogDialUnixSocket(socketPath);
-                if (OperatingSystem.IsLinux() == false)
-                    throw new PlatformNotSupportedException("Only Linux is supported for domain sockets.");
-
+                // Unix domain sockets are supported on Linux, macOS and Windows 10+, which covers every
+                // platform viam-server runs modules on.
                 var endpoint = new UnixDomainSocketEndPoint(socketPath);
                 var factory = new UnixDomainSocketsConnectionFactory(endpoint, logger);
                 HttpMessageHandler handler = new SocketsHttpHandler()
