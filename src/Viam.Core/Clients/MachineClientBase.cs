@@ -18,20 +18,6 @@ using Viam.Api.Resources;
 using Viam.Core.Grpc;
 using Viam.Core.Logging;
 using Viam.Core.Resources;
-using Viam.Core.Resources.Components.Arm;
-using Viam.Core.Resources.Components.Base;
-using Viam.Core.Resources.Components.Board;
-using Viam.Core.Resources.Components.Camera;
-using Viam.Core.Resources.Components.Encoder;
-using Viam.Core.Resources.Components.Gantry;
-using Viam.Core.Resources.Components.Gripper;
-using Viam.Core.Resources.Components.InputController;
-using Viam.Core.Resources.Components.Motor;
-using Viam.Core.Resources.Components.MovementSensor;
-using Viam.Core.Resources.Components.PowerSensor;
-using Viam.Core.Resources.Components.Sensor;
-using Viam.Core.Resources.Components.Servo;
-using Viam.Core.Resources.Services.VisionService;
 using Viam.Core.Utils;
 using Viam.Robot.V1;
 
@@ -263,28 +249,12 @@ namespace Viam.Core.Clients
 
         public async Task<T> GetComponent<T>(ViamResourceName resourceName, TimeSpan? timeout = null, CancellationToken token = default) where T : IResourceBase
         {
-            Logger.LogMethodInvocationStart();
-            ThrowIfDisposed();
-            try
-            {
-                await RefreshAsync(timeout ?? TimeSpan.FromSeconds(30), token).ConfigureAwait(false);
-                if (_resources.TryGetValue(resourceName, out var ctor) == false)
-                    throw new ComponentNotFoundException(resourceName);
+            var resource = await GetComponent(resourceName, timeout, token).ConfigureAwait(false);
+            if (resource is T typed)
+                return typed;
 
-                Logger.LogMethodInvocationSuccess(results: ctor);
-                return (T)ctor();
-
-            }
-            catch (InvalidOperationException)
-            {
-                Logger.LogDebug("Component not found: {ResourceName}", resourceName);
-                throw new ComponentNotFoundException(resourceName);
-            }
-            catch (Exception ex)
-            {
-                Logger.LogMethodInvocationFailure(ex);
-                throw;
-            }
+            throw new ComponentNotFoundException(resourceName,
+                $"Resource {resourceName} is a {resource.GetType().Name}, not a {typeof(T).Name}");
         }
 
         public async Task<IResourceBase> GetComponent(ViamResourceName resourceName, TimeSpan? timeout = null, CancellationToken token = default)
@@ -293,18 +263,22 @@ namespace Viam.Core.Clients
             ThrowIfDisposed();
             try
             {
-                await RefreshAsync(timeout ?? TimeSpan.FromSeconds(30), token).ConfigureAwait(false);
-                if (_resources.TryGetValue(resourceName, out var ctor) == false)
-                    throw new ComponentNotFoundException(resourceName);
+                if (!_resources.TryGetValue(resourceName, out var ctor))
+                {
+                    // Not known yet: the resource may have been added since the last refresh.
+                    await RefreshAsync(timeout ?? TimeSpan.FromSeconds(30), token).ConfigureAwait(false);
+                    if (!_resources.TryGetValue(resourceName, out ctor))
+                    {
+                        throw new ComponentNotFoundException(resourceName,
+                            ResourceClientRegistry.TryGetFactory(resourceName.SubType, out _)
+                                ? null
+                                : $"No component with name {resourceName} found. No client is registered for {resourceName.SubType}; register one with {nameof(ResourceClientRegistry)}.{nameof(ResourceClientRegistry.Register)}");
+                    }
+                }
 
-                Logger.LogMethodInvocationSuccess(results: ctor);
-                return ctor();
-
-            }
-            catch (InvalidOperationException)
-            {
-                Logger.LogDebug("Component not found: {ResourceName}", resourceName);
-                throw new ComponentNotFoundException(resourceName);
+                var resource = ctor();
+                Logger.LogMethodInvocationSuccess(results: resource);
+                return resource;
             }
             catch (Exception ex)
             {
@@ -708,95 +682,32 @@ namespace Viam.Core.Clients
         private void RegisterResources(ViamResourceName[] resourceNames)
         {
             Logger.LogDebug("Registering resources: {ResourceCount}", resourceNames.Length);
-            var filteredResourceName = resourceNames.Where(x => x.SubType.ResourceType is "component" or "service")
-                .Where(x => x.SubType.ResourceSubType != "remote");
-            // Register the built-in component types
-            foreach (var resourceName in filteredResourceName)
+            var current = new HashSet<ViamResourceName>();
+            foreach (var resourceName in resourceNames)
             {
+                if (resourceName.SubType.ResourceType is not ("component" or "service"))
+                    continue;
+                current.Add(resourceName);
                 if (_resources.ContainsKey(resourceName))
+                    continue;
+
+                if (!ResourceClientRegistry.TryGetFactory(resourceName.SubType, out var factory))
                 {
-                    Logger.LogTrace("Resource {ResourceName} already registered", resourceName);
+                    Logger.LogDebug("No client registered for {SubType}; skipping {ResourceName}",
+                        resourceName.SubType, resourceName);
                     continue;
                 }
+
                 Logger.LogDebug("Registering resource: {ResourceName}", resourceName);
-                switch (resourceName.SubType.ResourceSubType)
-                {
-                    case "arm":
-                        _resources.TryAdd(resourceName, () => new ArmClient(resourceName, _channel, _loggerFactory.CreateLogger<ArmClient>()));
-                        break;
-                    case "base":
-                        _resources.TryAdd(resourceName, () => new BaseClient(resourceName, _channel, _loggerFactory.CreateLogger<BaseClient>()));
-                        break;
-                    case "board":
-                        _resources.TryAdd(resourceName, () => new BoardClient(resourceName, _channel, _loggerFactory.CreateLogger<BoardClient>()));
-                        break;
-                    case "camera":
-                        _resources.TryAdd(resourceName, () => new CameraClient(resourceName, _channel, _loggerFactory.CreateLogger<CameraClient>()));
-                        break;
-                    case "encoder":
-                        _resources.TryAdd(resourceName, () => new EncoderClient(resourceName, _channel, _loggerFactory.CreateLogger<EncoderClient>()));
-                        break;
-                    case "gantry":
-                        _resources.TryAdd(resourceName, () => new GantryClient(resourceName, _channel, _loggerFactory.CreateLogger<GantryClient>()));
-                        break;
-                    case "gripper":
-                        _resources.TryAdd(resourceName, () => new GripperClient(resourceName, _channel, _loggerFactory.CreateLogger<GripperClient>()));
-                        break;
-                    case "input_controller":
-                        _resources.TryAdd(resourceName, () => new InputControllerClient(resourceName, _channel, _loggerFactory.CreateLogger<InputControllerClient>()));
-                        break;
-                    case "motor":
-                        _resources.TryAdd(resourceName, () => new MotorClient(resourceName, _channel, _loggerFactory.CreateLogger<MotorClient>()));
-                        break;
-                    case "movement_sensor":
-                        _resources.TryAdd(resourceName, () => new MovementSensorClient(resourceName, _channel, _loggerFactory.CreateLogger<MovementSensorClient>()));
-                        break;
-                    case "power_sensor":
-                        _resources.TryAdd(resourceName, () => new PowerSensorClient(resourceName, _channel, _loggerFactory.CreateLogger<PowerSensorClient>()));
-                        break;
-                    case "sensor":
-                        _resources.TryAdd(resourceName, () => new SensorClient(resourceName, _channel, _loggerFactory.CreateLogger<SensorClient>()));
-                        break;
-                    case "servo":
-                        _resources.TryAdd(resourceName, () => new ServoClient(resourceName, _channel, _loggerFactory.CreateLogger<ServoClient>()));
-                        break;
-                    case "base_remote_control":
-                        Logger.LogDebug("BaseRemoteControl services are not yet supported by this client");
-                        break;
-                    case "data_manager":
-                        Logger.LogDebug("DataManager services are not yet supported by this client");
-                        break;
-                    case "discovery":
-                        Logger.LogDebug("Discovery services are not yet supported by this client");
-                        break;
-                    case "generic":
-                        Logger.LogDebug("Generic services are not yet supported by this client");
-                        break;
-                    case "mlmodel":
-                        Logger.LogDebug("MLModel services are not yet supported by this client");
-                        break;
-                    case "motion":
-                        Logger.LogDebug("Motion services are not yet supported by this client");
-                        break;
-                    case "navigation":
-                        Logger.LogDebug("Navigation services are not yet supported by this client");
-                        break;
-                    case "shell":
-                        Logger.LogDebug("Shell services are not yet supported by this client");
-                        break;
-                    case "slam":
-                        Logger.LogDebug("SLAM services are not yet supported by this client");
-                        break;
-                    case "vision":
-                        _resources.TryAdd(resourceName, () => new VisionServiceClient(resourceName, _channel, _loggerFactory.CreateLogger<VisionServiceClient>()));
-                        break;
-                    case "world_state_store":
-                        Logger.LogDebug("WorldStateStore services are not yet supported by this client");
-                        break;
-                    default:
-                        Logger.LogWarning("Unknown resource {Resource}", resourceName);
-                        break;
-                }
+                var name = resourceName;
+                _resources[resourceName] = () => factory(name, _channel, _loggerFactory);
+            }
+
+            // Forget resources the machine no longer reports.
+            foreach (var stale in _resources.Keys.Where(k => !current.Contains(k)).ToArray())
+            {
+                Logger.LogDebug("Removing resource no longer on the machine: {ResourceName}", stale);
+                _resources.Remove(stale);
             }
         }
     }

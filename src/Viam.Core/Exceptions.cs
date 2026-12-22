@@ -13,11 +13,25 @@ namespace Viam.Core
 
     public class ResourceCreatorRegistrationNotFoundException : ResourceException;
 
-    public class ResourceAlreadyRegisteredException : ResourceException;
+    public class ResourceAlreadyRegisteredException : ResourceException
+    {
+        public ResourceAlreadyRegisteredException()
+        {
+        }
+
+        public ResourceAlreadyRegisteredException(SubType subType)
+            : base($"A client is already registered for {subType}")
+        {
+        }
+    }
 
     public class ResourceNotFoundException(string name) : ViamClientException($"No resource with name {name} found");
 
-    public class ComponentNotFoundException(ViamResourceName resourceName) : ViamClientException($"No component with name {resourceName} found");
+    public class ComponentNotFoundException(ViamResourceName resourceName, string? message = null)
+        : ViamClientException(message ?? $"No component with name {resourceName} found")
+    {
+        public ViamResourceName ResourceName { get; } = resourceName;
+    }
 
     public class MissingDependencyException(string? dependencyName = null)
         : ViamClientException(
