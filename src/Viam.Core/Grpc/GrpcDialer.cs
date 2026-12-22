@@ -68,45 +68,53 @@ namespace Viam.Core.Grpc
 #endif
             }
 
-            if (dialOptions.Credentials != null)
+            AccessTokenProvider? tokenProvider = null;
+            global::Grpc.Net.Client.GrpcChannel? grpcChannel = null;
+            if (dialOptions.Credentials is { } credentials)
             {
                 logger.LogDialCreateAuthChannel();
+                // Authenticate once over the same channel and cache the token until it nears expiry, rather than
+                // opening a new channel and authenticating on every call.
+                tokenProvider = new AccessTokenProvider(async ct =>
+                {
+                    logger.LogDialAuthStart(credentials.AuthEntity);
+                    var authClient = new AuthService.AuthServiceClient(grpcChannel!);
+                    var authResponse = await authClient.AuthenticateAsync(
+                            new AuthenticateRequest()
+                            {
+                                Entity = credentials.AuthEntity,
+                                Credentials = new global::Proto.Rpc.V1.Credentials()
+                                {
+                                    Payload = credentials.Payload,
+                                    Type = credentials.Type
+                                }
+                            },
+                            cancellationToken: ct)
+                        .ConfigureAwait(false);
+                    logger.LogDialAuthSuccess(credentials.AuthEntity);
+                    return authResponse.AccessToken;
+                });
+
                 channelOptions.UnsafeUseInsecureChannelCallCredentials = dialOptions.Insecure;
                 var callCredentials = CallCredentials.FromInterceptor(async (context, metadata) =>
                 {
-                    if (dialOptions.Credentials != null)
-                    {
-                        logger.LogDialDialingAuthChannel();
-                        using var channel = global::Grpc.Net.Client.GrpcChannel.ForAddress(dialOptions.MachineAddress);
-                        logger.LogDialDialingAuthChannelSuccess();
-
-                        logger.LogDialCreateAuthClient();
-                        var authClient = new AuthService.AuthServiceClient(channel);
-                        logger.LogDialCreateAuthClientSuccess();
-                        logger.LogDialAuthStart(dialOptions.Credentials.AuthEntity);
-                        var authResponse = await authClient.AuthenticateAsync(
-                            new AuthenticateRequest()
-                            {
-                                Entity = dialOptions.Credentials.AuthEntity,
-                                Credentials = new global::Proto.Rpc.V1.Credentials()
-                                {
-                                    Payload = dialOptions.Credentials.Payload,
-                                    Type = dialOptions.Credentials.Type
-                                }
-                            });
-
-                        logger.LogDialAuthSuccess(dialOptions.Credentials.AuthEntity);
-                        metadata.Add("Authorization", $"Bearer {authResponse.AccessToken}");
-                    }
+                    // The authentication call itself must not carry (or wait on) a token.
+                    if (IsAuthServiceCall(context.ServiceUrl))
+                        return;
+                    var token = await tokenProvider.GetTokenAsync(context.CancellationToken).ConfigureAwait(false);
+                    metadata.Add("authorization", $"Bearer {token}");
                 });
 
                 channelOptions.Credentials = ChannelCredentials.Create(channelCredentialSecurity, callCredentials);
             }
 
-            var channel = new GrpcChannel(global::Grpc.Net.Client.GrpcChannel.ForAddress(address, channelOptions),
-                address.ToString());
+            grpcChannel = global::Grpc.Net.Client.GrpcChannel.ForAddress(address, channelOptions);
+            var channel = new GrpcChannel(grpcChannel, address.ToString(), tokenProvider);
             logger.LogDialComplete();
             return new ValueTask<ViamChannel>(channel);
         }
+
+        internal static bool IsAuthServiceCall(string serviceUrl) =>
+            serviceUrl.EndsWith("/" + AuthService.Descriptor.FullName, StringComparison.Ordinal);
     }
 }
