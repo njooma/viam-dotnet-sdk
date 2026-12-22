@@ -7,7 +7,7 @@ Build and connect to robots with C#
 
 ## Dependencies
 
-- .NET 8.0
+- .NET 10.0 or later (the packages target .NET 10 and .NET 11)
 
 ## Pure .NET/C# SDK
 
