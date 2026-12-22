@@ -14,6 +14,7 @@ namespace Viam.Client.Dialing
         /// The host of the machine, without any scheme or port.
         /// </summary>
         public string MachineAddress { get; init; }
+        [Obsolete("The WebRTC dialer finds the signaling server from the machine address and ignores this value. It will be removed in a future release.")]
         public Uri? SignalingAddress { get; private set; }
         public Credentials? Credentials { get; private set; }
         public bool DisableWebRtc { get; private set; }
@@ -120,10 +121,11 @@ namespace Viam.Client.Dialing
 
         internal GrpcDialOptions ToGrpcDialOptions() => new(MachineAddressToUri(), Insecure, Credentials, Port);
 
+#pragma warning disable CS0618 // SignalingAddress is obsolete, but is still passed through so the dialer can warn that it's ignored
         internal WebRtcDialOptions ToWebRtcDialOptions() =>
-            new(SignalingAddress ?? new Uri("https://app.viam.com"),
+            new(SignalingAddress ?? WebRtcDialer.DefaultSignalingAddress,
                 _address,
-                new GrpcDialOptions(SignalingAddress ?? new Uri("https://app.viam.com"), Insecure, Credentials, 443),
+                new GrpcDialOptions(SignalingAddress ?? WebRtcDialer.DefaultSignalingAddress, Insecure, Credentials, 443),
                 Insecure,
                 false,
                 Credentials,
@@ -131,6 +133,7 @@ namespace Viam.Client.Dialing
                 KeepAlivePingPolicy,
                 KeepAlivePingDelay,
                 KeepAlivePingTimeout);
+#pragma warning restore CS0618
 
         public static DialOptions FromAddress(string machineAddress) =>
             new(machineAddress);
@@ -144,12 +147,14 @@ namespace Viam.Client.Dialing
             return this;
         }
 
+        [Obsolete("The WebRTC dialer finds the signaling server from the machine address and ignores this value. It will be removed in a future release.")]
         public DialOptions WithSignalingAddress(Uri signalingAddress)
         {
             SignalingAddress = signalingAddress;
             return this;
         }
 
+        [Obsolete("The WebRTC dialer finds the signaling server from the machine address and ignores this value. It will be removed in a future release.")]
         public DialOptions WithSignalingAddress(string signalingAddress) =>
             WithSignalingAddress(new Uri(signalingAddress));
 

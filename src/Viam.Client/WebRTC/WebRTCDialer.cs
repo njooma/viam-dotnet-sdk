@@ -4,6 +4,7 @@ using Grpc.Net.Client;
 using Microsoft.Extensions.Logging;
 
 using System.Net.Sockets;
+using System.Runtime.InteropServices;
 
 using Viam.Core;
 using Viam.Core.Grpc;
@@ -24,14 +25,25 @@ namespace Viam.Client.WebRTC
         TimeSpan? KeepAlivePingTimeout);
 
     /// <summary>
+    /// Thrown when a machine cannot be dialed over WebRTC.
+    /// </summary>
+    public class WebRtcDialException : Exception
+    {
+        public WebRtcDialException(string message) : base(message) { }
+        public WebRtcDialException(string message, Exception innerException) : base(message, innerException) { }
+    }
+
+    /// <summary>
     /// A Dialer that uses WebRTC to connect to the Smart Machine
     /// </summary>
     /// <param name="logger">The <see cref="ILogger{WebRtcDialer}"/> to use for state logging</param>
-    internal class WebRtcDialer(ILogger<WebRtcDialer> logger, ILoggerFactory loggerFactory)
+    internal class WebRtcDialer(ILogger<WebRtcDialer> logger, ILoggerFactory loggerFactory, IRustUtils rustUtils)
     {
-        internal class DialState(string uuid)
+        internal static readonly Uri DefaultSignalingAddress = new("https://app.viam.com");
+
+        public WebRtcDialer(ILogger<WebRtcDialer> logger, ILoggerFactory loggerFactory)
+            : this(logger, loggerFactory, NativeRustUtils.Instance)
         {
-            public string Uuid { get; set; } = uuid;
         }
 
         /// <summary>
@@ -40,104 +52,145 @@ namespace Viam.Client.WebRTC
         /// <param name="dialOptions">The <see cref="WebRtcDialOptions"/> to use when dialing the smart machine</param>
         /// <param name="cancellationToken">The <see cref="CancellationToken"/> to cancel the operation</param>
         /// <returns>A <see cref="ValueTask{ViamChannel}"/></returns>
-        public ValueTask<ViamChannel> DialDirectAsync(WebRtcDialOptions dialOptions,
+        public async ValueTask<ViamChannel> DialDirectAsync(WebRtcDialOptions dialOptions,
             CancellationToken cancellationToken = default)
         {
-            logger.LogDebug("Dialing WebRTC to {address} with signaling server {signalingServer}",
-                dialOptions.MachineAddress, dialOptions.SignalingAddress);
+            cancellationToken.ThrowIfCancellationRequested();
+            logger.LogDebug("Dialing {address} over WebRTC", dialOptions.MachineAddress);
+            if (dialOptions.SignalingAddress != DefaultSignalingAddress)
+            {
+                logger.LogWarning(
+                    "Ignoring signaling address {signalingAddress}: the WebRTC dialer finds the signaling server from the machine address",
+                    dialOptions.SignalingAddress);
+            }
+
             var allowInsecure = dialOptions.InsecureSignaling
                                 || dialOptions.SignalingOptions.Insecure
                                 || (dialOptions.Credentials?.Type == null
                                     || dialOptions.Credentials?.Payload == null
                                     && dialOptions.AllowInsecureDowngrade);
-            logger.LogTrace("Initializing Rust runtime");
-            var runtimePointer = ViamRustUtils.InitRustRuntime();
+
+            IntPtr runtime;
             try
             {
-                logger.LogTrace("Rust runtime initialized");
-                var proxyPath = ViamRustUtils.Dial(dialOptions.MachineAddress, dialOptions.Credentials?.AuthEntity,
-                    dialOptions.Credentials?.Type, dialOptions.Credentials?.Payload, allowInsecure, (float)dialOptions.Timeout.TotalSeconds,
-                    runtimePointer);
-                logger.LogTrace("Dialed successfully, got proxy pointer");
-                try
-                {
-                    logger.LogTrace("Parsed proxy address: {path}", proxyPath);
-                    var channelOptions = new GrpcChannelOptions()
-                    {
-                        LoggerFactory = loggerFactory,
-                    };
-                    Uri uri;
-                    if (OperatingSystem.IsLinux() || OperatingSystem.IsMacOS())
-                    {
-                        var endpoint = new UnixDomainSocketEndPoint(proxyPath);
-                        var factory = new UnixDomainSocketsConnectionFactory(endpoint, logger);
-                        var handler = new SocketsHttpHandler()
-                        {
-                            ConnectCallback = factory.ConnectAsync,
-                            UseProxy = false,
-                            AllowAutoRedirect = false
-                        };
+                runtime = rustUtils.InitRustRuntime();
+            }
+            catch (Exception ex) when (ex is DllNotFoundException or EntryPointNotFoundException or BadImageFormatException)
+            {
+                throw new PlatformNotSupportedException(
+                    $"WebRTC dialing needs the libviam_rust_utils native library, which could not be loaded for {RuntimeInformation.RuntimeIdentifier}. Dial the machine directly over gRPC instead with DialOptions.SetDisableWebRtc().",
+                    ex);
+            }
 
-                        if (dialOptions.KeepAlivePingPolicy.HasValue)
-                        {
-                            handler.KeepAlivePingPolicy = dialOptions.KeepAlivePingPolicy.Value;
-                        }
+            // The native dial blocks until it connects or times out and can't be interrupted, so run it on the thread
+            // pool and stop waiting for it if we're cancelled. The runtime can only be freed once the dial returns.
+            var dial = Task.Run(() => rustUtils.Dial(dialOptions.MachineAddress,
+                dialOptions.Credentials?.AuthEntity, dialOptions.Credentials?.Type, dialOptions.Credentials?.Payload,
+                allowInsecure, (float)dialOptions.Timeout.TotalSeconds, runtime), CancellationToken.None);
 
-                        if (dialOptions.KeepAlivePingDelay.HasValue)
-                        {
-                            handler.KeepAlivePingDelay = dialOptions.KeepAlivePingDelay.Value;
-                        }
-
-                        if (dialOptions.KeepAlivePingTimeout.HasValue)
-                        {
-                            handler.KeepAlivePingTimeout = dialOptions.KeepAlivePingTimeout.Value;
-                        }
-
-                        channelOptions.HttpHandler = handler;
-                        uri = new Uri($"http://localhost:9090");
-                    }
-                    else if (OperatingSystem.IsWindows())
-                    {
-                        uri = new Uri($"http://{proxyPath}");
-                    }
-                    else
-                    {
-                        throw new Exception("Unknown OS, not sure how to support it.");
-                    }
-
-                    logger.LogDebug("Using proxy URI: {uri}", uri);
-                    var channel = new WebRTCViamChannel(logger, runtimePointer,
-                        Grpc.Net.Client.GrpcChannel.ForAddress(uri, channelOptions),
-                        dialOptions.MachineAddress);
-                    logger.LogDialComplete();
-                    return new ValueTask<ViamChannel>(channel);
-                }
-                catch (Exception ex)
-                {
-                    logger.LogError(ex, "Failed to parse proxy address");
-                    throw;
-                }
+            string proxyPath;
+            try
+            {
+                proxyPath = await dial.WaitAsync(cancellationToken).ConfigureAwait(false);
+            }
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+            {
+                logger.LogDebug("WebRTC dial to {address} cancelled", dialOptions.MachineAddress);
+                _ = dial.ContinueWith(_ => FreeRuntime(runtime), CancellationToken.None,
+                    TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default);
+                throw;
             }
             catch (Exception ex)
             {
-                logger.LogError(ex, "Failed to dial WebRTC");
-                logger.LogTrace("Freeing rust runtime");
-                ViamRustUtils.FreeRustRuntime(runtimePointer);
-                logger.LogDebug("Rust runtime freed");
-                throw new AggregateException(new Exception("Failed to dial WebRTC"), ex);
+                FreeRuntime(runtime);
+                logger.LogDebug(ex, "WebRTC dial to {address} failed", dialOptions.MachineAddress);
+                if (ex is WebRtcDialException)
+                    throw;
+                throw new WebRtcDialException($"Failed to dial {dialOptions.MachineAddress} over WebRTC", ex);
             }
+
+            try
+            {
+                var channel = new WebRTCViamChannel(logger, rustUtils, runtime,
+                    CreateProxyChannel(proxyPath, dialOptions), dialOptions.MachineAddress);
+                logger.LogDialComplete();
+                return channel;
+            }
+            catch (Exception ex)
+            {
+                FreeRuntime(runtime);
+                throw new WebRtcDialException(
+                    $"Dialed {dialOptions.MachineAddress} over WebRTC but could not use the proxy at {proxyPath}", ex);
+            }
+        }
+
+        private void FreeRuntime(IntPtr runtime)
+        {
+            try
+            {
+                rustUtils.FreeRustRuntime(runtime);
+            }
+            catch (Exception ex)
+            {
+                logger.LogWarning(ex, "Failed to free the Rust runtime");
+            }
+        }
+
+        private global::Grpc.Net.Client.GrpcChannel CreateProxyChannel(string proxyPath, WebRtcDialOptions dialOptions)
+        {
+            logger.LogTrace("Connecting to WebRTC proxy at {path}", proxyPath);
+            var channelOptions = new GrpcChannelOptions { LoggerFactory = loggerFactory };
+            Uri uri;
+            if (OperatingSystem.IsWindows())
+            {
+                // On Windows the proxy listens on a TCP address rather than a Unix socket.
+                uri = new Uri($"http://{proxyPath}");
+            }
+            else
+            {
+                var endpoint = new UnixDomainSocketEndPoint(proxyPath);
+                var factory = new UnixDomainSocketsConnectionFactory(endpoint, logger);
+                var handler = new SocketsHttpHandler
+                {
+                    ConnectCallback = factory.ConnectAsync,
+                    UseProxy = false,
+                    AllowAutoRedirect = false
+                };
+
+                if (dialOptions.KeepAlivePingPolicy.HasValue)
+                    handler.KeepAlivePingPolicy = dialOptions.KeepAlivePingPolicy.Value;
+                if (dialOptions.KeepAlivePingDelay.HasValue)
+                    handler.KeepAlivePingDelay = dialOptions.KeepAlivePingDelay.Value;
+                if (dialOptions.KeepAlivePingTimeout.HasValue)
+                    handler.KeepAlivePingTimeout = dialOptions.KeepAlivePingTimeout.Value;
+
+                channelOptions.HttpHandler = handler;
+                uri = new Uri("http://localhost:9090");
+            }
+
+            logger.LogDebug("Using proxy URI: {uri}", uri);
+            return global::Grpc.Net.Client.GrpcChannel.ForAddress(uri, channelOptions);
         }
     }
 
-    internal class WebRTCViamChannel(ILogger<WebRtcDialer> logger, IntPtr rustRuntime, global::Grpc.Net.Client.GrpcChannel channel, string remote)
+    internal class WebRTCViamChannel(
+        ILogger<WebRtcDialer> logger,
+        IRustUtils rustUtils,
+        IntPtr rustRuntime,
+        global::Grpc.Net.Client.GrpcChannel channel,
+        string remote)
         : ViamChannel(remote)
     {
+        private int _disposed;
+
         public override void Dispose()
         {
+            if (Interlocked.Exchange(ref _disposed, 1) == 1)
+                return;
             logger.LogDebug("Disposing of channel");
             channel.Dispose();
             logger.LogDebug("Disposed of channel, freeing Rust runtime");
-            ViamRustUtils.FreeRustRuntime(rustRuntime);
+            rustUtils.FreeRustRuntime(rustRuntime);
             logger.LogDebug("Rust runtime freed");
             GC.SuppressFinalize(this);
         }
