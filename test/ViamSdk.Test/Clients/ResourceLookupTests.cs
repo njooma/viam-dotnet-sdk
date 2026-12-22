@@ -98,3 +98,37 @@ namespace Viam.Core.Test.Clients
         }
     }
 }
+
+namespace Viam.Core.Test.Clients
+{
+    public class ResourceLookupConcurrencyTests
+    {
+        private sealed class TestMachineClient(ViamChannel channel)
+            : MachineClientBase(Microsoft.Extensions.Logging.Abstractions.NullLoggerFactory.Instance, channel)
+        {
+            public Task Refresh() => RefreshAsync();
+        }
+
+        [Test]
+        public async Task ConcurrentRefreshesAndLookupsAreSafe()
+        {
+            var state = new FakeMachineState();
+            for (var i = 0; i < 50; i++)
+                state.Resources.Add(new ResourceName { Namespace = "rdk", Type = "component", Subtype = "motor", Name = $"motor{i}" });
+            await using var server = await FakeMachineServer.StartAsync(state);
+            await using var client = new TestMachineClient(new GrpcChannel(
+                global::Grpc.Net.Client.GrpcChannel.ForAddress(server.Address), server.Address.ToString()));
+
+            var tasks = Enumerable.Range(0, 200).Select(i => Task.Run(async () =>
+            {
+                if (i % 2 == 0)
+                    await client.Refresh();
+                var motor = await client.GetComponent<IMotorClient>(
+                    new ViamResourceName(SubType.Motor, $"motor{i % 50}"));
+                Assert.That(motor.ResourceName.Name, Is.EqualTo($"motor{i % 50}"));
+            }));
+
+            await Task.WhenAll(tasks);
+        }
+    }
+}

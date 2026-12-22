@@ -6,6 +6,7 @@ using Grpc.Core;
 using Microsoft.Extensions.Logging;
 
 using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.CompilerServices;
@@ -30,7 +31,8 @@ namespace Viam.Core.Clients
         private readonly ReconnectableChannel _channel;
         private readonly ILoggerFactory _loggerFactory;
         private readonly RobotService.RobotServiceClient _robotServiceClient;
-        private readonly Dictionary<ViamResourceName, Func<IResourceBase>> _resources = new();
+        private readonly ConcurrentDictionary<ViamResourceName, Func<IResourceBase>> _resources = new();
+        private readonly SemaphoreSlim _refreshLock = new(1, 1);
         private readonly SemaphoreSlim _disposeLock = new(1, 1);
         private readonly SessionManager _sessions;
         private readonly MachineClientOptions _options;
@@ -95,8 +97,18 @@ namespace Viam.Core.Clients
             Logger.LogManagerRefreshStart(caller);
             ThrowIfDisposed();
 
-            var resourceNames = await ResourceNamesAsync(timeout, token);
-            RegisterResources(resourceNames);
+            // Serialize refreshes so concurrent callers can't interleave their updates to the resource map. Readers
+            // don't take the lock; the map itself is a concurrent dictionary.
+            await _refreshLock.WaitAsync(token).ConfigureAwait(false);
+            try
+            {
+                var resourceNames = await ResourceNamesAsync(timeout, token).ConfigureAwait(false);
+                RegisterResources(resourceNames);
+            }
+            finally
+            {
+                _refreshLock.Release();
+            }
 
             Logger.LogManagerRefreshFinish(caller);
         }
@@ -700,14 +712,14 @@ namespace Viam.Core.Clients
 
                 Logger.LogDebug("Registering resource: {ResourceName}", resourceName);
                 var name = resourceName;
-                _resources[resourceName] = () => factory(name, _channel, _loggerFactory);
+                _resources.TryAdd(resourceName, () => factory(name, _channel, _loggerFactory));
             }
 
             // Forget resources the machine no longer reports.
             foreach (var stale in _resources.Keys.Where(k => !current.Contains(k)).ToArray())
             {
                 Logger.LogDebug("Removing resource no longer on the machine: {ResourceName}", stale);
-                _resources.Remove(stale);
+                _resources.TryRemove(stale, out _);
             }
         }
     }
