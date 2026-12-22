@@ -95,40 +95,23 @@ namespace Viam.ModularResources
         }
     }
 
+    /// <summary>
+    /// Looks up the resource a call to a resource's gRPC service is addressed to (from the request's <c>Name</c>
+    /// field) and stores it in <see cref="ServerCallContext.UserState"/> under <c>"resource"</c> for the service
+    /// implementation. Calls for an unknown resource fail with <see cref="StatusCode.NotFound"/>.
+    /// </summary>
     internal class PopulateResourceByNameInterceptor(
         ILogger<PopulateResourceByNameInterceptor> logger,
         ResourceManager resourceManager) : Interceptor
     {
+        internal const string ResourceKey = "resource";
+
         public override async Task ServerStreamingServerHandler<TRequest, TResponse>(TRequest request,
             IServerStreamWriter<TResponse> responseStream,
             ServerCallContext context,
             ServerStreamingServerMethod<TRequest, TResponse> continuation)
         {
-            var name = GetResourceName(request);
-            if (name != null)
-            {
-                logger.LogTrace("Adding {ResourceName} to UserState", name);
-                var resource = name.Contains(':') && ViamResourceName.TryParse(name, out var resourceName) ? resourceManager.GetService(resourceName.Name) : resourceManager.GetService(name);
-                if (resource != null)
-                {
-                    logger.LogTrace("Added {ResourceName} to UserState", resource.Name);
-                    context.UserState.Add(nameof(resource), resource);
-                }
-                else
-                {
-                    logger.LogWarning("Unable to locate resource with name {ResourceName}", name);
-                }
-            }
-
-            var boardName = GetBoardName(request);
-            if (boardName != null)
-            {
-                logger.LogTrace("Found board name field.");
-                //var resource = resourceManager.GetResourceByShortName(boardName);
-                //logger.LogTrace("Added {ResourceName} to UserState", resource.ResourceName);
-                //context.UserState.Add("board", resource);
-            }
-
+            PopulateResource(request, context);
             await continuation(request, responseStream, context);
         }
 
@@ -136,70 +119,49 @@ namespace Viam.ModularResources
             ServerCallContext context,
             UnaryServerMethod<TRequest, TResponse> continuation)
         {
-            var name = GetResourceName(request);
-            if (name != null)
-            {
-                logger.LogTrace("Adding {ResourceName} to UserState", name);
-                // If the name contains a colon, try to parse it as a full resource name
-                var resource = name.Contains(':') && ViamResourceName.TryParse(name, out var resourceName) ? resourceManager.GetService(resourceName.Name) : resourceManager.GetService(name);
-                if (resource != null)
-                {
-                    logger.LogTrace("Added {ResourceName} to UserState", resource.Name);
-                    context.UserState.Add(nameof(resource), resource);
-                }
-                else
-                {
-                    logger.LogWarning("Unable to locate resource with name {ResourceName}", name);
-                }
-            }
-
-            var boardName = GetBoardName(request);
-            if (boardName != null)
-            {
-                logger.LogTrace("Found board name field.");
-                //var resource = resourceManager.GetResourceByShortName(boardName);
-                //logger.LogTrace("Added {ResourceName} to UserState", resource.ResourceName);
-                //context.UserState.Add("board", resource);
-            }
-
+            PopulateResource(request, context);
             return await continuation(request, context);
+        }
+
+        private void PopulateResource<TRequest>(TRequest request, ServerCallContext context)
+        {
+            var name = GetResourceName(request);
+            if (name == null)
+                return;
+
+            var serviceName = GetServiceName(context.Method);
+            if (!resourceManager.TryResolveForService(serviceName, name, out var resource))
+                return; // Not a resource service this module serves (e.g. the module or robot service).
+
+            if (resource == null)
+            {
+                logger.LogWarning("Unable to locate resource {ResourceName} for {Method}", name, context.Method);
+                throw new RpcException(new Status(StatusCode.NotFound, $"Resource {name} not found"));
+            }
+
+            logger.LogTrace("Added {ResourceName} to UserState", resource.ResourceName);
+            context.UserState[ResourceKey] = resource;
+        }
+
+        /// <summary>
+        /// Extract the service name from a full method name such as <c>/viam.component.arm.v1.ArmService/Stop</c>.
+        /// </summary>
+        internal static string GetServiceName(string method)
+        {
+            var trimmed = method.TrimStart('/');
+            var slash = trimmed.IndexOf('/');
+            return slash < 0 ? trimmed : trimmed[..slash];
         }
 
         private string? GetResourceName<TRequest>(TRequest request)
         {
             var property = typeof(TRequest).GetProperty("Name");
-            if (property == null)
+            if (property?.GetValue(request) is not string name)
             {
-                logger.LogTrace("'Name' property not found in request");
+                logger.LogTrace("No string 'Name' property in request");
                 return null;
             }
 
-            if (property.GetValue(request) is not string name)
-            {
-                logger.LogTrace("Name property is not a string");
-                return null;
-            }
-
-            logger.LogTrace("Found {ResourceName} in 'Name' property in request", name);
-            return name;
-        }
-
-        private string? GetBoardName<TRequest>(TRequest request)
-        {
-            var property = typeof(TRequest).GetProperty("BoardName");
-            if (property == null)
-            {
-                logger.LogTrace("'BoardName' property not found in request");
-                return null;
-            }
-
-            if (property.GetValue(request) is not string name)
-            {
-                logger.LogTrace("'BoardName' property is not a string");
-                return null;
-            }
-
-            logger.LogTrace("Found {BoardName} in 'BoardName' property in request", name);
             return name;
         }
     }

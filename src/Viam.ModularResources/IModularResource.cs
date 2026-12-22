@@ -10,12 +10,19 @@ namespace Viam.ModularResources
     public interface IModularResource : IResourceBase, IAsyncDisposable
     {
         public string Name => ResourceName.Name;
-        public string[] ValidateConfig(App.V1.ComponentConfig config);
     }
 
     public interface IModularResourceService : IModularResource, IComponentServiceBase
     {
         public static abstract Model Model { get; }
+
+        /// <summary>
+        /// Validate a configuration for this model before any resource is created, and return the names of the
+        /// resources it depends on. Throw (for example a <see cref="ValidationException"/>) if the configuration is
+        /// invalid. Implement it as a <c>public static</c> method on the resource class to override the default,
+        /// which accepts any configuration and declares no dependencies.
+        /// </summary>
+        public static virtual string[] ValidateConfig(ComponentConfig config) => [];
     }
 
     public abstract class ModularResource<T>(ILogger<T> logger, ViamResourceName resourceName)
@@ -24,8 +31,6 @@ namespace Viam.ModularResources
         protected ILogger<T> Logger = logger;
         public ViamResourceName ResourceName { get; } = resourceName;
         public string ComponentName => ResourceName.Name;
-
-        public virtual string[] ValidateConfig(App.V1.ComponentConfig config) => [];
 
         public virtual ValueTask Reconfigure(ComponentConfig config, Dependencies dependencies) => ValueTask.CompletedTask;
 

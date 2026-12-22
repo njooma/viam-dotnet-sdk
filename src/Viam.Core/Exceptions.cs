@@ -11,7 +11,17 @@ namespace Viam.Core
 
     public class ResourceRegistrationNotFoundException : ResourceException;
 
-    public class ResourceCreatorRegistrationNotFoundException : ResourceException;
+    public class ResourceCreatorRegistrationNotFoundException : ResourceException
+    {
+        public ResourceCreatorRegistrationNotFoundException()
+        {
+        }
+
+        public ResourceCreatorRegistrationNotFoundException(SubType subType, Model model)
+            : base($"No model {model} is registered for {subType}")
+        {
+        }
+    }
 
     public class ResourceAlreadyRegisteredException : ResourceException
     {
