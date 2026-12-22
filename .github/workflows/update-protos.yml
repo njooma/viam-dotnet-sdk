@@ -171,19 +171,37 @@ jobs:
                    public override async Task<GetEndPositionResponse> GetEndPosition(
                        GetEndPositionRequest request, ServerCallContext context)
                    {
-                       var resource = (I<Name>)context.UserState["resource"];
-                       var pose = await resource.GetEndPosition(request.Extra,
-                           context.Deadline - DateTime.UtcNow, context.CancellationToken).ConfigureAwait(false);
-                       return new GetEndPositionResponse() { Pose = pose };
+                       try
+                       {
+                           logger.LogMethodInvocationStart(parameters: [request]);
+                           var resource = (I<Name>)context.UserState["resource"];
+                           var pose = await resource.GetEndPosition(request.Extra,
+                                   context.GetTimeout(), context.CancellationToken)
+                               .ConfigureAwait(false);
+                           var response = new GetEndPositionResponse() { Pose = pose };
+                           logger.LogMethodInvocationSuccess(results: response);
+                           return response;
+                       }
+                       catch (Exception ex) { logger.LogMethodInvocationFailure(ex); throw; }
                    }
                }
                ```
+               - ALWAYS pass `context.GetTimeout()` (from `Viam.Core.Utils`, defined in
+                 `src/Viam.Core/Utils/ServerCallContextExtensions.cs`) as the timeout. Never compute it from
+                 `context.Deadline` (no `context.Deadline - DateTime.UtcNow`, no `context.Deadline.ToTimeout()`):
+                 those produce huge or negative timeouts when the caller sets no deadline.
+               - Don't translate exceptions into `RpcException`s: log and rethrow. The module host's
+                 `ExceptionToStatusInterceptor` maps exceptions to gRPC status codes.
 
             ## Service wrappers (`src/Viam.Core/Resources/Services/<Name>/`)
             Same shape as components, but: extend `ServiceBase<...>` (not `ComponentBase`), return `Task<T>`
-            (not `ValueTask`), use `SubType.FromRdkService("<name>")`, implement `IServiceClient<I<Name>Client>`
-            (no `FromDependencies` requirement), and there is NO `StopResource` / `DoCommand`. Most services have
-            only `I<Name>.cs` + `<Name>Client.cs` (no server-side file yet) — mirror `Services/VisionService/`.
+            (not `ValueTask`) for RPC methods, use `SubType.FromRdkService("<name>")`, implement
+            `IServiceClient<I<Name>Client>`, and there is NO `StopResource`. `DoCommand` returns
+            `ValueTask<Struct?>`, as in `IVisionService`. Mirror `Services/VisionService/`, which has all three
+            files. Its server side is `VisionGrpcService.cs` (class `VisionGrpcService`) rather than
+            `VisionService.cs`, because the enclosing namespace is already named `VisionService`; use the same
+            `<Name>GrpcService` naming for any service whose folder/namespace has the same name as the generated
+            gRPC service. The server-side template above applies unchanged (including `context.GetTimeout()`).
 
             ## App-plane clients (`src/Viam.Core/App/<Name>Client.cs`)
             These are NOT machine resources. The constructor takes a generated gRPC client directly (e.g.
@@ -193,14 +211,18 @@ jobs:
 
             ## Registration — REQUIRED only when adding a brand-new component/service
             Nothing is auto-discovered; each list is hand-maintained. For a NEW resource, update ALL of:
-            1. `src/Viam.Core/Clients/MachineClientBase.cs` — add a `using` for the new namespace and a
-               `case "<rdk_subtype>":` in `RegisterResources` (snake_case subtype, e.g. `"movement_sensor"`) doing
-               `_resources.TryAdd(resourceName, () => new <Name>Client(resourceName, _channel, _loggerFactory.CreateLogger<<Name>Client>()));`
+            1. `src/Viam.Core/Resources/ResourceClientRegistry.cs` — add a `using` for the new namespace and an
+               entry to the `Factories` dictionary:
+               `[<Name>Client.SubType] = (n, c, l) => new <Name>Client(n, c, l.CreateLogger<<Name>Client>()),`
+               (machine clients build clients for the resources a machine reports from this registry).
             2. `src/Viam.Core/Resources/Service.cs` — add
                `public static Service <Name>Service => new("viam.component.<name>.v1.<Name>Service");`
                and `{ typeof(I<Name>), <Name>Service }` to `_serviceMap` (plus a `using`).
             3. `src/Viam.Api/Resources/Registry.cs` — optionally add `public static SubType <Name> = FromRdkComponent("<rdk_subtype>");`.
             4. `src/Viam.ModularResources/ModuleBuilder.cs` — add a `using` and `RegisterService<<Name>Service>();` in the constructor.
+            5. `src/Viam.ModularResources/Startup.cs` — add a `using` and map the server side in
+               `MapComponentGrpcServices` (components) or `MapServiceGrpcServices` (services), following the
+               existing `if (e.ServiceProvider.GetService<<Name>Service>() != null) e.MapGrpcService<<Name>Service>();`.
 
             ## Naming
             Folder = PascalCase (`MovementSensor`); RDK subtype string = snake_case (`movement_sensor`); proto
@@ -213,14 +235,22 @@ jobs:
             - Match the existing files exactly (the envelope above, the logging calls, fully-qualified gRPC client refs).
             - Do NOT edit `src/Viam.Api/Protos/`. Do NOT create a wrapper for a proto that doesn't already have one
               unless the diff introduces a clearly new component/service that should be wrapped.
-            - Do NOT add or change tests. The tests under `test/ViamSdk.Test/` are LIVE integration tests (NUnit,
-              no mocking, real machine via env vars), so there is no unit-test template to generate. Only touch a
-              test if a signature change breaks its compilation.
+            - Do NOT add tests. Only touch a test if your change breaks its compilation. Some tests contain fakes
+              that implement wrapper interfaces or generated service bases, e.g. `SampleMotor`/`SampleSensor` in
+              `test/Viam.ModularResources/ModuleServiceTest.cs`, `FakeVision` in
+              `test/Viam.ModularResources/VisionModuleTests.cs`, and `FakeMotorService`/`FakeRobotService` in
+              `test/ViamSdk.Test/Clients/FakeMachineServer.cs`. If you add, change or remove an interface
+              member or RPC they implement, update them minimally so they compile (a new member can return a
+              default value or throw `NotImplementedException`).
 
             ## Verification
             Confirm every added / changed / removed RPC in the diff is reflected in `I<Name>.cs`, `<Name>Client.cs`,
-            and (if present) `<Name>Service.cs`; and for any NEW component/service, that all four registration
-            lists above are updated.
+            and (if present) `<Name>Service.cs` / `<Name>GrpcService.cs`; and for any NEW component/service, that
+            all five registration lists above are updated.
+            Then run `dotnet build Viam.Net.Sdk.Core.sln` and fix every error you introduced, and run the unit tests:
+              `dotnet test test/Viam.ModularResources/Viam.ModularResources.Test.csproj`
+              `dotnet test test/ViamSdk.Test/Viam.Core.Test.csproj --filter "FullyQualifiedName!~Viam.Core.Test.ClientTests.&FullyQualifiedName!~SensorClientTests"`
+            (`ClientTests` in `BasicTests.cs` and `SensorClientTests` need a live machine and always fail here).
           PROMPT_EOF
 
           opencode run --model anthropic/claude-sonnet-4-6 --agent build "$(cat /tmp/opencode_prompt.txt)"
@@ -229,6 +259,15 @@ jobs:
         run: |
           git add src/ test/
           git diff --cached --quiet || git commit -m "[WORKFLOW] Update C# wrappers for API ${{ env.API_VERSION }}"
+
+      - name: Build and run unit tests
+        # Like formatting, a broken build must not block the PR: open it anyway so people can fix it. A
+        # failure here shows up as a warning on the run. ClientTests and SensorClientTests need a live machine.
+        continue-on-error: true
+        run: |
+          dotnet build Viam.Net.Sdk.Core.sln
+          dotnet test test/Viam.ModularResources/Viam.ModularResources.Test.csproj --no-build
+          dotnet test test/ViamSdk.Test/Viam.Core.Test.csproj --no-build --filter "FullyQualifiedName!~Viam.Core.Test.ClientTests.&FullyQualifiedName!~SensorClientTests"
 
       - name: Format
         # Formatting problems must not block the PR: open it anyway so people can fix issues.
