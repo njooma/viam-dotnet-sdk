@@ -8,38 +8,115 @@ namespace Viam.Client.Dialing
     public class DialOptions
     {
         internal ILoggerFactory LoggerFactory { get; private set; } = new NullLoggerFactory();
+
+        /// <summary>
+        /// The host of the machine, without any scheme or port.
+        /// </summary>
         public string MachineAddress { get; init; }
         public Uri? SignalingAddress { get; private set; }
         public Credentials? Credentials { get; private set; }
         public bool DisableWebRtc { get; private set; }
         public bool Insecure { get; private set; }
-        public int Port { get; private set; } = 8080;
+
+        /// <summary>
+        /// The port used when dialing directly over gRPC: the port set with <see cref="WithPort"/>, else the port in
+        /// the address, else 80 for insecure connections and 443 otherwise.
+        /// </summary>
+        public int Port => _portOverride ?? _addressPort ?? (Insecure ? 80 : 443);
         public TimeSpan ConnectTimeout { get; private set; } = TimeSpan.FromSeconds(30);
         public HttpKeepAlivePingPolicy? KeepAlivePingPolicy { get; private set; }
         public TimeSpan? KeepAlivePingDelay { get; private set; }
         public TimeSpan? KeepAlivePingTimeout { get; private set; }
 
+        private readonly string _address;
+        private readonly int? _addressPort;
+        private int? _portOverride;
+
         private DialOptions(string machineAddress)
         {
-            try
-            {
-                var uri = new Uri(machineAddress);
-                MachineAddress = uri.Host;
-                Insecure = uri.Scheme == "http";
-            }
-            catch (UriFormatException)
-            {
-                MachineAddress = machineAddress;
-            }
+            var (scheme, host, port) = ParseAddress(machineAddress);
+            _address = machineAddress.Trim().TrimEnd('/');
+            MachineAddress = host;
+            _addressPort = port;
+            Insecure = scheme == "http";
         }
 
-        private Uri MachineAddressToUri() => new($"{(Insecure ? "http://" : "https://")}{MachineAddress}:{Port}");
+        /// <summary>
+        /// Split a machine address into its scheme, host and port. Accepts <c>host</c>, <c>host:port</c>,
+        /// <c>[ipv6]:port</c>, bare IPv6 addresses, and any of these prefixed with a scheme such as <c>https://</c>.
+        /// </summary>
+        /// <exception cref="ArgumentException">The address has no host or an invalid port.</exception>
+        internal static (string? Scheme, string Host, int? Port) ParseAddress(string address)
+        {
+            if (string.IsNullOrWhiteSpace(address))
+                throw new ArgumentException("Machine address cannot be empty", nameof(address));
+
+            var rest = address.Trim();
+            string? scheme = null;
+            var schemeEnd = rest.IndexOf("://", StringComparison.Ordinal);
+            if (schemeEnd >= 0)
+            {
+                scheme = rest[..schemeEnd].ToLowerInvariant();
+                rest = rest[(schemeEnd + 3)..];
+            }
+
+            var pathStart = rest.IndexOf('/');
+            if (pathStart >= 0)
+                rest = rest[..pathStart];
+
+            string host;
+            string? portText = null;
+            if (rest.StartsWith('['))
+            {
+                var close = rest.IndexOf(']');
+                if (close < 0)
+                    throw new ArgumentException($"Invalid machine address '{address}': unterminated IPv6 literal", nameof(address));
+                host = rest[1..close];
+                var after = rest[(close + 1)..];
+                if (after.Length > 0)
+                {
+                    if (after[0] != ':')
+                        throw new ArgumentException($"Invalid machine address '{address}'", nameof(address));
+                    portText = after[1..];
+                }
+            }
+            else
+            {
+                var firstColon = rest.IndexOf(':');
+                var lastColon = rest.LastIndexOf(':');
+                if (firstColon >= 0 && firstColon == lastColon)
+                {
+                    host = rest[..firstColon];
+                    portText = rest[(firstColon + 1)..];
+                }
+                else
+                {
+                    // Either no port, or a bare IPv6 address (several colons, no brackets).
+                    host = rest;
+                }
+            }
+
+            if (string.IsNullOrWhiteSpace(host))
+                throw new ArgumentException($"Invalid machine address '{address}': no host", nameof(address));
+
+            int? port = null;
+            if (portText != null)
+            {
+                if (!int.TryParse(portText, out var parsed) || parsed is < 1 or > 65535)
+                    throw new ArgumentException($"Invalid machine address '{address}': bad port '{portText}'", nameof(address));
+                port = parsed;
+            }
+
+            return (scheme, host, port);
+        }
+
+        private Uri MachineAddressToUri() => new UriBuilder(Insecure ? "http" : "https", MachineAddress, Port).Uri;
 
         internal GrpcDialOptions ToGrpcDialOptions() => new(MachineAddressToUri(), Insecure, Credentials, Port);
 
         internal WebRtcDialOptions ToWebRtcDialOptions() =>
             new(SignalingAddress ?? new Uri("https://app.viam.com"),
-                MachineAddress,
+                _address,
                 new GrpcDialOptions(SignalingAddress ?? new Uri("https://app.viam.com"), Insecure, Credentials, 443),
                 Insecure,
                 false,
@@ -53,7 +130,7 @@ namespace Viam.Client.Dialing
             new(machineAddress);
 
         public static DialOptions FromCloud() =>
-            new DialOptions("https://app.viam.com").WithPort(443).SetDisableWebRtc();
+            new DialOptions("https://app.viam.com:443").SetDisableWebRtc();
 
         public DialOptions WithApiCredentials(string apiKey, string apiKeyId)
         {
@@ -84,7 +161,9 @@ namespace Viam.Client.Dialing
 
         public DialOptions WithPort(int port = 8080)
         {
-            Port = port;
+            if (port is < 1 or > 65535)
+                throw new ArgumentOutOfRangeException(nameof(port), port, "Port must be between 1 and 65535");
+            _portOverride = port;
             return this;
         }
 
