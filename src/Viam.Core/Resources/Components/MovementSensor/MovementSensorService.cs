@@ -28,7 +28,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetProperties(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetPropertiesResponse()
@@ -57,7 +57,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.DoCommand(request.Command,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new DoCommandResponse() { Result = res };
@@ -79,7 +79,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetGeometries(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetGeometriesResponse() { Geometries = { res } };
@@ -101,7 +101,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetPosition(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetPositionResponse() { AltitudeM = res.Item2, Coordinate = res.Item1 };
@@ -123,7 +123,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetReadings(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetReadingsResponse();
@@ -145,7 +145,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
-                var res = await resource.GetAccuracy(request.Extra, context.Deadline.ToTimeout(),
+                var res = await resource.GetAccuracy(request.Extra, context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
                 var response = new GetAccuracyResponse()
                 {
@@ -173,7 +173,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetAngularVelocity(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetAngularVelocityResponse() { AngularVelocity = res };
@@ -195,7 +195,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetCompassHeading(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetCompassHeadingResponse() { Value = res };
@@ -217,7 +217,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetLinearAcceleration(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetLinearAccelerationResponse() { LinearAcceleration = res };
@@ -239,7 +239,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetLinearVelocity(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetLinearVelocityResponse() { LinearVelocity = res };
@@ -261,7 +261,7 @@ namespace Viam.Core.Resources.Components.MovementSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMovementSensor)context.UserState["resource"];
                 var res = await resource.GetOrientation(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetOrientationResponse() { Orientation = res };

@@ -26,7 +26,7 @@ namespace Viam.Core.Resources.Components.Motor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMotor)context.UserState["resource"];
                 var res = await resource.DoCommand(request.Command,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new DoCommandResponse() { Result = res };
@@ -47,7 +47,7 @@ namespace Viam.Core.Resources.Components.Motor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMotor)context.UserState["resource"];
                 await resource
-                    .Stop(request.Extra, context.Deadline.ToTimeout(), context.CancellationToken)
+                    .Stop(request.Extra, context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
                 var response = new StopResponse();
                 logger.LogMethodInvocationSuccess(results: response);
@@ -66,7 +66,7 @@ namespace Viam.Core.Resources.Components.Motor
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMotor)context.UserState["resource"];
-                var res = await resource.IsMoving(context.Deadline.ToTimeout(), context.CancellationToken)
+                var res = await resource.IsMoving(context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
                 var response = new IsMovingResponse() { IsMoving = res };
                 logger.LogMethodInvocationSuccess(results: response);
@@ -87,7 +87,7 @@ namespace Viam.Core.Resources.Components.Motor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMotor)context.UserState["resource"];
                 var res = await resource.GetGeometries(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetGeometriesResponse() { Geometries = { res } };
@@ -109,7 +109,7 @@ namespace Viam.Core.Resources.Components.Motor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMotor)context.UserState["resource"];
                 var res = await resource.GetProperties(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetPropertiesResponse() { PositionReporting = res.PositionReporting };
@@ -131,7 +131,7 @@ namespace Viam.Core.Resources.Components.Motor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMotor)context.UserState["resource"];
                 var res = await resource.GetPosition(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetPositionResponse() { Position = res };
@@ -154,7 +154,7 @@ namespace Viam.Core.Resources.Components.Motor
                 await resource.GoFor(request.Rpm,
                     request.Revolutions,
                     request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GoForResponse();
@@ -177,7 +177,7 @@ namespace Viam.Core.Resources.Components.Motor
                 await resource.GoTo(request.Rpm,
                     request.PositionRevolutions,
                     request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GoToResponse();
@@ -198,7 +198,7 @@ namespace Viam.Core.Resources.Components.Motor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IMotor)context.UserState["resource"];
                 var res = await resource
-                    .IsPowered(request.Extra, context.Deadline.ToTimeout(), context.CancellationToken)
+                    .IsPowered(request.Extra, context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
                 var response = new IsPoweredResponse() { IsOn = res.IsOn, PowerPct = res.PowerPct };
                 logger.LogMethodInvocationSuccess(results: response);
@@ -221,7 +221,7 @@ namespace Viam.Core.Resources.Components.Motor
                 var resource = (IMotor)context.UserState["resource"];
                 await resource.ResetZeroPosition(request.Offset,
                     request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new ResetZeroPositionResponse();
@@ -243,7 +243,7 @@ namespace Viam.Core.Resources.Components.Motor
                 var resource = (IMotor)context.UserState["resource"];
                 await resource.SetPower(request.PowerPct,
                     request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new SetPowerResponse();

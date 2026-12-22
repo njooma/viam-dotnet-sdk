@@ -6,6 +6,7 @@ using Viam.Common.V1;
 using Viam.Core.Logging;
 using Viam.Api;
 using Viam.Api.Resources;
+using Viam.Core.Utils;
 
 namespace Viam.Core.Resources.Components.Sensor
 {
@@ -22,7 +23,7 @@ namespace Viam.Core.Resources.Components.Sensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (ISensor)context.UserState["resource"];
                 var res = await resource.DoCommand(request.Command,
-                        context.Deadline.ToTimeout(),
+                        context.GetTimeout(),
                         context.CancellationToken)
                     .ConfigureAwait(false);
 
@@ -45,7 +46,7 @@ namespace Viam.Core.Resources.Components.Sensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (ISensor)context.UserState["resource"];
                 var res = await resource
-                    .GetReadings(request.Extra, context.Deadline.ToTimeout(), context.CancellationToken)
+                    .GetReadings(request.Extra, context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
 
                 var response = new GetReadingsResponse();

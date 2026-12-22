@@ -9,6 +9,7 @@ using Viam.Component.Inputcontroller.V1;
 using Viam.Api;
 using Viam.Api.Resources;
 using Viam.Core.Logging;
+using Viam.Core.Utils;
 
 namespace Viam.Core.Resources.Components.InputController
 {
@@ -25,7 +26,7 @@ namespace Viam.Core.Resources.Components.InputController
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IInputController)context.UserState["resource"];
                 var res = await resource.DoCommand(request.Command,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new DoCommandResponse() { Result = res };
@@ -47,7 +48,7 @@ namespace Viam.Core.Resources.Components.InputController
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IInputController)context.UserState["resource"];
                 var res = await resource.GetGeometries(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetGeometriesResponse() { Geometries = { res } };
@@ -68,7 +69,7 @@ namespace Viam.Core.Resources.Components.InputController
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IInputController)context.UserState["resource"];
-                var res = await resource.GetControls(request.Extra, context.Deadline.ToTimeout(),
+                var res = await resource.GetControls(request.Extra, context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
                 var response = new GetControlsResponse() { Controls = { res.Select(x => x.Name) } };
                 logger.LogMethodInvocationSuccess(results: response);
@@ -89,7 +90,7 @@ namespace Viam.Core.Resources.Components.InputController
                 var resource = (IInputController)context.UserState["resource"];
                 var res = await resource.GetEvents(InputControllerClient.Control.FromName(request.Controller),
                     request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetEventsResponse()
@@ -145,7 +146,7 @@ namespace Viam.Core.Resources.Components.InputController
                         request.Event.Time.ToDateTime(),
                         request.Event.Value),
                     request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new TriggerEventResponse();

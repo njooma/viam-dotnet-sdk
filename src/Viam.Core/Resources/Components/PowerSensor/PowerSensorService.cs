@@ -7,6 +7,7 @@ using Viam.Component.Powersensor.V1;
 using Viam.Core.Logging;
 using Viam.Api;
 using Viam.Api.Resources;
+using Viam.Core.Utils;
 
 namespace Viam.Core.Resources.Components.PowerSensor
 {
@@ -22,7 +23,7 @@ namespace Viam.Core.Resources.Components.PowerSensor
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IPowerSensor)context.UserState["resource"];
-                var res = await resource.DoCommand(request.Command, context.Deadline.ToTimeout(),
+                var res = await resource.DoCommand(request.Command, context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
                 var response = new DoCommandResponse() { Result = res };
                 logger.LogMethodInvocationSuccess(results: response);
@@ -42,7 +43,7 @@ namespace Viam.Core.Resources.Components.PowerSensor
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IPowerSensor)context.UserState["resource"];
-                var res = await resource.GetReadings(request.Extra, context.Deadline - DateTime.UtcNow,
+                var res = await resource.GetReadings(request.Extra, context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetReadingsResponse();
@@ -63,7 +64,7 @@ namespace Viam.Core.Resources.Components.PowerSensor
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IPowerSensor)context.UserState["resource"];
-                var res = await resource.GetCurrent(request.Extra, context.Deadline.ToTimeout(),
+                var res = await resource.GetCurrent(request.Extra, context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
                 var response = new GetCurrentResponse() { Amperes = res.Item1, IsAc = res.Item2 };
                 logger.LogMethodInvocationSuccess(results: response);
@@ -83,7 +84,7 @@ namespace Viam.Core.Resources.Components.PowerSensor
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IPowerSensor)context.UserState["resource"];
                 var res = await resource
-                    .GetPower(request.Extra, context.Deadline.ToTimeout(), context.CancellationToken)
+                    .GetPower(request.Extra, context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
                 var response = new GetPowerResponse() { Watts = res };
                 logger.LogMethodInvocationSuccess(results: response);
@@ -102,7 +103,7 @@ namespace Viam.Core.Resources.Components.PowerSensor
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IPowerSensor)context.UserState["resource"];
-                var res = await resource.GetVoltage(request.Extra, context.Deadline.ToTimeout(),
+                var res = await resource.GetVoltage(request.Extra, context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
                 var response = new GetVoltageResponse() { Volts = res.Item1, IsAc = res.Item2 };
                 logger.LogMethodInvocationSuccess(results: response);

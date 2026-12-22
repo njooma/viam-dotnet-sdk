@@ -23,7 +23,7 @@ namespace Viam.Core.Resources.Components.Generic
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IGeneric)context.UserState["resource"];
                 var res = await resource.DoCommand(request.Command,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new DoCommandResponse() { Result = res };
@@ -45,7 +45,7 @@ namespace Viam.Core.Resources.Components.Generic
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IGeneric)context.UserState["resource"];
                 var res = await resource.GetGeometries(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetGeometriesResponse() { Geometries = { res } };

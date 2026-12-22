@@ -24,7 +24,13 @@ namespace Viam.ModularResources
     {
         public void ConfigureServices(IServiceCollection services)
         {
-            services.AddGrpc(o => o.Interceptors.Add<PopulateResourceByNameInterceptor>());
+            services.AddGrpc(o =>
+            {
+                // Interceptors run in the order added: translate exceptions outermost so it also covers the
+                // resource lookup.
+                o.Interceptors.Add<ExceptionToStatusInterceptor>();
+                o.Interceptors.Add<PopulateResourceByNameInterceptor>();
+            });
             services.AddGrpcReflection();
             services.AddSingleton<ResourceManager>();
         }

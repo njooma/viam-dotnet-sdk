@@ -31,7 +31,7 @@ namespace Viam.Core.Resources.Components.Camera
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (ICamera)context.UserState["resource"];
                 var resp = await resource.DoCommand(request.Command,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new DoCommandResponse() { Result = resp };
@@ -53,7 +53,7 @@ namespace Viam.Core.Resources.Components.Camera
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (ICamera)context.UserState["resource"];
                 var resp = await resource.GetGeometries(request.Extra,
-                    context.Deadline.ToTimeout(),
+                    context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
                 var response = new GetGeometriesResponse() { Geometries = { resp } };
@@ -74,7 +74,7 @@ namespace Viam.Core.Resources.Components.Camera
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (ICamera)context.UserState["resource"];
-                var resp = await resource.GetProperties(context.Deadline.ToTimeout(), context.CancellationToken)
+                var resp = await resource.GetProperties(context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
 
                 var response = new GetPropertiesResponse()
@@ -105,7 +105,7 @@ namespace Viam.Core.Resources.Components.Camera
                 var resp = await resource.GetImages(
                         request.FilterSourceNames.ToArray(),
                         request.Extra,
-                        context.Deadline.ToTimeout(),
+                        context.GetTimeout(),
                         context.CancellationToken)
                     .ConfigureAwait(false);
                 if (resp is null)
@@ -145,7 +145,7 @@ namespace Viam.Core.Resources.Components.Camera
                 var resp = await resource.GetPointCloud(
                         MimeTypeExtensions.FromGrpc(request.MimeType),
                         request.Extra,
-                        context.Deadline.ToTimeout(),
+                        context.GetTimeout(),
                         context.CancellationToken)
                     .ConfigureAwait(false);
 
