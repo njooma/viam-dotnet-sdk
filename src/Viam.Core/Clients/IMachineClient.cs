@@ -15,6 +15,11 @@ namespace Viam.Core.Clients
     public interface IMachineClient : IAsyncDisposable
     {
         /// <summary>
+        /// Whether the client currently believes it is connected to the machine.
+        /// </summary>
+        public bool IsConnected { get; }
+
+        /// <summary>
         /// Get a component of the specified type by its resource name.
         /// </summary>
         /// <typeparam name="T">The type of the component</typeparam>

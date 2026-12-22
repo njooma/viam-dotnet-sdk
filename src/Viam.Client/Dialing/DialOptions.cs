@@ -1,6 +1,7 @@
 ﻿using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Logging.Abstractions;
 using Viam.Client.WebRTC;
+using Viam.Core.Clients;
 using Viam.Core.Grpc;
 
 namespace Viam.Client.Dialing
@@ -27,6 +28,11 @@ namespace Viam.Client.Dialing
         public HttpKeepAlivePingPolicy? KeepAlivePingPolicy { get; private set; }
         public TimeSpan? KeepAlivePingDelay { get; private set; }
         public TimeSpan? KeepAlivePingTimeout { get; private set; }
+
+        /// <summary>
+        /// Session and reconnection behaviour for machine clients created from these options.
+        /// </summary>
+        public MachineClientOptions MachineClientOptions { get; private set; } = MachineClientOptions.Default;
 
         private readonly string _address;
         private readonly int? _addressPort;
@@ -180,6 +186,50 @@ namespace Viam.Client.Dialing
             KeepAlivePingPolicy = keepAlivePingPolicy;
             KeepAlivePingDelay = keepAlivePingDelay;
             KeepAlivePingTimeout = keepAlivePingTimeout;
+            return this;
+        }
+
+        /// <summary>
+        /// Disable sessions. Without a session the machine cannot tell when this client disconnects, so components it
+        /// was actuating keep running.
+        /// </summary>
+        public DialOptions SetDisableSessions(bool disable = true)
+        {
+            MachineClientOptions = MachineClientOptions with { DisableSessions = disable };
+            return this;
+        }
+
+        /// <summary>
+        /// Set how often the connection is checked. <see cref="TimeSpan.Zero"/> disables the check.
+        /// </summary>
+        public DialOptions WithCheckConnectionInterval(TimeSpan interval)
+        {
+            MachineClientOptions = MachineClientOptions with { CheckConnectionInterval = interval };
+            return this;
+        }
+
+        /// <summary>
+        /// Set how long to wait between reconnection attempts, and how many attempts to make each time the connection
+        /// is lost. <see cref="TimeSpan.Zero"/> disables reconnection.
+        /// </summary>
+        public DialOptions WithReconnect(TimeSpan attemptInterval, int maxAttempts = 3)
+        {
+            if (maxAttempts < 1)
+                throw new ArgumentOutOfRangeException(nameof(maxAttempts), maxAttempts, "Must be at least 1");
+            MachineClientOptions = MachineClientOptions with
+            {
+                AttemptReconnectInterval = attemptInterval,
+                MaxReconnectAttempts = maxAttempts
+            };
+            return this;
+        }
+
+        /// <summary>
+        /// Replace all session and reconnection options.
+        /// </summary>
+        public DialOptions WithMachineClientOptions(MachineClientOptions options)
+        {
+            MachineClientOptions = options ?? throw new ArgumentNullException(nameof(options));
             return this;
         }
 

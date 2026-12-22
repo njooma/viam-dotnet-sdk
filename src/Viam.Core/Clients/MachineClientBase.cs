@@ -15,6 +15,7 @@ using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Api;
 using Viam.Api.Resources;
+using Viam.Core.Grpc;
 using Viam.Core.Logging;
 using Viam.Core.Resources;
 using Viam.Core.Resources.Components.Arm;
@@ -40,21 +41,68 @@ namespace Viam.Core.Clients
     {
         protected readonly ILogger<MachineClientBase> Logger;
 
-        private readonly ViamChannel _channel;
+        private readonly ReconnectableChannel _channel;
         private readonly ILoggerFactory _loggerFactory;
         private readonly RobotService.RobotServiceClient _robotServiceClient;
         private readonly Dictionary<ViamResourceName, Func<IResourceBase>> _resources = new();
         private readonly SemaphoreSlim _disposeLock = new(1, 1);
+        private readonly SessionManager _sessions;
+        private readonly MachineClientOptions _options;
+        private readonly Func<CancellationToken, ValueTask<ViamChannel>>? _redial;
+        private readonly CancellationTokenSource _lifetimeCts = new();
+        private readonly Task? _connectionMonitor;
+        private volatile bool _isConnected = true;
         private bool _isDisposed;
 
+        /// <summary>
+        /// Create a machine client over an existing channel. Sessions are disabled and the client does not reconnect.
+        /// </summary>
         protected internal MachineClientBase(ILoggerFactory loggerFactory, ViamChannel channel)
+            : this(loggerFactory, channel, new MachineClientOptions { DisableSessions = true }, redial: null)
+        {
+        }
+
+        /// <summary>
+        /// Create a machine client over an existing channel.
+        /// </summary>
+        /// <param name="loggerFactory">The logger factory used by the client and its resources.</param>
+        /// <param name="channel">The connection to the machine.</param>
+        /// <param name="options">Session and connection management options.</param>
+        /// <param name="redial">
+        /// Opens a new connection to the machine. When provided, the client monitors the connection and uses this to
+        /// reconnect after the connection is lost.
+        /// </param>
+        protected internal MachineClientBase(ILoggerFactory loggerFactory, ViamChannel channel,
+            MachineClientOptions options, Func<CancellationToken, ValueTask<ViamChannel>>? redial)
         {
             _loggerFactory = loggerFactory ?? throw new ArgumentNullException(nameof(loggerFactory));
-            _channel = channel ?? throw new ArgumentNullException(nameof(channel));
+            ArgumentNullException.ThrowIfNull(channel);
+            _options = options ?? throw new ArgumentNullException(nameof(options));
+            _redial = redial;
 
             Logger = loggerFactory.CreateLogger<MachineClientBase>();
-            _robotServiceClient = new RobotService.RobotServiceClient(channel);
+            _channel = new ReconnectableChannel(channel);
+            _sessions = new SessionManager(_channel.CreateUninterceptedCallInvoker(),
+                loggerFactory.CreateLogger<SessionManager>(), options.DisableSessions);
+            _channel.Interceptor = new SessionInterceptor(_sessions);
+            _robotServiceClient = new RobotService.RobotServiceClient(_channel);
+
+            if (redial != null && (options.CheckConnectionInterval > TimeSpan.Zero ||
+                                   options.AttemptReconnectInterval > TimeSpan.Zero))
+            {
+                _connectionMonitor = Task.Run(() => MonitorConnectionAsync(_lifetimeCts.Token));
+            }
         }
+
+        /// <summary>
+        /// Whether the client currently believes it is connected to the machine. Updated by the connection monitor.
+        /// </summary>
+        public bool IsConnected => _isConnected;
+
+        /// <summary>
+        /// The id of the session currently held with the machine, or an empty string when there is none.
+        /// </summary>
+        public string SessionId => _sessions.SessionId;
 
         protected async Task RefreshAsync(TimeSpan? timeout = null, CancellationToken token = default, [CallerMemberName] string? caller = null)
         {
@@ -73,11 +121,25 @@ namespace Viam.Core.Clients
             try
             {
                 if (_isDisposed) return;
-                Logger.LogDebug("Disposing of MachineClient");
-                _channel.Dispose();
-
-                GC.SuppressFinalize(this);
                 _isDisposed = true;
+                Logger.LogDebug("Disposing of MachineClient");
+
+                await _lifetimeCts.CancelAsync();
+                if (_connectionMonitor != null)
+                {
+                    try
+                    {
+                        await _connectionMonitor.ConfigureAwait(false);
+                    }
+                    catch (OperationCanceledException)
+                    {
+                    }
+                }
+
+                await _sessions.DisposeAsync();
+                _channel.Dispose();
+                _lifetimeCts.Dispose();
+                GC.SuppressFinalize(this);
             }
             catch (Exception ex)
             {
@@ -88,6 +150,110 @@ namespace Viam.Core.Clients
                 Logger.LogDebug("Client disposed");
                 _disposeLock.Release();
             }
+        }
+
+        private async Task MonitorConnectionAsync(CancellationToken cancellationToken)
+        {
+            var checkEvery = _options.CheckConnectionInterval > TimeSpan.Zero
+                ? _options.CheckConnectionInterval
+                : _options.AttemptReconnectInterval;
+            var reconnectEvery = _options.AttemptReconnectInterval;
+
+            try
+            {
+                while (!cancellationToken.IsCancellationRequested)
+                {
+                    await Task.Delay(checkEvery, cancellationToken).ConfigureAwait(false);
+
+                    if (_isConnected)
+                    {
+                        var error = await CheckConnectionAsync(_robotServiceClient, cancellationToken)
+                            .ConfigureAwait(false);
+                        if (error == null)
+                            continue;
+
+                        _isConnected = false;
+                        await _sessions.ResetAsync().ConfigureAwait(false);
+                        Logger.LogError(error,
+                            reconnectEvery > TimeSpan.Zero
+                                ? "Lost connection to machine. Attempting to reconnect every {Interval}"
+                                : "Lost connection to machine. Reconnection is disabled",
+                            reconnectEvery);
+                    }
+
+                    if (reconnectEvery <= TimeSpan.Zero)
+                        continue;
+
+                    await TryReconnectAsync(reconnectEvery, cancellationToken).ConfigureAwait(false);
+                }
+            }
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+            {
+            }
+        }
+
+        /// <summary>
+        /// Check the connection with a ResourceNames call, retrying a few times so a single slow or failed call for a
+        /// non-networking reason isn't treated as a lost connection. Returns the last error, or null when connected.
+        /// </summary>
+        private async Task<Exception?> CheckConnectionAsync(RobotService.RobotServiceClient client,
+            CancellationToken cancellationToken)
+        {
+            Exception? error = null;
+            for (var attempt = 0; attempt < 3; attempt++)
+            {
+                try
+                {
+                    await client.ResourceNamesAsync(new ResourceNamesRequest(),
+                            deadline: DateTime.UtcNow.Add(_options.CheckConnectionTimeout),
+                            cancellationToken: cancellationToken)
+                        .ConfigureAwait(false);
+                    return null;
+                }
+                catch (Exception ex) when (!cancellationToken.IsCancellationRequested)
+                {
+                    error = ex;
+                    await Task.Delay(TimeSpan.FromMilliseconds(100), cancellationToken).ConfigureAwait(false);
+                }
+            }
+
+            return error;
+        }
+
+        private async Task TryReconnectAsync(TimeSpan reconnectEvery, CancellationToken cancellationToken)
+        {
+            var attempts = Math.Max(1, _options.MaxReconnectAttempts);
+            for (var attempt = 1; attempt <= attempts && !cancellationToken.IsCancellationRequested; attempt++)
+            {
+                ViamChannel? newChannel = null;
+                try
+                {
+                    newChannel = await _redial!(cancellationToken).ConfigureAwait(false);
+                    var probe = new RobotService.RobotServiceClient(newChannel);
+                    await probe.ResourceNamesAsync(new ResourceNamesRequest(),
+                            deadline: DateTime.UtcNow.Add(_options.CheckConnectionTimeout),
+                            cancellationToken: cancellationToken)
+                        .ConfigureAwait(false);
+
+                    await _sessions.ResetAsync().ConfigureAwait(false);
+                    _channel.Replace(newChannel);
+                    newChannel = null;
+                    _isConnected = true;
+                    await RefreshAsync(_options.CheckConnectionTimeout, cancellationToken).ConfigureAwait(false);
+                    Logger.LogInformation("Reconnected to machine");
+                    return;
+                }
+                catch (Exception ex) when (!cancellationToken.IsCancellationRequested)
+                {
+                    newChannel?.Dispose();
+                    Logger.LogError(ex, "Failed to reconnect (attempt {Attempt} of {Attempts}), trying again in {Interval}",
+                        attempt, attempts, reconnectEvery);
+                    await Task.Delay(reconnectEvery, cancellationToken).ConfigureAwait(false);
+                }
+            }
+
+            Logger.LogError("Could not reconnect to machine after {Attempts} attempts; will retry at the next connection check",
+                attempts);
         }
 
         private void ThrowIfDisposed()
