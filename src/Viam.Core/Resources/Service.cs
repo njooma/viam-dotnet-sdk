@@ -14,6 +14,7 @@ using Viam.Core.Resources.Components.MovementSensor;
 using Viam.Core.Resources.Components.PowerSensor;
 using Viam.Core.Resources.Components.Sensor;
 using Viam.Core.Resources.Components.Servo;
+using Viam.Core.Resources.Services.VisionService;
 
 
 namespace Viam.Core.Resources
@@ -34,6 +35,7 @@ namespace Viam.Core.Resources
         public static Service PowerSensorService => new("viam.component.powersensor.v1.PowerSensorService");
         public static Service SensorService => new("viam.component.sensor.v1.SensorService");
         public static Service ServoService => new("viam.component.servo.v1.ServoService");
+        public static Service VisionService => new("viam.service.vision.v1.VisionService");
         public static implicit operator string(Service serviceName) => serviceName.Name;
 
         private static IDictionary<Type, Service> _serviceMap = new Dictionary<Type, Service>()
@@ -51,7 +53,8 @@ namespace Viam.Core.Resources
             { typeof(IMovementSensor), MovementSensorService },
             { typeof(IPowerSensor), PowerSensorService },
             { typeof(ISensor), SensorService },
-            { typeof(IServo), ServoService }
+            { typeof(IServo), ServoService },
+            { typeof(IVisionService), VisionService }
         };
 
         public static Service Lookup<T>() where T : IResourceBase

@@ -53,6 +53,29 @@ namespace Viam.Core.Resources.Services.VisionService
             return client;
         }
 
+        public async ValueTask<Struct?> DoCommand(Struct command,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name, command]);
+                var res = await Client.DoCommandAsync(
+                        new DoCommandRequest() { Name = Name, Command = command },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                Logger.LogMethodInvocationSuccess(results: res?.Result);
+                return res?.Result;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
         public async Task<(Image Image, Classification[] Classifications, Detection[] Detections, PointCloudObject[] Objects)> CaptureAllFromCamera(string cameraName,
             bool returnImage,
             bool returnClassifications,

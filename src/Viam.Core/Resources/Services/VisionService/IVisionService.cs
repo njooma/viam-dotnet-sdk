@@ -11,6 +11,10 @@ namespace Viam.Core.Resources.Services.VisionService
 {
     public interface IVisionService : IServiceBase
     {
+        ValueTask<Struct?> DoCommand(Struct command,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default);
+
         Task<(Image Image, Classification[] Classifications, Detection[] Detections, PointCloudObject[] Objects)>
             CaptureAllFromCamera(string cameraName,
                 bool returnImage,

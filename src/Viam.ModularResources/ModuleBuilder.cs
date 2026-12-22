@@ -18,6 +18,7 @@ using Viam.Core.Resources.Components.MovementSensor;
 using Viam.Core.Resources.Components.PowerSensor;
 using Viam.Core.Resources.Components.Sensor;
 using Viam.Core.Resources.Components.Servo;
+using Viam.Core.Resources.Services.VisionService;
 using Viam.ModularResources.Logging;
 
 namespace Viam.ModularResources
@@ -81,6 +82,7 @@ namespace Viam.ModularResources
             RegisterService<PowerSensorService>();
             RegisterService<SensorService>();
             RegisterService<ServoService>();
+            RegisterService<VisionGrpcService>();
         }
 
         /// <summary>
@@ -133,17 +135,34 @@ namespace Viam.ModularResources
             return this;
         }
 
+        /// <summary>
+        /// Register a modular component model.
+        /// </summary>
+        /// <typeparam name="TComponentInterface">The component API interface, e.g. <c>ISensor</c>.</typeparam>
+        /// <typeparam name="TComponent">The implementation.</typeparam>
         public ModuleBuilder RegisterComponent<
             TComponentInterface,
             [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicConstructors | DynamicallyAccessedMemberTypes.PublicProperties)]
         TComponent>()
             where TComponentInterface : class, IComponentBase
-            where TComponent : class, IResourceBase, TComponentInterface, IModularResourceService
+            where TComponent : class, IResourceBase, TComponentInterface, IModularResourceService =>
+            RegisterResource<TComponentInterface, TComponent>();
+
+        /// <summary>
+        /// Register a modular resource model: a component or a service such as <c>IVisionService</c>.
+        /// </summary>
+        /// <typeparam name="TInterface">The resource API interface.</typeparam>
+        /// <typeparam name="TResource">The implementation.</typeparam>
+        public ModuleBuilder RegisterResource<
+            TInterface,
+            [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicConstructors | DynamicallyAccessedMemberTypes.PublicProperties)]
+        TResource>()
+            where TInterface : class, IResourceBase
+            where TResource : class, IResourceBase, TInterface, IModularResourceService
         {
             _hostBuilder.ConfigureServices(s =>
             {
-                //s.AddKeyedTransient<IModularResource, TComponent>(TComponent.SubType);
-                _postConfigureActions.Add(RegisterTypeHelper<TComponentInterface, TComponent>);
+                _postConfigureActions.Add(RegisterTypeHelper<TInterface, TResource>);
             });
             return this;
         }
@@ -164,7 +183,7 @@ namespace Viam.ModularResources
                 [DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicConstructors | DynamicallyAccessedMemberTypes.PublicProperties)]
         TComponent>
             (IServiceProvider services)
-            where TComponentInterface : class, IComponentBase
+            where TComponentInterface : class, IResourceBase
             where TComponent : class, IResourceBase, TComponentInterface, IModularResourceService
         {
             var manager = services.GetRequiredService<ResourceManager>();

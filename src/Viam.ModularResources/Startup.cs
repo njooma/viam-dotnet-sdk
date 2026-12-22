@@ -51,8 +51,8 @@ namespace Viam.ModularResources
 
         private static void MapServiceGrpcServices(IEndpointRouteBuilder e)
         {
-            if (e.ServiceProvider.GetService<IVisionService> != null)
-                e.MapGrpcService<IVisionService>();
+            if (e.ServiceProvider.GetService<VisionGrpcService>() != null)
+                e.MapGrpcService<VisionGrpcService>();
         }
 
         private static void MapComponentGrpcServices(IEndpointRouteBuilder e)
