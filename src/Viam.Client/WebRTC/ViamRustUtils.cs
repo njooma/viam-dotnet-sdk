@@ -54,12 +54,7 @@ namespace Viam.Client.WebRTC
             if (fileName == null)
                 return IntPtr.Zero;
 
-            var directories = new List<string> { AppContext.BaseDirectory };
-            var assemblyDirectory = Path.GetDirectoryName(assembly.Location);
-            if (!string.IsNullOrEmpty(assemblyDirectory))
-                directories.Add(assemblyDirectory);
-
-            foreach (var candidate in GetCandidatePaths(directories, fileName, RuntimeInformation.RuntimeIdentifier,
+            foreach (var candidate in GetCandidatePaths([AppContext.BaseDirectory], fileName, RuntimeInformation.RuntimeIdentifier,
                          GetPortableRuntimeIdentifier()))
             {
                 if (File.Exists(candidate) && NativeLibrary.TryLoad(candidate, out var handle))
