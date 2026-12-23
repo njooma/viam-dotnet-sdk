@@ -65,5 +65,100 @@ namespace Viam.Core.Test.Dialing
         {
             Assert.Throws<ArgumentException>(() => DialOptions.FromAddress(address));
         }
+
+        private const string ApiKeyId = "8f7ad4b7-0d5c-4a1b-9a47-3b3a9c1c3a10";
+
+        [Test]
+        public void DefaultsMatchPython()
+        {
+            var options = DialOptions.FromAddress("my-bot.abc.viam.cloud");
+            Assert.Multiple(() =>
+            {
+                Assert.That(options.AllowInsecureDowngrade, Is.False);
+                Assert.That(options.AllowInsecureWithCredsDowngrade, Is.False);
+                Assert.That(options.InitialConnectionAttempts, Is.EqualTo(3));
+                Assert.That(options.InitialConnectionAttemptTimeout, Is.EqualTo(options.ConnectTimeout));
+                Assert.That(options.AuthEntity, Is.Null);
+                Assert.That(options.MachineClientOptions.RefreshInterval, Is.EqualTo(TimeSpan.Zero));
+                Assert.That(options.MachineClientOptions.MaxReconnectAttempts, Is.EqualTo(3));
+            });
+        }
+
+        [Test]
+        public void InitialConnectionAttemptTimeoutFollowsTheConnectTimeoutUnlessSet()
+        {
+            var options = DialOptions.FromAddress("localhost").WithConnectTimeout(TimeSpan.FromSeconds(7));
+            Assert.That(options.InitialConnectionAttemptTimeout, Is.EqualTo(TimeSpan.FromSeconds(7)));
+
+            options.WithInitialConnectionAttempts(5, TimeSpan.FromSeconds(2));
+            Assert.That(options.InitialConnectionAttempts, Is.EqualTo(5));
+            Assert.That(options.InitialConnectionAttemptTimeout, Is.EqualTo(TimeSpan.FromSeconds(2)));
+
+            // As in Python, a zero timeout means "use the connect timeout".
+            options.WithInitialConnectionAttempts(5, TimeSpan.Zero);
+            Assert.That(options.InitialConnectionAttemptTimeout, Is.EqualTo(TimeSpan.FromSeconds(7)));
+        }
+
+        [Test]
+        public void RejectsInvalidOptions()
+        {
+            var options = DialOptions.FromAddress("localhost");
+            Assert.Multiple(() =>
+            {
+                Assert.Throws<ArgumentOutOfRangeException>(() =>
+                    options.WithInitialConnectionAttempts(3, TimeSpan.FromSeconds(-1)));
+                Assert.Throws<ArgumentOutOfRangeException>(() => options.WithRefreshInterval(TimeSpan.FromSeconds(-1)));
+                Assert.Throws<ArgumentException>(() => options.WithApiCredentials("key", "not-a-uuid"));
+                Assert.Throws<ArgumentException>(() => options.WithApiCredentials("", ApiKeyId));
+                Assert.Throws<ArgumentException>(() => options.WithAccessToken(" "));
+                Assert.Throws<ArgumentException>(() => options.WithAuthEntity(""));
+                Assert.Throws<ArgumentException>(() =>
+                    options.WithCredentials(new Viam.Core.Grpc.Credentials("robot-secret", "", "")));
+            });
+        }
+
+        [Test]
+        public void RefreshIntervalIsAMachineClientOption()
+        {
+            var options = DialOptions.FromAddress("localhost").WithRefreshInterval(TimeSpan.FromSeconds(5));
+            Assert.That(options.MachineClientOptions.RefreshInterval, Is.EqualTo(TimeSpan.FromSeconds(5)));
+        }
+
+        [Test]
+        public void PassesDowngradeOptionsAndTimeoutToTheDialers()
+        {
+            var options = DialOptions.FromAddress("localhost")
+                .SetAllowInsecureDowngrade()
+                .SetAllowInsecureWithCredsDowngrade()
+                .WithConnectTimeout(TimeSpan.FromSeconds(9));
+
+            var grpc = options.ToGrpcDialOptions();
+            var webRtc = options.ToWebRtcDialOptions(TimeSpan.FromSeconds(4));
+            Assert.Multiple(() =>
+            {
+                Assert.That(grpc.AllowInsecureDowngrade, Is.True);
+                Assert.That(grpc.AllowInsecureWithCredsDowngrade, Is.True);
+                Assert.That(grpc.ConnectTimeout, Is.EqualTo(TimeSpan.FromSeconds(9)));
+                Assert.That(webRtc.AllowInsecureDowngrade, Is.True);
+                Assert.That(webRtc.AllowInsecureWithCredsDowngrade, Is.True);
+                Assert.That(webRtc.Timeout, Is.EqualTo(TimeSpan.FromSeconds(4)));
+            });
+        }
+
+        [Test]
+        public void AuthEntityOverridesTheCredentialsEntity()
+        {
+            var options = DialOptions.FromAddress("localhost").WithApiCredentials("key", ApiKeyId);
+            Assert.That(options.ToGrpcDialOptions().Credentials!.AuthEntity, Is.EqualTo(ApiKeyId));
+
+            options.WithAuthEntity("other");
+            Assert.That(options.ToGrpcDialOptions().Credentials!.AuthEntity, Is.EqualTo("other"));
+            Assert.That(options.ToWebRtcDialOptions().Credentials!.AuthEntity, Is.EqualTo("other"));
+            // The credentials given are left alone.
+            Assert.That(options.Credentials!.AuthEntity, Is.EqualTo(ApiKeyId));
+
+            options.WithAccessToken("token");
+            Assert.That(options.ToGrpcDialOptions().Credentials, Is.EqualTo(new Viam.Core.Grpc.AccessTokenCredentials("token")));
+        }
     }
 }

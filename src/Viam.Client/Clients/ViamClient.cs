@@ -16,16 +16,26 @@ namespace Viam.Client.Clients
         }
 
         /// <summary>
-        /// Create an AppClient from the given <paramref name="options"/>
+        /// Connect to Viam with the given <paramref name="options"/>, which must include an API key
+        /// (<see cref="DialOptions.WithApiCredentials"/>) or an access token (<see cref="DialOptions.WithAccessToken"/>).
         /// </summary>
         /// <param name="options">The <see cref="DialOptions"/> to use when creating the client</param>
+        /// <param name="cancellationToken">Cancels connecting.</param>
         /// <returns>An instance of a <see cref="ViamClient"/></returns>
-        public static async ValueTask<IViamClient> CreateFromDialOptions(DialOptions options)
+        /// <exception cref="ArgumentException">The options have no credentials, or have a robot secret.</exception>
+        public static async ValueTask<IViamClient> CreateFromDialOptions(DialOptions options,
+            CancellationToken cancellationToken = default)
         {
+            ArgumentNullException.ThrowIfNull(options);
+            if (options.Credentials == null)
+                throw new ArgumentException("Credentials are required to connect to Viam", nameof(options));
+            if (options.Credentials.Type == "robot-secret")
+                throw new ArgumentException("A robot secret can't be used to connect to Viam", nameof(options));
+
             var dialer = new Dialer(options.LoggerFactory);
             var channel = options.DisableWebRtc
-                ? await dialer.DialGrpcDirectAsync(options.ToGrpcDialOptions())
-                : await dialer.DialWebRtcDirectAsync(options.ToWebRtcDialOptions());
+                ? await dialer.DialGrpcDirectAsync(options.ToGrpcDialOptions(), cancellationToken)
+                : await dialer.DialWebRtcDirectAsync(options.ToWebRtcDialOptions(), cancellationToken);
             var client = new ViamClient(options, channel);
             return client;
         }
@@ -45,6 +55,10 @@ namespace Viam.Client.Clients
                 null => options,
                 { Type: "api-key" } credentials => options.WithApiCredentials(credentials.Payload,
                     credentials.AuthEntity),
+                // Machines are dialed over WebRTC, and the native WebRTC dialer can only exchange a secret for a token.
+                { IsAccessToken: true } => throw new NotSupportedException(
+                    "Can't connect to a machine over WebRTC with an access token. Use an API key, or dial the machine " +
+                    "directly with MachineClient.CreateFromDialOptions, WithAccessToken and SetDisableWebRtc."),
                 { } credentials => throw new NotSupportedException(
                     $"Cannot connect to a machine with '{credentials.Type}' credentials")
             };

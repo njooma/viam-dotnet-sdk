@@ -9,7 +9,8 @@ namespace Viam.Core.Clients
     public sealed record MachineClientOptions
     {
         /// <summary>
-        /// Default options: sessions enabled, connection checked every 10 seconds, reconnect attempted every second.
+        /// Default options: sessions enabled, connection checked every 10 seconds, reconnect attempted every second, no
+        /// periodic refresh.
         /// </summary>
         public static MachineClientOptions Default { get; } = new();
 
@@ -41,5 +42,12 @@ namespace Viam.Core.Clients
         /// The timeout for each connection check.
         /// </summary>
         public TimeSpan CheckConnectionTimeout { get; init; } = TimeSpan.FromSeconds(5);
+
+        /// <summary>
+        /// How often to refresh the list of the machine's resources, so that resources added to or removed from the
+        /// machine are picked up. Zero (the default) or negative disables periodic refreshes; the list is still
+        /// refreshed on connect, on reconnect and when an unknown resource is requested.
+        /// </summary>
+        public TimeSpan RefreshInterval { get; init; } = TimeSpan.Zero;
     }
 }

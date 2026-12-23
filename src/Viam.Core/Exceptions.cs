@@ -47,6 +47,22 @@ namespace Viam.Core
         : ViamClientException(
             $"Unable to find dependency {dependencyName ?? "null"} in dependency list. Did you forget to add to the \"Depends on\" list?");
 
+    /// <summary>
+    /// Thrown when a secure connection was requested but the server only accepts insecure connections, and
+    /// downgrading was not allowed.
+    /// </summary>
+    /// <param name="address">The address that was dialed.</param>
+    /// <param name="authenticated">Whether the connection would have sent credentials.</param>
+    public class InsecureConnectionException(string address, bool authenticated = false)
+        : ViamClientException($"Requested address {address} is insecure{(authenticated ? " and will not send credentials" : "")}")
+    {
+        /// <summary>The address that was dialed.</summary>
+        public string Address { get; } = address;
+
+        /// <summary>Whether the connection would have sent credentials.</summary>
+        public bool Authenticated { get; } = authenticated;
+    }
+
     public class ImageFormatNotSupportedException(string imageFormat)
         : ViamClientException($"Image of format {imageFormat} is not supported")
     {

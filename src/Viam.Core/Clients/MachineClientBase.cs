@@ -41,6 +41,7 @@ namespace Viam.Core.Clients
         private readonly Func<CancellationToken, ValueTask<ViamChannel>>? _redial;
         private readonly CancellationTokenSource _lifetimeCts = new();
         private readonly Task? _connectionMonitor;
+        private readonly Task? _refreshLoop;
         private volatile bool _isConnected = true;
         private bool _isDisposed;
 
@@ -81,6 +82,12 @@ namespace Viam.Core.Clients
                                    options.AttemptReconnectInterval > TimeSpan.Zero))
             {
                 _connectionMonitor = Task.Run(() => MonitorConnectionAsync(_lifetimeCts.Token));
+            }
+
+            if (options.RefreshInterval > TimeSpan.Zero)
+            {
+                var refreshInterval = options.RefreshInterval;
+                _refreshLoop = Task.Run(() => RefreshEveryAsync(refreshInterval, _lifetimeCts.Token));
             }
         }
 
@@ -125,11 +132,13 @@ namespace Viam.Core.Clients
                 Logger.LogDebug("Disposing of MachineClient");
 
                 await _lifetimeCts.CancelAsync();
-                if (_connectionMonitor != null)
+                foreach (var background in new[] { _connectionMonitor, _refreshLoop })
                 {
+                    if (background == null)
+                        continue;
                     try
                     {
-                        await _connectionMonitor.ConfigureAwait(false);
+                        await background.ConfigureAwait(false);
                     }
                     catch (OperationCanceledException)
                     {
@@ -191,6 +200,41 @@ namespace Viam.Core.Clients
             {
             }
         }
+
+        /// <summary>
+        /// Refresh the machine's resources every <paramref name="interval"/> until the client is disposed. Failures
+        /// are logged and the next refresh is attempted as usual.
+        /// </summary>
+        private async Task RefreshEveryAsync(TimeSpan interval, CancellationToken cancellationToken)
+        {
+            try
+            {
+                while (!cancellationToken.IsCancellationRequested)
+                {
+                    await Task.Delay(interval, cancellationToken).ConfigureAwait(false);
+                    try
+                    {
+                        await RefreshAsync(token: cancellationToken).ConfigureAwait(false);
+                    }
+                    catch (ObjectDisposedException)
+                    {
+                        return;
+                    }
+                    catch (Exception ex) when (!cancellationToken.IsCancellationRequested)
+                    {
+                        Logger.LogError(ex, "Failed to refresh the machine's resources");
+                    }
+                }
+            }
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+            {
+            }
+        }
+
+        /// <summary>
+        /// The names of the resources the client currently knows about and has a client for.
+        /// </summary>
+        internal ICollection<ViamResourceName> KnownResourceNames => _resources.Keys;
 
         /// <summary>
         /// Check the connection with a ResourceNames call, retrying a few times so a single slow or failed call for a

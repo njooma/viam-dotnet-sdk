@@ -133,13 +133,15 @@ namespace Viam.Core.Test.Clients
             Assert.ThrowsAsync<NotSupportedException>(async () => await client.ConnectToMachine("robot.example"));
         }
 
+        private const string KeyId = "6f8a2c1e-3b4d-4e5f-8a9b-0c1d2e3f4a5b";
+
         [Test]
         public async Task ViamClientDialsMachinesWithItsCredentials()
         {
             var loggerFactory = new NullLoggerFactory();
             var machineOptions = new MachineClientOptions { DisableSessions = true };
             var appOptions = DialOptions.FromCloud()
-                .WithApiCredentials("secret-key", "key-id")
+                .WithApiCredentials("secret-key", KeyId)
                 .WithLogging(loggerFactory)
                 .WithConnectTimeout(TimeSpan.FromSeconds(7))
                 .WithMachineClientOptions(machineOptions);
@@ -148,11 +150,21 @@ namespace Viam.Core.Test.Clients
             var options = client.CreateMachineDialOptions("robot.example.viam.cloud");
 
             Assert.That(options.MachineAddress, Is.EqualTo("robot.example.viam.cloud"));
-            Assert.That(options.Credentials, Is.EqualTo(new Viam.Core.Grpc.ApiCredentials("secret-key", "key-id")));
+            Assert.That(options.Credentials, Is.EqualTo(new Viam.Core.Grpc.ApiCredentials("secret-key", KeyId)));
             Assert.That(options.LoggerFactory, Is.SameAs(loggerFactory));
             Assert.That(options.ConnectTimeout, Is.EqualTo(TimeSpan.FromSeconds(7)));
             Assert.That(options.MachineClientOptions, Is.EqualTo(machineOptions));
             Assert.That(options.DisableWebRtc, Is.False, "machines are dialed over WebRTC, unlike app");
+        }
+
+        [Test]
+        public async Task ViamClientCannotDialMachinesOverWebRtcWithAnAccessToken()
+        {
+            var appOptions = DialOptions.FromCloud().WithAccessToken("token");
+            await using var client = new ViamClient(appOptions, new FakeChannel(new FakeCallInvoker()));
+
+            var ex = Assert.Throws<NotSupportedException>(() => client.CreateMachineDialOptions("robot.example"));
+            Assert.That(ex!.Message, Does.Contain("SetDisableWebRtc"));
         }
 
         [Test]

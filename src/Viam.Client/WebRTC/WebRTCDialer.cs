@@ -22,7 +22,14 @@ namespace Viam.Client.WebRTC
         TimeSpan Timeout,
         HttpKeepAlivePingPolicy? KeepAlivePingPolicy,
         TimeSpan? KeepAlivePingDelay,
-        TimeSpan? KeepAlivePingTimeout);
+        TimeSpan? KeepAlivePingTimeout)
+    {
+        /// <summary>
+        /// Allow an insecure connection even though credentials are given. When false, <see cref="AllowInsecureDowngrade"/>
+        /// only applies to connections without credentials.
+        /// </summary>
+        public bool AllowInsecureWithCredsDowngrade { get; init; }
+    }
 
     /// <summary>
     /// Thrown when a machine cannot be dialed over WebRTC.
@@ -64,12 +71,13 @@ namespace Viam.Client.WebRTC
                     dialOptions.SignalingAddress);
             }
 
-            var allowInsecure = dialOptions.InsecureSignaling
-                                || dialOptions.SignalingOptions.Insecure
-                                || (dialOptions.Credentials?.Type == null
-                                    || dialOptions.Credentials?.Payload == null
-                                    && dialOptions.AllowInsecureDowngrade);
+            if (dialOptions.Credentials is { IsAccessToken: true })
+            {
+                throw new NotSupportedException(
+                    "Access tokens can't be used to dial a machine over WebRTC: the native WebRTC dialer only accepts credentials it can exchange for a token. Use an API key, or dial directly over gRPC with DialOptions.SetDisableWebRtc().");
+            }
 
+            var allowInsecure = AllowInsecure(dialOptions);
             IntPtr runtime;
             try
             {
@@ -84,8 +92,12 @@ namespace Viam.Client.WebRTC
 
             // The native dial blocks until it connects or times out and can't be interrupted, so run it on the thread
             // pool and stop waiting for it if we're cancelled. The runtime can only be freed once the dial returns.
+            // An empty entity lets the native dialer default to the machine address.
+            var authEntity = string.IsNullOrEmpty(dialOptions.Credentials?.AuthEntity)
+                ? null
+                : dialOptions.Credentials.AuthEntity;
             var dial = Task.Run(() => rustUtils.Dial(dialOptions.MachineAddress,
-                dialOptions.Credentials?.AuthEntity, dialOptions.Credentials?.Type, dialOptions.Credentials?.Payload,
+                authEntity, dialOptions.Credentials?.Type, dialOptions.Credentials?.Payload,
                 allowInsecure, (float)dialOptions.Timeout.TotalSeconds, runtime), CancellationToken.None);
 
             string proxyPath;
@@ -122,6 +134,19 @@ namespace Viam.Client.WebRTC
                 throw new WebRtcDialException(
                     $"Dialed {dialOptions.MachineAddress} over WebRTC but could not use the proxy at {proxyPath}", ex);
             }
+        }
+
+        /// <summary>
+        /// Whether the native dialer may connect insecurely, matching the Python SDK: when insecure was requested,
+        /// when downgrading with credentials is allowed, or when downgrading is allowed and there are no credentials.
+        /// </summary>
+        internal static bool AllowInsecure(WebRtcDialOptions dialOptions)
+        {
+            var hasCredentials = !string.IsNullOrEmpty(dialOptions.Credentials?.Type)
+                                 || !string.IsNullOrEmpty(dialOptions.Credentials?.Payload);
+            return dialOptions.InsecureSignaling
+                   || dialOptions.AllowInsecureWithCredsDowngrade
+                   || (!hasCredentials && dialOptions.AllowInsecureDowngrade);
         }
 
         private void FreeRuntime(IntPtr runtime)

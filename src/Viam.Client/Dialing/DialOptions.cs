@@ -17,8 +17,38 @@ namespace Viam.Client.Dialing
         [Obsolete("The WebRTC dialer finds the signaling server from the machine address and ignores this value. It will be removed in a future release.")]
         public Uri? SignalingAddress { get; private set; }
         public Credentials? Credentials { get; private set; }
+
+        /// <summary>
+        /// The entity to authenticate as, overriding the one in <see cref="Credentials"/>. Use it when the address
+        /// dialed doesn't match the machine's name. When neither is set, the machine address is used.
+        /// </summary>
+        public string? AuthEntity { get; private set; }
+
         public bool DisableWebRtc { get; private set; }
         public bool Insecure { get; private set; }
+
+        /// <summary>
+        /// When the machine turns out to accept only insecure connections, connect insecurely instead of failing.
+        /// Only applies when no credentials are given; see <see cref="AllowInsecureWithCredsDowngrade"/>.
+        /// </summary>
+        public bool AllowInsecureDowngrade { get; private set; }
+
+        /// <summary>
+        /// When the machine turns out to accept only insecure connections, connect insecurely even though credentials
+        /// will then be sent in the clear. This is generally unsafe.
+        /// </summary>
+        public bool AllowInsecureWithCredsDowngrade { get; private set; }
+
+        /// <summary>
+        /// How many times a machine client tries to make its initial connection before giving up. Zero or negative
+        /// means it keeps trying until it connects or is cancelled. Defaults to 3.
+        /// </summary>
+        public int InitialConnectionAttempts { get; private set; } = 3;
+
+        /// <summary>
+        /// The timeout for each initial connection attempt. Defaults to <see cref="ConnectTimeout"/>.
+        /// </summary>
+        public TimeSpan InitialConnectionAttemptTimeout => _initialConnectionAttemptTimeout ?? ConnectTimeout;
 
         /// <summary>
         /// The port used when dialing directly over gRPC: the port set with <see cref="WithPort"/>, else the port in
@@ -31,13 +61,14 @@ namespace Viam.Client.Dialing
         public TimeSpan? KeepAlivePingTimeout { get; private set; }
 
         /// <summary>
-        /// Session and reconnection behaviour for machine clients created from these options.
+        /// Session, refresh and reconnection behaviour for machine clients created from these options.
         /// </summary>
         public MachineClientOptions MachineClientOptions { get; private set; } = MachineClientOptions.Default;
 
         private readonly string _address;
         private readonly int? _addressPort;
         private int? _portOverride;
+        private TimeSpan? _initialConnectionAttemptTimeout;
 
         private DialOptions(string machineAddress)
         {
@@ -119,20 +150,37 @@ namespace Viam.Client.Dialing
 
         private Uri MachineAddressToUri() => new UriBuilder(Insecure ? "http" : "https", MachineAddress, Port).Uri;
 
-        internal GrpcDialOptions ToGrpcDialOptions() => new(MachineAddressToUri(), Insecure, Credentials, Port);
+        /// <summary>
+        /// The credentials with <see cref="AuthEntity"/> applied.
+        /// </summary>
+        private Credentials? EffectiveCredentials =>
+            Credentials is { IsAccessToken: false } && AuthEntity != null
+                ? Credentials with { AuthEntity = AuthEntity }
+                : Credentials;
+
+        internal GrpcDialOptions ToGrpcDialOptions(TimeSpan? timeout = null) =>
+            new(MachineAddressToUri(), Insecure, EffectiveCredentials, Port)
+            {
+                AllowInsecureDowngrade = AllowInsecureDowngrade,
+                AllowInsecureWithCredsDowngrade = AllowInsecureWithCredsDowngrade,
+                ConnectTimeout = timeout ?? ConnectTimeout
+            };
 
 #pragma warning disable CS0618 // SignalingAddress is obsolete, but is still passed through so the dialer can warn that it's ignored
-        internal WebRtcDialOptions ToWebRtcDialOptions() =>
+        internal WebRtcDialOptions ToWebRtcDialOptions(TimeSpan? timeout = null) =>
             new(SignalingAddress ?? WebRtcDialer.DefaultSignalingAddress,
                 _address,
-                new GrpcDialOptions(SignalingAddress ?? WebRtcDialer.DefaultSignalingAddress, Insecure, Credentials, 443),
+                new GrpcDialOptions(SignalingAddress ?? WebRtcDialer.DefaultSignalingAddress, Insecure, EffectiveCredentials, 443),
                 Insecure,
-                false,
-                Credentials,
-                ConnectTimeout,
+                AllowInsecureDowngrade,
+                EffectiveCredentials,
+                timeout ?? ConnectTimeout,
                 KeepAlivePingPolicy,
                 KeepAlivePingDelay,
-                KeepAlivePingTimeout);
+                KeepAlivePingTimeout)
+            {
+                AllowInsecureWithCredsDowngrade = AllowInsecureWithCredsDowngrade
+            };
 #pragma warning restore CS0618
 
         public static DialOptions FromAddress(string machineAddress) =>
@@ -141,9 +189,102 @@ namespace Viam.Client.Dialing
         public static DialOptions FromCloud() =>
             new DialOptions("https://app.viam.com:443").SetDisableWebRtc();
 
+        /// <summary>
+        /// Authenticate with an API key.
+        /// </summary>
+        /// <param name="apiKey">The API key.</param>
+        /// <param name="apiKeyId">The API key's id, which must be a UUID. It is used as the entity to authenticate as.</param>
+        /// <exception cref="ArgumentException"><paramref name="apiKeyId"/> is not a UUID.</exception>
         public DialOptions WithApiCredentials(string apiKey, string apiKeyId)
         {
+            ArgumentException.ThrowIfNullOrEmpty(apiKey);
+            if (!Guid.TryParse(apiKeyId, out _))
+                throw new ArgumentException($"{apiKeyId} is not a valid UUID", nameof(apiKeyId));
             Credentials = new ApiCredentials(apiKey, apiKeyId);
+            return this;
+        }
+
+        /// <summary>
+        /// Authenticate with the given credentials, such as a robot secret
+        /// (<c>new Credentials("robot-secret", secret, "")</c>).
+        /// </summary>
+        public DialOptions WithCredentials(Credentials credentials)
+        {
+            ArgumentNullException.ThrowIfNull(credentials);
+            ArgumentException.ThrowIfNullOrEmpty(credentials.Type, nameof(credentials));
+            ArgumentException.ThrowIfNullOrEmpty(credentials.Payload, nameof(credentials));
+            Credentials = credentials;
+            return this;
+        }
+
+        /// <summary>
+        /// Authenticate with an existing access token, which is sent as a bearer token on every call without calling
+        /// the auth service. Only supported when dialing directly over gRPC (<see cref="SetDisableWebRtc"/>), which is
+        /// always the case for <c>ViamClient</c>.
+        /// </summary>
+        public DialOptions WithAccessToken(string accessToken)
+        {
+            ArgumentException.ThrowIfNullOrWhiteSpace(accessToken);
+            Credentials = new AccessTokenCredentials(accessToken);
+            return this;
+        }
+
+        /// <summary>
+        /// Set the entity to authenticate as, overriding the one in the credentials. Use it when the address dialed
+        /// doesn't match the machine's name. Ignored for access tokens.
+        /// </summary>
+        public DialOptions WithAuthEntity(string authEntity)
+        {
+            ArgumentException.ThrowIfNullOrWhiteSpace(authEntity);
+            AuthEntity = authEntity;
+            return this;
+        }
+
+        /// <summary>
+        /// Allow connecting insecurely when the machine only accepts insecure connections and no credentials are
+        /// given.
+        /// </summary>
+        public DialOptions SetAllowInsecureDowngrade(bool allow = true)
+        {
+            AllowInsecureDowngrade = allow;
+            return this;
+        }
+
+        /// <summary>
+        /// Allow connecting insecurely when the machine only accepts insecure connections, even though credentials
+        /// will then be sent in the clear. This is generally unsafe.
+        /// </summary>
+        public DialOptions SetAllowInsecureWithCredsDowngrade(bool allow = true)
+        {
+            AllowInsecureWithCredsDowngrade = allow;
+            return this;
+        }
+
+        /// <summary>
+        /// Set how many times a machine client tries to make its initial connection, and the timeout for each attempt.
+        /// </summary>
+        /// <param name="attempts">The number of attempts. Zero or negative means keep trying until connected or cancelled.</param>
+        /// <param name="attemptTimeout">
+        /// The timeout for each attempt. Null or <see cref="TimeSpan.Zero"/> uses <see cref="ConnectTimeout"/>.
+        /// </param>
+        public DialOptions WithInitialConnectionAttempts(int attempts, TimeSpan? attemptTimeout = null)
+        {
+            if (attemptTimeout < TimeSpan.Zero)
+                throw new ArgumentOutOfRangeException(nameof(attemptTimeout), attemptTimeout, "Must not be negative");
+            InitialConnectionAttempts = attempts;
+            _initialConnectionAttemptTimeout = attemptTimeout == TimeSpan.Zero ? null : attemptTimeout;
+            return this;
+        }
+
+        /// <summary>
+        /// Set how often a machine client refreshes the list of the machine's resources.
+        /// <see cref="TimeSpan.Zero"/> (the default) disables periodic refreshes.
+        /// </summary>
+        public DialOptions WithRefreshInterval(TimeSpan interval)
+        {
+            if (interval < TimeSpan.Zero)
+                throw new ArgumentOutOfRangeException(nameof(interval), interval, "Must not be negative");
+            MachineClientOptions = MachineClientOptions with { RefreshInterval = interval };
             return this;
         }
 
@@ -230,7 +371,7 @@ namespace Viam.Client.Dialing
         }
 
         /// <summary>
-        /// Replace all session and reconnection options.
+        /// Replace all session, refresh and reconnection options.
         /// </summary>
         public DialOptions WithMachineClientOptions(MachineClientOptions options)
         {
