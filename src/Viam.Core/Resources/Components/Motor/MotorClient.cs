@@ -349,5 +349,26 @@ namespace Viam.Core.Resources.Components.Motor
         }
 
         public record Properties(bool PositionReporting);
+        public async ValueTask SetRPM(double rpm,
+            Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name, rpm]);
+                await Client.SetRPMAsync(new SetRPMRequest() { Name = Name, Rpm = rpm, Extra = extra },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                Logger.LogMethodInvocationSuccess();
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
     }
 }

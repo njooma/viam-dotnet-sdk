@@ -1,6 +1,7 @@
 ﻿using Grpc.Core;
 using Microsoft.Extensions.Logging;
 using System;
+using System.Linq;
 using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Component.Gripper.V1;
@@ -119,10 +120,10 @@ namespace Viam.Core.Resources.Components.Gripper
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IGripper)context.UserState["resource"];
-                await resource
+                var success = await resource
                     .Grab(request.Extra, context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
-                var response = new GrabResponse();
+                var response = new GrabResponse() { Success = success };
                 logger.LogMethodInvocationSuccess(results: response);
                 return response;
             }
@@ -143,6 +144,85 @@ namespace Viam.Core.Resources.Components.Gripper
                     .Open(request.Extra, context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
                 var response = new OpenResponse();
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+        public override async Task<IsHoldingSomethingResponse> IsHoldingSomething(IsHoldingSomethingRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IGripper)context.UserState["resource"];
+                var (holding, meta) = await resource.IsHoldingSomething(request.Extra, context.GetTimeout(),
+                        context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new IsHoldingSomethingResponse() { IsHoldingSomething = holding, Meta = meta };
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public override async Task<GetCurrentInputsResponse> GetCurrentInputs(GetCurrentInputsRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IGripper)context.UserState["resource"];
+                var values = await resource.GetCurrentInputs(request.Extra, context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new GetCurrentInputsResponse();
+                response.Values.AddRange(values);
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public override async Task<GoToInputsResponse> GoToInputs(GoToInputsRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IGripper)context.UserState["resource"];
+                await resource.GoToInputs(request.Values.ToArray(), request.Extra, context.GetTimeout(),
+                        context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new GoToInputsResponse();
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public override async Task<GetKinematicsResponse> GetKinematics(GetKinematicsRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IGripper)context.UserState["resource"];
+                var kinematics = await resource.GetKinematics(request.IncludeCollisionMeshes,
+                        request.IncludeVisualMeshes, request.Extra, context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = kinematics.ToProto();
                 logger.LogMethodInvocationSuccess(results: response);
                 return response;
             }

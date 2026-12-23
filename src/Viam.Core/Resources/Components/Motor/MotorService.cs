@@ -276,5 +276,23 @@ namespace Viam.Core.Resources.Components.Motor
                 throw;
             }
         }
+        public override async Task<SetRPMResponse> SetRPM(SetRPMRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IMotor)context.UserState["resource"];
+                await resource.SetRPM(request.Rpm, request.Extra, context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new SetRPMResponse();
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
     }
 }

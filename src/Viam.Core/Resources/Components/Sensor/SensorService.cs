@@ -80,5 +80,24 @@ namespace Viam.Core.Resources.Components.Sensor
                 throw;
             }
         }
+        public override async Task<GetGeometriesResponse> GetGeometries(GetGeometriesRequest request,
+            ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (ISensor)context.UserState["resource"];
+                var res = await resource.GetGeometries(request.Extra, context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new GetGeometriesResponse() { Geometries = { res } };
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
     }
 }

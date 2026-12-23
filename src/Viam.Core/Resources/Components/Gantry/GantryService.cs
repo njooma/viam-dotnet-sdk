@@ -205,5 +205,24 @@ namespace Viam.Core.Resources.Components.Gantry
                 throw;
             }
         }
+        public override async Task<GetKinematicsResponse> GetKinematics(GetKinematicsRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IGantry)context.UserState["resource"];
+                var kinematics = await resource.GetKinematics(request.IncludeCollisionMeshes,
+                        request.IncludeVisualMeshes, request.Extra, context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = kinematics.ToProto();
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
     }
 }

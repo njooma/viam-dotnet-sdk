@@ -6,14 +6,19 @@ using Viam.Core.Resources.Components.Gripper;
 using Viam.Core.Resources.Components.InputController;
 using Viam.Core.Resources.Components.Motor;
 using Viam.Core.Resources.Components.MovementSensor;
+using Viam.Core.Resources.Components.PoseTracker;
 using Viam.Core.Resources.Components.PowerSensor;
 using Viam.Core.Resources.Components.Sensor;
 using Viam.Core.Resources.Components.Servo;
+using Viam.Core.Resources.Components.Switch;
 using Viam.Core.Resources.Services.VisionService;
 using Viam.ModularResources.GrpcServices;
 using ArmService = Viam.Core.Resources.Components.Arm.ArmService;
+using AudioInService = Viam.Core.Resources.Components.AudioIn.AudioInService;
+using AudioOutService = Viam.Core.Resources.Components.AudioOut.AudioOutService;
 using BaseService = Viam.Core.Resources.Components.Base.BaseService;
 using BoardService = Viam.Core.Resources.Components.Board.BoardService;
+using ButtonService = Viam.Core.Resources.Components.Button.ButtonService;
 using CameraService = Viam.Core.Resources.Components.Camera.CameraService;
 using EncoderService = Viam.Core.Resources.Components.Encoder.EncoderService;
 using GantryService = Viam.Core.Resources.Components.Gantry.GantryService;
@@ -60,11 +65,20 @@ namespace Viam.ModularResources
             if (e.ServiceProvider.GetService<ArmService>() != null)
                 e.MapGrpcService<ArmService>();
 
+            if (e.ServiceProvider.GetService<AudioInService>() != null)
+                e.MapGrpcService<AudioInService>();
+
+            if (e.ServiceProvider.GetService<AudioOutService>() != null)
+                e.MapGrpcService<AudioOutService>();
+
             if (e.ServiceProvider.GetService<BaseService>() != null)
                 e.MapGrpcService<BaseService>();
 
             if (e.ServiceProvider.GetService<BoardService>() != null)
                 e.MapGrpcService<BoardService>();
+
+            if (e.ServiceProvider.GetService<ButtonService>() != null)
+                e.MapGrpcService<ButtonService>();
 
             if (e.ServiceProvider.GetService<CameraService>() != null)
                 e.MapGrpcService<CameraService>();
@@ -90,6 +104,9 @@ namespace Viam.ModularResources
             if (e.ServiceProvider.GetService<MovementSensorService>() != null)
                 e.MapGrpcService<MovementSensorService>();
 
+            if (e.ServiceProvider.GetService<PoseTrackerService>() != null)
+                e.MapGrpcService<PoseTrackerService>();
+
             if (e.ServiceProvider.GetService<PowerSensorService>() != null)
                 e.MapGrpcService<PowerSensorService>();
 
@@ -98,6 +115,9 @@ namespace Viam.ModularResources
 
             if (e.ServiceProvider.GetService<ServoService>() != null)
                 e.MapGrpcService<ServoService>();
+
+            if (e.ServiceProvider.GetService<SwitchService>() != null)
+                e.MapGrpcService<SwitchService>();
         }
     }
 
@@ -129,9 +149,45 @@ namespace Viam.ModularResources
             return await continuation(request, context);
         }
 
-        private void PopulateResource<TRequest>(TRequest request, ServerCallContext context)
+        public override async Task<TResponse> ClientStreamingServerHandler<TRequest, TResponse>(
+            IAsyncStreamReader<TRequest> requestStream,
+            ServerCallContext context,
+            ClientStreamingServerMethod<TRequest, TResponse> continuation)
         {
-            var name = GetResourceName(request);
+            return await continuation(await PopulateResourceFromFirstMessage(requestStream, context), context);
+        }
+
+        public override async Task DuplexStreamingServerHandler<TRequest, TResponse>(
+            IAsyncStreamReader<TRequest> requestStream,
+            IServerStreamWriter<TResponse> responseStream,
+            ServerCallContext context,
+            DuplexStreamingServerMethod<TRequest, TResponse> continuation)
+        {
+            await continuation(await PopulateResourceFromFirstMessage(requestStream, context), responseStream,
+                context);
+        }
+
+        /// <summary>
+        /// A streaming request names its resource in its first message, either directly (e.g. the arm's
+        /// <c>MoveThroughJointPositionsStreamed</c>) or in an init message (e.g. the audio out's <c>PlayStream</c>).
+        /// Read that message to find the resource, and hand the handler a stream that still starts with it.
+        /// </summary>
+        private async Task<IAsyncStreamReader<TRequest>> PopulateResourceFromFirstMessage<TRequest>(
+            IAsyncStreamReader<TRequest> requestStream, ServerCallContext context)
+        {
+            if (!await requestStream.MoveNext(context.CancellationToken))
+                return requestStream; // The handler sees the empty stream and rejects it.
+
+            var first = requestStream.Current;
+            PopulateResource(first, context, GetResourceName(first) ?? GetNestedResourceName(first));
+            return new PeekedStreamReader<TRequest>(first, requestStream);
+        }
+
+        private void PopulateResource<TRequest>(TRequest request, ServerCallContext context) =>
+            PopulateResource(request, context, GetResourceName(request));
+
+        private void PopulateResource<TRequest>(TRequest request, ServerCallContext context, string? name)
+        {
             if (name == null)
                 return;
 
@@ -169,6 +225,23 @@ namespace Viam.ModularResources
             }
 
             return name;
+        }
+
+        /// <summary>
+        /// Find the resource name in a message field of the request, such as <c>PlayStreamRequest.Init.Name</c>.
+        /// </summary>
+        private static string? GetNestedResourceName<TRequest>(TRequest request)
+        {
+            foreach (var property in typeof(TRequest).GetProperties())
+            {
+                if (!typeof(Google.Protobuf.IMessage).IsAssignableFrom(property.PropertyType))
+                    continue;
+                var nested = property.GetValue(request);
+                if (nested?.GetType().GetProperty("Name")?.GetValue(nested) is string { Length: > 0 } name)
+                    return name;
+            }
+
+            return null;
         }
     }
 }

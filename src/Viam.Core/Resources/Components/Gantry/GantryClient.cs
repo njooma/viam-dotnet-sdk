@@ -273,5 +273,36 @@ namespace Viam.Core.Resources.Components.Gantry
                 throw;
             }
         }
+        public async ValueTask<Kinematics> GetKinematics(bool includeCollisionMeshes = false,
+            bool includeVisualMeshes = false,
+            Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name, includeCollisionMeshes, includeVisualMeshes]);
+                var res = await Client
+                    .GetKinematicsAsync(new GetKinematicsRequest()
+                    {
+                        Name = Name,
+                        IncludeCollisionMeshes = includeCollisionMeshes,
+                        IncludeVisualMeshes = includeVisualMeshes,
+                        Extra = extra
+                    },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                var kinematics = Kinematics.FromProto(res);
+                Logger.LogMethodInvocationSuccess(results: kinematics);
+                return kinematics;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
     }
 }

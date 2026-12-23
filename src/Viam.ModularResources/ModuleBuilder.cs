@@ -5,8 +5,11 @@ using Microsoft.Extensions.Options;
 using Viam.Core.Resources;
 using Viam.Core.Resources.Components;
 using Viam.Core.Resources.Components.Arm;
+using Viam.Core.Resources.Components.AudioIn;
+using Viam.Core.Resources.Components.AudioOut;
 using Viam.Core.Resources.Components.Base;
 using Viam.Core.Resources.Components.Board;
+using Viam.Core.Resources.Components.Button;
 using Viam.Core.Resources.Components.Camera;
 using Viam.Core.Resources.Components.Encoder;
 using Viam.Core.Resources.Components.Gantry;
@@ -15,9 +18,11 @@ using Viam.Core.Resources.Components.Gripper;
 using Viam.Core.Resources.Components.InputController;
 using Viam.Core.Resources.Components.Motor;
 using Viam.Core.Resources.Components.MovementSensor;
+using Viam.Core.Resources.Components.PoseTracker;
 using Viam.Core.Resources.Components.PowerSensor;
 using Viam.Core.Resources.Components.Sensor;
 using Viam.Core.Resources.Components.Servo;
+using Viam.Core.Resources.Components.Switch;
 using Viam.Core.Resources.Services.VisionService;
 using Viam.ModularResources.Logging;
 
@@ -69,8 +74,11 @@ namespace Viam.ModularResources
                     webBuilder.ConfigureKestrel(options => ConfigureListener(options, arguments));
                 });
             RegisterService<ArmService>();
+            RegisterService<AudioInService>();
+            RegisterService<AudioOutService>();
             RegisterService<BaseService>();
             RegisterService<BoardService>();
+            RegisterService<ButtonService>();
             RegisterService<CameraService>();
             RegisterService<EncoderService>();
             RegisterService<GantryService>();
@@ -79,9 +87,11 @@ namespace Viam.ModularResources
             RegisterService<InputControllerService>();
             RegisterService<MotorService>();
             RegisterService<MovementSensorService>();
+            RegisterService<PoseTrackerService>();
             RegisterService<PowerSensorService>();
             RegisterService<SensorService>();
             RegisterService<ServoService>();
+            RegisterService<SwitchService>();
             RegisterService<VisionGrpcService>();
         }
 

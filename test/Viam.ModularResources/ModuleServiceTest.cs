@@ -194,6 +194,7 @@ namespace Viam.ModularResources.Test
         public ValueTask SetPower(double power, Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) => ValueTask.CompletedTask;
         public ValueTask GoFor(double rpm, double revolutions, Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) => ValueTask.CompletedTask;
         public ValueTask GoTo(double rpm, double positionRevolutions, Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) => ValueTask.CompletedTask;
+        public ValueTask SetRPM(double rpm, Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) => ValueTask.CompletedTask;
         public ValueTask ResetZeroPosition(double offset, Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) => ValueTask.CompletedTask;
         public ValueTask<double> GetPosition(Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) => ValueTask.FromResult(0d);
         public ValueTask<MotorClient.Properties> GetProperties(Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) => throw new NotSupportedException();

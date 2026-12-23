@@ -1,6 +1,7 @@
 ﻿using Microsoft.Extensions.Logging;
 
 using System;
+using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using Google.Protobuf.Collections;
@@ -123,6 +124,29 @@ namespace Viam.Core.Resources.Components.Sensor
                 var response = res.Readings;
                 Logger.LogMethodInvocationSuccess(results: response);
                 return response;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+        public async ValueTask<Geometry[]> GetGeometries(Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name]);
+                var res = await Client.GetGeometriesAsync(
+                        new GetGeometriesRequest() { Name = Name, Extra = extra },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                var geometries = res.Geometries.ToArray();
+                Logger.LogMethodInvocationSuccess(results: geometries);
+                return geometries;
             }
             catch (Exception ex)
             {

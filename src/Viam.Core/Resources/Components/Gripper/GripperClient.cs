@@ -1,6 +1,7 @@
 ﻿using Microsoft.Extensions.Logging;
 
 using System;
+using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using Google.Protobuf.WellKnownTypes;
@@ -123,7 +124,7 @@ namespace Viam.Core.Resources.Components.Gripper
         }
 
 
-        public async ValueTask Grab(Struct? extra = null,
+        public async ValueTask<bool> Grab(Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default)
         {
@@ -131,11 +132,12 @@ namespace Viam.Core.Resources.Components.Gripper
             try
             {
                 Logger.LogMethodInvocationStart(parameters: [Name]);
-                await Client.GrabAsync(new GrabRequest() { Name = Name, Extra = extra },
+                var res = await Client.GrabAsync(new GrabRequest() { Name = Name, Extra = extra },
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
                     .ConfigureAwait(false);
-                Logger.LogMethodInvocationSuccess();
+                Logger.LogMethodInvocationSuccess(results: res.Success);
+                return res.Success;
             }
             catch (Exception ex)
             {
@@ -180,6 +182,106 @@ namespace Viam.Core.Resources.Components.Gripper
                     .ConfigureAwait(false);
                 Logger.LogMethodInvocationSuccess(results: res.IsMoving);
                 return res.IsMoving;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+        public async ValueTask<(bool IsHoldingSomething, Struct? Meta)> IsHoldingSomething(Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name]);
+                var res = await Client.IsHoldingSomethingAsync(new IsHoldingSomethingRequest() { Name = Name, Extra = extra },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                Logger.LogMethodInvocationSuccess(results: [res.IsHoldingSomething, res.Meta]);
+                return (res.IsHoldingSomething, res.Meta);
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async ValueTask<double[]> GetCurrentInputs(Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name]);
+                var res = await Client.GetCurrentInputsAsync(new GetCurrentInputsRequest() { Name = Name, Extra = extra },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                var values = res.Values.ToArray();
+                Logger.LogMethodInvocationSuccess(results: values);
+                return values;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async ValueTask GoToInputs(double[] values,
+            Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name, values]);
+                var request = new GoToInputsRequest() { Name = Name, Extra = extra };
+                request.Values.AddRange(values);
+                await Client.GoToInputsAsync(request,
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                Logger.LogMethodInvocationSuccess();
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async ValueTask<Kinematics> GetKinematics(bool includeCollisionMeshes = false,
+            bool includeVisualMeshes = false,
+            Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ThrowIfDisposed();
+            try
+            {
+                Logger.LogMethodInvocationStart(parameters: [Name, includeCollisionMeshes, includeVisualMeshes]);
+                var res = await Client
+                    .GetKinematicsAsync(new GetKinematicsRequest()
+                    {
+                        Name = Name,
+                        IncludeCollisionMeshes = includeCollisionMeshes,
+                        IncludeVisualMeshes = includeVisualMeshes,
+                        Extra = extra
+                    },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                var kinematics = Kinematics.FromProto(res);
+                Logger.LogMethodInvocationSuccess(results: kinematics);
+                return kinematics;
             }
             catch (Exception ex)
             {
