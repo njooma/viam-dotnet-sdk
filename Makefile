@@ -24,6 +24,3 @@ run_core_client_web:
 
 run_core_client_auth:
 	dotnet run --framework $(EXAMPLE_FRAMEWORK) --project examples/SimpleAuth/Client http://localhost:8080
-
-run_core_client_webrtc_auth:
-	dotnet run --framework $(EXAMPLE_FRAMEWORK) --project examples/SimpleWebRTCAuth/Client http://localhost:8080
