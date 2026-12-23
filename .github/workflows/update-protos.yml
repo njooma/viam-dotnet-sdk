@@ -253,7 +253,7 @@ jobs:
             (`ClientTests` in `BasicTests.cs` and `SensorClientTests` need a live machine and always fail here).
           PROMPT_EOF
 
-          opencode run --model anthropic/claude-sonnet-4-6 --agent build "$(cat /tmp/opencode_prompt.txt)"
+          opencode run --model anthropic/claude-sonnet-5-5 --agent build "$(cat /tmp/opencode_prompt.txt)"
 
       - name: Commit C# wrapper updates
         run: |
