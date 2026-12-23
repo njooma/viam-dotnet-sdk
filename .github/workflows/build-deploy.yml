@@ -15,11 +15,11 @@ jobs:
     strategy:
       matrix:
         project:
+          - src/Viam.Api/Viam.Api.csproj
           - src/Viam.Client/Viam.Client.csproj
           - src/Viam.Core/Viam.Core.csproj
           - src/Viam.ModularResources/Viam.ModularResources.csproj
           - src/Viam.Serialization/Viam.Serialization.csproj
-          - src/Viam.Contracts/Viam.Contracts.csproj
 
     steps:
       - uses: actions/checkout@v4
@@ -29,11 +29,6 @@ jobs:
           dotnet-version: |
             10.0.x
             11.0.x
-      - name: Install buf
-        run: |
-          curl -sSL https://github.com/bufbuild/buf/releases/latest/download/buf-Linux-x86_64 -o /usr/local/bin/buf
-          chmod +x /usr/local/bin/buf
-
       - name: Determine version
         id: set_version
         run: |
@@ -61,14 +56,11 @@ jobs:
             echo "name=$PACKAGE_ID" >> "$GITHUB_OUTPUT"
             echo "base=$ARTIFACT_BASE" >> "$GITHUB_OUTPUT"
 
-      - name: Hydrate Proto files
-        run: dotnet build src/Viam.Contracts/Viam.Contracts.csproj -t:ExportProtos
-
       - name: Build
-        run: dotnet build -c Debug /p:Version=${{ steps.set_version.outputs.version }} /p:PackageVersion=${{ steps.set_version.outputs.version }} /p:SymbolPackageFormat=snupkg /p:IncludeSymbols=true ${{ matrix.project }}
+        run: dotnet build -c Release /p:Version=${{ steps.set_version.outputs.version }} /p:PackageVersion=${{ steps.set_version.outputs.version }} /p:SymbolPackageFormat=snupkg /p:IncludeSymbols=true ${{ matrix.project }}
 
       - name: Pack
-        run: dotnet pack -c Debug /p:Version=${{ steps.set_version.outputs.version }} /p:PackageVersion=${{ steps.set_version.outputs.version }} /p:SymbolPackageFormat=snupkg /p:IncludeSymbols=true -o "${{ github.workspace }}/artifacts" ${{ matrix.project }}
+        run: dotnet pack -c Release --no-build /p:Version=${{ steps.set_version.outputs.version }} /p:PackageVersion=${{ steps.set_version.outputs.version }} /p:SymbolPackageFormat=snupkg /p:IncludeSymbols=true -o "${{ github.workspace }}/artifacts" ${{ matrix.project }}
 
       - name: Upload NuGet package
         uses: actions/upload-artifact@v4
