@@ -15,7 +15,8 @@ namespace Viam.Core.Resources
 
         public abstract DateTime? LastReconfigured { get; }
 
-        public virtual ResourceStatus GetStatus() => ResourceStatus.DefaultCreator(this);
+        public abstract ValueTask<global::Google.Protobuf.WellKnownTypes.Struct> GetStatus(TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default);
 
         public string Name => ResourceName.Name;
 
@@ -40,6 +41,12 @@ namespace Viam.Core.Resources
     {
         public ViamResourceName ResourceName { get; }
 
-        public ResourceStatus GetStatus();
+        /// <summary>
+        /// Get the current status of the resource. Resources that have no status to report return an empty struct.
+        /// </summary>
+        /// <param name="timeout">The timeout for the call, if any.</param>
+        /// <param name="cancellationToken">Cancels the call.</param>
+        public ValueTask<global::Google.Protobuf.WellKnownTypes.Struct> GetStatus(TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default) => ValueTask.FromResult(new global::Google.Protobuf.WellKnownTypes.Struct());
     }
 }

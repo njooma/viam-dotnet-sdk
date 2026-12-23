@@ -182,7 +182,6 @@ namespace Viam.ModularResources.Test
         public ValueTask<MapField<string, Value>> GetReadings(Struct? extra = null, TimeSpan? timeout = null,
             CancellationToken cancellationToken = default) => ValueTask.FromResult(new MapField<string, Value>());
 
-        public ResourceStatus GetStatus() => throw new NotSupportedException();
     }
 
     internal sealed class SampleMotor(ViamResourceName resourceName)

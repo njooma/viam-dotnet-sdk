@@ -24,6 +24,26 @@ namespace Viam.Core.Resources.Components.Camera
         public static Service ServiceName => Service.CameraService;
         public static SubType SubType { get; } = SubType.Camera;
 
+        public override async Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(
+            global::Viam.Common.V1.GetStatusRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IResourceBase)context.UserState["resource"];
+                var status = await resource.GetStatus(context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new global::Viam.Common.V1.GetStatusResponse() { Result = status };
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
         public override async Task<DoCommandResponse> DoCommand(DoCommandRequest request, ServerCallContext context)
         {
             try

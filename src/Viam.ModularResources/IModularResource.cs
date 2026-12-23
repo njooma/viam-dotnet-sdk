@@ -39,7 +39,8 @@ namespace Viam.ModularResources
             ValueTask.FromResult<Struct?>(new Struct());
 
         public virtual ValueTask StopResource() => ValueTask.CompletedTask;
-        public virtual ResourceStatus GetStatus() => throw new NotImplementedException();
+        public virtual ValueTask<global::Google.Protobuf.WellKnownTypes.Struct> GetStatus(TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default) => ValueTask.FromResult(new global::Google.Protobuf.WellKnownTypes.Struct());
 
         public virtual ValueTask DisposeAsync()
         {

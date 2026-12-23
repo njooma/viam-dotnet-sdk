@@ -26,6 +26,26 @@ namespace Viam.Core.Resources.Services.VisionService
         public static Resources.Service ServiceName => Resources.Service.VisionService;
         public static SubType SubType { get; } = VisionServiceClient.SubType;
 
+        public override async Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(
+            global::Viam.Common.V1.GetStatusRequest request, ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IResourceBase)context.UserState["resource"];
+                var status = await resource.GetStatus(context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new global::Viam.Common.V1.GetStatusResponse() { Result = status };
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
         private static IVisionService Resource(ServerCallContext context) => (IVisionService)context.UserState["resource"];
 
         private async Task<TResponse> Invoke<TRequest, TResponse>(TRequest request, Func<Task<TResponse>> call)

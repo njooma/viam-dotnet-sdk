@@ -77,6 +77,13 @@ namespace Viam.ModularResources.Test
         }
 
         [Test]
+        public async Task ServesGetStatus()
+        {
+            var status = await Client("v1").GetStatus();
+            Assert.That(status.Fields["ready"].BoolValue, Is.True);
+        }
+
+        [Test]
         public async Task ServesVisionCalls()
         {
             var detections = await Client("v1").GetDetectionsFromCamera("cam");
@@ -114,7 +121,9 @@ namespace Viam.ModularResources.Test
 
         public ValueTask Reconfigure(ComponentConfig config, Dependencies dependencies) => ValueTask.CompletedTask;
         public ValueTask DisposeAsync() => ValueTask.CompletedTask;
-        public ResourceStatus GetStatus() => throw new NotSupportedException();
+
+        public ValueTask<Struct> GetStatus(TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
+            ValueTask.FromResult(new Struct { Fields = { ["ready"] = Value.ForBool(true) } });
 
         public ValueTask<Struct?> DoCommand(Struct command, TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
             ValueTask.FromResult<Struct?>(new Struct { Fields = { ["pong"] = Value.ForBool(command.Fields["ping"].BoolValue) } });
