@@ -49,6 +49,31 @@ namespace Viam.Core.Test.Dialing
         }
 
         [Test]
+        public void IceOptionsArePassedToTheWebRtcDialer()
+        {
+            var options = DialOptions.FromAddress("my-bot.abc.viam.cloud")
+                .SetForceP2P()
+                .WithTurnUri("turn:turn.viam.com:443");
+
+            var webRtc = options.ToWebRtcDialOptions();
+            Assert.Multiple(() =>
+            {
+                Assert.That(webRtc.ForceRelay, Is.False);
+                Assert.That(webRtc.ForceP2P, Is.True);
+                Assert.That(webRtc.TurnUri, Is.EqualTo("turn:turn.viam.com:443"));
+            });
+
+            options.SetForceP2P(false).SetForceRelay().WithTurnUri(" ");
+            webRtc = options.ToWebRtcDialOptions();
+            Assert.Multiple(() =>
+            {
+                Assert.That(webRtc.ForceRelay, Is.True);
+                Assert.That(webRtc.ForceP2P, Is.False);
+                Assert.That(webRtc.TurnUri, Is.Null);
+            });
+        }
+
+        [Test]
         public void CloudUsesPort443()
         {
             var options = DialOptions.FromCloud();

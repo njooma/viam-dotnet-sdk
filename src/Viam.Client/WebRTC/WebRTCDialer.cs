@@ -29,6 +29,23 @@ namespace Viam.Client.WebRTC
         /// only applies to connections without credentials.
         /// </summary>
         public bool AllowInsecureWithCredsDowngrade { get; init; }
+
+        /// <summary>
+        /// Only use TURN (relay) candidates. Can't be combined with <see cref="ForceP2P"/>.
+        /// </summary>
+        public bool ForceRelay { get; init; }
+
+        /// <summary>
+        /// Don't use TURN servers, so the connection must be peer-to-peer. Can't be combined with
+        /// <see cref="ForceRelay"/>.
+        /// </summary>
+        public bool ForceP2P { get; init; }
+
+        /// <summary>
+        /// Only use the TURN server matching this URI (by scheme, host, port and transport, which defaults to UDP),
+        /// e.g. <c>turn:turn.viam.com:443</c>. Null uses every TURN server the signaling server offers.
+        /// </summary>
+        public string? TurnUri { get; init; }
     }
 
     /// <summary>
@@ -77,7 +94,15 @@ namespace Viam.Client.WebRTC
                     "Access tokens can't be used to dial a machine over WebRTC: the native WebRTC dialer only accepts credentials it can exchange for a token. Use an API key, or dial directly over gRPC with DialOptions.SetDisableWebRtc().");
             }
 
+            if (dialOptions is { ForceRelay: true, ForceP2P: true })
+            {
+                throw new ArgumentException(
+                    "ForceRelay and ForceP2P can't both be set: forcing a peer-to-peer connection removes the TURN servers a relayed connection needs.",
+                    nameof(dialOptions));
+            }
+
             var allowInsecure = AllowInsecure(dialOptions);
+            var nativeOptions = new NativeDialOptions(dialOptions.ForceRelay, dialOptions.ForceP2P, dialOptions.TurnUri);
             IntPtr runtime;
             try
             {
@@ -98,7 +123,7 @@ namespace Viam.Client.WebRTC
                 : dialOptions.Credentials.AuthEntity;
             var dial = Task.Run(() => rustUtils.Dial(dialOptions.MachineAddress,
                 authEntity, dialOptions.Credentials?.Type, dialOptions.Credentials?.Payload,
-                allowInsecure, (float)dialOptions.Timeout.TotalSeconds, runtime), CancellationToken.None);
+                allowInsecure, (float)dialOptions.Timeout.TotalSeconds, runtime, nativeOptions), CancellationToken.None);
 
             string proxyPath;
             try

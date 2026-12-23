@@ -26,7 +26,7 @@ namespace Viam.Core.Test.Dialing
             public int FreeRustRuntime(IntPtr runtime) => 0;
 
             public string Dial(string uri, string? entity, string? type, string? payload, bool allowInsecure,
-                float timeout, IntPtr runtime)
+                float timeout, IntPtr runtime, NativeDialOptions options)
             {
                 AllowInsecure = allowInsecure;
                 Entity = entity;

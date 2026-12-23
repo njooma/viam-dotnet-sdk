@@ -40,6 +40,25 @@ namespace Viam.Client.Dialing
         public bool AllowInsecureWithCredsDowngrade { get; private set; }
 
         /// <summary>
+        /// When dialing over WebRTC, only use TURN (relay) candidates. Useful for testing connectivity through a
+        /// TURN server. Can't be combined with <see cref="ForceP2P"/>.
+        /// </summary>
+        public bool ForceRelay { get; private set; }
+
+        /// <summary>
+        /// When dialing over WebRTC, don't use TURN servers, so the connection must be peer-to-peer. Useful for
+        /// testing direct connectivity. Can't be combined with <see cref="ForceRelay"/>, and makes
+        /// <see cref="TurnUri"/> irrelevant.
+        /// </summary>
+        public bool ForceP2P { get; private set; }
+
+        /// <summary>
+        /// When dialing over WebRTC, only use the TURN server matching this URI (by scheme, host, port and transport,
+        /// which defaults to UDP), e.g. <c>turn:turn.viam.com:443</c>. Null uses every TURN server.
+        /// </summary>
+        public string? TurnUri { get; private set; }
+
+        /// <summary>
         /// How many times a machine client tries to make its initial connection before giving up. Zero or negative
         /// means it keeps trying until it connects or is cancelled. Defaults to 3.
         /// </summary>
@@ -179,7 +198,10 @@ namespace Viam.Client.Dialing
                 KeepAlivePingDelay,
                 KeepAlivePingTimeout)
             {
-                AllowInsecureWithCredsDowngrade = AllowInsecureWithCredsDowngrade
+                AllowInsecureWithCredsDowngrade = AllowInsecureWithCredsDowngrade,
+                ForceRelay = ForceRelay,
+                ForceP2P = ForceP2P,
+                TurnUri = TurnUri
             };
 #pragma warning restore CS0618
 
@@ -298,6 +320,36 @@ namespace Viam.Client.Dialing
         [Obsolete("The WebRTC dialer finds the signaling server from the machine address and ignores this value. It will be removed in a future release.")]
         public DialOptions WithSignalingAddress(string signalingAddress) =>
             WithSignalingAddress(new Uri(signalingAddress));
+
+        /// <summary>
+        /// When dialing over WebRTC, only use TURN (relay) candidates. Can't be combined with
+        /// <see cref="SetForceP2P"/>.
+        /// </summary>
+        public DialOptions SetForceRelay(bool forceRelay = true)
+        {
+            ForceRelay = forceRelay;
+            return this;
+        }
+
+        /// <summary>
+        /// When dialing over WebRTC, don't use TURN servers, so the connection must be peer-to-peer. Can't be
+        /// combined with <see cref="SetForceRelay"/>.
+        /// </summary>
+        public DialOptions SetForceP2P(bool forceP2P = true)
+        {
+            ForceP2P = forceP2P;
+            return this;
+        }
+
+        /// <summary>
+        /// When dialing over WebRTC, only use the TURN server matching <paramref name="turnUri"/>, e.g.
+        /// <c>turn:turn.viam.com:443</c>. Null uses every TURN server.
+        /// </summary>
+        public DialOptions WithTurnUri(string? turnUri)
+        {
+            TurnUri = string.IsNullOrWhiteSpace(turnUri) ? null : turnUri;
+            return this;
+        }
 
         public DialOptions SetDisableWebRtc(bool disable = true)
         {

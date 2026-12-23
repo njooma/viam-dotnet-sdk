@@ -16,7 +16,18 @@ namespace Viam.Client.WebRTC
         /// Blocks until the machine has been dialed, returning the address of the local proxy to the machine.
         /// </summary>
         string Dial(string uri, string? entity, string? type, string? payload, bool allowInsecure, float timeout,
-            IntPtr runtime);
+            IntPtr runtime, NativeDialOptions options);
+    }
+
+    /// <summary>
+    /// The WebRTC options the native dialer takes besides the address, credentials and timeout.
+    /// </summary>
+    /// <param name="ForceRelay">Only use TURN (relay) candidates.</param>
+    /// <param name="ForceP2P">Don't use TURN servers, so the connection must be peer-to-peer.</param>
+    /// <param name="TurnUri">Only use the TURN server matching this URI, e.g. <c>turn:turn.viam.com:443</c>.</param>
+    internal record NativeDialOptions(bool ForceRelay = false, bool ForceP2P = false, string? TurnUri = null)
+    {
+        public static readonly NativeDialOptions Default = new();
     }
 
     internal sealed class NativeRustUtils : IRustUtils
@@ -27,8 +38,8 @@ namespace Viam.Client.WebRTC
         public int FreeRustRuntime(IntPtr runtime) => ViamRustUtils.FreeRustRuntime(runtime);
 
         public string Dial(string uri, string? entity, string? type, string? payload, bool allowInsecure,
-            float timeout, IntPtr runtime) =>
-            ViamRustUtils.Dial(uri, entity, type, payload, allowInsecure, timeout, runtime);
+            float timeout, IntPtr runtime, NativeDialOptions options) =>
+            ViamRustUtils.Dial(uri, entity, type, payload, allowInsecure, timeout, runtime, options);
     }
 
     internal partial class ViamRustUtils
@@ -138,23 +149,40 @@ namespace Viam.Client.WebRTC
             }
         }
 
-        [LibraryImport(LibraryName, EntryPoint = "init_rust_runtime")]
+        // The viam_-prefixed exports were added in rust-utils v0.6; the unprefixed ones are deprecated.
+        [LibraryImport(LibraryName, EntryPoint = "viam_init_rust_runtime")]
         private static partial IntPtr InitRustRuntimeInternal();
 
-        [LibraryImport(LibraryName, EntryPoint = "free_rust_runtime")]
+        [LibraryImport(LibraryName, EntryPoint = "viam_free_rust_runtime")]
         private static partial int FreeRustRuntimeInternal(IntPtr pointer);
 
-        [LibraryImport(LibraryName, EntryPoint = "dial")]
-        private static partial IntPtr DialInternal(
+        [LibraryImport(LibraryName, EntryPoint = "viam_dial_opts_new")]
+        private static partial IntPtr DialOptsNew();
+
+        [LibraryImport(LibraryName, EntryPoint = "viam_dial_opts_free")]
+        private static partial void DialOptsFree(IntPtr opts);
+
+        [LibraryImport(LibraryName, EntryPoint = "viam_dial_opts_set_force_relay")]
+        private static partial void DialOptsSetForceRelay(IntPtr opts, [MarshalAs(UnmanagedType.I1)] bool value);
+
+        [LibraryImport(LibraryName, EntryPoint = "viam_dial_opts_set_force_p2p")]
+        private static partial void DialOptsSetForceP2P(IntPtr opts, [MarshalAs(UnmanagedType.I1)] bool value);
+
+        [LibraryImport(LibraryName, EntryPoint = "viam_dial_opts_set_turn_uri")]
+        private static partial void DialOptsSetTurnUri(IntPtr opts, [MarshalAs(UnmanagedType.LPUTF8Str)] string? value);
+
+        [LibraryImport(LibraryName, EntryPoint = "viam_dial_with_opts")]
+        private static partial IntPtr DialWithOptsInternal(
             [MarshalAs(UnmanagedType.LPUTF8Str)] string c_uri,
             [MarshalAs(UnmanagedType.LPUTF8Str)] string? c_entity,
             [MarshalAs(UnmanagedType.LPUTF8Str)] string? c_type,
             [MarshalAs(UnmanagedType.LPUTF8Str)] string? c_payload,
             [MarshalAs(UnmanagedType.I1)] bool c_allow_insec,
             float c_timeout,
-            IntPtr rt_ptr);
+            IntPtr rt_ptr,
+            IntPtr opts);
 
-        [LibraryImport(LibraryName, EntryPoint = "free_string")]
+        [LibraryImport(LibraryName, EntryPoint = "viam_free_string")]
         private static partial void FreeStringInternal(IntPtr ptr);
 
         public static IntPtr InitRustRuntime() => InitRustRuntimeInternal();
@@ -162,9 +190,26 @@ namespace Viam.Client.WebRTC
         public static int FreeRustRuntime(IntPtr pointer) => FreeRustRuntimeInternal(pointer);
 
         public static string Dial(string uri, string? entity, string? type, string? payload, bool allowInsecure,
-            float timeout, IntPtr rtPtr)
+            float timeout, IntPtr rtPtr, NativeDialOptions options)
         {
-            var result = DialInternal(uri, entity, type, payload, allowInsecure, timeout, rtPtr);
+            var opts = DialOptsNew();
+            if (opts == IntPtr.Zero)
+                throw new WebRtcDialException($"Failed to dial {uri} over WebRTC: the native dialer could not allocate its options.");
+
+            IntPtr result;
+            try
+            {
+                DialOptsSetForceRelay(opts, options.ForceRelay);
+                DialOptsSetForceP2P(opts, options.ForceP2P);
+                if (!string.IsNullOrEmpty(options.TurnUri))
+                    DialOptsSetTurnUri(opts, options.TurnUri);
+                result = DialWithOptsInternal(uri, entity, type, payload, allowInsecure, timeout, rtPtr, opts);
+            }
+            finally
+            {
+                DialOptsFree(opts);
+            }
+
             if (result == IntPtr.Zero)
             {
                 // The native dial function doesn't report why it failed.

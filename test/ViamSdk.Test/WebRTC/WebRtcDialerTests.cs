@@ -29,8 +29,14 @@ namespace Viam.Core.Test.WebRTC
                 return 0;
             }
 
+            public NativeDialOptions? Options { get; private set; }
+
             public string Dial(string uri, string? entity, string? type, string? payload, bool allowInsecure,
-                float timeout, IntPtr runtime) => OnDial();
+                float timeout, IntPtr runtime, NativeDialOptions options)
+            {
+                Options = options;
+                return OnDial();
+            }
         }
 
         private static WebRtcDialOptions Options() =>
@@ -148,7 +154,44 @@ namespace Viam.Core.Test.WebRTC
 
             var runtime = ViamRustUtils.InitRustRuntime();
             Assert.That(runtime, Is.Not.EqualTo(IntPtr.Zero));
-            ViamRustUtils.FreeRustRuntime(runtime);
+            try
+            {
+                // Nothing is listening here, so the dial fails, but only after every native entry point the dialer
+                // uses (the options handle and its setters, the dial and freeing its result) has been bound.
+                Assert.Throws<WebRtcDialException>(() => ViamRustUtils.Dial("127.0.0.1:1", null, null, null, true, 2,
+                    runtime, new NativeDialOptions(ForceRelay: true, TurnUri: "turn:turn.viam.com:443")));
+            }
+            finally
+            {
+                ViamRustUtils.FreeRustRuntime(runtime);
+            }
+        }
+
+        [Test]
+        public async Task PassesTheIceOptionsToTheNativeDialer()
+        {
+            var rust = new FakeRustUtils();
+            var options = Options() with { ForceRelay = true, TurnUri = "turn:turn.viam.com:443" };
+
+            try
+            {
+                using var channel = await Dialer(rust).DialDirectAsync(options);
+            }
+            catch (WebRtcDialException)
+            {
+                // There's no proxy at the fake's path, which doesn't matter here.
+            }
+
+            Assert.That(rust.Options, Is.EqualTo(new NativeDialOptions(true, false, "turn:turn.viam.com:443")));
+        }
+
+        [Test]
+        public void ForcingRelayAndP2PTogetherIsRejectedBeforeDialing()
+        {
+            var rust = new FakeRustUtils { OnInit = () => throw new AssertionException("Should not start a runtime") };
+            var options = Options() with { ForceRelay = true, ForceP2P = true };
+
+            Assert.ThrowsAsync<ArgumentException>(async () => await Dialer(rust).DialDirectAsync(options));
         }
     }
 }
