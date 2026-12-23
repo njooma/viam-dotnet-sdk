@@ -63,6 +63,10 @@ namespace Viam.ModularResources.Test.Components
         }
 
         [Test]
+        public async Task GetGeometries() =>
+            Assert.That((await Client().GetGeometries()).Single().Label, Is.EqualTo("gripper"));
+
+        [Test]
         public async Task GetKinematicsAndModel()
         {
             var kinematics = await Client().GetKinematics();
@@ -169,6 +173,9 @@ namespace Viam.ModularResources.Test.Components
             Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
             ValueTask.FromResult(new Kinematics(KinematicsFileFormat.Unspecified, ByteString.Empty,
                 new Dictionary<string, Mesh>(), new KinematicModel { Name = "jaws" }));
+
+        public ValueTask<Geometry[]> GetGeometries(Struct? extra = null, TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default) => ValueTask.FromResult(Geometries("gripper"));
     }
 
     internal sealed class FakeMotor(ViamResourceName resourceName)

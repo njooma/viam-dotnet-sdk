@@ -1,6 +1,7 @@
 ﻿using Grpc.Core;
 using Microsoft.Extensions.Logging;
 using System;
+using System.Linq;
 using System.Threading.Tasks;
 using Viam.Common.V1;
 using Viam.Component.Board.V1;
@@ -96,13 +97,18 @@ namespace Viam.Core.Resources.Components.Board
             }
         }
 
-        public override Task<GetGeometriesResponse> GetGeometries(GetGeometriesRequest request,
+        public override async Task<GetGeometriesResponse> GetGeometries(GetGeometriesRequest request,
             ServerCallContext context)
         {
             try
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
-                throw new NotImplementedException();
+                var resource = (IBoard)context.UserState["resource"];
+                var res = await resource.GetGeometries(request.Extra, context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new GetGeometriesResponse() { Geometries = { res } };
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
             }
             catch (Exception ex)
             {
@@ -282,9 +288,26 @@ namespace Viam.Core.Resources.Components.Board
             }
         }
 
-        public override Task StreamTicks(StreamTicksRequest request,
+        public override async Task StreamTicks(StreamTicksRequest request,
             IServerStreamWriter<StreamTicksResponse> responseStream,
-            ServerCallContext context) => throw new NotImplementedException();
+            ServerCallContext context)
+        {
+            try
+            {
+                logger.LogMethodInvocationStart(parameters: [request]);
+                var resource = (IBoard)context.UserState["resource"];
+                var ticks = resource.StreamTicks(request.PinNames.ToArray(), request.Extra, context.GetTimeout(),
+                    context.CancellationToken);
+                await foreach (var tick in ticks.WithCancellation(context.CancellationToken).ConfigureAwait(false))
+                    await responseStream.WriteAsync(tick, context.CancellationToken).ConfigureAwait(false);
+                logger.LogMethodInvocationSuccess();
+            }
+            catch (Exception ex)
+            {
+                logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
 
         public override async Task<WriteAnalogResponse> WriteAnalog(WriteAnalogRequest request,
             ServerCallContext context)

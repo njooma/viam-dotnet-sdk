@@ -243,16 +243,22 @@ namespace Viam.ModularResources
             return slash < 0 ? trimmed : trimmed[..slash];
         }
 
+        /// <summary>
+        /// The fields that hold the resource name. Most requests use <c>Name</c>; the input controller's use
+        /// <c>Controller</c>, and some of the board's use <c>BoardName</c>.
+        /// </summary>
+        private static readonly string[] ResourceNameProperties = ["Name", "Controller", "BoardName"];
+
         private string? GetResourceName<TRequest>(TRequest request)
         {
-            var property = typeof(TRequest).GetProperty("Name");
-            if (property?.GetValue(request) is not string name)
+            foreach (var propertyName in ResourceNameProperties)
             {
-                logger.LogTrace("No string 'Name' property in request");
-                return null;
+                if (typeof(TRequest).GetProperty(propertyName)?.GetValue(request) is string name)
+                    return name;
             }
 
-            return name;
+            logger.LogTrace("No string 'Name' property in request");
+            return null;
         }
 
         /// <summary>

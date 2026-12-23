@@ -15,12 +15,12 @@ namespace Viam.Core.Resources.Components.Sensor
 
         /// <summary>
         /// Get the geometries of the sensor in its current configuration, in its own reference frame. Sensors that
-        /// don't report geometries throw <see cref="NotImplementedException"/>.
+        /// don't report geometries throw <see cref="NotSupportedException"/>.
         /// </summary>
         ValueTask<Geometry[]> GetGeometries(Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default) =>
-            throw new NotImplementedException("GetGeometries");
+            throw new NotSupportedException($"sensor {ResourceName.Name} does not support GetGeometries");
     }
 
     public interface ISensorClient : ISensor;

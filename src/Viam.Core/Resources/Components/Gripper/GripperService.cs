@@ -79,14 +79,18 @@ namespace Viam.Core.Resources.Components.Gripper
             }
         }
 
-        public override Task<GetGeometriesResponse> GetGeometries(GetGeometriesRequest request,
+        public override async Task<GetGeometriesResponse> GetGeometries(GetGeometriesRequest request,
             ServerCallContext context)
         {
             try
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IGripper)context.UserState["resource"];
-                throw new NotImplementedException();
+                var res = await resource.GetGeometries(request.Extra, context.GetTimeout(), context.CancellationToken)
+                    .ConfigureAwait(false);
+                var response = new GetGeometriesResponse() { Geometries = { res } };
+                logger.LogMethodInvocationSuccess(results: response);
+                return response;
             }
             catch (Exception ex)
             {

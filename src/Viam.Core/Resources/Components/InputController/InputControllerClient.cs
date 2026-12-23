@@ -1,4 +1,5 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using Grpc.Core;
+using Microsoft.Extensions.Logging;
 
 using System;
 using System.Collections.Generic;
@@ -158,8 +159,7 @@ namespace Viam.Core.Resources.Components.InputController
         }
 
 
-        public async ValueTask<Dictionary<Control, Event>> GetEvents(Control control,
-            Struct? extra = null,
+        public async ValueTask<Dictionary<Control, Event>> GetEvents(Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default)
         {
@@ -185,7 +185,42 @@ namespace Viam.Core.Resources.Components.InputController
         }
 
 
-        public ValueTask RegisterControlCallback(Control control,
+        public void RegisterControlCallback(Control control,
+            EventType[] triggers,
+            Action<Event>? callback,
+            Struct? extra = null)
+        {
+            ThrowIfDisposed();
+            Logger.LogMethodInvocationStart(parameters: [Name, control, triggers]);
+            lock (_callbackLock)
+            {
+                _callbackExtra = extra;
+                if (!_callbacks.TryGetValue(control, out var callbacks))
+                    _callbacks[control] = callbacks = new Dictionary<EventType, Action<Event>?>();
+                foreach (var trigger in triggers)
+                {
+                    if (trigger == EventType.ButtonChange)
+                    {
+                        callbacks[EventType.ButtonPress] = callback;
+                        callbacks[EventType.ButtonRelease] = callback;
+                    }
+                    else
+                    {
+                        callbacks[trigger] = callback;
+                    }
+                }
+
+                // Reopen the stream so the controller sends the events the callbacks now watch.
+                _streamCancellation?.Cancel();
+                _streamCancellation?.Dispose();
+                _streamCancellation = new CancellationTokenSource();
+                _ = StreamEvents(BuildStreamEventsRequest(), _streamCancellation.Token);
+            }
+
+            Logger.LogMethodInvocationSuccess();
+        }
+
+        public async ValueTask TriggerEvent(Event @event,
             Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default)
@@ -193,9 +228,18 @@ namespace Viam.Core.Resources.Components.InputController
             ThrowIfDisposed();
             try
             {
-                Logger.LogMethodInvocationStart(parameters: [Name]);
-                throw new NotImplementedException();
-                //Logger.LogMethodInvocationSuccess();
+                Logger.LogMethodInvocationStart(parameters: [Name, @event]);
+                await Client.TriggerEventAsync(
+                        new TriggerEventRequest() { Controller = Name, Event = @event.ToProto(), Extra = extra },
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+                Logger.LogMethodInvocationSuccess();
+            }
+            catch (RpcException ex) when (ex.StatusCode == StatusCode.Unimplemented)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw new NotSupportedException(ex.Status.Detail, ex);
             }
             catch (Exception ex)
             {
@@ -204,28 +248,114 @@ namespace Viam.Core.Resources.Components.InputController
             }
         }
 
-
-        public ValueTask TriggerEvent(Event @event,
-            Struct? extra = null,
-            TimeSpan? timeout = null,
-            CancellationToken cancellationToken = default)
+        public override async ValueTask DisposeAsync()
         {
-            ThrowIfDisposed();
+            lock (_callbackLock)
+            {
+                _streamCancellation?.Cancel();
+                _streamCancellation?.Dispose();
+                _streamCancellation = null;
+            }
+
+            await base.DisposeAsync().ConfigureAwait(false);
+        }
+
+        private readonly object _callbackLock = new();
+        private readonly Dictionary<Control, Dictionary<EventType, Action<Event>?>> _callbacks = new();
+        private Struct? _callbackExtra;
+        private CancellationTokenSource? _streamCancellation;
+
+        /// <summary>
+        /// Ask for every event type a callback watches, and cancel the ones whose callback was removed. Must be called
+        /// under <see cref="_callbackLock"/>.
+        /// </summary>
+        private StreamEventsRequest BuildStreamEventsRequest()
+        {
+            var request = new StreamEventsRequest() { Controller = Name, Extra = _callbackExtra };
+            foreach (var (control, callbacks) in _callbacks)
+            {
+                var events = new StreamEventsRequest.Types.Events() { Control = control.Name };
+                events.Events_.AddRange(callbacks.Where(kv => kv.Value != null).Select(kv => kv.Key.Name));
+                events.CancelledEvents.AddRange(callbacks.Where(kv => kv.Value == null).Select(kv => kv.Key.Name));
+                request.Events.Add(events);
+            }
+
+            return request;
+        }
+
+        /// <summary>
+        /// Run the callbacks for every event the controller streams, until the stream ends or is replaced.
+        /// </summary>
+        private async Task StreamEvents(StreamEventsRequest request, CancellationToken cancellationToken)
+        {
+            var connected = false;
             try
             {
-                Logger.LogMethodInvocationStart(parameters: [Name]);
-                throw new NotImplementedException();
-                //Logger.LogMethodInvocationSuccess();
+                using var call = Client.StreamEvents(request, cancellationToken: cancellationToken);
+                await call.ResponseHeadersAsync.ConfigureAwait(false);
+                connected = true;
+                SendConnectionStatus(true);
+                while (await call.ResponseStream.MoveNext(cancellationToken).ConfigureAwait(false))
+                    ExecuteCallbacks(Event.FromProto(call.ResponseStream.Current.Event));
+            }
+            catch (Exception) when (cancellationToken.IsCancellationRequested)
+            {
+                // Replaced by a new stream, or the client was disposed.
+                return;
             }
             catch (Exception ex)
             {
-                Logger.LogMethodInvocationFailure(ex);
-                throw;
+                Logger.LogMethodInvocationFailure(ex, nameof(StreamEvents));
+            }
+
+            if (connected)
+                SendConnectionStatus(false);
+        }
+
+        private void SendConnectionStatus(bool connected)
+        {
+            Control[] controls;
+            lock (_callbackLock)
+                controls = _callbacks.Keys.ToArray();
+            foreach (var control in controls)
+                ExecuteCallbacks(new Event(control, connected ? EventType.Connect : EventType.Disconnect,
+                    DateTime.UtcNow, 0));
+        }
+
+        private void ExecuteCallbacks(Event @event)
+        {
+            Action<Event>? callback, allEventsCallback;
+            lock (_callbackLock)
+            {
+                if (!_callbacks.TryGetValue(@event.Control, out var callbacks))
+                    return;
+                callbacks.TryGetValue(@event.Type, out callback);
+                callbacks.TryGetValue(EventType.AllEvents, out allEventsCallback);
+            }
+
+            foreach (var function in new[] { callback, allEventsCallback })
+            {
+                try
+                {
+                    function?.Invoke(@event);
+                }
+                catch (Exception ex)
+                {
+                    Logger.LogMethodInvocationFailure(ex, nameof(RegisterControlCallback));
+                }
             }
         }
 
         public record Event(Control Control, EventType Type, DateTime Timestamp, double Value)
         {
+            public Component.Inputcontroller.V1.Event ToProto() => new()
+            {
+                Control = Control.Name,
+                Event_ = Type.Name,
+                Time = global::Google.Protobuf.WellKnownTypes.Timestamp.FromDateTime(Timestamp.ToUniversalTime()),
+                Value = Value
+            };
+
             public static Event FromProto(Component.Inputcontroller.V1.Event @event) =>
                 new(Control.FromName(@event.Control),
                     EventType.FromName(@event.Event_),

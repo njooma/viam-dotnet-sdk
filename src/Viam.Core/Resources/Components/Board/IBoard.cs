@@ -1,9 +1,11 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;
 using Google.Protobuf.WellKnownTypes;
 using Viam.Component.Board.V1;
 using Viam.Api;
+using Viam.Common.V1;
 
 namespace Viam.Core.Resources.Components.Board
 {
@@ -64,6 +66,26 @@ namespace Viam.Core.Resources.Components.Board
         ValueTask WriteAnalogAsync(string pin,
             int value,
             Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Stream the ticks of the given digital interrupts.
+        /// </summary>
+        /// <param name="interrupts">The names of the digital interrupts to stream ticks from.</param>
+        /// <param name="extra">Extra options to pass to the underlying RPC call.</param>
+        /// <param name="timeout">The timeout for the whole stream, if any.</param>
+        /// <param name="cancellationToken">Stops the stream.</param>
+        /// <returns>The ticks, as they happen.</returns>
+        IAsyncEnumerable<StreamTicksResponse> StreamTicks(string[] interrupts,
+            Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default);
+
+        /// <summary>
+        /// Get the geometries of the board in its current configuration, in its own reference frame.
+        /// </summary>
+        ValueTask<Geometry[]> GetGeometries(Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default);
     }

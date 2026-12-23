@@ -2,6 +2,7 @@
 using Grpc.Core;
 using Microsoft.Extensions.Logging;
 using System;
+using System.Threading.Channels;
 using System.Linq;
 using System.Threading.Tasks;
 using Viam.Common.V1;
@@ -108,8 +109,7 @@ namespace Viam.Core.Resources.Components.InputController
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IInputController)context.UserState["resource"];
-                var res = await resource.GetEvents(InputControllerClient.Control.FromName(request.Controller),
-                    request.Extra,
+                var res = await resource.GetEvents(request.Extra,
                     context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);
 
@@ -117,13 +117,7 @@ namespace Viam.Core.Resources.Components.InputController
                 {
                     Events =
                     {
-                        res.Select(kvp => new Event()
-                        {
-                            Control = kvp.Key.Name,
-                            Event_ = kvp.Value.Type.Name,
-                            Value = kvp.Value.Value,
-                            Time = Timestamp.FromDateTime(kvp.Value.Timestamp)
-                        })
+                        res.Values.Select(e => e.ToProto())
                     }
                 };
                 logger.LogMethodInvocationSuccess(results: response);
@@ -136,7 +130,7 @@ namespace Viam.Core.Resources.Components.InputController
             }
         }
 
-        public override Task StreamEvents(StreamEventsRequest request,
+        public override async Task StreamEvents(StreamEventsRequest request,
             IServerStreamWriter<StreamEventsResponse> responseStream,
             ServerCallContext context)
         {
@@ -144,7 +138,45 @@ namespace Viam.Core.Resources.Components.InputController
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IInputController)context.UserState["resource"];
-                throw new NotImplementedException();
+
+                // The controller calls the callback on its own schedule; the channel hands its events to this call.
+                var events = Channel.CreateUnbounded<InputControllerClient.Event>(
+                    new UnboundedChannelOptions() { SingleReader = true });
+                Action<InputControllerClient.Event> callback = e => events.Writer.TryWrite(e);
+                foreach (var watched in request.Events)
+                {
+                    var control = InputControllerClient.Control.FromName(watched.Control);
+                    var triggers = watched.Events_.Select(InputControllerClient.EventType.FromName).ToArray();
+                    if (triggers.Length > 0)
+                        resource.RegisterControlCallback(control, triggers, callback, request.Extra);
+
+                    var cancelled = watched.CancelledEvents.Select(InputControllerClient.EventType.FromName).ToArray();
+                    if (cancelled.Length > 0)
+                        resource.RegisterControlCallback(control, cancelled, null, request.Extra);
+                }
+
+                // Tell the client the callbacks are registered, before any event arrives.
+                await context.WriteResponseHeadersAsync(new Metadata()).ConfigureAwait(false);
+                try
+                {
+                    await foreach (var e in events.Reader.ReadAllAsync(context.CancellationToken).ConfigureAwait(false))
+                    {
+                        await responseStream.WriteAsync(new StreamEventsResponse() { Event = e.ToProto() },
+                            context.CancellationToken).ConfigureAwait(false);
+                    }
+                }
+                catch (OperationCanceledException) when (context.CancellationToken.IsCancellationRequested)
+                {
+                    // The client closed the stream.
+                }
+                finally
+                {
+                    // Don't unregister the callback: a client that reopens its stream registers its new callbacks
+                    // before this call ends, and unregistering would remove them. A stale callback writes nowhere.
+                    events.Writer.TryComplete();
+                }
+
+                logger.LogMethodInvocationSuccess();
             }
             catch (Exception ex)
             {
@@ -160,11 +192,7 @@ namespace Viam.Core.Resources.Components.InputController
             {
                 logger.LogMethodInvocationStart(parameters: [request]);
                 var resource = (IInputController)context.UserState["resource"];
-                await resource.TriggerEvent(new InputControllerClient.Event(
-                        InputControllerClient.Control.FromName(request.Controller),
-                        InputControllerClient.EventType.FromName(request.Event.Event_),
-                        request.Event.Time.ToDateTime(),
-                        request.Event.Value),
+                await resource.TriggerEvent(InputControllerClient.Event.FromProto(request.Event),
                     request.Extra,
                     context.GetTimeout(),
                     context.CancellationToken).ConfigureAwait(false);

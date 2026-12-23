@@ -10,9 +10,11 @@ using Viam.Core.Resources.Components;
 using Viam.Core.Resources.Components.Arm;
 using Viam.Core.Resources.Components.AudioIn;
 using Viam.Core.Resources.Components.AudioOut;
+using Viam.Core.Resources.Components.Board;
 using Viam.Core.Resources.Components.Button;
 using Viam.Core.Resources.Components.Gantry;
 using Viam.Core.Resources.Components.Gripper;
+using Viam.Core.Resources.Components.InputController;
 using Viam.Core.Resources.Components.Motor;
 using Viam.Core.Resources.Components.PoseTracker;
 using Viam.Core.Resources.Components.Sensor;
@@ -42,9 +44,11 @@ namespace Viam.ModularResources.Test.Components
                 .RegisterComponent<IArm, FakeArm>()
                 .RegisterComponent<IAudioIn, FakeAudioIn>()
                 .RegisterComponent<IAudioOut, FakeAudioOut>()
+                .RegisterComponent<IBoard, FakeBoard>()
                 .RegisterComponent<IButton, FakeButton>()
                 .RegisterComponent<IGantry, FakeGantry>()
                 .RegisterComponent<IGripper, FakeGripper>()
+                .RegisterComponent<IInputController, FakeInputController>()
                 .RegisterComponent<IMotor, FakeMotor>()
                 .RegisterComponent<IPoseTracker, FakePoseTracker>()
                 .RegisterComponent<ISensor, FakeSensor>()
@@ -69,9 +73,9 @@ namespace Viam.ModularResources.Test.Components
             var moduleClient = new ModuleService.ModuleServiceClient(Channel);
             foreach (var subType in new[]
                      {
-                         FakeArm.SubType, FakeAudioIn.SubType, FakeAudioOut.SubType, FakeButton.SubType,
-                         FakeGantry.SubType, FakeGripper.SubType, FakeMotor.SubType, FakePoseTracker.SubType,
-                         FakeSensor.SubType, FakeSwitch.SubType
+                         FakeArm.SubType, FakeAudioIn.SubType, FakeAudioOut.SubType, FakeBoard.SubType,
+                         FakeButton.SubType, FakeGantry.SubType, FakeGripper.SubType, FakeInputController.SubType,
+                         FakeMotor.SubType, FakePoseTracker.SubType, FakeSensor.SubType, FakeSwitch.SubType
                      })
             {
                 await moduleClient.AddResourceAsync(new AddResourceRequest

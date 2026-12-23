@@ -54,7 +54,7 @@ namespace Viam.Core.Resources.Components.Gripper
 
         /// <summary>
         /// Get the kinematics of the gripper. Grippers that don't provide kinematics throw
-        /// <see cref="NotImplementedException"/>.
+        /// <see cref="NotSupportedException"/>.
         /// </summary>
         /// <param name="includeCollisionMeshes">Include collision mesh bytes. Otherwise meshes carry only their path.</param>
         /// <param name="includeVisualMeshes">Include visual mesh bytes.</param>
@@ -66,7 +66,7 @@ namespace Viam.Core.Resources.Components.Gripper
             Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default) =>
-            throw new NotImplementedException("GetKinematics");
+            throw new NotSupportedException($"gripper {ResourceName.Name} does not support GetKinematics");
 
         /// <summary>
         /// Get the kinematic model of the gripper: its links, joints with their limits, output frames and properties.
@@ -79,6 +79,13 @@ namespace Viam.Core.Resources.Components.Gripper
             CancellationToken cancellationToken = default) =>
             (await GetKinematics(includeCollisionMeshes, includeVisualMeshes, extra, timeout, cancellationToken)
                 .ConfigureAwait(false)).RequireModel(ResourceName.Name);
+
+        /// <summary>
+        /// Get the geometries of the gripper in its current configuration, in its own reference frame.
+        /// </summary>
+        ValueTask<Geometry[]> GetGeometries(Struct? extra = null,
+            TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default);
     }
 
     public interface IGripperClient : IGripper;

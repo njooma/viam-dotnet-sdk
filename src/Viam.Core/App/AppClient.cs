@@ -417,11 +417,31 @@ namespace Viam.Core.App
             return (result.Logs.ToArray(), result.NextPageToken);
         }
 
-        public ValueTask TailRobotPartLogs(string robotPartId,
+        /// <summary>
+        /// Stream a machine part's logs as they are written. Each item is a batch of log entries; the stream ends when
+        /// the server ends it or sends an empty batch, or when <paramref name="cancellationToken"/> is cancelled.
+        /// </summary>
+        /// <param name="robotPartId">The ID of the machine part.</param>
+        /// <param name="errorsOnly">Only include error logs.</param>
+        /// <param name="filter">Only include logs whose message contains this string.</param>
+        /// <param name="cancellationToken">Stops the stream.</param>
+        public async IAsyncEnumerable<LogEntry[]> TailRobotPartLogs(string robotPartId,
+            bool errorsOnly = true,
             string? filter = null,
-            CancellationToken cancellationToken = default)
+            [System.Runtime.CompilerServices.EnumeratorCancellation] CancellationToken cancellationToken = default)
         {
-            throw new NotImplementedException();
+            var request = new TailRobotPartLogsRequest() { Id = robotPartId, ErrorsOnly = errorsOnly };
+            if (!string.IsNullOrEmpty(filter))
+                request.Filter = filter;
+
+            using var call = client.TailRobotPartLogs(request, cancellationToken: cancellationToken);
+            while (await call.ResponseStream.MoveNext(cancellationToken).ConfigureAwait(false))
+            {
+                var logs = call.ResponseStream.Current.Logs;
+                if (logs.Count == 0)
+                    yield break;
+                yield return logs.ToArray();
+            }
         }
 
         public async ValueTask<RobotPartHistoryEntry[]> GetRobotPartHistory(

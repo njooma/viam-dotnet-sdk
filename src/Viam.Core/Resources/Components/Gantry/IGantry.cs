@@ -37,7 +37,7 @@ namespace Viam.Core.Resources.Components.Gantry
 
         /// <summary>
         /// Get the kinematics of the gantry. Gantrys that don't provide kinematics throw
-        /// <see cref="NotImplementedException"/>.
+        /// <see cref="NotSupportedException"/>.
         /// </summary>
         /// <param name="includeCollisionMeshes">Include collision mesh bytes. Otherwise meshes carry only their path.</param>
         /// <param name="includeVisualMeshes">Include visual mesh bytes.</param>
@@ -49,7 +49,7 @@ namespace Viam.Core.Resources.Components.Gantry
             Struct? extra = null,
             TimeSpan? timeout = null,
             CancellationToken cancellationToken = default) =>
-            throw new NotImplementedException("GetKinematics");
+            throw new NotSupportedException($"gantry {ResourceName.Name} does not support GetKinematics");
 
         /// <summary>
         /// Get the kinematic model of the gantry: its links, joints with their limits, output frames and properties.

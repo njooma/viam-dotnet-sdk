@@ -98,7 +98,10 @@ namespace Viam.Core.Resources.Components.Generic
             }
         }
 
-        public override ValueTask StopResource() => throw new NotImplementedException();
+        /// <summary>
+        /// A generic component has no Stop RPC, so there is nothing to stop.
+        /// </summary>
+        public override ValueTask StopResource() => ValueTask.CompletedTask;
 
 
         public async ValueTask<Geometry[]> GetGeometries(Struct? extra = null,
