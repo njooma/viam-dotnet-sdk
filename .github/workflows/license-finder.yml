@@ -26,7 +26,11 @@ jobs:
             10.0.x
             11.0.x
 
-      - run: dotnet build src/Viam.Net.Sdk.Core
+      - run: dotnet build Viam.Net.Sdk.Core.sln
 
       - name: Run license finder
-        run: license_finder --project-path src/Viam.Net.Sdk.Core --decisions-file doc/dependency_decisions.yml
+        # Only the projects shipped as NuGet packages; tests and examples aren't distributed.
+        run: >-
+          license_finder
+          --aggregate-paths src/Viam.Api src/Viam.Core src/Viam.Client src/Viam.ModularResources src/Viam.Serialization
+          --decisions-file doc/dependency_decisions.yml
