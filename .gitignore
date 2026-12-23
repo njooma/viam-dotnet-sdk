@@ -26,8 +26,9 @@ x64/
 x86/
 [Ww][Ii][Nn]32/
 [Aa][Rr][Mm]/
-# We need the Arm component code to be available, which the above line removes
+# We need the Arm component code and its generated protos to be available, which the above line removes
 !src/Viam.Core/**/Arm
+!src/Viam.Api/Protos/**/Arm
 [Aa][Rr][Mm]64/
 bld/
 [Bb]in/
@@ -202,6 +203,8 @@ PublishScripts/
 **/[Pp]ackages/*
 # except build/, which is used as an MSBuild target.
 !**/[Pp]ackages/build/
+# and the generated protos for the app packages API.
+!src/Viam.Api/Protos/**/[Pp]ackages/*
 # Uncomment if necessary however generally it will be regenerated when needed
 #!**/[Pp]ackages/repositories.config
 # NuGet v3's project.json files produces more ignorable files
