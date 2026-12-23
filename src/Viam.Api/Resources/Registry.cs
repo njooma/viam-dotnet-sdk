@@ -17,18 +17,25 @@ namespace Viam.Api.Resources
         public static SubType Board = FromRdkComponent("board");
         public static SubType Button = FromRdkComponent("button");
         public static SubType Camera = FromRdkComponent("camera");
+        public static SubType Discovery = FromRdkService("discovery");
         public static SubType Encoder = FromRdkComponent("encoder");
         public static SubType Gantry = FromRdkComponent("gantry");
         public static SubType Generic = FromRdkComponent("generic");
+        public static SubType GenericService = FromRdkService("generic");
         public static SubType Gripper = FromRdkComponent("gripper");
         public static SubType InputController = FromRdkComponent("input_controller");
+        public static SubType MLModel = FromRdkService("mlmodel");
+        public static SubType Motion = FromRdkService("motion");
         public static SubType Motor = FromRdkComponent("motor");
         public static SubType MovementSensor = FromRdkComponent("movement_sensor");
+        public static SubType Navigation = FromRdkService("navigation");
         public static SubType PoseTracker = FromRdkComponent("pose_tracker");
         public static SubType PowerSensor = FromRdkComponent("power_sensor");
         public static SubType Sensor = FromRdkComponent("sensor");
         public static SubType Servo = FromRdkComponent("servo");
+        public static SubType Slam = FromRdkService("slam");
         public static SubType Switch = FromRdkComponent("switch");
+        public static SubType WorldStateStore = FromRdkService("world_state_store");
 
         public static SubType FromResourceName(ViamResourceName resourceName) =>
             new(resourceName.SubType.Namespace, resourceName.SubType.ResourceType,

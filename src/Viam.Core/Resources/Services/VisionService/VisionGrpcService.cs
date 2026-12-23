@@ -134,6 +134,19 @@ namespace Viam.Core.Resources.Services.VisionService
                 };
             });
 
+        public override Task<GetDetections3DResponse> GetDetections3D(GetDetections3DRequest request,
+            ServerCallContext context) =>
+            Invoke(request, async () => new GetDetections3DResponse
+            {
+                Detections3D =
+                {
+                    await Resource(context)
+                        .GetDetections3D(request.CameraName, request.Extra, context.GetTimeout(),
+                            context.CancellationToken)
+                        .ConfigureAwait(false)
+                }
+            });
+
         public override Task<GetObjectPointCloudsResponse> GetObjectPointClouds(GetObjectPointCloudsRequest request,
             ServerCallContext context) =>
             Invoke(request, async () => new GetObjectPointCloudsResponse
@@ -152,24 +165,29 @@ namespace Viam.Core.Resources.Services.VisionService
             ServerCallContext context) =>
             Invoke(request, async () =>
             {
-                var (classifications, detections, objects) = await Resource(context)
+                var (classifications, detections, objects, defaultCamera, detections3D) = await Resource(context)
                     .GetProperties(request.Extra, context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
-                return new GetPropertiesResponse
+                var response = new GetPropertiesResponse
                 {
                     ClassificationsSupported = classifications,
                     DetectionsSupported = detections,
-                    ObjectPointCloudsSupported = objects
+                    ObjectPointCloudsSupported = objects,
+                    Detections3DSupported = detections3D
                 };
+                if (defaultCamera != null)
+                    response.DefaultCamera = defaultCamera;
+                return response;
             });
 
         public override Task<CaptureAllFromCameraResponse> CaptureAllFromCamera(CaptureAllFromCameraRequest request,
             ServerCallContext context) =>
             Invoke(request, async () =>
             {
-                var (image, classifications, detections, objects) = await Resource(context)
+                var (image, classifications, detections, objects, detections3D, extra) = await Resource(context)
                     .CaptureAllFromCamera(request.CameraName, request.ReturnImage, request.ReturnClassifications,
-                        request.ReturnDetections, request.ReturnObjectPointClouds, request.Extra,
+                        request.ReturnDetections, request.ReturnObjectPointClouds, request.ReturnDetections3D,
+                        request.Extra,
                         context.GetTimeout(), context.CancellationToken)
                     .ConfigureAwait(false);
                 var response = new CaptureAllFromCameraResponse
@@ -177,7 +195,9 @@ namespace Viam.Core.Resources.Services.VisionService
                     Image = image,
                     Classifications = { classifications },
                     Detections = { detections },
-                    Objects = { objects }
+                    Objects = { objects },
+                    Detections3D = { detections3D },
+                    Extra = extra
                 };
                 return response;
             });

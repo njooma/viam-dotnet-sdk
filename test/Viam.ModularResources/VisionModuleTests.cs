@@ -1,4 +1,5 @@
 using System.Net.Sockets;
+using Google.Protobuf;
 using Google.Protobuf.WellKnownTypes;
 using Grpc.Core;
 using Microsoft.Extensions.Logging;
@@ -53,6 +54,10 @@ namespace Viam.ModularResources.Test
             {
                 Config = new ComponentConfig { Api = "rdk:service:vision", Model = "test:vision:fake", Name = "v1", Attributes = new Struct() }
             });
+            await moduleClient.AddResourceAsync(new AddResourceRequest
+            {
+                Config = new ComponentConfig { Api = "rdk:service:vision", Model = "test:vision:fake", Name = FakeVision.Unimplemented, Attributes = new Struct() }
+            });
         }
 
         [OneTimeTearDown]
@@ -98,9 +103,67 @@ namespace Viam.ModularResources.Test
         }
 
         [Test]
+        public async Task ServesDetectionsAndClassifications()
+        {
+            var detections = await Client("v1").GetDetections(
+                new ViamImage(new byte[] { 1, 2 }, CoreMimeType.Png, 6, 7), 6, 7, CoreMimeType.Png);
+            Assert.That(detections.Single().ClassName, Is.EqualTo("2 bytes 6x7 Png"));
+
+            var classifications = await Client("v1").GetClassificationsFromCamera("cam", 3);
+            Assert.That(classifications.Single().ClassName, Is.EqualTo("cam n=3"));
+        }
+
+        [Test]
+        public async Task ServesGetDetections3D()
+        {
+            var detections = await Client("v1").GetDetections3D("depth",
+                new Struct { Fields = { ["threshold"] = Value.ForNumber(0.5) } });
+            var detection = detections.Single();
+            Assert.That(detection.Classifications.Single().ClassName, Is.EqualTo("depth"));
+            Assert.That(detection.Classifications.Single().Confidence, Is.EqualTo(0.5));
+            Assert.That(detection.Transforms.Single().ReferenceFrame, Is.EqualTo("box"));
+        }
+
+        [Test]
+        public async Task ServesGetObjectPointClouds()
+        {
+            var objects = await Client("v1").GetObjectPointClouds("depth", CoreMimeType.Pcd);
+            Assert.That(objects.Single().PointCloud.ToByteArray(), Is.EqualTo(new byte[] { 9, 8, 7 }));
+        }
+
+        [Test]
+        public async Task ServesGetProperties()
+        {
+            var properties = await Client("v1").GetProperties();
+            Assert.That(properties.ClassificationsSupported, Is.True);
+            Assert.That(properties.DetectionsSupported, Is.False);
+            Assert.That(properties.ObjectPointCloudsSupported, Is.True);
+            Assert.That(properties.DefaultCamera, Is.EqualTo("default-cam"));
+            Assert.That(properties.Detections3DSupported, Is.True);
+        }
+
+        [Test]
+        public async Task ServesCaptureAllFromCamera()
+        {
+            var result = await Client("v1").CaptureAllFromCamera("cam", returnImage: true,
+                returnClassifications: true, returnDetections: true, returnObjectPointClouds: true,
+                returnDetections3D: true);
+            Assert.That(result.Image.SourceName, Is.EqualTo("cam"));
+            Assert.That(result.Classifications.Single().ClassName, Is.EqualTo("classification"));
+            Assert.That(result.Detections.Single().ClassName, Is.EqualTo("detection"));
+            Assert.That(result.Objects, Has.Length.EqualTo(1));
+            Assert.That(result.Detections3D.Single().Classifications.Single().ClassName, Is.EqualTo("detection3d"));
+            Assert.That(result.Extra!.Fields["model"].StringValue, Is.EqualTo("fake"));
+
+            var nothing = await Client("v1").CaptureAllFromCamera("cam", false, false, false, false);
+            Assert.That(nothing.Image, Is.Null);
+            Assert.That(nothing.Detections3D, Is.Empty);
+        }
+
+        [Test]
         public void HandlerExceptionsBecomeMeaningfulStatuses()
         {
-            var ex = Assert.ThrowsAsync<RpcException>(async () => await Client("v1").GetProperties());
+            var ex = Assert.ThrowsAsync<RpcException>(async () => await Client(FakeVision.Unimplemented).GetProperties());
             Assert.That(ex!.StatusCode, Is.EqualTo(StatusCode.Unimplemented));
             Assert.That(ex.Status.Detail, Is.EqualTo("properties are not implemented"));
         }
@@ -115,6 +178,9 @@ namespace Viam.ModularResources.Test
 
     internal sealed class FakeVision(ViamResourceName resourceName) : IVisionService, IModularResourceService, IAsyncReconfigurable
     {
+        /// <summary>The name of a resource whose <see cref="GetProperties"/> is not implemented.</summary>
+        public const string Unimplemented = "unimplemented";
+
         public static Model Model { get; } = new("test", "vision", "fake");
         public static SubType SubType { get; } = VisionServiceClient.SubType;
         public ViamResourceName ResourceName { get; } = resourceName;
@@ -128,14 +194,28 @@ namespace Viam.ModularResources.Test
         public ValueTask<Struct?> DoCommand(Struct command, TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
             ValueTask.FromResult<Struct?>(new Struct { Fields = { ["pong"] = Value.ForBool(command.Fields["ping"].BoolValue) } });
 
-        public Task<(Image Image, Classification[] Classifications, Detection[] Detections, PointCloudObject[] Objects)> CaptureAllFromCamera(
+        public Task<(Image Image, Classification[] Classifications, Detection[] Detections, PointCloudObject[] Objects,
+            Detection3D[] Detections3D, Struct? Extra)> CaptureAllFromCamera(
             string cameraName, bool returnImage, bool returnClassifications, bool returnDetections, bool returnObjectPointClouds,
-            Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
-            Task.FromResult<(Image, Classification[], Detection[], PointCloudObject[])>((new Image(), [], [], []));
+            bool returnDetections3D = false, Struct? extra = null, TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default) =>
+            Task.FromResult<(Image, Classification[], Detection[], PointCloudObject[], Detection3D[], Struct?)>((
+                returnImage ? new Image { SourceName = cameraName } : null!,
+                returnClassifications ? [new Classification { ClassName = "classification" }] : [],
+                returnDetections ? [new Detection { ClassName = "detection" }] : [],
+                returnObjectPointClouds ? [new PointCloudObject()] : [],
+                returnDetections3D ? [MakeDetection3D("detection3d", 1)] : [],
+                new Struct { Fields = { ["model"] = Value.ForString("fake") } }));
+
+        private static Detection3D MakeDetection3D(string className, double confidence) => new()
+        {
+            Classifications = { new Classification { ClassName = className, Confidence = confidence } },
+            Transforms = { new Transform { ReferenceFrame = "box" } }
+        };
 
         public Task<Classification[]> GetClassificationsFromCamera(string cameraName, int count, Struct? extra = null,
             TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
-            Task.FromResult(new[] { new Classification { ClassName = cameraName } });
+            Task.FromResult(new[] { new Classification { ClassName = $"{cameraName} n={count}" } });
 
         public Task<Detection[]> GetDetectionsFromCamera(string cameraName, Struct? extra = null, TimeSpan? timeout = null,
             CancellationToken cancellationToken = default) =>
@@ -147,14 +227,21 @@ namespace Viam.ModularResources.Test
 
         public Task<Detection[]> GetDetections(ViamImage image, int width, int height, CoreMimeType mimeType, Struct? extra = null,
             TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
-            Task.FromResult(Array.Empty<Detection>());
+            Task.FromResult(new[] { new Detection { ClassName = $"{image.bytes.Length} bytes {width}x{height} {mimeType}" } });
+
+        public Task<Detection3D[]> GetDetections3D(string cameraName, Struct? extra = null, TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default) =>
+            Task.FromResult(new[] { MakeDetection3D(cameraName, extra?.Fields["threshold"].NumberValue ?? 0) });
 
         public Task<PointCloudObject[]> GetObjectPointClouds(string cameraName, CoreMimeType mimeType, Struct? extra = null,
             TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
-            Task.FromResult(Array.Empty<PointCloudObject>());
+            Task.FromResult(new[] { new PointCloudObject { PointCloud = ByteString.CopyFrom(9, 8, 7) } });
 
-        public Task<(bool ClassificationsSupported, bool DetectionsSupported, bool ObjectPointCloudsSupported)> GetProperties(
+        public Task<(bool ClassificationsSupported, bool DetectionsSupported, bool ObjectPointCloudsSupported,
+            string? DefaultCamera, bool Detections3DSupported)> GetProperties(
             Struct? extra = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default) =>
-            throw new NotImplementedException("properties are not implemented");
+            ResourceName.Name == Unimplemented
+                ? throw new NotImplementedException("properties are not implemented")
+                : Task.FromResult<(bool, bool, bool, string?, bool)>((true, false, true, "default-cam", true));
     }
 }

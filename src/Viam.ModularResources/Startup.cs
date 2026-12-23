@@ -11,7 +11,14 @@ using Viam.Core.Resources.Components.PowerSensor;
 using Viam.Core.Resources.Components.Sensor;
 using Viam.Core.Resources.Components.Servo;
 using Viam.Core.Resources.Components.Switch;
+using Viam.Core.Resources.Services.DiscoveryService;
+using Viam.Core.Resources.Services.GenericService;
+using Viam.Core.Resources.Services.MLModelService;
+using Viam.Core.Resources.Services.MotionService;
+using Viam.Core.Resources.Services.NavigationService;
+using Viam.Core.Resources.Services.SlamService;
 using Viam.Core.Resources.Services.VisionService;
+using Viam.Core.Resources.Services.WorldStateStoreService;
 using Viam.ModularResources.GrpcServices;
 using ArmService = Viam.Core.Resources.Components.Arm.ArmService;
 using AudioInService = Viam.Core.Resources.Components.AudioIn.AudioInService;
@@ -56,8 +63,29 @@ namespace Viam.ModularResources
 
         private static void MapServiceGrpcServices(IEndpointRouteBuilder e)
         {
+            if (e.ServiceProvider.GetService<DiscoveryGrpcService>() != null)
+                e.MapGrpcService<DiscoveryGrpcService>();
+
+            if (e.ServiceProvider.GetService<GenericGrpcService>() != null)
+                e.MapGrpcService<GenericGrpcService>();
+
+            if (e.ServiceProvider.GetService<MLModelGrpcService>() != null)
+                e.MapGrpcService<MLModelGrpcService>();
+
+            if (e.ServiceProvider.GetService<MotionGrpcService>() != null)
+                e.MapGrpcService<MotionGrpcService>();
+
+            if (e.ServiceProvider.GetService<NavigationGrpcService>() != null)
+                e.MapGrpcService<NavigationGrpcService>();
+
+            if (e.ServiceProvider.GetService<SlamGrpcService>() != null)
+                e.MapGrpcService<SlamGrpcService>();
+
             if (e.ServiceProvider.GetService<VisionGrpcService>() != null)
                 e.MapGrpcService<VisionGrpcService>();
+
+            if (e.ServiceProvider.GetService<WorldStateStoreGrpcService>() != null)
+                e.MapGrpcService<WorldStateStoreGrpcService>();
         }
 
         private static void MapComponentGrpcServices(IEndpointRouteBuilder e)

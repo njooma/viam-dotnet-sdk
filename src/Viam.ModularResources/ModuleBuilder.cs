@@ -23,7 +23,14 @@ using Viam.Core.Resources.Components.PowerSensor;
 using Viam.Core.Resources.Components.Sensor;
 using Viam.Core.Resources.Components.Servo;
 using Viam.Core.Resources.Components.Switch;
+using Viam.Core.Resources.Services.DiscoveryService;
+using Viam.Core.Resources.Services.GenericService;
+using Viam.Core.Resources.Services.MLModelService;
+using Viam.Core.Resources.Services.MotionService;
+using Viam.Core.Resources.Services.NavigationService;
+using Viam.Core.Resources.Services.SlamService;
 using Viam.Core.Resources.Services.VisionService;
+using Viam.Core.Resources.Services.WorldStateStoreService;
 using Viam.ModularResources.Logging;
 
 namespace Viam.ModularResources
@@ -80,19 +87,26 @@ namespace Viam.ModularResources
             RegisterService<BoardService>();
             RegisterService<ButtonService>();
             RegisterService<CameraService>();
+            RegisterService<DiscoveryGrpcService>();
             RegisterService<EncoderService>();
             RegisterService<GantryService>();
+            RegisterService<GenericGrpcService>();
             RegisterService<GenericService>();
             RegisterService<GripperService>();
             RegisterService<InputControllerService>();
+            RegisterService<MLModelGrpcService>();
+            RegisterService<MotionGrpcService>();
             RegisterService<MotorService>();
             RegisterService<MovementSensorService>();
+            RegisterService<NavigationGrpcService>();
             RegisterService<PoseTrackerService>();
             RegisterService<PowerSensorService>();
             RegisterService<SensorService>();
             RegisterService<ServoService>();
+            RegisterService<SlamGrpcService>();
             RegisterService<SwitchService>();
             RegisterService<VisionGrpcService>();
+            RegisterService<WorldStateStoreGrpcService>();
         }
 
         /// <summary>
