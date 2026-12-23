@@ -1,20 +1,25 @@
-﻿using Viam.Robot.V1;
-using Viam.Net.Sdk.Core;
+using Microsoft.Extensions.Logging;
+
+using Viam.Client.Clients;
+using Viam.Client.Dialing;
 
 if (args.Length < 1)
 {
-    throw new ArgumentException("must supply grpc address");
+    throw new ArgumentException("must supply grpc address, e.g. http://localhost:8080");
 }
+
 var grpcAddress = args[0];
-
-var logger = NLog.LogManager.GetCurrentClassLogger();
-using (var dialer = new Dialer(logger))
+using var loggerFactory = LoggerFactory.Create(builder => builder.AddSimpleConsole(options =>
 {
-    var dialOpts = new DialOptions { Insecure = true };
+    options.SingleLine = true;
+}).SetMinimumLevel(LogLevel.Information));
+var logger = loggerFactory.CreateLogger<Program>();
 
-    using (var chan = await dialer.DialDirectGRPCAsync(grpcAddress, dialOpts))
-    {
-        var robotClient = new RobotService.RobotServiceClient(chan);
-        logger.Info(await robotClient.ResourceNamesAsync(new ResourceNamesRequest()));
-    }
-}
+// Dial the machine directly over gRPC, without WebRTC or credentials. An http:// address dials insecurely.
+var dialOpts = DialOptions.FromAddress(grpcAddress)
+    .WithLogging(loggerFactory)
+    .SetDisableWebRtc();
+
+await using var machine = await MachineClient.CreateFromDialOptions(dialOpts);
+var resourceNames = await machine.ResourceNamesAsync();
+logger.LogInformation("Resource Names: {ResourceNames}", string.Join(",", resourceNames.Select(x => x.Name)));
