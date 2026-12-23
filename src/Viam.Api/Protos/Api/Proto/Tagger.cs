@@ -41,14 +41,18 @@ namespace Viam.Api.Proto {
   }
   /// <summary>Holder for extension identifiers generated from the top level of tagger/v1/tagger.proto</summary>
   public static partial class TaggerExtensions {
-    /// <summary>
-    /// Multiple Tags can be spcified.
-    /// </summary>
+    /**
+     * <summary>
+     *  Multiple Tags can be spcified.
+     * </summary>
+     */
     public static readonly pb::Extension<global::Google.Protobuf.Reflection.FieldOptions, string> Tags =
       new pb::Extension<global::Google.Protobuf.Reflection.FieldOptions, string>(847939, pb::FieldCodec.ForString(6783514, ""));
-    /// <summary>
-    /// Multiple Tags can be spcified.
-    /// </summary>
+    /**
+     * <summary>
+     *  Multiple Tags can be spcified.
+     * </summary>
+     */
     public static readonly pb::Extension<global::Google.Protobuf.Reflection.OneofOptions, string> OneofTags =
       new pb::Extension<global::Google.Protobuf.Reflection.OneofOptions, string>(847939, pb::FieldCodec.ForString(6783514, ""));
   }

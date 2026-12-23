@@ -17,6 +17,7 @@ using Viam.Core.Logging;
 using Viam.Core.Utils;
 
 using static System.Net.Mime.MediaTypeNames;
+using GetPropertiesRequest = Viam.Component.Camera.V1.GetPropertiesRequest;
 
 namespace Viam.Core.Resources.Components.Camera
 {

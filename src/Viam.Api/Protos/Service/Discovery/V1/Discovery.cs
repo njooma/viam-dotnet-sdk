@@ -31,7 +31,7 @@ namespace Viam.Service.Discovery.V1 {
             "clJlc291cmNlc1JlcXVlc3QSEgoEbmFtZRgBIAEoCVIEbmFtZRItCgVleHRy",
             "YRhjIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhIlsKGURp",
             "c2NvdmVyUmVzb3VyY2VzUmVzcG9uc2USPgoLZGlzY292ZXJpZXMYASADKAsy",
-            "HC52aWFtLmFwcC52MS5Db21wb25lbnRDb25maWdSC2Rpc2NvdmVyaWVzMs8C",
+            "HC52aWFtLmFwcC52MS5Db21wb25lbnRDb25maWdSC2Rpc2NvdmVyaWVzMtwD",
             "ChBEaXNjb3ZlcnlTZXJ2aWNlEq0BChFEaXNjb3ZlclJlc291cmNlcxIzLnZp",
             "YW0uc2VydmljZS5kaXNjb3ZlcnkudjEuRGlzY292ZXJSZXNvdXJjZXNSZXF1",
             "ZXN0GjQudmlhbS5zZXJ2aWNlLmRpc2NvdmVyeS52MS5EaXNjb3ZlclJlc291",
@@ -39,12 +39,15 @@ namespace Viam.Service.Discovery.V1 {
             "YW1lfS9kaXNjb3ZlcnkSigEKCURvQ29tbWFuZBIgLnZpYW0uY29tbW9uLnYx",
             "LkRvQ29tbWFuZFJlcXVlc3QaIS52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRS",
             "ZXNwb25zZSI4gtPkkwIyIjAvdmlhbS9hcGkvdjEvc2VydmljZS9kaXNjb3Zl",
-            "cnkve25hbWV9L2RvX2NvbW1hbmRC2wEKHWNvbS52aWFtLnNlcnZpY2UuZGlz",
-            "Y292ZXJ5LnYxQg5EaXNjb3ZlcnlQcm90b1ABWiNnby52aWFtLmNvbS9hcGkv",
-            "c2VydmljZS9kaXNjb3ZleS92MaICA1ZTRKoCGVZpYW0uU2VydmljZS5EaXNj",
-            "b3ZlcnkuVjHKAhlWaWFtXFNlcnZpY2VcRGlzY292ZXJ5XFYx4gIlVmlhbVxT",
-            "ZXJ2aWNlXERpc2NvdmVyeVxWMVxHUEJNZXRhZGF0YeoCHFZpYW06OlNlcnZp",
-            "Y2U6OkRpc2NvdmVyeTo6VjFiBnByb3RvMw=="));
+            "cnkve25hbWV9L2RvX2NvbW1hbmQSigEKCUdldFN0YXR1cxIgLnZpYW0uY29t",
+            "bW9uLnYxLkdldFN0YXR1c1JlcXVlc3QaIS52aWFtLmNvbW1vbi52MS5HZXRT",
+            "dGF0dXNSZXNwb25zZSI4gtPkkwIyEjAvdmlhbS9hcGkvdjEvc2VydmljZS9k",
+            "aXNjb3Zlcnkve25hbWV9L2dldF9zdGF0dXNC2wEKHWNvbS52aWFtLnNlcnZp",
+            "Y2UuZGlzY292ZXJ5LnYxQg5EaXNjb3ZlcnlQcm90b1ABWiNnby52aWFtLmNv",
+            "bS9hcGkvc2VydmljZS9kaXNjb3ZleS92MaICA1ZTRKoCGVZpYW0uU2Vydmlj",
+            "ZS5EaXNjb3ZlcnkuVjHKAhlWaWFtXFNlcnZpY2VcRGlzY292ZXJ5XFYx4gIl",
+            "VmlhbVxTZXJ2aWNlXERpc2NvdmVyeVxWMVxHUEJNZXRhZGF0YeoCHFZpYW06",
+            "OlNlcnZpY2U6OkRpc2NvdmVyeTo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.App.V1.RobotReflection.Descriptor, global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -105,9 +108,11 @@ namespace Viam.Service.Discovery.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the discover service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the discover service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -120,9 +125,11 @@ namespace Viam.Service.Discovery.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -356,9 +363,11 @@ namespace Viam.Service.Discovery.V1 {
     private static readonly pb::FieldCodec<global::Viam.App.V1.ComponentConfig> _repeated_discoveries_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.App.V1.ComponentConfig.Parser);
     private readonly pbc::RepeatedField<global::Viam.App.V1.ComponentConfig> discoveries_ = new pbc::RepeatedField<global::Viam.App.V1.ComponentConfig>();
-    /// <summary>
-    /// list of ComponentConfigs that describe the components found by a discover service.
-    /// </summary>
+    /**
+     * <summary>
+     *  list of ComponentConfigs that describe the components found by a discover service.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.App.V1.ComponentConfig> Discoveries {

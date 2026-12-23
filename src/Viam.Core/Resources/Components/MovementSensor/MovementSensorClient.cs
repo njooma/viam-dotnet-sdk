@@ -13,6 +13,7 @@ using Viam.Core.Clients;
 using Viam.Core.Logging;
 using Viam.Api;
 using Viam.Api.Resources;
+using GetPropertiesRequest = Viam.Component.Movementsensor.V1.GetPropertiesRequest;
 
 namespace Viam.Core.Resources.Components.MovementSensor
 {

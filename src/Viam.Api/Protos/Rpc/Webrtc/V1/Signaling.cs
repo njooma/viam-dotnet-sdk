@@ -33,109 +33,264 @@ namespace Proto.Rpc.Webrtc.V1 {
             "ChF1c2VybmFtZV9mcmFnbWVudBgEIAEoCUgCUhB1c2VybmFtZUZyYWdtZW50",
             "iAEBQgoKCF9zZHBfbWlkQhIKEF9zZHBtX2xpbmVfaW5kZXhCFAoSX3VzZXJu",
             "YW1lX2ZyYWdtZW50IkgKC0NhbGxSZXF1ZXN0EhAKA3NkcBgBIAEoCVIDc2Rw",
-            "EicKD2Rpc2FibGVfdHJpY2tsZRgCIAEoCFIOZGlzYWJsZVRyaWNrbGUiKQoV",
-            "Q2FsbFJlc3BvbnNlSW5pdFN0YWdlEhAKA3NkcBgBIAEoCVIDc2RwIloKF0Nh",
-            "bGxSZXNwb25zZVVwZGF0ZVN0YWdlEj8KCWNhbmRpZGF0ZRgBIAEoCzIhLnBy",
-            "b3RvLnJwYy53ZWJydGMudjEuSUNFQ2FuZGlkYXRlUgljYW5kaWRhdGUitQEK",
-            "DENhbGxSZXNwb25zZRISCgR1dWlkGAEgASgJUgR1dWlkEkAKBGluaXQYAiAB",
-            "KAsyKi5wcm90by5ycGMud2VicnRjLnYxLkNhbGxSZXNwb25zZUluaXRTdGFn",
-            "ZUgAUgRpbml0EkYKBnVwZGF0ZRgDIAEoCzIsLnByb3RvLnJwYy53ZWJydGMu",
-            "djEuQ2FsbFJlc3BvbnNlVXBkYXRlU3RhZ2VIAFIGdXBkYXRlQgcKBXN0YWdl",
-            "IrYBChFDYWxsVXBkYXRlUmVxdWVzdBISCgR1dWlkGAEgASgJUgR1dWlkEkEK",
-            "CWNhbmRpZGF0ZRgCIAEoCzIhLnByb3RvLnJwYy53ZWJydGMudjEuSUNFQ2Fu",
-            "ZGlkYXRlSABSCWNhbmRpZGF0ZRIUCgRkb25lGAMgASgISABSBGRvbmUSKgoF",
-            "ZXJyb3IYBCABKAsyEi5nb29nbGUucnBjLlN0YXR1c0gAUgVlcnJvckIICgZ1",
-            "cGRhdGUiFAoSQ2FsbFVwZGF0ZVJlc3BvbnNlIlsKCUlDRVNlcnZlchISCgR1",
-            "cmxzGAEgAygJUgR1cmxzEhoKCHVzZXJuYW1lGAIgASgJUgh1c2VybmFtZRIe",
-            "CgpjcmVkZW50aWFsGAMgASgJUgpjcmVkZW50aWFsIo0BCgxXZWJSVENDb25m",
-            "aWcSVAoWYWRkaXRpb25hbF9pY2Vfc2VydmVycxgBIAMoCzIeLnByb3RvLnJw",
-            "Yy53ZWJydGMudjEuSUNFU2VydmVyUhRhZGRpdGlvbmFsSWNlU2VydmVycxIn",
-            "Cg9kaXNhYmxlX3RyaWNrbGUYAiABKAhSDmRpc2FibGVUcmlja2xlIsABChZB",
-            "bnN3ZXJSZXF1ZXN0SW5pdFN0YWdlEhAKA3NkcBgBIAEoCVIDc2RwEkoKD29w",
-            "dGlvbmFsX2NvbmZpZxgCIAEoCzIhLnByb3RvLnJwYy53ZWJydGMudjEuV2Vi",
-            "UlRDQ29uZmlnUg5vcHRpb25hbENvbmZpZxI7CghkZWFkbGluZRgDIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBIAFIIZGVhZGxpbmWIAQFCCwoJ",
-            "X2RlYWRsaW5lIlsKGEFuc3dlclJlcXVlc3RVcGRhdGVTdGFnZRI/CgljYW5k",
+            "EicKD2Rpc2FibGVfdHJpY2tsZRgCIAEoCFIOZGlzYWJsZVRyaWNrbGUiZgoV",
+            "Q2FsbFJlc3BvbnNlSW5pdFN0YWdlEhAKA3NkcBgBIAEoCVIDc2RwEjsKGm11",
+            "c3RfYXV0aF9hZ2FpbnN0X2Fuc3dlcmVyGAIgASgIUhdtdXN0QXV0aEFnYWlu",
+            "c3RBbnN3ZXJlciJaChdDYWxsUmVzcG9uc2VVcGRhdGVTdGFnZRI/CgljYW5k",
             "aWRhdGUYASABKAsyIS5wcm90by5ycGMud2VicnRjLnYxLklDRUNhbmRpZGF0",
-            "ZVIJY2FuZGlkYXRlIhgKFkFuc3dlclJlcXVlc3REb25lU3RhZ2UiRQoXQW5z",
-            "d2VyUmVxdWVzdEVycm9yU3RhZ2USKgoGc3RhdHVzGAEgASgLMhIuZ29vZ2xl",
-            "LnJwYy5TdGF0dXNSBnN0YXR1cyIdChtBbnN3ZXJSZXF1ZXN0SGVhcnRiZWF0",
-            "U3RhZ2UikwMKDUFuc3dlclJlcXVlc3QSEgoEdXVpZBgBIAEoCVIEdXVpZBJB",
-            "CgRpbml0GAIgASgLMisucHJvdG8ucnBjLndlYnJ0Yy52MS5BbnN3ZXJSZXF1",
-            "ZXN0SW5pdFN0YWdlSABSBGluaXQSRwoGdXBkYXRlGAMgASgLMi0ucHJvdG8u",
-            "cnBjLndlYnJ0Yy52MS5BbnN3ZXJSZXF1ZXN0VXBkYXRlU3RhZ2VIAFIGdXBk",
-            "YXRlEkEKBGRvbmUYBCABKAsyKy5wcm90by5ycGMud2VicnRjLnYxLkFuc3dl",
-            "clJlcXVlc3REb25lU3RhZ2VIAFIEZG9uZRJECgVlcnJvchgFIAEoCzIsLnBy",
-            "b3RvLnJwYy53ZWJydGMudjEuQW5zd2VyUmVxdWVzdEVycm9yU3RhZ2VIAFIF",
-            "ZXJyb3ISUAoJaGVhcnRiZWF0GAYgASgLMjAucHJvdG8ucnBjLndlYnJ0Yy52",
-            "MS5BbnN3ZXJSZXF1ZXN0SGVhcnRiZWF0U3RhZ2VIAFIJaGVhcnRiZWF0QgcK",
-            "BXN0YWdlIisKF0Fuc3dlclJlc3BvbnNlSW5pdFN0YWdlEhAKA3NkcBgBIAEo",
-            "CVIDc2RwIlwKGUFuc3dlclJlc3BvbnNlVXBkYXRlU3RhZ2USPwoJY2FuZGlk",
-            "YXRlGAEgASgLMiEucHJvdG8ucnBjLndlYnJ0Yy52MS5JQ0VDYW5kaWRhdGVS",
-            "CWNhbmRpZGF0ZSIZChdBbnN3ZXJSZXNwb25zZURvbmVTdGFnZSJGChhBbnN3",
-            "ZXJSZXNwb25zZUVycm9yU3RhZ2USKgoGc3RhdHVzGAEgASgLMhIuZ29vZ2xl",
-            "LnJwYy5TdGF0dXNSBnN0YXR1cyLGAgoOQW5zd2VyUmVzcG9uc2USEgoEdXVp",
-            "ZBgBIAEoCVIEdXVpZBJCCgRpbml0GAIgASgLMiwucHJvdG8ucnBjLndlYnJ0",
-            "Yy52MS5BbnN3ZXJSZXNwb25zZUluaXRTdGFnZUgAUgRpbml0EkgKBnVwZGF0",
-            "ZRgDIAEoCzIuLnByb3RvLnJwYy53ZWJydGMudjEuQW5zd2VyUmVzcG9uc2VV",
-            "cGRhdGVTdGFnZUgAUgZ1cGRhdGUSQgoEZG9uZRgEIAEoCzIsLnByb3RvLnJw",
-            "Yy53ZWJydGMudjEuQW5zd2VyUmVzcG9uc2VEb25lU3RhZ2VIAFIEZG9uZRJF",
-            "CgVlcnJvchgFIAEoCzItLnByb3RvLnJwYy53ZWJydGMudjEuQW5zd2VyUmVz",
-            "cG9uc2VFcnJvclN0YWdlSABSBWVycm9yQgcKBXN0YWdlIh0KG09wdGlvbmFs",
-            "V2ViUlRDQ29uZmlnUmVxdWVzdCJZChxPcHRpb25hbFdlYlJUQ0NvbmZpZ1Jl",
-            "c3BvbnNlEjkKBmNvbmZpZxgBIAEoCzIhLnByb3RvLnJwYy53ZWJydGMudjEu",
-            "V2ViUlRDQ29uZmlnUgZjb25maWcyhgQKEFNpZ25hbGluZ1NlcnZpY2USagoE",
-            "Q2FsbBIgLnByb3RvLnJwYy53ZWJydGMudjEuQ2FsbFJlcXVlc3QaIS5wcm90",
-            "by5ycGMud2VicnRjLnYxLkNhbGxSZXNwb25zZSIbgtPkkwIVIhMvcnBjL3dl",
-            "YnJ0Yy92MS9jYWxsMAESgQEKCkNhbGxVcGRhdGUSJi5wcm90by5ycGMud2Vi",
-            "cnRjLnYxLkNhbGxVcGRhdGVSZXF1ZXN0GicucHJvdG8ucnBjLndlYnJ0Yy52",
-            "MS5DYWxsVXBkYXRlUmVzcG9uc2UiIoLT5JMCHBoaL3JwYy93ZWJydGMvdjEv",
-            "Y2FsbF91cGRhdGUSVQoGQW5zd2VyEiMucHJvdG8ucnBjLndlYnJ0Yy52MS5B",
-            "bnN3ZXJSZXNwb25zZRoiLnByb3RvLnJwYy53ZWJydGMudjEuQW5zd2VyUmVx",
-            "dWVzdCgBMAESqgEKFE9wdGlvbmFsV2ViUlRDQ29uZmlnEjAucHJvdG8ucnBj",
-            "LndlYnJ0Yy52MS5PcHRpb25hbFdlYlJUQ0NvbmZpZ1JlcXVlc3QaMS5wcm90",
-            "by5ycGMud2VicnRjLnYxLk9wdGlvbmFsV2ViUlRDQ29uZmlnUmVzcG9uc2Ui",
-            "LYLT5JMCJxIlL3JwYy93ZWJydGMvdjEvb3B0aW9uYWxfd2VicnRjX2NvbmZp",
-            "Z0K/AQoXY29tLnByb3RvLnJwYy53ZWJydGMudjFCDlNpZ25hbGluZ1Byb3Rv",
-            "UAFaJWdvLnZpYW0uY29tL3V0aWxzL3Byb3RvL3JwYy93ZWJydGMvdjGiAgNQ",
-            "UleqAhNQcm90by5ScGMuV2VicnRjLlYxygITUHJvdG9cUnBjXFdlYnJ0Y1xW",
-            "MeICH1Byb3RvXFJwY1xXZWJydGNcVjFcR1BCTWV0YWRhdGHqAhZQcm90bzo6",
-            "UnBjOjpXZWJydGM6OlYxYgZwcm90bzM="));
+            "ZVIJY2FuZGlkYXRlIrUBCgxDYWxsUmVzcG9uc2USEgoEdXVpZBgBIAEoCVIE",
+            "dXVpZBJACgRpbml0GAIgASgLMioucHJvdG8ucnBjLndlYnJ0Yy52MS5DYWxs",
+            "UmVzcG9uc2VJbml0U3RhZ2VIAFIEaW5pdBJGCgZ1cGRhdGUYAyABKAsyLC5w",
+            "cm90by5ycGMud2VicnRjLnYxLkNhbGxSZXNwb25zZVVwZGF0ZVN0YWdlSABS",
+            "BnVwZGF0ZUIHCgVzdGFnZSK2AQoRQ2FsbFVwZGF0ZVJlcXVlc3QSEgoEdXVp",
+            "ZBgBIAEoCVIEdXVpZBJBCgljYW5kaWRhdGUYAiABKAsyIS5wcm90by5ycGMu",
+            "d2VicnRjLnYxLklDRUNhbmRpZGF0ZUgAUgljYW5kaWRhdGUSFAoEZG9uZRgD",
+            "IAEoCEgAUgRkb25lEioKBWVycm9yGAQgASgLMhIuZ29vZ2xlLnJwYy5TdGF0",
+            "dXNIAFIFZXJyb3JCCAoGdXBkYXRlIhQKEkNhbGxVcGRhdGVSZXNwb25zZSJb",
+            "CglJQ0VTZXJ2ZXISEgoEdXJscxgBIAMoCVIEdXJscxIaCgh1c2VybmFtZRgC",
+            "IAEoCVIIdXNlcm5hbWUSHgoKY3JlZGVudGlhbBgDIAEoCVIKY3JlZGVudGlh",
+            "bCKNAQoMV2ViUlRDQ29uZmlnElQKFmFkZGl0aW9uYWxfaWNlX3NlcnZlcnMY",
+            "ASADKAsyHi5wcm90by5ycGMud2VicnRjLnYxLklDRVNlcnZlclIUYWRkaXRp",
+            "b25hbEljZVNlcnZlcnMSJwoPZGlzYWJsZV90cmlja2xlGAIgASgIUg5kaXNh",
+            "YmxlVHJpY2tsZSLWAwoWQW5zd2VyUmVxdWVzdEluaXRTdGFnZRIQCgNzZHAY",
+            "ASABKAlSA3NkcBJKCg9vcHRpb25hbF9jb25maWcYAiABKAsyIS5wcm90by5y",
+            "cGMud2VicnRjLnYxLldlYlJUQ0NvbmZpZ1IOb3B0aW9uYWxDb25maWcSOwoI",
+            "ZGVhZGxpbmUYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wSABS",
+            "CGRlYWRsaW5liAEBEiwKEmNhbGxlcl9hdXRoX2VudGl0eRgEIAEoCVIQY2Fs",
+            "bGVyQXV0aEVudGl0eRJ1ChRjYWxsZXJfYXV0aF9tZXRhZGF0YRgFIAMoCzJD",
+            "LnByb3RvLnJwYy53ZWJydGMudjEuQW5zd2VyUmVxdWVzdEluaXRTdGFnZS5D",
+            "YWxsZXJBdXRoTWV0YWRhdGFFbnRyeVISY2FsbGVyQXV0aE1ldGFkYXRhEigK",
+            "EG11c3RfYXV0aF9jYWxsZXIYBiABKAhSDm11c3RBdXRoQ2FsbGVyGkUKF0Nh",
+            "bGxlckF1dGhNZXRhZGF0YUVudHJ5EhAKA2tleRgBIAEoCVIDa2V5EhQKBXZh",
+            "bHVlGAIgASgJUgV2YWx1ZToCOAFCCwoJX2RlYWRsaW5lIlsKGEFuc3dlclJl",
+            "cXVlc3RVcGRhdGVTdGFnZRI/CgljYW5kaWRhdGUYASABKAsyIS5wcm90by5y",
+            "cGMud2VicnRjLnYxLklDRUNhbmRpZGF0ZVIJY2FuZGlkYXRlIhgKFkFuc3dl",
+            "clJlcXVlc3REb25lU3RhZ2UiRQoXQW5zd2VyUmVxdWVzdEVycm9yU3RhZ2US",
+            "KgoGc3RhdHVzGAEgASgLMhIuZ29vZ2xlLnJwYy5TdGF0dXNSBnN0YXR1cyId",
+            "ChtBbnN3ZXJSZXF1ZXN0SGVhcnRiZWF0U3RhZ2UikwMKDUFuc3dlclJlcXVl",
+            "c3QSEgoEdXVpZBgBIAEoCVIEdXVpZBJBCgRpbml0GAIgASgLMisucHJvdG8u",
+            "cnBjLndlYnJ0Yy52MS5BbnN3ZXJSZXF1ZXN0SW5pdFN0YWdlSABSBGluaXQS",
+            "RwoGdXBkYXRlGAMgASgLMi0ucHJvdG8ucnBjLndlYnJ0Yy52MS5BbnN3ZXJS",
+            "ZXF1ZXN0VXBkYXRlU3RhZ2VIAFIGdXBkYXRlEkEKBGRvbmUYBCABKAsyKy5w",
+            "cm90by5ycGMud2VicnRjLnYxLkFuc3dlclJlcXVlc3REb25lU3RhZ2VIAFIE",
+            "ZG9uZRJECgVlcnJvchgFIAEoCzIsLnByb3RvLnJwYy53ZWJydGMudjEuQW5z",
+            "d2VyUmVxdWVzdEVycm9yU3RhZ2VIAFIFZXJyb3ISUAoJaGVhcnRiZWF0GAYg",
+            "ASgLMjAucHJvdG8ucnBjLndlYnJ0Yy52MS5BbnN3ZXJSZXF1ZXN0SGVhcnRi",
+            "ZWF0U3RhZ2VIAFIJaGVhcnRiZWF0QgcKBXN0YWdlIlUKF0Fuc3dlclJlc3Bv",
+            "bnNlSW5pdFN0YWdlEhAKA3NkcBgBIAEoCVIDc2RwEigKEGNhbl9hdXRoX2Nh",
+            "bGxlcnMYAiABKAhSDmNhbkF1dGhDYWxsZXJzIlwKGUFuc3dlclJlc3BvbnNl",
+            "VXBkYXRlU3RhZ2USPwoJY2FuZGlkYXRlGAEgASgLMiEucHJvdG8ucnBjLndl",
+            "YnJ0Yy52MS5JQ0VDYW5kaWRhdGVSCWNhbmRpZGF0ZSIZChdBbnN3ZXJSZXNw",
+            "b25zZURvbmVTdGFnZSJGChhBbnN3ZXJSZXNwb25zZUVycm9yU3RhZ2USKgoG",
+            "c3RhdHVzGAEgASgLMhIuZ29vZ2xlLnJwYy5TdGF0dXNSBnN0YXR1cyLGAgoO",
+            "QW5zd2VyUmVzcG9uc2USEgoEdXVpZBgBIAEoCVIEdXVpZBJCCgRpbml0GAIg",
+            "ASgLMiwucHJvdG8ucnBjLndlYnJ0Yy52MS5BbnN3ZXJSZXNwb25zZUluaXRT",
+            "dGFnZUgAUgRpbml0EkgKBnVwZGF0ZRgDIAEoCzIuLnByb3RvLnJwYy53ZWJy",
+            "dGMudjEuQW5zd2VyUmVzcG9uc2VVcGRhdGVTdGFnZUgAUgZ1cGRhdGUSQgoE",
+            "ZG9uZRgEIAEoCzIsLnByb3RvLnJwYy53ZWJydGMudjEuQW5zd2VyUmVzcG9u",
+            "c2VEb25lU3RhZ2VIAFIEZG9uZRJFCgVlcnJvchgFIAEoCzItLnByb3RvLnJw",
+            "Yy53ZWJydGMudjEuQW5zd2VyUmVzcG9uc2VFcnJvclN0YWdlSABSBWVycm9y",
+            "QgcKBXN0YWdlIh0KG09wdGlvbmFsV2ViUlRDQ29uZmlnUmVxdWVzdCJZChxP",
+            "cHRpb25hbFdlYlJUQ0NvbmZpZ1Jlc3BvbnNlEjkKBmNvbmZpZxgBIAEoCzIh",
+            "LnByb3RvLnJwYy53ZWJydGMudjEuV2ViUlRDQ29uZmlnUgZjb25maWcidQoT",
+            "Q29ubmVjdGlvbkNhbmRpZGF0ZRI5CgR0eXBlGAEgASgOMiUucHJvdG8ucnBj",
+            "LndlYnJ0Yy52MS5JQ0VDYW5kaWRhdGVUeXBlUgR0eXBlEiMKDXJlbGF5X2Fk",
+            "ZHJlc3MYAiABKAlSDHJlbGF5QWRkcmVzcyKBAwofUmVwb3J0Q29ubmVjdGlv",
+            "bk1ldGFkYXRhUmVxdWVzdBI+CgVsb2NhbBgBIAEoCzIoLnByb3RvLnJwYy53",
+            "ZWJydGMudjEuQ29ubmVjdGlvbkNhbmRpZGF0ZVIFbG9jYWwSQAoGcmVtb3Rl",
+            "GAIgASgLMigucHJvdG8ucnBjLndlYnJ0Yy52MS5Db25uZWN0aW9uQ2FuZGlk",
+            "YXRlUgZyZW1vdGUSQwoNcmVhY2hlZF9zdGFnZRgDIAEoDjIeLnByb3RvLnJw",
+            "Yy53ZWJydGMudjEuRGlhbFN0YWdlUgxyZWFjaGVkU3RhZ2USHwoLZHVyYXRp",
+            "b25fbXMYBCABKA1SCmR1cmF0aW9uTXMSUwoOc2lnbmFsaW5nX3BhdGgYBSAB",
+            "KA4yLC5wcm90by5ycGMud2VicnRjLnYxLkNvbm5lY3Rpb25TaWduYWxpbmdQ",
+            "YXRoUg1zaWduYWxpbmdQYXRoEiEKDGZhaWx1cmVfY29kZRgGIAEoBVILZmFp",
+            "bHVyZUNvZGUiIgogUmVwb3J0Q29ubmVjdGlvbk1ldGFkYXRhUmVzcG9uc2Uq",
+            "jgEKEElDRUNhbmRpZGF0ZVR5cGUSIgoeSUNFX0NBTkRJREFURV9UWVBFX1VO",
+            "U1BFQ0lGSUVEEAASGwoXSUNFX0NBTkRJREFURV9UWVBFX0hPU1QQARIbChdJ",
+            "Q0VfQ0FORElEQVRFX1RZUEVfU1RVThACEhwKGElDRV9DQU5ESURBVEVfVFlQ",
+            "RV9SRUxBWRADKvgBCglEaWFsU3RhZ2USGgoWRElBTF9TVEFHRV9VTlNQRUNJ",
+            "RklFRBAAEiIKHkRJQUxfU1RBR0VfU0lHTkFMSU5HX0NPTk5FQ1RFRBABEh0K",
+            "GURJQUxfU1RBR0VfQ09ORklHX0ZFVENIRUQQAhIZChVESUFMX1NUQUdFX09G",
+            "RkVSX1NFTlQQAxIeChpESUFMX1NUQUdFX0FOU1dFUl9SRUNFSVZFRBAEEhwK",
+            "GERJQUxfU1RBR0VfSUNFX0NPTk5FQ1RFRBAFEh0KGURJQUxfU1RBR0VfRFRM",
+            "U19DT05ORUNURUQQBhIUChBESUFMX1NUQUdFX1JFQURZEAcqwQEKF0Nvbm5l",
+            "Y3Rpb25TaWduYWxpbmdQYXRoEikKJUNPTk5FQ1RJT05fU0lHTkFMSU5HX1BB",
+            "VEhfVU5TUEVDSUZJRUQQABIsCihDT05ORUNUSU9OX1NJR05BTElOR19QQVRI",
+            "X0NMT1VEX1NJR05BTEVEEAESKAokQ09OTkVDVElPTl9TSUdOQUxJTkdfUEFU",
+            "SF9NRE5TX0xPQ0FMEAISIwofQ09OTkVDVElPTl9TSUdOQUxJTkdfUEFUSF9M",
+            "T0NBTBADMsMFChBTaWduYWxpbmdTZXJ2aWNlEmoKBENhbGwSIC5wcm90by5y",
+            "cGMud2VicnRjLnYxLkNhbGxSZXF1ZXN0GiEucHJvdG8ucnBjLndlYnJ0Yy52",
+            "MS5DYWxsUmVzcG9uc2UiG4LT5JMCFSITL3JwYy93ZWJydGMvdjEvY2FsbDAB",
+            "EoEBCgpDYWxsVXBkYXRlEiYucHJvdG8ucnBjLndlYnJ0Yy52MS5DYWxsVXBk",
+            "YXRlUmVxdWVzdBonLnByb3RvLnJwYy53ZWJydGMudjEuQ2FsbFVwZGF0ZVJl",
+            "c3BvbnNlIiKC0+STAhwaGi9ycGMvd2VicnRjL3YxL2NhbGxfdXBkYXRlElUK",
+            "BkFuc3dlchIjLnByb3RvLnJwYy53ZWJydGMudjEuQW5zd2VyUmVzcG9uc2Ua",
+            "Ii5wcm90by5ycGMud2VicnRjLnYxLkFuc3dlclJlcXVlc3QoATABEqoBChRP",
+            "cHRpb25hbFdlYlJUQ0NvbmZpZxIwLnByb3RvLnJwYy53ZWJydGMudjEuT3B0",
+            "aW9uYWxXZWJSVENDb25maWdSZXF1ZXN0GjEucHJvdG8ucnBjLndlYnJ0Yy52",
+            "MS5PcHRpb25hbFdlYlJUQ0NvbmZpZ1Jlc3BvbnNlIi2C0+STAicSJS9ycGMv",
+            "d2VicnRjL3YxL29wdGlvbmFsX3dlYnJ0Y19jb25maWcSugEKGFJlcG9ydENv",
+            "bm5lY3Rpb25NZXRhZGF0YRI0LnByb3RvLnJwYy53ZWJydGMudjEuUmVwb3J0",
+            "Q29ubmVjdGlvbk1ldGFkYXRhUmVxdWVzdBo1LnByb3RvLnJwYy53ZWJydGMu",
+            "djEuUmVwb3J0Q29ubmVjdGlvbk1ldGFkYXRhUmVzcG9uc2UiMYLT5JMCKyIp",
+            "L3JwYy93ZWJydGMvdjEvcmVwb3J0X2Nvbm5lY3Rpb25fbWV0YWRhdGFCvwEK",
+            "F2NvbS5wcm90by5ycGMud2VicnRjLnYxQg5TaWduYWxpbmdQcm90b1ABWiVn",
+            "by52aWFtLmNvbS91dGlscy9wcm90by9ycGMvd2VicnRjL3YxogIDUFJXqgIT",
+            "UHJvdG8uUnBjLldlYnJ0Yy5WMcoCE1Byb3RvXFJwY1xXZWJydGNcVjHiAh9Q",
+            "cm90b1xScGNcV2VicnRjXFYxXEdQQk1ldGFkYXRh6gIWUHJvdG86OlJwYzo6",
+            "V2VicnRjOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
+          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Proto.Rpc.Webrtc.V1.ICECandidateType), typeof(global::Proto.Rpc.Webrtc.V1.DialStage), typeof(global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.ICECandidate), global::Proto.Rpc.Webrtc.V1.ICECandidate.Parser, new[]{ "Candidate", "SdpMid", "SdpmLineIndex", "UsernameFragment" }, new[]{ "SdpMid", "SdpmLineIndex", "UsernameFragment" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.CallRequest), global::Proto.Rpc.Webrtc.V1.CallRequest.Parser, new[]{ "Sdp", "DisableTrickle" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.CallResponseInitStage), global::Proto.Rpc.Webrtc.V1.CallResponseInitStage.Parser, new[]{ "Sdp" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.CallResponseInitStage), global::Proto.Rpc.Webrtc.V1.CallResponseInitStage.Parser, new[]{ "Sdp", "MustAuthAgainstAnswerer" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.CallResponseUpdateStage), global::Proto.Rpc.Webrtc.V1.CallResponseUpdateStage.Parser, new[]{ "Candidate" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.CallResponse), global::Proto.Rpc.Webrtc.V1.CallResponse.Parser, new[]{ "Uuid", "Init", "Update" }, new[]{ "Stage" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.CallUpdateRequest), global::Proto.Rpc.Webrtc.V1.CallUpdateRequest.Parser, new[]{ "Uuid", "Candidate", "Done", "Error" }, new[]{ "Update" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.CallUpdateResponse), global::Proto.Rpc.Webrtc.V1.CallUpdateResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.ICEServer), global::Proto.Rpc.Webrtc.V1.ICEServer.Parser, new[]{ "Urls", "Username", "Credential" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.WebRTCConfig), global::Proto.Rpc.Webrtc.V1.WebRTCConfig.Parser, new[]{ "AdditionalIceServers", "DisableTrickle" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerRequestInitStage), global::Proto.Rpc.Webrtc.V1.AnswerRequestInitStage.Parser, new[]{ "Sdp", "OptionalConfig", "Deadline" }, new[]{ "Deadline" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerRequestInitStage), global::Proto.Rpc.Webrtc.V1.AnswerRequestInitStage.Parser, new[]{ "Sdp", "OptionalConfig", "Deadline", "CallerAuthEntity", "CallerAuthMetadata", "MustAuthCaller" }, new[]{ "Deadline" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerRequestUpdateStage), global::Proto.Rpc.Webrtc.V1.AnswerRequestUpdateStage.Parser, new[]{ "Candidate" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerRequestDoneStage), global::Proto.Rpc.Webrtc.V1.AnswerRequestDoneStage.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerRequestErrorStage), global::Proto.Rpc.Webrtc.V1.AnswerRequestErrorStage.Parser, new[]{ "Status" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerRequestHeartbeatStage), global::Proto.Rpc.Webrtc.V1.AnswerRequestHeartbeatStage.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerRequest), global::Proto.Rpc.Webrtc.V1.AnswerRequest.Parser, new[]{ "Uuid", "Init", "Update", "Done", "Error", "Heartbeat" }, new[]{ "Stage" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerResponseInitStage), global::Proto.Rpc.Webrtc.V1.AnswerResponseInitStage.Parser, new[]{ "Sdp" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerResponseInitStage), global::Proto.Rpc.Webrtc.V1.AnswerResponseInitStage.Parser, new[]{ "Sdp", "CanAuthCallers" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerResponseUpdateStage), global::Proto.Rpc.Webrtc.V1.AnswerResponseUpdateStage.Parser, new[]{ "Candidate" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerResponseDoneStage), global::Proto.Rpc.Webrtc.V1.AnswerResponseDoneStage.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerResponseErrorStage), global::Proto.Rpc.Webrtc.V1.AnswerResponseErrorStage.Parser, new[]{ "Status" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.AnswerResponse), global::Proto.Rpc.Webrtc.V1.AnswerResponse.Parser, new[]{ "Uuid", "Init", "Update", "Done", "Error" }, new[]{ "Stage" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigRequest), global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigRequest.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse), global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse.Parser, new[]{ "Config" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse), global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse.Parser, new[]{ "Config" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.ConnectionCandidate), global::Proto.Rpc.Webrtc.V1.ConnectionCandidate.Parser, new[]{ "Type", "RelayAddress" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest), global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest.Parser, new[]{ "Local", "Remote", "ReachedStage", "DurationMs", "SignalingPath", "FailureCode" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse), global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse.Parser, null, null, null, null, null)
           }));
     }
     #endregion
 
   }
+  #region Enums
+  /**
+   * <summary>
+   *  ICECandidateType represents the type of ICE candidate selected for a WebRTC connection.
+   *  The signaling server further classifies RELAY by relay server specific provider from the address.
+   * </summary>
+   */
+  public enum ICECandidateType {
+    [pbr::OriginalName("ICE_CANDIDATE_TYPE_UNSPECIFIED")] Unspecified = 0,
+    /**
+     * <summary>
+     *  ICE_CANDIDATE_TYPE_HOST indicates a direct connection was established.
+     * </summary>
+     */
+    [pbr::OriginalName("ICE_CANDIDATE_TYPE_HOST")] Host = 1,
+    /**
+     * <summary>
+     *  ICE_CANDIDATE_TYPE_STUN indicates a STUN-assisted connection was established.
+     * </summary>
+     */
+    [pbr::OriginalName("ICE_CANDIDATE_TYPE_STUN")] Stun = 2,
+    /**
+     * <summary>
+     *  ICE_CANDIDATE_TYPE_RELAY indicates a TURN relay candidate was selected.
+     * </summary>
+     */
+    [pbr::OriginalName("ICE_CANDIDATE_TYPE_RELAY")] Relay = 3,
+  }
+
+  /**
+   * <summary>
+   *  DialStage is the furthest checkpoint a WebRTC dial reached. READY means the dial succeeded; any
+   *  earlier value is the stage at which a failed dial stopped.
+   * </summary>
+   */
+  public enum DialStage {
+    [pbr::OriginalName("DIAL_STAGE_UNSPECIFIED")] Unspecified = 0,
+    /**
+     * <summary>
+     *  DIAL_STAGE_SIGNALING_CONNECTED: the signaling channel was established.
+     * </summary>
+     */
+    [pbr::OriginalName("DIAL_STAGE_SIGNALING_CONNECTED")] SignalingConnected = 1,
+    /**
+     * <summary>
+     *  DIAL_STAGE_CONFIG_FETCHED: ICE/TURN configuration was fetched from the signaling server.
+     * </summary>
+     */
+    [pbr::OriginalName("DIAL_STAGE_CONFIG_FETCHED")] ConfigFetched = 2,
+    /**
+     * <summary>
+     *  DIAL_STAGE_OFFER_SENT: the SDP offer was sent to the signaling server (the Call was accepted).
+     * </summary>
+     */
+    [pbr::OriginalName("DIAL_STAGE_OFFER_SENT")] OfferSent = 3,
+    /**
+     * <summary>
+     *  DIAL_STAGE_ANSWER_RECEIVED: the answerer's SDP answer was received and applied.
+     * </summary>
+     */
+    [pbr::OriginalName("DIAL_STAGE_ANSWER_RECEIVED")] AnswerReceived = 4,
+    /**
+     * <summary>
+     *  DIAL_STAGE_ICE_CONNECTED: ICE connectivity was established (a candidate pair connected).
+     * </summary>
+     */
+    [pbr::OriginalName("DIAL_STAGE_ICE_CONNECTED")] IceConnected = 5,
+    /**
+     * <summary>
+     *  DIAL_STAGE_DTLS_CONNECTED: the DTLS handshake completed (peer connection connected) but the
+     *  data channel is not yet open.
+     * </summary>
+     */
+    [pbr::OriginalName("DIAL_STAGE_DTLS_CONNECTED")] DtlsConnected = 6,
+    /**
+     * <summary>
+     *  DIAL_STAGE_READY: the connection is fully ready (data channel open). This is success.
+     * </summary>
+     */
+    [pbr::OriginalName("DIAL_STAGE_READY")] Ready = 7,
+  }
+
+  /**
+   * <summary>
+   *  ConnectionSignalingPath is how a WebRTC dial was signaled, derived from the signaling address.
+   * </summary>
+   */
+  public enum ConnectionSignalingPath {
+    [pbr::OriginalName("CONNECTION_SIGNALING_PATH_UNSPECIFIED")] Unspecified = 0,
+    /**
+     * <summary>
+     *  CONNECTION_SIGNALING_PATH_CLOUD_SIGNALED: signaled through app's signaling server.
+     * </summary>
+     */
+    [pbr::OriginalName("CONNECTION_SIGNALING_PATH_CLOUD_SIGNALED")] CloudSignaled = 1,
+    /**
+     * <summary>
+     *  CONNECTION_SIGNALING_PATH_MDNS_LOCAL: signaled over an mDNS-discovered local-network path.
+     * </summary>
+     */
+    [pbr::OriginalName("CONNECTION_SIGNALING_PATH_MDNS_LOCAL")] MdnsLocal = 2,
+    /**
+     * <summary>
+     *  CONNECTION_SIGNALING_PATH_LOCAL: signaled through a loopback/private-address signaling server
+     *  (e.g. a machine's own signaling server) without mDNS discovery.
+     * </summary>
+     */
+    [pbr::OriginalName("CONNECTION_SIGNALING_PATH_LOCAL")] Local = 3,
+  }
+
+  #endregion
+
   #region Messages
-  /// <summary>
-  /// ICECandidate represents an ICE candidate.
-  /// From https://github.com/pion/webrtc/blob/5f6baf73255598a7b4a7c9400bb0381acc9aa3dc/icecandidateinit.go
-  /// </summary>
+  /**
+   * <summary>
+   *  ICECandidate represents an ICE candidate.
+   *  From https://github.com/pion/webrtc/blob/5f6baf73255598a7b4a7c9400bb0381acc9aa3dc/icecandidateinit.go
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ICECandidate : pb::IMessage<ICECandidate>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -490,9 +645,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// CallRequest is the SDP offer that the controlling side is making.
-  /// </summary>
+  /**
+   * <summary>
+   *  CallRequest is the SDP offer that the controlling side is making.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CallRequest : pb::IMessage<CallRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -554,11 +711,13 @@ namespace Proto.Rpc.Webrtc.V1 {
     /// <summary>Field number for the "disable_trickle" field.</summary>
     public const int DisableTrickleFieldNumber = 2;
     private bool disableTrickle_;
-    /// <summary>
-    /// when disable_trickle is true, the init stage will be the only stage
-    /// to be received in the response and the caller can expect the SDP
-    /// to contain all ICE candidates.
-    /// </summary>
+    /**
+     * <summary>
+     *  when disable_trickle is true, the init stage will be the only stage
+     *  to be received in the response and the caller can expect the SDP
+     *  to contain all ICE candidates.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool DisableTrickle {
@@ -733,10 +892,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// CallResponseInitStage is the first and a one time stage that represents
-  /// the initial response to starting a call.
-  /// </summary>
+  /**
+   * <summary>
+   *  CallResponseInitStage is the first and a one time stage that represents
+   *  the initial response to starting a call.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CallResponseInitStage : pb::IMessage<CallResponseInitStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -773,6 +934,7 @@ namespace Proto.Rpc.Webrtc.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CallResponseInitStage(CallResponseInitStage other) : this() {
       sdp_ = other.sdp_;
+      mustAuthAgainstAnswerer_ = other.mustAuthAgainstAnswerer_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -794,6 +956,24 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
     }
 
+    /// <summary>Field number for the "must_auth_against_answerer" field.</summary>
+    public const int MustAuthAgainstAnswererFieldNumber = 2;
+    private bool mustAuthAgainstAnswerer_;
+    /**
+     * <summary>
+     *  must_auth_against_answerer tells the caller that the signaling server could not
+     *  authenticate it, so it must authenticate with the answerer over the PeerConnection.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool MustAuthAgainstAnswerer {
+      get { return mustAuthAgainstAnswerer_; }
+      set {
+        mustAuthAgainstAnswerer_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -810,6 +990,7 @@ namespace Proto.Rpc.Webrtc.V1 {
         return true;
       }
       if (Sdp != other.Sdp) return false;
+      if (MustAuthAgainstAnswerer != other.MustAuthAgainstAnswerer) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -818,6 +999,7 @@ namespace Proto.Rpc.Webrtc.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Sdp.Length != 0) hash ^= Sdp.GetHashCode();
+      if (MustAuthAgainstAnswerer != false) hash ^= MustAuthAgainstAnswerer.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -840,6 +1022,10 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(10);
         output.WriteString(Sdp);
       }
+      if (MustAuthAgainstAnswerer != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(MustAuthAgainstAnswerer);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -854,6 +1040,10 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(10);
         output.WriteString(Sdp);
       }
+      if (MustAuthAgainstAnswerer != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(MustAuthAgainstAnswerer);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -866,6 +1056,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       int size = 0;
       if (Sdp.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Sdp);
+      }
+      if (MustAuthAgainstAnswerer != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -881,6 +1074,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
       if (other.Sdp.Length != 0) {
         Sdp = other.Sdp;
+      }
+      if (other.MustAuthAgainstAnswerer != false) {
+        MustAuthAgainstAnswerer = other.MustAuthAgainstAnswerer;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -903,6 +1099,10 @@ namespace Proto.Rpc.Webrtc.V1 {
             break;
           case 10: {
             Sdp = input.ReadString();
+            break;
+          }
+          case 16: {
+            MustAuthAgainstAnswerer = input.ReadBool();
             break;
           }
         }
@@ -928,6 +1128,10 @@ namespace Proto.Rpc.Webrtc.V1 {
             Sdp = input.ReadString();
             break;
           }
+          case 16: {
+            MustAuthAgainstAnswerer = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -935,10 +1139,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// CallResponseUpdateStage is multiply used to trickle in ICE candidates from
-  /// the controlled (answering) side.
-  /// </summary>
+  /**
+   * <summary>
+   *  CallResponseUpdateStage is multiply used to trickle in ICE candidates from
+   *  the controlled (answering) side.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CallResponseUpdateStage : pb::IMessage<CallResponseUpdateStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1146,9 +1352,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// CallResponse is the SDP answer that the controlled side responds with.
-  /// </summary>
+  /**
+   * <summary>
+   *  CallResponse is the SDP answer that the controlled side responds with.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CallResponse : pb::IMessage<CallResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1480,9 +1688,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// CallUpdateRequest updates the call with additional info to the controlled side.
-  /// </summary>
+  /**
+   * <summary>
+   *  CallUpdateRequest updates the call with additional info to the controlled side.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CallUpdateRequest : pb::IMessage<CallUpdateRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1868,9 +2078,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// CallUpdateResponse contains nothing in response to a call update.
-  /// </summary>
+  /**
+   * <summary>
+   *  CallUpdateResponse contains nothing in response to a call update.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CallUpdateResponse : pb::IMessage<CallUpdateResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2032,9 +2244,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// ICEServer describes an ICE server.
-  /// </summary>
+  /**
+   * <summary>
+   *  ICEServer describes an ICE server.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ICEServer : pb::IMessage<ICEServer>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2296,9 +2510,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// WebRTCConfig represents parts of a WebRTC config.
-  /// </summary>
+  /**
+   * <summary>
+   *  WebRTCConfig represents parts of a WebRTC config.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class WebRTCConfig : pb::IMessage<WebRTCConfig>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2359,10 +2575,12 @@ namespace Proto.Rpc.Webrtc.V1 {
     /// <summary>Field number for the "disable_trickle" field.</summary>
     public const int DisableTrickleFieldNumber = 2;
     private bool disableTrickle_;
-    /// <summary>
-    /// disable_trickle indicates if Trickle ICE should be used. Currently, both
-    /// sides must both respect this setting.
-    /// </summary>
+    /**
+     * <summary>
+     *  disable_trickle indicates if Trickle ICE should be used. Currently, both
+     *  sides must both respect this setting.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool DisableTrickle {
@@ -2527,10 +2745,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerRequestInitStage is the first and a one time stage that represents the
-  /// callers initial SDP request to the controlled (answerer) side.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerRequestInitStage is the first and a one time stage that represents the
+   *  callers initial SDP request to the controlled (answerer) side.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerRequestInitStage : pb::IMessage<AnswerRequestInitStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2569,6 +2789,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       sdp_ = other.sdp_;
       optionalConfig_ = other.optionalConfig_ != null ? other.optionalConfig_.Clone() : null;
       deadline_ = other.deadline_ != null ? other.deadline_.Clone() : null;
+      callerAuthEntity_ = other.callerAuthEntity_;
+      callerAuthMetadata_ = other.callerAuthMetadata_.Clone();
+      mustAuthCaller_ = other.mustAuthCaller_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2614,6 +2837,62 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
     }
 
+    /// <summary>Field number for the "caller_auth_entity" field.</summary>
+    public const int CallerAuthEntityFieldNumber = 4;
+    private string callerAuthEntity_ = "";
+    /**
+     * <summary>
+     *  caller_auth_entity is the caller's authenticated entity (its JWT subject), extracted
+     *  from the caller's auth token by the signaling server. Only the caller's identity is
+     *  forwarded to the answerer, not its bearer token. Empty when the caller was
+     *  unauthenticated.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string CallerAuthEntity {
+      get { return callerAuthEntity_; }
+      set {
+        callerAuthEntity_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "caller_auth_metadata" field.</summary>
+    public const int CallerAuthMetadataFieldNumber = 5;
+    private static readonly pbc::MapField<string, string>.Codec _map_callerAuthMetadata_codec
+        = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 42);
+    private readonly pbc::MapField<string, string> callerAuthMetadata_ = new pbc::MapField<string, string>();
+    /**
+     * <summary>
+     *  caller_auth_metadata is the caller's auth metadata (its rpc_auth_md claim), extracted
+     *  from the caller's auth token by the signaling server.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::MapField<string, string> CallerAuthMetadata {
+      get { return callerAuthMetadata_; }
+    }
+
+    /// <summary>Field number for the "must_auth_caller" field.</summary>
+    public const int MustAuthCallerFieldNumber = 6;
+    private bool mustAuthCaller_;
+    /**
+     * <summary>
+     *  a warning from the signaling server that the signaling server
+     *  could not auth the caller. if this flag is true, the answerer
+     *  must auth the caller itself
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool MustAuthCaller {
+      get { return mustAuthCaller_; }
+      set {
+        mustAuthCaller_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -2632,6 +2911,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       if (Sdp != other.Sdp) return false;
       if (!object.Equals(OptionalConfig, other.OptionalConfig)) return false;
       if (!object.Equals(Deadline, other.Deadline)) return false;
+      if (CallerAuthEntity != other.CallerAuthEntity) return false;
+      if (!CallerAuthMetadata.Equals(other.CallerAuthMetadata)) return false;
+      if (MustAuthCaller != other.MustAuthCaller) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2642,6 +2924,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       if (Sdp.Length != 0) hash ^= Sdp.GetHashCode();
       if (optionalConfig_ != null) hash ^= OptionalConfig.GetHashCode();
       if (deadline_ != null) hash ^= Deadline.GetHashCode();
+      if (CallerAuthEntity.Length != 0) hash ^= CallerAuthEntity.GetHashCode();
+      hash ^= CallerAuthMetadata.GetHashCode();
+      if (MustAuthCaller != false) hash ^= MustAuthCaller.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2672,6 +2957,15 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(26);
         output.WriteMessage(Deadline);
       }
+      if (CallerAuthEntity.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(CallerAuthEntity);
+      }
+      callerAuthMetadata_.WriteTo(output, _map_callerAuthMetadata_codec);
+      if (MustAuthCaller != false) {
+        output.WriteRawTag(48);
+        output.WriteBool(MustAuthCaller);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2694,6 +2988,15 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(26);
         output.WriteMessage(Deadline);
       }
+      if (CallerAuthEntity.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(CallerAuthEntity);
+      }
+      callerAuthMetadata_.WriteTo(ref output, _map_callerAuthMetadata_codec);
+      if (MustAuthCaller != false) {
+        output.WriteRawTag(48);
+        output.WriteBool(MustAuthCaller);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2712,6 +3015,13 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
       if (deadline_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Deadline);
+      }
+      if (CallerAuthEntity.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(CallerAuthEntity);
+      }
+      size += callerAuthMetadata_.CalculateSize(_map_callerAuthMetadata_codec);
+      if (MustAuthCaller != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2739,6 +3049,13 @@ namespace Proto.Rpc.Webrtc.V1 {
           Deadline = new global::Google.Protobuf.WellKnownTypes.Timestamp();
         }
         Deadline.MergeFrom(other.Deadline);
+      }
+      if (other.CallerAuthEntity.Length != 0) {
+        CallerAuthEntity = other.CallerAuthEntity;
+      }
+      callerAuthMetadata_.MergeFrom(other.callerAuthMetadata_);
+      if (other.MustAuthCaller != false) {
+        MustAuthCaller = other.MustAuthCaller;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -2775,6 +3092,18 @@ namespace Proto.Rpc.Webrtc.V1 {
               Deadline = new global::Google.Protobuf.WellKnownTypes.Timestamp();
             }
             input.ReadMessage(Deadline);
+            break;
+          }
+          case 34: {
+            CallerAuthEntity = input.ReadString();
+            break;
+          }
+          case 42: {
+            callerAuthMetadata_.AddEntriesFrom(input, _map_callerAuthMetadata_codec);
+            break;
+          }
+          case 48: {
+            MustAuthCaller = input.ReadBool();
             break;
           }
         }
@@ -2814,6 +3143,18 @@ namespace Proto.Rpc.Webrtc.V1 {
             input.ReadMessage(Deadline);
             break;
           }
+          case 34: {
+            CallerAuthEntity = input.ReadString();
+            break;
+          }
+          case 42: {
+            callerAuthMetadata_.AddEntriesFrom(ref input, _map_callerAuthMetadata_codec);
+            break;
+          }
+          case 48: {
+            MustAuthCaller = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -2821,10 +3162,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerRequestUpdateStage is multiply used to trickle in ICE candidates to
-  /// the controlled (answerer) side.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerRequestUpdateStage is multiply used to trickle in ICE candidates to
+   *  the controlled (answerer) side.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerRequestUpdateStage : pb::IMessage<AnswerRequestUpdateStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3032,9 +3375,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerRequestDoneStage indicates the controller is done responding with candidates.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerRequestDoneStage indicates the controller is done responding with candidates.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerRequestDoneStage : pb::IMessage<AnswerRequestDoneStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3196,9 +3541,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerRequestErrorStage indicates the exchange has failed with an error.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerRequestErrorStage indicates the exchange has failed with an error.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerRequestErrorStage : pb::IMessage<AnswerRequestErrorStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3406,9 +3753,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerRequestHeartbeatStage is sent periodically to verify liveness of answerer.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerRequestHeartbeatStage is sent periodically to verify liveness of answerer.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerRequestHeartbeatStage : pb::IMessage<AnswerRequestHeartbeatStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3570,10 +3919,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerRequest is the SDP offer that the controlling side is making via the answering
-  /// stream.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerRequest is the SDP offer that the controlling side is making via the answering
+   *  stream.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerRequest : pb::IMessage<AnswerRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3675,9 +4026,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
     /// <summary>Field number for the "done" field.</summary>
     public const int DoneFieldNumber = 4;
-    /// <summary>
-    /// done is sent when the requester is done sending information
-    /// </summary>
+    /**
+     * <summary>
+     *  done is sent when the requester is done sending information
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Proto.Rpc.Webrtc.V1.AnswerRequestDoneStage Done {
@@ -3690,9 +4043,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
     /// <summary>Field number for the "error" field.</summary>
     public const int ErrorFieldNumber = 5;
-    /// <summary>
-    /// error is sent any time before done
-    /// </summary>
+    /**
+     * <summary>
+     *  error is sent any time before done
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Proto.Rpc.Webrtc.V1.AnswerRequestErrorStage Error {
@@ -3705,9 +4060,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
     /// <summary>Field number for the "heartbeat" field.</summary>
     public const int HeartbeatFieldNumber = 6;
-    /// <summary>
-    /// heartbeat is sent periodically to verify liveness of answerer
-    /// </summary>
+    /**
+     * <summary>
+     *  heartbeat is sent periodically to verify liveness of answerer
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Proto.Rpc.Webrtc.V1.AnswerRequestHeartbeatStage Heartbeat {
@@ -4073,10 +4430,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerResponseInitStage is the first and a one time stage that represents the
-  /// answerers initial SDP response to the controlling side.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerResponseInitStage is the first and a one time stage that represents the
+   *  answerers initial SDP response to the controlling side.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerResponseInitStage : pb::IMessage<AnswerResponseInitStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -4113,6 +4472,7 @@ namespace Proto.Rpc.Webrtc.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public AnswerResponseInitStage(AnswerResponseInitStage other) : this() {
       sdp_ = other.sdp_;
+      canAuthCallers_ = other.canAuthCallers_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4134,6 +4494,24 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
     }
 
+    /// <summary>Field number for the "can_auth_callers" field.</summary>
+    public const int CanAuthCallersFieldNumber = 2;
+    private bool canAuthCallers_;
+    /**
+     * <summary>
+     *  can_auth_callers tells the signaling server that this answerer can authenticate
+     *  callers itself, so it may receive callers the signaling server could not authenticate.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool CanAuthCallers {
+      get { return canAuthCallers_; }
+      set {
+        canAuthCallers_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -4150,6 +4528,7 @@ namespace Proto.Rpc.Webrtc.V1 {
         return true;
       }
       if (Sdp != other.Sdp) return false;
+      if (CanAuthCallers != other.CanAuthCallers) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4158,6 +4537,7 @@ namespace Proto.Rpc.Webrtc.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (Sdp.Length != 0) hash ^= Sdp.GetHashCode();
+      if (CanAuthCallers != false) hash ^= CanAuthCallers.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4180,6 +4560,10 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(10);
         output.WriteString(Sdp);
       }
+      if (CanAuthCallers != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(CanAuthCallers);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4194,6 +4578,10 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(10);
         output.WriteString(Sdp);
       }
+      if (CanAuthCallers != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(CanAuthCallers);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4206,6 +4594,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       int size = 0;
       if (Sdp.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Sdp);
+      }
+      if (CanAuthCallers != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -4221,6 +4612,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
       if (other.Sdp.Length != 0) {
         Sdp = other.Sdp;
+      }
+      if (other.CanAuthCallers != false) {
+        CanAuthCallers = other.CanAuthCallers;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -4243,6 +4637,10 @@ namespace Proto.Rpc.Webrtc.V1 {
             break;
           case 10: {
             Sdp = input.ReadString();
+            break;
+          }
+          case 16: {
+            CanAuthCallers = input.ReadBool();
             break;
           }
         }
@@ -4268,6 +4666,10 @@ namespace Proto.Rpc.Webrtc.V1 {
             Sdp = input.ReadString();
             break;
           }
+          case 16: {
+            CanAuthCallers = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -4275,10 +4677,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerResponseUpdateStage is multiply used to trickle in ICE candidates to
-  /// the controlling side.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerResponseUpdateStage is multiply used to trickle in ICE candidates to
+   *  the controlling side.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerResponseUpdateStage : pb::IMessage<AnswerResponseUpdateStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -4486,9 +4890,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerResponseDoneStage indicates the answerer is done responding with candidates.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerResponseDoneStage indicates the answerer is done responding with candidates.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerResponseDoneStage : pb::IMessage<AnswerResponseDoneStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -4650,9 +5056,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerResponseErrorStage indicates the exchange has failed with an error.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerResponseErrorStage indicates the exchange has failed with an error.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerResponseErrorStage : pb::IMessage<AnswerResponseErrorStage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -4860,9 +5268,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// AnswerResponse is the SDP answer that an answerer responds with.
-  /// </summary>
+  /**
+   * <summary>
+   *  AnswerResponse is the SDP answer that an answerer responds with.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnswerResponse : pb::IMessage<AnswerResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -4961,9 +5371,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
     /// <summary>Field number for the "done" field.</summary>
     public const int DoneFieldNumber = 4;
-    /// <summary>
-    /// done is sent when the answerer is done sending information
-    /// </summary>
+    /**
+     * <summary>
+     *  done is sent when the answerer is done sending information
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Proto.Rpc.Webrtc.V1.AnswerResponseDoneStage Done {
@@ -4976,9 +5388,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
     /// <summary>Field number for the "error" field.</summary>
     public const int ErrorFieldNumber = 5;
-    /// <summary>
-    /// error is sent any time before done
-    /// </summary>
+    /**
+     * <summary>
+     *  error is sent any time before done
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Proto.Rpc.Webrtc.V1.AnswerResponseErrorStage Error {
@@ -5306,10 +5720,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// OptionalWebRTCConfigRequest is the request for getting an optional WebRTC config
-  /// to use for the peer connection.
-  /// </summary>
+  /**
+   * <summary>
+   *  OptionalWebRTCConfigRequest is the request for getting an optional WebRTC config
+   *  to use for the peer connection.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class OptionalWebRTCConfigRequest : pb::IMessage<OptionalWebRTCConfigRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -5471,10 +5887,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// OptionalWebRTCConfigResponse contains the optional WebRTC config
-  /// to use for the peer connection.
-  /// </summary>
+  /**
+   * <summary>
+   *  OptionalWebRTCConfigResponse contains the optional WebRTC config
+   *  to use for the peer connection.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class OptionalWebRTCConfigResponse : pb::IMessage<OptionalWebRTCConfigResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -5675,6 +6093,847 @@ namespace Proto.Rpc.Webrtc.V1 {
             input.ReadMessage(Config);
             break;
           }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  ConnectionCandidate describes the selected ICE candidate for one side of a WebRTC connection.
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ConnectionCandidate : pb::IMessage<ConnectionCandidate>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ConnectionCandidate> _parser = new pb::MessageParser<ConnectionCandidate>(() => new ConnectionCandidate());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ConnectionCandidate> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Proto.Rpc.Webrtc.V1.SignalingReflection.Descriptor.MessageTypes[22]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ConnectionCandidate() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ConnectionCandidate(ConnectionCandidate other) : this() {
+      type_ = other.type_;
+      relayAddress_ = other.relayAddress_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ConnectionCandidate Clone() {
+      return new ConnectionCandidate(this);
+    }
+
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 1;
+    private global::Proto.Rpc.Webrtc.V1.ICECandidateType type_ = global::Proto.Rpc.Webrtc.V1.ICECandidateType.Unspecified;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Proto.Rpc.Webrtc.V1.ICECandidateType Type {
+      get { return type_; }
+      set {
+        type_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "relay_address" field.</summary>
+    public const int RelayAddressFieldNumber = 2;
+    private string relayAddress_ = "";
+    /**
+     * <summary>
+     *  relay_address is the relay server address of this candidate; set only when type is
+     *  RELAY, so the signaling server can classify the provider by matching against known
+     *  coturn addresses.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RelayAddress {
+      get { return relayAddress_; }
+      set {
+        relayAddress_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ConnectionCandidate);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ConnectionCandidate other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Type != other.Type) return false;
+      if (RelayAddress != other.RelayAddress) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Type != global::Proto.Rpc.Webrtc.V1.ICECandidateType.Unspecified) hash ^= Type.GetHashCode();
+      if (RelayAddress.Length != 0) hash ^= RelayAddress.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Type != global::Proto.Rpc.Webrtc.V1.ICECandidateType.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      if (RelayAddress.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(RelayAddress);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Type != global::Proto.Rpc.Webrtc.V1.ICECandidateType.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Type);
+      }
+      if (RelayAddress.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(RelayAddress);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Type != global::Proto.Rpc.Webrtc.V1.ICECandidateType.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
+      }
+      if (RelayAddress.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RelayAddress);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ConnectionCandidate other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Type != global::Proto.Rpc.Webrtc.V1.ICECandidateType.Unspecified) {
+        Type = other.Type;
+      }
+      if (other.RelayAddress.Length != 0) {
+        RelayAddress = other.RelayAddress;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            Type = (global::Proto.Rpc.Webrtc.V1.ICECandidateType) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            RelayAddress = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            Type = (global::Proto.Rpc.Webrtc.V1.ICECandidateType) input.ReadEnum();
+            break;
+          }
+          case 18: {
+            RelayAddress = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  ReportConnectionMetadataRequest reports metadata about a WebRTC dial, per side: local is the
+   *  dialing SDK and remote is the robot.
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ReportConnectionMetadataRequest : pb::IMessage<ReportConnectionMetadataRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ReportConnectionMetadataRequest> _parser = new pb::MessageParser<ReportConnectionMetadataRequest>(() => new ReportConnectionMetadataRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ReportConnectionMetadataRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Proto.Rpc.Webrtc.V1.SignalingReflection.Descriptor.MessageTypes[23]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReportConnectionMetadataRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReportConnectionMetadataRequest(ReportConnectionMetadataRequest other) : this() {
+      local_ = other.local_ != null ? other.local_.Clone() : null;
+      remote_ = other.remote_ != null ? other.remote_.Clone() : null;
+      reachedStage_ = other.reachedStage_;
+      durationMs_ = other.durationMs_;
+      signalingPath_ = other.signalingPath_;
+      failureCode_ = other.failureCode_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReportConnectionMetadataRequest Clone() {
+      return new ReportConnectionMetadataRequest(this);
+    }
+
+    /// <summary>Field number for the "local" field.</summary>
+    public const int LocalFieldNumber = 1;
+    private global::Proto.Rpc.Webrtc.V1.ConnectionCandidate local_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Proto.Rpc.Webrtc.V1.ConnectionCandidate Local {
+      get { return local_; }
+      set {
+        local_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "remote" field.</summary>
+    public const int RemoteFieldNumber = 2;
+    private global::Proto.Rpc.Webrtc.V1.ConnectionCandidate remote_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Proto.Rpc.Webrtc.V1.ConnectionCandidate Remote {
+      get { return remote_; }
+      set {
+        remote_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "reached_stage" field.</summary>
+    public const int ReachedStageFieldNumber = 3;
+    private global::Proto.Rpc.Webrtc.V1.DialStage reachedStage_ = global::Proto.Rpc.Webrtc.V1.DialStage.Unspecified;
+    /**
+     * <summary>
+     *  reached_stage is the furthest dial checkpoint reached. READY indicates success; any earlier
+     *  value is where a failed dial stopped.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Proto.Rpc.Webrtc.V1.DialStage ReachedStage {
+      get { return reachedStage_; }
+      set {
+        reachedStage_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "duration_ms" field.</summary>
+    public const int DurationMsFieldNumber = 4;
+    private uint durationMs_;
+    /**
+     * <summary>
+     *  duration_ms is the wall-clock time from dial start to connection ready or to the failure.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public uint DurationMs {
+      get { return durationMs_; }
+      set {
+        durationMs_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "signaling_path" field.</summary>
+    public const int SignalingPathFieldNumber = 5;
+    private global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath signalingPath_ = global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath.Unspecified;
+    /**
+     * <summary>
+     *  signaling_path is how the dial was signaled (cloud / local / mDNS); reported regardless of outcome.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath SignalingPath {
+      get { return signalingPath_; }
+      set {
+        signalingPath_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "failure_code" field.</summary>
+    public const int FailureCodeFieldNumber = 6;
+    private int failureCode_;
+    /**
+     * <summary>
+     *  failure_code is the gRPC status code of a failed dial
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int FailureCode {
+      get { return failureCode_; }
+      set {
+        failureCode_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ReportConnectionMetadataRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ReportConnectionMetadataRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(Local, other.Local)) return false;
+      if (!object.Equals(Remote, other.Remote)) return false;
+      if (ReachedStage != other.ReachedStage) return false;
+      if (DurationMs != other.DurationMs) return false;
+      if (SignalingPath != other.SignalingPath) return false;
+      if (FailureCode != other.FailureCode) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (local_ != null) hash ^= Local.GetHashCode();
+      if (remote_ != null) hash ^= Remote.GetHashCode();
+      if (ReachedStage != global::Proto.Rpc.Webrtc.V1.DialStage.Unspecified) hash ^= ReachedStage.GetHashCode();
+      if (DurationMs != 0) hash ^= DurationMs.GetHashCode();
+      if (SignalingPath != global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath.Unspecified) hash ^= SignalingPath.GetHashCode();
+      if (FailureCode != 0) hash ^= FailureCode.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (local_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Local);
+      }
+      if (remote_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Remote);
+      }
+      if (ReachedStage != global::Proto.Rpc.Webrtc.V1.DialStage.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) ReachedStage);
+      }
+      if (DurationMs != 0) {
+        output.WriteRawTag(32);
+        output.WriteUInt32(DurationMs);
+      }
+      if (SignalingPath != global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath.Unspecified) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) SignalingPath);
+      }
+      if (FailureCode != 0) {
+        output.WriteRawTag(48);
+        output.WriteInt32(FailureCode);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (local_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Local);
+      }
+      if (remote_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Remote);
+      }
+      if (ReachedStage != global::Proto.Rpc.Webrtc.V1.DialStage.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) ReachedStage);
+      }
+      if (DurationMs != 0) {
+        output.WriteRawTag(32);
+        output.WriteUInt32(DurationMs);
+      }
+      if (SignalingPath != global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath.Unspecified) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) SignalingPath);
+      }
+      if (FailureCode != 0) {
+        output.WriteRawTag(48);
+        output.WriteInt32(FailureCode);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (local_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Local);
+      }
+      if (remote_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Remote);
+      }
+      if (ReachedStage != global::Proto.Rpc.Webrtc.V1.DialStage.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ReachedStage);
+      }
+      if (DurationMs != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeUInt32Size(DurationMs);
+      }
+      if (SignalingPath != global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) SignalingPath);
+      }
+      if (FailureCode != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(FailureCode);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ReportConnectionMetadataRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.local_ != null) {
+        if (local_ == null) {
+          Local = new global::Proto.Rpc.Webrtc.V1.ConnectionCandidate();
+        }
+        Local.MergeFrom(other.Local);
+      }
+      if (other.remote_ != null) {
+        if (remote_ == null) {
+          Remote = new global::Proto.Rpc.Webrtc.V1.ConnectionCandidate();
+        }
+        Remote.MergeFrom(other.Remote);
+      }
+      if (other.ReachedStage != global::Proto.Rpc.Webrtc.V1.DialStage.Unspecified) {
+        ReachedStage = other.ReachedStage;
+      }
+      if (other.DurationMs != 0) {
+        DurationMs = other.DurationMs;
+      }
+      if (other.SignalingPath != global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath.Unspecified) {
+        SignalingPath = other.SignalingPath;
+      }
+      if (other.FailureCode != 0) {
+        FailureCode = other.FailureCode;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (local_ == null) {
+              Local = new global::Proto.Rpc.Webrtc.V1.ConnectionCandidate();
+            }
+            input.ReadMessage(Local);
+            break;
+          }
+          case 18: {
+            if (remote_ == null) {
+              Remote = new global::Proto.Rpc.Webrtc.V1.ConnectionCandidate();
+            }
+            input.ReadMessage(Remote);
+            break;
+          }
+          case 24: {
+            ReachedStage = (global::Proto.Rpc.Webrtc.V1.DialStage) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            DurationMs = input.ReadUInt32();
+            break;
+          }
+          case 40: {
+            SignalingPath = (global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath) input.ReadEnum();
+            break;
+          }
+          case 48: {
+            FailureCode = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (local_ == null) {
+              Local = new global::Proto.Rpc.Webrtc.V1.ConnectionCandidate();
+            }
+            input.ReadMessage(Local);
+            break;
+          }
+          case 18: {
+            if (remote_ == null) {
+              Remote = new global::Proto.Rpc.Webrtc.V1.ConnectionCandidate();
+            }
+            input.ReadMessage(Remote);
+            break;
+          }
+          case 24: {
+            ReachedStage = (global::Proto.Rpc.Webrtc.V1.DialStage) input.ReadEnum();
+            break;
+          }
+          case 32: {
+            DurationMs = input.ReadUInt32();
+            break;
+          }
+          case 40: {
+            SignalingPath = (global::Proto.Rpc.Webrtc.V1.ConnectionSignalingPath) input.ReadEnum();
+            break;
+          }
+          case 48: {
+            FailureCode = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  ReportConnectionMetadataResponse is empty.
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ReportConnectionMetadataResponse : pb::IMessage<ReportConnectionMetadataResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ReportConnectionMetadataResponse> _parser = new pb::MessageParser<ReportConnectionMetadataResponse>(() => new ReportConnectionMetadataResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ReportConnectionMetadataResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Proto.Rpc.Webrtc.V1.SignalingReflection.Descriptor.MessageTypes[24]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReportConnectionMetadataResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReportConnectionMetadataResponse(ReportConnectionMetadataResponse other) : this() {
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReportConnectionMetadataResponse Clone() {
+      return new ReportConnectionMetadataResponse(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ReportConnectionMetadataResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ReportConnectionMetadataResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ReportConnectionMetadataResponse other) {
+      if (other == null) {
+        return;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
         }
       }
     }

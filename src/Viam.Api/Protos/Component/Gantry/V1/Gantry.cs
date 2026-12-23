@@ -47,7 +47,7 @@ namespace Viam.Component.Gantry.V1 {
             "dGhzX21tGAIgAygBUglsZW5ndGhzTW0SGwoJaXNfbW92aW5nGAMgASgIUghp",
             "c01vdmluZyIlCg9Jc01vdmluZ1JlcXVlc3QSEgoEbmFtZRgBIAEoCVIEbmFt",
             "ZSIvChBJc01vdmluZ1Jlc3BvbnNlEhsKCWlzX21vdmluZxgBIAEoCFIIaXNN",
-            "b3Zpbmcy2gkKDUdhbnRyeVNlcnZpY2USoQEKC0dldFBvc2l0aW9uEiwudmlh",
+            "b3Zpbmcy/gsKDUdhbnRyeVNlcnZpY2USoQEKC0dldFBvc2l0aW9uEiwudmlh",
             "bS5jb21wb25lbnQuZ2FudHJ5LnYxLkdldFBvc2l0aW9uUmVxdWVzdBotLnZp",
             "YW0uY29tcG9uZW50LmdhbnRyeS52MS5HZXRQb3NpdGlvblJlc3BvbnNlIjWC",
             "0+STAi8SLS92aWFtL2FwaS92MS9jb21wb25lbnQvZ2FudHJ5L3tuYW1lfS9w",
@@ -71,15 +71,22 @@ namespace Viam.Component.Gantry.V1 {
             "bWV9L2lzX21vdmluZxKJAQoJRG9Db21tYW5kEiAudmlhbS5jb21tb24udjEu",
             "RG9Db21tYW5kUmVxdWVzdBohLnZpYW0uY29tbW9uLnYxLkRvQ29tbWFuZFJl",
             "c3BvbnNlIjeC0+STAjEiLy92aWFtL2FwaS92MS9jb21wb25lbnQvZ2FudHJ5",
-            "L3tuYW1lfS9kb19jb21tYW5kEpUBCg1HZXRHZW9tZXRyaWVzEiQudmlhbS5j",
-            "b21tb24udjEuR2V0R2VvbWV0cmllc1JlcXVlc3QaJS52aWFtLmNvbW1vbi52",
-            "MS5HZXRHZW9tZXRyaWVzUmVzcG9uc2UiN4LT5JMCMRIvL3ZpYW0vYXBpL3Yx",
-            "L2NvbXBvbmVudC9nYW50cnkve25hbWV9L2dlb21ldHJpZXNC0wEKHGNvbS52",
-            "aWFtLmNvbXBvbmVudC5nYW50cnkudjFCC0dhbnRyeVByb3RvUAFaI2dvLnZp",
-            "YW0uY29tL2FwaS9jb21wb25lbnQvZ2FudHJ5L3YxogIDVkNHqgIYVmlhbS5D",
-            "b21wb25lbnQuR2FudHJ5LlYxygIYVmlhbVxDb21wb25lbnRcR2FudHJ5XFYx",
-            "4gIkVmlhbVxDb21wb25lbnRcR2FudHJ5XFYxXEdQQk1ldGFkYXRh6gIbVmlh",
-            "bTo6Q29tcG9uZW50OjpHYW50cnk6OlYxYgZwcm90bzM="));
+            "L3tuYW1lfS9kb19jb21tYW5kEokBCglHZXRTdGF0dXMSIC52aWFtLmNvbW1v",
+            "bi52MS5HZXRTdGF0dXNSZXF1ZXN0GiEudmlhbS5jb21tb24udjEuR2V0U3Rh",
+            "dHVzUmVzcG9uc2UiN4LT5JMCMRIvL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9n",
+            "YW50cnkve25hbWV9L2dldF9zdGF0dXMSlQEKDUdldEtpbmVtYXRpY3MSJC52",
+            "aWFtLmNvbW1vbi52MS5HZXRLaW5lbWF0aWNzUmVxdWVzdBolLnZpYW0uY29t",
+            "bW9uLnYxLkdldEtpbmVtYXRpY3NSZXNwb25zZSI3gtPkkwIxEi8vdmlhbS9h",
+            "cGkvdjEvY29tcG9uZW50L2dhbnRyeS97bmFtZX0va2luZW1hdGljcxKVAQoN",
+            "R2V0R2VvbWV0cmllcxIkLnZpYW0uY29tbW9uLnYxLkdldEdlb21ldHJpZXNS",
+            "ZXF1ZXN0GiUudmlhbS5jb21tb24udjEuR2V0R2VvbWV0cmllc1Jlc3BvbnNl",
+            "IjeC0+STAjESLy92aWFtL2FwaS92MS9jb21wb25lbnQvZ2FudHJ5L3tuYW1l",
+            "fS9nZW9tZXRyaWVzQtMBChxjb20udmlhbS5jb21wb25lbnQuZ2FudHJ5LnYx",
+            "QgtHYW50cnlQcm90b1ABWiNnby52aWFtLmNvbS9hcGkvY29tcG9uZW50L2dh",
+            "bnRyeS92MaICA1ZDR6oCGFZpYW0uQ29tcG9uZW50LkdhbnRyeS5WMcoCGFZp",
+            "YW1cQ29tcG9uZW50XEdhbnRyeVxWMeICJFZpYW1cQ29tcG9uZW50XEdhbnRy",
+            "eVxWMVxHUEJNZXRhZGF0YeoCG1ZpYW06OkNvbXBvbmVudDo6R2FudHJ5OjpW",
+            "MWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -163,9 +170,11 @@ namespace Viam.Component.Gantry.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -603,9 +612,11 @@ namespace Viam.Component.Gantry.V1 {
     private static readonly pb::FieldCodec<double> _repeated_positionsMm_codec
         = pb::FieldCodec.ForDouble(18);
     private readonly pbc::RepeatedField<double> positionsMm_ = new pbc::RepeatedField<double>();
-    /// <summary>
-    /// Number of millimeters to move the gantry by respective to each axis.
-    /// </summary>
+    /**
+     * <summary>
+     *  Number of millimeters to move the gantry by respective to each axis.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<double> PositionsMm {
@@ -617,9 +628,11 @@ namespace Viam.Component.Gantry.V1 {
     private static readonly pb::FieldCodec<double> _repeated_speedsMmPerSec_codec
         = pb::FieldCodec.ForDouble(26);
     private readonly pbc::RepeatedField<double> speedsMmPerSec_ = new pbc::RepeatedField<double>();
-    /// <summary>
-    /// Speeds to move each gantry axis must match length and order of positions_mm.
-    /// </summary>
+    /**
+     * <summary>
+     *  Speeds to move each gantry axis must match length and order of positions_mm.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<double> SpeedsMmPerSec {
@@ -629,9 +642,11 @@ namespace Viam.Component.Gantry.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1069,9 +1084,11 @@ namespace Viam.Component.Gantry.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1303,9 +1320,11 @@ namespace Viam.Component.Gantry.V1 {
     /// <summary>Field number for the "homed" field.</summary>
     public const int HomedFieldNumber = 1;
     private bool homed_;
-    /// <summary>
-    /// A bool describing whether the gantry has completed homing
-    /// </summary>
+    /**
+     * <summary>
+     *  A bool describing whether the gantry has completed homing
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool Homed {
@@ -1517,9 +1536,11 @@ namespace Viam.Component.Gantry.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1941,9 +1962,11 @@ namespace Viam.Component.Gantry.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a gantry
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a gantry
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1956,9 +1979,11 @@ namespace Viam.Component.Gantry.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {

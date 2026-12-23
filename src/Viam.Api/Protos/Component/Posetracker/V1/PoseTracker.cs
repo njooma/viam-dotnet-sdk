@@ -34,7 +34,7 @@ namespace Viam.Component.Posetracker.V1 {
             "AygLMj4udmlhbS5jb21wb25lbnQucG9zZXRyYWNrZXIudjEuR2V0UG9zZXNS",
             "ZXNwb25zZS5Cb2R5UG9zZXNFbnRyeVIJYm9keVBvc2VzGlkKDkJvZHlQb3Nl",
             "c0VudHJ5EhAKA2tleRgBIAEoCVIDa2V5EjEKBXZhbHVlGAIgASgLMhsudmlh",
-            "bS5jb21tb24udjEuUG9zZUluRnJhbWVSBXZhbHVlOgI4ATLsAwoSUG9zZVRy",
+            "bS5jb21tb24udjEuUG9zZUluRnJhbWVSBXZhbHVlOgI4ATL+BAoSUG9zZVRy",
             "YWNrZXJTZXJ2aWNlEqUBCghHZXRQb3NlcxIuLnZpYW0uY29tcG9uZW50LnBv",
             "c2V0cmFja2VyLnYxLkdldFBvc2VzUmVxdWVzdBovLnZpYW0uY29tcG9uZW50",
             "LnBvc2V0cmFja2VyLnYxLkdldFBvc2VzUmVzcG9uc2UiOILT5JMCMhIwL3Zp",
@@ -42,16 +42,19 @@ namespace Viam.Component.Posetracker.V1 {
             "Eo8BCglEb0NvbW1hbmQSIC52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRSZXF1",
             "ZXN0GiEudmlhbS5jb21tb24udjEuRG9Db21tYW5kUmVzcG9uc2UiPYLT5JMC",
             "NyI1L3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9wb3NlX3RyYWNrZXIve25hbWV9",
-            "L2RvX2NvbW1hbmQSmwEKDUdldEdlb21ldHJpZXMSJC52aWFtLmNvbW1vbi52",
-            "MS5HZXRHZW9tZXRyaWVzUmVxdWVzdBolLnZpYW0uY29tbW9uLnYxLkdldEdl",
-            "b21ldHJpZXNSZXNwb25zZSI9gtPkkwI3EjUvdmlhbS9hcGkvdjEvY29tcG9u",
-            "ZW50L3Bvc2VfdHJhY2tlci97bmFtZX0vZ2VvbWV0cmllc0LqAQohY29tLnZp",
-            "YW0uY29tcG9uZW50LnBvc2V0cmFja2VyLnYxQhBQb3NlVHJhY2tlclByb3Rv",
-            "UAFaHGdvLnZpYW0uY29tL2FwaS9jb21wb25lbnQvdjGiAgNWQ1CqAh1WaWFt",
-            "LkNvbXBvbmVudC5Qb3NldHJhY2tlci5WMcoCHVZpYW1cQ29tcG9uZW50XFBv",
-            "c2V0cmFja2VyXFYx4gIpVmlhbVxDb21wb25lbnRcUG9zZXRyYWNrZXJcVjFc",
-            "R1BCTWV0YWRhdGHqAiBWaWFtOjpDb21wb25lbnQ6OlBvc2V0cmFja2VyOjpW",
-            "MWIGcHJvdG8z"));
+            "L2RvX2NvbW1hbmQSjwEKCUdldFN0YXR1cxIgLnZpYW0uY29tbW9uLnYxLkdl",
+            "dFN0YXR1c1JlcXVlc3QaIS52aWFtLmNvbW1vbi52MS5HZXRTdGF0dXNSZXNw",
+            "b25zZSI9gtPkkwI3EjUvdmlhbS9hcGkvdjEvY29tcG9uZW50L3Bvc2VfdHJh",
+            "Y2tlci97bmFtZX0vZ2V0X3N0YXR1cxKbAQoNR2V0R2VvbWV0cmllcxIkLnZp",
+            "YW0uY29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXF1ZXN0GiUudmlhbS5jb21t",
+            "b24udjEuR2V0R2VvbWV0cmllc1Jlc3BvbnNlIj2C0+STAjcSNS92aWFtL2Fw",
+            "aS92MS9jb21wb25lbnQvcG9zZV90cmFja2VyL3tuYW1lfS9nZW9tZXRyaWVz",
+            "QuoBCiFjb20udmlhbS5jb21wb25lbnQucG9zZXRyYWNrZXIudjFCEFBvc2VU",
+            "cmFja2VyUHJvdG9QAVocZ28udmlhbS5jb20vYXBpL2NvbXBvbmVudC92MaIC",
+            "A1ZDUKoCHVZpYW0uQ29tcG9uZW50LlBvc2V0cmFja2VyLlYxygIdVmlhbVxD",
+            "b21wb25lbnRcUG9zZXRyYWNrZXJcVjHiAilWaWFtXENvbXBvbmVudFxQb3Nl",
+            "dHJhY2tlclxWMVxHUEJNZXRhZGF0YeoCIFZpYW06OkNvbXBvbmVudDo6UG9z",
+            "ZXRyYWNrZXI6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -113,9 +116,11 @@ namespace Viam.Component.Posetracker.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the pose tracker
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the pose tracker
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -130,11 +135,13 @@ namespace Viam.Component.Posetracker.V1 {
     private static readonly pb::FieldCodec<string> _repeated_bodyNames_codec
         = pb::FieldCodec.ForString(18);
     private readonly pbc::RepeatedField<string> bodyNames_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// Names of the bodies whose poses are being requested. In the event
-    /// this parameter is not supplied or is an empty list, all available
-    /// poses are returned
-    /// </summary>
+    /**
+     * <summary>
+     *  Names of the bodies whose poses are being requested. In the event
+     *  this parameter is not supplied or is an empty list, all available
+     *  poses are returned
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> BodyNames {
@@ -144,9 +151,11 @@ namespace Viam.Component.Posetracker.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -394,9 +403,11 @@ namespace Viam.Component.Posetracker.V1 {
     private static readonly pbc::MapField<string, global::Viam.Common.V1.PoseInFrame>.Codec _map_bodyPoses_codec
         = new pbc::MapField<string, global::Viam.Common.V1.PoseInFrame>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Viam.Common.V1.PoseInFrame.Parser), 10);
     private readonly pbc::MapField<string, global::Viam.Common.V1.PoseInFrame> bodyPoses_ = new pbc::MapField<string, global::Viam.Common.V1.PoseInFrame>();
-    /// <summary>
-    /// Mapping of each body name to the pose representing the center of the body.
-    /// </summary>
+    /**
+     * <summary>
+     *  Mapping of each body name to the pose representing the center of the body.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::MapField<string, global::Viam.Common.V1.PoseInFrame> BodyPoses {

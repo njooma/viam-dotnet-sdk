@@ -28,46 +28,47 @@ namespace Proto.Rpc.Webrtc.V1 {
             "ZWJydGMudjEaHmdvb2dsZS9wcm90b2J1Zi9kdXJhdGlvbi5wcm90bxoXZ29v",
             "Z2xlL3JwYy9zdGF0dXMucHJvdG8iNQoNUGFja2V0TWVzc2FnZRISCgRkYXRh",
             "GAEgASgMUgRkYXRhEhAKA2VvbRgCIAEoCFIDZW9tIhgKBlN0cmVhbRIOCgJp",
-            "ZBgBIAEoBFICaWQi6QEKB1JlcXVlc3QSMwoGc3RyZWFtGAEgASgLMhsucHJv",
+            "ZBgBIAEoBFICaWQiiAIKB1JlcXVlc3QSMwoGc3RyZWFtGAEgASgLMhsucHJv",
             "dG8ucnBjLndlYnJ0Yy52MS5TdHJlYW1SBnN0cmVhbRI/CgdoZWFkZXJzGAIg",
             "ASgLMiMucHJvdG8ucnBjLndlYnJ0Yy52MS5SZXF1ZXN0SGVhZGVyc0gAUgdo",
             "ZWFkZXJzEj8KB21lc3NhZ2UYAyABKAsyIy5wcm90by5ycGMud2VicnRjLnYx",
             "LlJlcXVlc3RNZXNzYWdlSABSB21lc3NhZ2USHwoKcnN0X3N0cmVhbRgEIAEo",
-            "CEgAUglyc3RTdHJlYW1CBgoEdHlwZSKYAQoOUmVxdWVzdEhlYWRlcnMSFgoG",
-            "bWV0aG9kGAEgASgJUgZtZXRob2QSOQoIbWV0YWRhdGEYAiABKAsyHS5wcm90",
-            "by5ycGMud2VicnRjLnYxLk1ldGFkYXRhUghtZXRhZGF0YRIzCgd0aW1lb3V0",
-            "GAMgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uUgd0aW1lb3V0Io4B",
-            "Cg5SZXF1ZXN0TWVzc2FnZRIfCgtoYXNfbWVzc2FnZRgBIAEoCFIKaGFzTWVz",
-            "c2FnZRJJCg5wYWNrZXRfbWVzc2FnZRgCIAEoCzIiLnByb3RvLnJwYy53ZWJy",
-            "dGMudjEuUGFja2V0TWVzc2FnZVINcGFja2V0TWVzc2FnZRIQCgNlb3MYAyAB",
-            "KAhSA2VvcyKQAgoIUmVzcG9uc2USMwoGc3RyZWFtGAEgASgLMhsucHJvdG8u",
-            "cnBjLndlYnJ0Yy52MS5TdHJlYW1SBnN0cmVhbRJACgdoZWFkZXJzGAIgASgL",
-            "MiQucHJvdG8ucnBjLndlYnJ0Yy52MS5SZXNwb25zZUhlYWRlcnNIAFIHaGVh",
-            "ZGVycxJACgdtZXNzYWdlGAMgASgLMiQucHJvdG8ucnBjLndlYnJ0Yy52MS5S",
-            "ZXNwb25zZU1lc3NhZ2VIAFIHbWVzc2FnZRJDCgh0cmFpbGVycxgEIAEoCzIl",
-            "LnByb3RvLnJwYy53ZWJydGMudjEuUmVzcG9uc2VUcmFpbGVyc0gAUgh0cmFp",
-            "bGVyc0IGCgR0eXBlIkwKD1Jlc3BvbnNlSGVhZGVycxI5CghtZXRhZGF0YRgB",
-            "IAEoCzIdLnByb3RvLnJwYy53ZWJydGMudjEuTWV0YWRhdGFSCG1ldGFkYXRh",
-            "IlwKD1Jlc3BvbnNlTWVzc2FnZRJJCg5wYWNrZXRfbWVzc2FnZRgBIAEoCzIi",
-            "LnByb3RvLnJwYy53ZWJydGMudjEuUGFja2V0TWVzc2FnZVINcGFja2V0TWVz",
-            "c2FnZSJ5ChBSZXNwb25zZVRyYWlsZXJzEioKBnN0YXR1cxgBIAEoCzISLmdv",
-            "b2dsZS5ycGMuU3RhdHVzUgZzdGF0dXMSOQoIbWV0YWRhdGEYAiABKAsyHS5w",
-            "cm90by5ycGMud2VicnRjLnYxLk1ldGFkYXRhUghtZXRhZGF0YSIhCgdTdHJp",
-            "bmdzEhYKBnZhbHVlcxgBIAMoCVIGdmFsdWVzIpYBCghNZXRhZGF0YRI1CgJt",
-            "ZBgBIAMoCzIlLnByb3RvLnJwYy53ZWJydGMudjEuTWV0YWRhdGEuTWRFbnRy",
-            "eVICbWQaUwoHTWRFbnRyeRIQCgNrZXkYASABKAlSA2tleRIyCgV2YWx1ZRgC",
-            "IAEoCzIcLnByb3RvLnJwYy53ZWJydGMudjEuU3RyaW5nc1IFdmFsdWU6AjgB",
-            "QroBChdjb20ucHJvdG8ucnBjLndlYnJ0Yy52MUIJR3JwY1Byb3RvUAFaJWdv",
-            "LnZpYW0uY29tL3V0aWxzL3Byb3RvL3JwYy93ZWJydGMvdjGiAgNQUleqAhNQ",
-            "cm90by5ScGMuV2VicnRjLlYxygITUHJvdG9cUnBjXFdlYnJ0Y1xWMeICH1By",
-            "b3RvXFJwY1xXZWJydGNcVjFcR1BCTWV0YWRhdGHqAhZQcm90bzo6UnBjOjpX",
-            "ZWJydGM6OlYxYgZwcm90bzM="));
+            "CEgAUglyc3RTdHJlYW0SHQoJYXBpX3Rva2VuGAUgASgJSABSCGFwaVRva2Vu",
+            "QgYKBHR5cGUimAEKDlJlcXVlc3RIZWFkZXJzEhYKBm1ldGhvZBgBIAEoCVIG",
+            "bWV0aG9kEjkKCG1ldGFkYXRhGAIgASgLMh0ucHJvdG8ucnBjLndlYnJ0Yy52",
+            "MS5NZXRhZGF0YVIIbWV0YWRhdGESMwoHdGltZW91dBgDIAEoCzIZLmdvb2ds",
+            "ZS5wcm90b2J1Zi5EdXJhdGlvblIHdGltZW91dCKOAQoOUmVxdWVzdE1lc3Nh",
+            "Z2USHwoLaGFzX21lc3NhZ2UYASABKAhSCmhhc01lc3NhZ2USSQoOcGFja2V0",
+            "X21lc3NhZ2UYAiABKAsyIi5wcm90by5ycGMud2VicnRjLnYxLlBhY2tldE1l",
+            "c3NhZ2VSDXBhY2tldE1lc3NhZ2USEAoDZW9zGAMgASgIUgNlb3MikAIKCFJl",
+            "c3BvbnNlEjMKBnN0cmVhbRgBIAEoCzIbLnByb3RvLnJwYy53ZWJydGMudjEu",
+            "U3RyZWFtUgZzdHJlYW0SQAoHaGVhZGVycxgCIAEoCzIkLnByb3RvLnJwYy53",
+            "ZWJydGMudjEuUmVzcG9uc2VIZWFkZXJzSABSB2hlYWRlcnMSQAoHbWVzc2Fn",
+            "ZRgDIAEoCzIkLnByb3RvLnJwYy53ZWJydGMudjEuUmVzcG9uc2VNZXNzYWdl",
+            "SABSB21lc3NhZ2USQwoIdHJhaWxlcnMYBCABKAsyJS5wcm90by5ycGMud2Vi",
+            "cnRjLnYxLlJlc3BvbnNlVHJhaWxlcnNIAFIIdHJhaWxlcnNCBgoEdHlwZSJM",
+            "Cg9SZXNwb25zZUhlYWRlcnMSOQoIbWV0YWRhdGEYASABKAsyHS5wcm90by5y",
+            "cGMud2VicnRjLnYxLk1ldGFkYXRhUghtZXRhZGF0YSJcCg9SZXNwb25zZU1l",
+            "c3NhZ2USSQoOcGFja2V0X21lc3NhZ2UYASABKAsyIi5wcm90by5ycGMud2Vi",
+            "cnRjLnYxLlBhY2tldE1lc3NhZ2VSDXBhY2tldE1lc3NhZ2UieQoQUmVzcG9u",
+            "c2VUcmFpbGVycxIqCgZzdGF0dXMYASABKAsyEi5nb29nbGUucnBjLlN0YXR1",
+            "c1IGc3RhdHVzEjkKCG1ldGFkYXRhGAIgASgLMh0ucHJvdG8ucnBjLndlYnJ0",
+            "Yy52MS5NZXRhZGF0YVIIbWV0YWRhdGEiIQoHU3RyaW5ncxIWCgZ2YWx1ZXMY",
+            "ASADKAlSBnZhbHVlcyKWAQoITWV0YWRhdGESNQoCbWQYASADKAsyJS5wcm90",
+            "by5ycGMud2VicnRjLnYxLk1ldGFkYXRhLk1kRW50cnlSAm1kGlMKB01kRW50",
+            "cnkSEAoDa2V5GAEgASgJUgNrZXkSMgoFdmFsdWUYAiABKAsyHC5wcm90by5y",
+            "cGMud2VicnRjLnYxLlN0cmluZ3NSBXZhbHVlOgI4AUK6AQoXY29tLnByb3Rv",
+            "LnJwYy53ZWJydGMudjFCCUdycGNQcm90b1ABWiVnby52aWFtLmNvbS91dGls",
+            "cy9wcm90by9ycGMvd2VicnRjL3YxogIDUFJXqgITUHJvdG8uUnBjLldlYnJ0",
+            "Yy5WMcoCE1Byb3RvXFJwY1xXZWJydGNcVjHiAh9Qcm90b1xScGNcV2VicnRj",
+            "XFYxXEdQQk1ldGFkYXRh6gIWUHJvdG86OlJwYzo6V2VicnRjOjpWMWIGcHJv",
+            "dG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.PacketMessage), global::Proto.Rpc.Webrtc.V1.PacketMessage.Parser, new[]{ "Data", "Eom" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.Stream), global::Proto.Rpc.Webrtc.V1.Stream.Parser, new[]{ "Id" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.Request), global::Proto.Rpc.Webrtc.V1.Request.Parser, new[]{ "Stream", "Headers", "Message", "RstStream" }, new[]{ "Type" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.Request), global::Proto.Rpc.Webrtc.V1.Request.Parser, new[]{ "Stream", "Headers", "Message", "RstStream", "ApiToken" }, new[]{ "Type" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.RequestHeaders), global::Proto.Rpc.Webrtc.V1.RequestHeaders.Parser, new[]{ "Method", "Metadata", "Timeout" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.RequestMessage), global::Proto.Rpc.Webrtc.V1.RequestMessage.Parser, new[]{ "HasMessage", "PacketMessage", "Eos" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Proto.Rpc.Webrtc.V1.Response), global::Proto.Rpc.Webrtc.V1.Response.Parser, new[]{ "Stream", "Headers", "Message", "Trailers" }, new[]{ "Type" }, null, null, null),
@@ -82,10 +83,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
   #region Messages
-  /// <summary>
-  /// A PacketMessage is used to packetize large messages (> 64KiB) to be able to safely
-  /// transmit over WebRTC data channels.
-  /// </summary>
+  /**
+   * <summary>
+   *  A PacketMessage is used to packetize large messages (> 64KiB) to be able to safely
+   *  transmit over WebRTC data channels.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PacketMessage : pb::IMessage<PacketMessage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -321,10 +324,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// A Stream represents an instance of a gRPC stream between
-  /// a client and a server.
-  /// </summary>
+  /**
+   * <summary>
+   *  A Stream represents an instance of a gRPC stream between
+   *  a client and a server.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Stream : pb::IMessage<Stream>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -523,12 +528,14 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// A Request is a frame coming from a client. It is always
-  /// associated with a stream where the client assigns the stream
-  /// identifier. Servers will drop frames where the stream identifier
-  /// has no association (if a non-header frames are sent).
-  /// </summary>
+  /**
+   * <summary>
+   *  A Request is a frame coming from a client. It is always
+   *  associated with a stream where the client assigns the stream
+   *  identifier. Servers will drop frames where the stream identifier
+   *  has no association (if a non-header frames are sent).
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Request : pb::IMessage<Request>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -574,6 +581,9 @@ namespace Proto.Rpc.Webrtc.V1 {
           break;
         case TypeOneofCase.RstStream:
           RstStream = other.RstStream;
+          break;
+        case TypeOneofCase.ApiToken:
+          ApiToken = other.ApiToken;
           break;
       }
 
@@ -648,6 +658,38 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
     }
 
+    /// <summary>Field number for the "api_token" field.</summary>
+    public const int ApiTokenFieldNumber = 5;
+    /**
+     * <summary>
+     *  api_token lets a client authenticate with the answerer over the PeerConnection when
+     *  the signaling server could not authenticate it. In the form `&lt;api-key-id>:&lt;api-key>`.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ApiToken {
+      get { return HasApiToken ? (string) type_ : ""; }
+      set {
+        type_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        typeCase_ = TypeOneofCase.ApiToken;
+      }
+    }
+    /// <summary>Gets whether the "api_token" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasApiToken {
+      get { return typeCase_ == TypeOneofCase.ApiToken; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "api_token" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearApiToken() {
+      if (HasApiToken) {
+        ClearType();
+      }
+    }
+
     private object type_;
     /// <summary>Enum of possible cases for the "type" oneof.</summary>
     public enum TypeOneofCase {
@@ -655,6 +697,7 @@ namespace Proto.Rpc.Webrtc.V1 {
       Headers = 2,
       Message = 3,
       RstStream = 4,
+      ApiToken = 5,
     }
     private TypeOneofCase typeCase_ = TypeOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -689,6 +732,7 @@ namespace Proto.Rpc.Webrtc.V1 {
       if (!object.Equals(Headers, other.Headers)) return false;
       if (!object.Equals(Message, other.Message)) return false;
       if (RstStream != other.RstStream) return false;
+      if (ApiToken != other.ApiToken) return false;
       if (TypeCase != other.TypeCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -701,6 +745,7 @@ namespace Proto.Rpc.Webrtc.V1 {
       if (typeCase_ == TypeOneofCase.Headers) hash ^= Headers.GetHashCode();
       if (typeCase_ == TypeOneofCase.Message) hash ^= Message.GetHashCode();
       if (HasRstStream) hash ^= RstStream.GetHashCode();
+      if (HasApiToken) hash ^= ApiToken.GetHashCode();
       hash ^= (int) typeCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -736,6 +781,10 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(32);
         output.WriteBool(RstStream);
       }
+      if (HasApiToken) {
+        output.WriteRawTag(42);
+        output.WriteString(ApiToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -762,6 +811,10 @@ namespace Proto.Rpc.Webrtc.V1 {
         output.WriteRawTag(32);
         output.WriteBool(RstStream);
       }
+      if (HasApiToken) {
+        output.WriteRawTag(42);
+        output.WriteString(ApiToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -783,6 +836,9 @@ namespace Proto.Rpc.Webrtc.V1 {
       }
       if (HasRstStream) {
         size += 1 + 1;
+      }
+      if (HasApiToken) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ApiToken);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -817,6 +873,9 @@ namespace Proto.Rpc.Webrtc.V1 {
           break;
         case TypeOneofCase.RstStream:
           RstStream = other.RstStream;
+          break;
+        case TypeOneofCase.ApiToken:
+          ApiToken = other.ApiToken;
           break;
       }
 
@@ -868,6 +927,10 @@ namespace Proto.Rpc.Webrtc.V1 {
             RstStream = input.ReadBool();
             break;
           }
+          case 42: {
+            ApiToken = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -916,6 +979,10 @@ namespace Proto.Rpc.Webrtc.V1 {
             RstStream = input.ReadBool();
             break;
           }
+          case 42: {
+            ApiToken = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -923,9 +990,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// RequestHeaders describe the unary or streaming call to make.
-  /// </summary>
+  /**
+   * <summary>
+   *  RequestHeaders describe the unary or streaming call to make.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class RequestHeaders : pb::IMessage<RequestHeaders>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1216,10 +1285,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// A RequestMessage contains individual gRPC messages and a potential
-  /// end-of-stream (EOS) marker.
-  /// </summary>
+  /**
+   * <summary>
+   *  A RequestMessage contains individual gRPC messages and a potential
+   *  end-of-stream (EOS) marker.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class RequestMessage : pb::IMessage<RequestMessage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1501,12 +1572,14 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// A Response is a frame coming from a server. It is always
-  /// associated with a stream where the client assigns the stream
-  /// identifier. Clients will drop frames where the stream identifier
-  /// has no association.
-  /// </summary>
+  /**
+   * <summary>
+   *  A Response is a frame coming from a server. It is always
+   *  associated with a stream where the client assigns the stream
+   *  identifier. Clients will drop frames where the stream identifier
+   *  has no association.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Response : pb::IMessage<Response>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1900,10 +1973,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// ResponseHeaders contain custom metadata that are sent to the client
-  /// before any message or trailers (unless only trailers are sent).
-  /// </summary>
+  /**
+   * <summary>
+   *  ResponseHeaders contain custom metadata that are sent to the client
+   *  before any message or trailers (unless only trailers are sent).
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ResponseHeaders : pb::IMessage<ResponseHeaders>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2111,9 +2186,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// ResponseMessage contains the data of a response to a call.
-  /// </summary>
+  /**
+   * <summary>
+   *  ResponseMessage contains the data of a response to a call.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ResponseMessage : pb::IMessage<ResponseMessage>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2321,9 +2398,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// ResponseTrailers contain the status of a response and any custom metadata.
-  /// </summary>
+  /**
+   * <summary>
+   *  ResponseTrailers contain the status of a response and any custom metadata.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ResponseTrailers : pb::IMessage<ResponseTrailers>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2577,9 +2656,11 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// Strings are a series of values.
-  /// </summary>
+  /**
+   * <summary>
+   *  Strings are a series of values.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Strings : pb::IMessage<Strings>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2767,10 +2848,12 @@ namespace Proto.Rpc.Webrtc.V1 {
 
   }
 
-  /// <summary>
-  /// Metadata is for custom key values provided by a client or server
-  /// during a stream.
-  /// </summary>
+  /**
+   * <summary>
+   *  Metadata is for custom key values provided by a client or server
+   *  during a stream.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Metadata : pb::IMessage<Metadata>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE

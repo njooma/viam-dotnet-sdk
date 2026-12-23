@@ -9,7 +9,10 @@ using grpc = global::Grpc.Core;
 
 namespace Viam.Service.Navigation.V1 {
   /// <summary>
-  /// A NavigationService declares the gRPC contract for a Navigation service
+  /// A NavigationService declares the gRPC contract for a Navigation service.
+  /// Each service instance is bound to exactly one controllable base and one map
+  /// type (local SLAM or GPS). Apps save named locations, routes, and zones, then
+  /// navigate with plan-then-drive or direct go-to motion.
   /// </summary>
   public static partial class NavigationService
   {
@@ -49,61 +52,141 @@ namespace Viam.Service.Navigation.V1 {
     }
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetModeRequest> __Marshaller_viam_service_navigation_v1_GetModeRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetModeRequest.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddLocationRequest> __Marshaller_viam_service_navigation_v1_AddLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddLocationRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetModeResponse> __Marshaller_viam_service_navigation_v1_GetModeResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetModeResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.SetModeRequest> __Marshaller_viam_service_navigation_v1_SetModeRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.SetModeRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.SetModeResponse> __Marshaller_viam_service_navigation_v1_SetModeResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.SetModeResponse.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddLocationResponse> __Marshaller_viam_service_navigation_v1_AddLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddLocationResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetLocationRequest> __Marshaller_viam_service_navigation_v1_GetLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetLocationRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetLocationResponse> __Marshaller_viam_service_navigation_v1_GetLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetLocationResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetWaypointsRequest> __Marshaller_viam_service_navigation_v1_GetWaypointsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetWaypointsRequest.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ListLocationsRequest> __Marshaller_viam_service_navigation_v1_ListLocationsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ListLocationsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetWaypointsResponse> __Marshaller_viam_service_navigation_v1_GetWaypointsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetWaypointsResponse.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ListLocationsResponse> __Marshaller_viam_service_navigation_v1_ListLocationsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ListLocationsResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddWaypointRequest> __Marshaller_viam_service_navigation_v1_AddWaypointRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddWaypointRequest.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.UpdateLocationRequest> __Marshaller_viam_service_navigation_v1_UpdateLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.UpdateLocationRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddWaypointResponse> __Marshaller_viam_service_navigation_v1_AddWaypointResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddWaypointResponse.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.UpdateLocationResponse> __Marshaller_viam_service_navigation_v1_UpdateLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.UpdateLocationResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.RemoveWaypointRequest> __Marshaller_viam_service_navigation_v1_RemoveWaypointRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.RemoveWaypointRequest.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.DeleteLocationRequest> __Marshaller_viam_service_navigation_v1_DeleteLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.DeleteLocationRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.RemoveWaypointResponse> __Marshaller_viam_service_navigation_v1_RemoveWaypointResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.RemoveWaypointResponse.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.DeleteLocationResponse> __Marshaller_viam_service_navigation_v1_DeleteLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.DeleteLocationResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetObstaclesRequest> __Marshaller_viam_service_navigation_v1_GetObstaclesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetObstaclesRequest.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddRouteRequest> __Marshaller_viam_service_navigation_v1_AddRouteRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddRouteRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetObstaclesResponse> __Marshaller_viam_service_navigation_v1_GetObstaclesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetObstaclesResponse.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddRouteResponse> __Marshaller_viam_service_navigation_v1_AddRouteResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddRouteResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetPathsRequest> __Marshaller_viam_service_navigation_v1_GetPathsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetPathsRequest.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetRouteRequest> __Marshaller_viam_service_navigation_v1_GetRouteRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetRouteRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetPathsResponse> __Marshaller_viam_service_navigation_v1_GetPathsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetPathsResponse.Parser));
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetRouteResponse> __Marshaller_viam_service_navigation_v1_GetRouteResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetRouteResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ListRoutesRequest> __Marshaller_viam_service_navigation_v1_ListRoutesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ListRoutesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ListRoutesResponse> __Marshaller_viam_service_navigation_v1_ListRoutesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ListRoutesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.UpdateRouteRequest> __Marshaller_viam_service_navigation_v1_UpdateRouteRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.UpdateRouteRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.UpdateRouteResponse> __Marshaller_viam_service_navigation_v1_UpdateRouteResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.UpdateRouteResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.DeleteRouteRequest> __Marshaller_viam_service_navigation_v1_DeleteRouteRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.DeleteRouteRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.DeleteRouteResponse> __Marshaller_viam_service_navigation_v1_DeleteRouteResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.DeleteRouteResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddZoneRequest> __Marshaller_viam_service_navigation_v1_AddZoneRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddZoneRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.AddZoneResponse> __Marshaller_viam_service_navigation_v1_AddZoneResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.AddZoneResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetZoneRequest> __Marshaller_viam_service_navigation_v1_GetZoneRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetZoneRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetZoneResponse> __Marshaller_viam_service_navigation_v1_GetZoneResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetZoneResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ListZonesRequest> __Marshaller_viam_service_navigation_v1_ListZonesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ListZonesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ListZonesResponse> __Marshaller_viam_service_navigation_v1_ListZonesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ListZonesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.UpdateZoneRequest> __Marshaller_viam_service_navigation_v1_UpdateZoneRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.UpdateZoneRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.UpdateZoneResponse> __Marshaller_viam_service_navigation_v1_UpdateZoneResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.UpdateZoneResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.DeleteZoneRequest> __Marshaller_viam_service_navigation_v1_DeleteZoneRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.DeleteZoneRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.DeleteZoneResponse> __Marshaller_viam_service_navigation_v1_DeleteZoneResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.DeleteZoneResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.NavigateToLocationRequest> __Marshaller_viam_service_navigation_v1_NavigateToLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.NavigateToLocationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.NavigateToLocationResponse> __Marshaller_viam_service_navigation_v1_NavigateToLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.NavigateToLocationResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.NavigateToPointRequest> __Marshaller_viam_service_navigation_v1_NavigateToPointRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.NavigateToPointRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.NavigateToPointResponse> __Marshaller_viam_service_navigation_v1_NavigateToPointResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.NavigateToPointResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.NavigateRouteRequest> __Marshaller_viam_service_navigation_v1_NavigateRouteRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.NavigateRouteRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.NavigateRouteResponse> __Marshaller_viam_service_navigation_v1_NavigateRouteResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.NavigateRouteResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.PlanToPointRequest> __Marshaller_viam_service_navigation_v1_PlanToPointRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.PlanToPointRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.PlanToPointResponse> __Marshaller_viam_service_navigation_v1_PlanToPointResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.PlanToPointResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.PlanToLocationRequest> __Marshaller_viam_service_navigation_v1_PlanToLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.PlanToLocationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.PlanToLocationResponse> __Marshaller_viam_service_navigation_v1_PlanToLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.PlanToLocationResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ExecutePlanRequest> __Marshaller_viam_service_navigation_v1_ExecutePlanRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ExecutePlanRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ExecutePlanResponse> __Marshaller_viam_service_navigation_v1_ExecutePlanResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ExecutePlanResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GoToLocationRequest> __Marshaller_viam_service_navigation_v1_GoToLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GoToLocationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GoToLocationResponse> __Marshaller_viam_service_navigation_v1_GoToLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GoToLocationResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GoToPointRequest> __Marshaller_viam_service_navigation_v1_GoToPointRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GoToPointRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GoToPointResponse> __Marshaller_viam_service_navigation_v1_GoToPointResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GoToPointResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.SuspendRequest> __Marshaller_viam_service_navigation_v1_SuspendRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.SuspendRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.SuspendResponse> __Marshaller_viam_service_navigation_v1_SuspendResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.SuspendResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ResumeRequest> __Marshaller_viam_service_navigation_v1_ResumeRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ResumeRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.ResumeResponse> __Marshaller_viam_service_navigation_v1_ResumeResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.ResumeResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.CancelRequest> __Marshaller_viam_service_navigation_v1_CancelRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.CancelRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.CancelResponse> __Marshaller_viam_service_navigation_v1_CancelResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.CancelResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetPositionRequest> __Marshaller_viam_service_navigation_v1_GetPositionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetPositionRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetPositionResponse> __Marshaller_viam_service_navigation_v1_GetPositionResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetPositionResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetNavigationStatusRequest> __Marshaller_viam_service_navigation_v1_GetNavigationStatusRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetNavigationStatusRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetNavigationStatusResponse> __Marshaller_viam_service_navigation_v1_GetNavigationStatusResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetNavigationStatusResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetPropertiesRequest> __Marshaller_viam_service_navigation_v1_GetPropertiesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetPropertiesRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetPropertiesResponse> __Marshaller_viam_service_navigation_v1_GetPropertiesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetPropertiesResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetCostmapRequest> __Marshaller_viam_service_navigation_v1_GetCostmapRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetCostmapRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Navigation.V1.GetCostmapResponse> __Marshaller_viam_service_navigation_v1_GetCostmapResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Navigation.V1.GetCostmapResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandRequest> __Marshaller_viam_common_v1_DoCommandRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandResponse> __Marshaller_viam_common_v1_DoCommandResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusRequest> __Marshaller_viam_common_v1_GetStatusRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusResponse> __Marshaller_viam_common_v1_GetStatusResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetModeRequest, global::Viam.Service.Navigation.V1.GetModeResponse> __Method_GetMode = new grpc::Method<global::Viam.Service.Navigation.V1.GetModeRequest, global::Viam.Service.Navigation.V1.GetModeResponse>(
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.AddLocationRequest, global::Viam.Service.Navigation.V1.AddLocationResponse> __Method_AddLocation = new grpc::Method<global::Viam.Service.Navigation.V1.AddLocationRequest, global::Viam.Service.Navigation.V1.AddLocationResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
-        "GetMode",
-        __Marshaller_viam_service_navigation_v1_GetModeRequest,
-        __Marshaller_viam_service_navigation_v1_GetModeResponse);
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Service.Navigation.V1.SetModeRequest, global::Viam.Service.Navigation.V1.SetModeResponse> __Method_SetMode = new grpc::Method<global::Viam.Service.Navigation.V1.SetModeRequest, global::Viam.Service.Navigation.V1.SetModeResponse>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "SetMode",
-        __Marshaller_viam_service_navigation_v1_SetModeRequest,
-        __Marshaller_viam_service_navigation_v1_SetModeResponse);
+        "AddLocation",
+        __Marshaller_viam_service_navigation_v1_AddLocationRequest,
+        __Marshaller_viam_service_navigation_v1_AddLocationResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetLocationRequest, global::Viam.Service.Navigation.V1.GetLocationResponse> __Method_GetLocation = new grpc::Method<global::Viam.Service.Navigation.V1.GetLocationRequest, global::Viam.Service.Navigation.V1.GetLocationResponse>(
@@ -114,44 +197,212 @@ namespace Viam.Service.Navigation.V1 {
         __Marshaller_viam_service_navigation_v1_GetLocationResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetWaypointsRequest, global::Viam.Service.Navigation.V1.GetWaypointsResponse> __Method_GetWaypoints = new grpc::Method<global::Viam.Service.Navigation.V1.GetWaypointsRequest, global::Viam.Service.Navigation.V1.GetWaypointsResponse>(
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.ListLocationsRequest, global::Viam.Service.Navigation.V1.ListLocationsResponse> __Method_ListLocations = new grpc::Method<global::Viam.Service.Navigation.V1.ListLocationsRequest, global::Viam.Service.Navigation.V1.ListLocationsResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
-        "GetWaypoints",
-        __Marshaller_viam_service_navigation_v1_GetWaypointsRequest,
-        __Marshaller_viam_service_navigation_v1_GetWaypointsResponse);
+        "ListLocations",
+        __Marshaller_viam_service_navigation_v1_ListLocationsRequest,
+        __Marshaller_viam_service_navigation_v1_ListLocationsResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Service.Navigation.V1.AddWaypointRequest, global::Viam.Service.Navigation.V1.AddWaypointResponse> __Method_AddWaypoint = new grpc::Method<global::Viam.Service.Navigation.V1.AddWaypointRequest, global::Viam.Service.Navigation.V1.AddWaypointResponse>(
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.UpdateLocationRequest, global::Viam.Service.Navigation.V1.UpdateLocationResponse> __Method_UpdateLocation = new grpc::Method<global::Viam.Service.Navigation.V1.UpdateLocationRequest, global::Viam.Service.Navigation.V1.UpdateLocationResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
-        "AddWaypoint",
-        __Marshaller_viam_service_navigation_v1_AddWaypointRequest,
-        __Marshaller_viam_service_navigation_v1_AddWaypointResponse);
+        "UpdateLocation",
+        __Marshaller_viam_service_navigation_v1_UpdateLocationRequest,
+        __Marshaller_viam_service_navigation_v1_UpdateLocationResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Service.Navigation.V1.RemoveWaypointRequest, global::Viam.Service.Navigation.V1.RemoveWaypointResponse> __Method_RemoveWaypoint = new grpc::Method<global::Viam.Service.Navigation.V1.RemoveWaypointRequest, global::Viam.Service.Navigation.V1.RemoveWaypointResponse>(
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.DeleteLocationRequest, global::Viam.Service.Navigation.V1.DeleteLocationResponse> __Method_DeleteLocation = new grpc::Method<global::Viam.Service.Navigation.V1.DeleteLocationRequest, global::Viam.Service.Navigation.V1.DeleteLocationResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
-        "RemoveWaypoint",
-        __Marshaller_viam_service_navigation_v1_RemoveWaypointRequest,
-        __Marshaller_viam_service_navigation_v1_RemoveWaypointResponse);
+        "DeleteLocation",
+        __Marshaller_viam_service_navigation_v1_DeleteLocationRequest,
+        __Marshaller_viam_service_navigation_v1_DeleteLocationResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetObstaclesRequest, global::Viam.Service.Navigation.V1.GetObstaclesResponse> __Method_GetObstacles = new grpc::Method<global::Viam.Service.Navigation.V1.GetObstaclesRequest, global::Viam.Service.Navigation.V1.GetObstaclesResponse>(
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.AddRouteRequest, global::Viam.Service.Navigation.V1.AddRouteResponse> __Method_AddRoute = new grpc::Method<global::Viam.Service.Navigation.V1.AddRouteRequest, global::Viam.Service.Navigation.V1.AddRouteResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
-        "GetObstacles",
-        __Marshaller_viam_service_navigation_v1_GetObstaclesRequest,
-        __Marshaller_viam_service_navigation_v1_GetObstaclesResponse);
+        "AddRoute",
+        __Marshaller_viam_service_navigation_v1_AddRouteRequest,
+        __Marshaller_viam_service_navigation_v1_AddRouteResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetPathsRequest, global::Viam.Service.Navigation.V1.GetPathsResponse> __Method_GetPaths = new grpc::Method<global::Viam.Service.Navigation.V1.GetPathsRequest, global::Viam.Service.Navigation.V1.GetPathsResponse>(
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetRouteRequest, global::Viam.Service.Navigation.V1.GetRouteResponse> __Method_GetRoute = new grpc::Method<global::Viam.Service.Navigation.V1.GetRouteRequest, global::Viam.Service.Navigation.V1.GetRouteResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
-        "GetPaths",
-        __Marshaller_viam_service_navigation_v1_GetPathsRequest,
-        __Marshaller_viam_service_navigation_v1_GetPathsResponse);
+        "GetRoute",
+        __Marshaller_viam_service_navigation_v1_GetRouteRequest,
+        __Marshaller_viam_service_navigation_v1_GetRouteResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.ListRoutesRequest, global::Viam.Service.Navigation.V1.ListRoutesResponse> __Method_ListRoutes = new grpc::Method<global::Viam.Service.Navigation.V1.ListRoutesRequest, global::Viam.Service.Navigation.V1.ListRoutesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListRoutes",
+        __Marshaller_viam_service_navigation_v1_ListRoutesRequest,
+        __Marshaller_viam_service_navigation_v1_ListRoutesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.UpdateRouteRequest, global::Viam.Service.Navigation.V1.UpdateRouteResponse> __Method_UpdateRoute = new grpc::Method<global::Viam.Service.Navigation.V1.UpdateRouteRequest, global::Viam.Service.Navigation.V1.UpdateRouteResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateRoute",
+        __Marshaller_viam_service_navigation_v1_UpdateRouteRequest,
+        __Marshaller_viam_service_navigation_v1_UpdateRouteResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.DeleteRouteRequest, global::Viam.Service.Navigation.V1.DeleteRouteResponse> __Method_DeleteRoute = new grpc::Method<global::Viam.Service.Navigation.V1.DeleteRouteRequest, global::Viam.Service.Navigation.V1.DeleteRouteResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteRoute",
+        __Marshaller_viam_service_navigation_v1_DeleteRouteRequest,
+        __Marshaller_viam_service_navigation_v1_DeleteRouteResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.AddZoneRequest, global::Viam.Service.Navigation.V1.AddZoneResponse> __Method_AddZone = new grpc::Method<global::Viam.Service.Navigation.V1.AddZoneRequest, global::Viam.Service.Navigation.V1.AddZoneResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AddZone",
+        __Marshaller_viam_service_navigation_v1_AddZoneRequest,
+        __Marshaller_viam_service_navigation_v1_AddZoneResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetZoneRequest, global::Viam.Service.Navigation.V1.GetZoneResponse> __Method_GetZone = new grpc::Method<global::Viam.Service.Navigation.V1.GetZoneRequest, global::Viam.Service.Navigation.V1.GetZoneResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetZone",
+        __Marshaller_viam_service_navigation_v1_GetZoneRequest,
+        __Marshaller_viam_service_navigation_v1_GetZoneResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.ListZonesRequest, global::Viam.Service.Navigation.V1.ListZonesResponse> __Method_ListZones = new grpc::Method<global::Viam.Service.Navigation.V1.ListZonesRequest, global::Viam.Service.Navigation.V1.ListZonesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListZones",
+        __Marshaller_viam_service_navigation_v1_ListZonesRequest,
+        __Marshaller_viam_service_navigation_v1_ListZonesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.UpdateZoneRequest, global::Viam.Service.Navigation.V1.UpdateZoneResponse> __Method_UpdateZone = new grpc::Method<global::Viam.Service.Navigation.V1.UpdateZoneRequest, global::Viam.Service.Navigation.V1.UpdateZoneResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateZone",
+        __Marshaller_viam_service_navigation_v1_UpdateZoneRequest,
+        __Marshaller_viam_service_navigation_v1_UpdateZoneResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.DeleteZoneRequest, global::Viam.Service.Navigation.V1.DeleteZoneResponse> __Method_DeleteZone = new grpc::Method<global::Viam.Service.Navigation.V1.DeleteZoneRequest, global::Viam.Service.Navigation.V1.DeleteZoneResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteZone",
+        __Marshaller_viam_service_navigation_v1_DeleteZoneRequest,
+        __Marshaller_viam_service_navigation_v1_DeleteZoneResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.NavigateToLocationRequest, global::Viam.Service.Navigation.V1.NavigateToLocationResponse> __Method_NavigateToLocation = new grpc::Method<global::Viam.Service.Navigation.V1.NavigateToLocationRequest, global::Viam.Service.Navigation.V1.NavigateToLocationResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "NavigateToLocation",
+        __Marshaller_viam_service_navigation_v1_NavigateToLocationRequest,
+        __Marshaller_viam_service_navigation_v1_NavigateToLocationResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.NavigateToPointRequest, global::Viam.Service.Navigation.V1.NavigateToPointResponse> __Method_NavigateToPoint = new grpc::Method<global::Viam.Service.Navigation.V1.NavigateToPointRequest, global::Viam.Service.Navigation.V1.NavigateToPointResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "NavigateToPoint",
+        __Marshaller_viam_service_navigation_v1_NavigateToPointRequest,
+        __Marshaller_viam_service_navigation_v1_NavigateToPointResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.NavigateRouteRequest, global::Viam.Service.Navigation.V1.NavigateRouteResponse> __Method_NavigateRoute = new grpc::Method<global::Viam.Service.Navigation.V1.NavigateRouteRequest, global::Viam.Service.Navigation.V1.NavigateRouteResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "NavigateRoute",
+        __Marshaller_viam_service_navigation_v1_NavigateRouteRequest,
+        __Marshaller_viam_service_navigation_v1_NavigateRouteResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.PlanToPointRequest, global::Viam.Service.Navigation.V1.PlanToPointResponse> __Method_PlanToPoint = new grpc::Method<global::Viam.Service.Navigation.V1.PlanToPointRequest, global::Viam.Service.Navigation.V1.PlanToPointResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "PlanToPoint",
+        __Marshaller_viam_service_navigation_v1_PlanToPointRequest,
+        __Marshaller_viam_service_navigation_v1_PlanToPointResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.PlanToLocationRequest, global::Viam.Service.Navigation.V1.PlanToLocationResponse> __Method_PlanToLocation = new grpc::Method<global::Viam.Service.Navigation.V1.PlanToLocationRequest, global::Viam.Service.Navigation.V1.PlanToLocationResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "PlanToLocation",
+        __Marshaller_viam_service_navigation_v1_PlanToLocationRequest,
+        __Marshaller_viam_service_navigation_v1_PlanToLocationResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.ExecutePlanRequest, global::Viam.Service.Navigation.V1.ExecutePlanResponse> __Method_ExecutePlan = new grpc::Method<global::Viam.Service.Navigation.V1.ExecutePlanRequest, global::Viam.Service.Navigation.V1.ExecutePlanResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ExecutePlan",
+        __Marshaller_viam_service_navigation_v1_ExecutePlanRequest,
+        __Marshaller_viam_service_navigation_v1_ExecutePlanResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GoToLocationRequest, global::Viam.Service.Navigation.V1.GoToLocationResponse> __Method_GoToLocation = new grpc::Method<global::Viam.Service.Navigation.V1.GoToLocationRequest, global::Viam.Service.Navigation.V1.GoToLocationResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GoToLocation",
+        __Marshaller_viam_service_navigation_v1_GoToLocationRequest,
+        __Marshaller_viam_service_navigation_v1_GoToLocationResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GoToPointRequest, global::Viam.Service.Navigation.V1.GoToPointResponse> __Method_GoToPoint = new grpc::Method<global::Viam.Service.Navigation.V1.GoToPointRequest, global::Viam.Service.Navigation.V1.GoToPointResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GoToPoint",
+        __Marshaller_viam_service_navigation_v1_GoToPointRequest,
+        __Marshaller_viam_service_navigation_v1_GoToPointResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.SuspendRequest, global::Viam.Service.Navigation.V1.SuspendResponse> __Method_Suspend = new grpc::Method<global::Viam.Service.Navigation.V1.SuspendRequest, global::Viam.Service.Navigation.V1.SuspendResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "Suspend",
+        __Marshaller_viam_service_navigation_v1_SuspendRequest,
+        __Marshaller_viam_service_navigation_v1_SuspendResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.ResumeRequest, global::Viam.Service.Navigation.V1.ResumeResponse> __Method_Resume = new grpc::Method<global::Viam.Service.Navigation.V1.ResumeRequest, global::Viam.Service.Navigation.V1.ResumeResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "Resume",
+        __Marshaller_viam_service_navigation_v1_ResumeRequest,
+        __Marshaller_viam_service_navigation_v1_ResumeResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.CancelRequest, global::Viam.Service.Navigation.V1.CancelResponse> __Method_Cancel = new grpc::Method<global::Viam.Service.Navigation.V1.CancelRequest, global::Viam.Service.Navigation.V1.CancelResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "Cancel",
+        __Marshaller_viam_service_navigation_v1_CancelRequest,
+        __Marshaller_viam_service_navigation_v1_CancelResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetPositionRequest, global::Viam.Service.Navigation.V1.GetPositionResponse> __Method_GetPosition = new grpc::Method<global::Viam.Service.Navigation.V1.GetPositionRequest, global::Viam.Service.Navigation.V1.GetPositionResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetPosition",
+        __Marshaller_viam_service_navigation_v1_GetPositionRequest,
+        __Marshaller_viam_service_navigation_v1_GetPositionResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetNavigationStatusRequest, global::Viam.Service.Navigation.V1.GetNavigationStatusResponse> __Method_GetNavigationStatus = new grpc::Method<global::Viam.Service.Navigation.V1.GetNavigationStatusRequest, global::Viam.Service.Navigation.V1.GetNavigationStatusResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetNavigationStatus",
+        __Marshaller_viam_service_navigation_v1_GetNavigationStatusRequest,
+        __Marshaller_viam_service_navigation_v1_GetNavigationStatusResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetPropertiesRequest, global::Viam.Service.Navigation.V1.GetPropertiesResponse> __Method_GetProperties = new grpc::Method<global::Viam.Service.Navigation.V1.GetPropertiesRequest, global::Viam.Service.Navigation.V1.GetPropertiesResponse>(
@@ -162,12 +413,28 @@ namespace Viam.Service.Navigation.V1 {
         __Marshaller_viam_service_navigation_v1_GetPropertiesResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Navigation.V1.GetCostmapRequest, global::Viam.Service.Navigation.V1.GetCostmapResponse> __Method_GetCostmap = new grpc::Method<global::Viam.Service.Navigation.V1.GetCostmapRequest, global::Viam.Service.Navigation.V1.GetCostmapResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetCostmap",
+        __Marshaller_viam_service_navigation_v1_GetCostmapRequest,
+        __Marshaller_viam_service_navigation_v1_GetCostmapResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse> __Method_DoCommand = new grpc::Method<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
         "DoCommand",
         __Marshaller_viam_common_v1_DoCommandRequest,
         __Marshaller_viam_common_v1_DoCommandResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse> __Method_GetStatus = new grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetStatus",
+        __Marshaller_viam_common_v1_GetStatusRequest,
+        __Marshaller_viam_common_v1_GetStatusResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -179,63 +446,394 @@ namespace Viam.Service.Navigation.V1 {
     [grpc::BindServiceMethod(typeof(NavigationService), "BindService")]
     public abstract partial class NavigationServiceBase
     {
+      /// <summary>
+      /// AddLocation saves a named position on the active map. If position is
+      /// omitted, the robot's current position from GetPosition is saved.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetModeResponse> GetMode(global::Viam.Service.Navigation.V1.GetModeRequest request, grpc::ServerCallContext context)
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.AddLocationResponse> AddLocation(global::Viam.Service.Navigation.V1.AddLocationRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
 
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.SetModeResponse> SetMode(global::Viam.Service.Navigation.V1.SetModeRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
+      /// <summary>
+      /// GetLocation returns a saved location by name. This does not return the
+      /// robot's current position; use GetPosition for that.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetLocationResponse> GetLocation(global::Viam.Service.Navigation.V1.GetLocationRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
 
+      /// <summary>
+      /// ListLocations lists all saved locations on the active map.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetWaypointsResponse> GetWaypoints(global::Viam.Service.Navigation.V1.GetWaypointsRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.AddWaypointResponse> AddWaypoint(global::Viam.Service.Navigation.V1.AddWaypointRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.RemoveWaypointResponse> RemoveWaypoint(global::Viam.Service.Navigation.V1.RemoveWaypointRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetObstaclesResponse> GetObstacles(global::Viam.Service.Navigation.V1.GetObstaclesRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetPathsResponse> GetPaths(global::Viam.Service.Navigation.V1.GetPathsRequest request, grpc::ServerCallContext context)
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.ListLocationsResponse> ListLocations(global::Viam.Service.Navigation.V1.ListLocationsRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
 
       /// <summary>
-      /// GetProperties returns properties of the current navigation service, including the
-      /// map_type being operated on.
+      /// UpdateLocation changes a saved location's position or name. Renaming a
+      /// location updates every route waypoint that references it.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.UpdateLocationResponse> UpdateLocation(global::Viam.Service.Navigation.V1.UpdateLocationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// DeleteLocation deletes a saved location. The location is also removed from
+      /// every route that references it.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.DeleteLocationResponse> DeleteLocation(global::Viam.Service.Navigation.V1.DeleteLocationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// AddRoute creates a named route from an ordered list of waypoints. Every
+      /// referenced location must already exist.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.AddRouteResponse> AddRoute(global::Viam.Service.Navigation.V1.AddRouteRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetRoute returns a route by name.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetRouteResponse> GetRoute(global::Viam.Service.Navigation.V1.GetRouteRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ListRoutes lists all routes on the active map.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.ListRoutesResponse> ListRoutes(global::Viam.Service.Navigation.V1.ListRoutesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// UpdateRoute renames a route and/or replaces its waypoints. An unset
+      /// waypoints list leaves the waypoints unchanged. A set list, including an
+      /// empty one, replaces them.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.UpdateRouteResponse> UpdateRoute(global::Viam.Service.Navigation.V1.UpdateRouteRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// DeleteRoute deletes a route. The locations it references are not affected.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.DeleteRouteResponse> DeleteRoute(global::Viam.Service.Navigation.V1.DeleteRouteRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// AddZone creates a keep-out or speed-limit zone on the active map. The
+      /// planner avoids keep-out zones and caps speed inside speed-limit zones.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.AddZoneResponse> AddZone(global::Viam.Service.Navigation.V1.AddZoneRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetZone returns a zone by name.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetZoneResponse> GetZone(global::Viam.Service.Navigation.V1.GetZoneRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ListZones lists zones on the active map, optionally filtered by type.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.ListZonesResponse> ListZones(global::Viam.Service.Navigation.V1.ListZonesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// UpdateZone changes a zone's type, geometry, speed limit, or name.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.UpdateZoneResponse> UpdateZone(global::Viam.Service.Navigation.V1.UpdateZoneRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// DeleteZone deletes a zone.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.DeleteZoneResponse> DeleteZone(global::Viam.Service.Navigation.V1.DeleteZoneRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// NavigateToLocation plans an obstacle-aware path to a saved location and
+      /// starts driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.NavigateToLocationResponse> NavigateToLocation(global::Viam.Service.Navigation.V1.NavigateToLocationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// NavigateToPoint plans an obstacle-aware path to a Position and starts
+      /// driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus. On a Pose, theta defaults to 0 if omitted.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.NavigateToPointResponse> NavigateToPoint(global::Viam.Service.Navigation.V1.NavigateToPointRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// NavigateRoute drives a route one waypoint at a time using the
+      /// obstacle-aware planner. Provide either route_name (a saved route) or
+      /// waypoints (an inline list).
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.NavigateRouteResponse> NavigateRoute(global::Viam.Service.Navigation.V1.NavigateRouteRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// PlanToPoint computes a path from the robot (or a given start) to a
+      /// Position without moving. Pass a feasible result to ExecutePlan to drive it.
+      /// Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.PlanToPointResponse> PlanToPoint(global::Viam.Service.Navigation.V1.PlanToPointRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// PlanToLocation computes a path to a saved location without moving. Accepts
+      /// the same optional start as PlanToPoint. Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.PlanToLocationResponse> PlanToLocation(global::Viam.Service.Navigation.V1.PlanToLocationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ExecutePlan drives a Plan (typically from PlanToPoint or PlanToLocation).
+      /// While navigating, the active path is available on GetNavigationStatus. Rejected if
+      /// the path is empty.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.ExecutePlanResponse> ExecutePlan(global::Viam.Service.Navigation.V1.ExecutePlanRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GoToLocation drives directly to a saved location with a closed-loop
+      /// controller, without full path planning. Intended for short hops and
+      /// docking. With wait false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GoToLocationResponse> GoToLocation(global::Viam.Service.Navigation.V1.GoToLocationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GoToPoint drives directly to a Position with a closed-loop controller,
+      /// without full path planning. Intended for short hops and docking. With wait
+      /// false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GoToPointResponse> GoToPoint(global::Viam.Service.Navigation.V1.GoToPointRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Suspend stops motion but remembers the current goal, including the current
+      /// waypoint and loop setting for routes. A suspended goal must be canceled
+      /// before a new one starts.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.SuspendResponse> Suspend(global::Viam.Service.Navigation.V1.SuspendRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Resume resumes the suspended goal the same way it was started: planned
+      /// navigation, simple go-to, or a route from its current waypoint.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.ResumeResponse> Resume(global::Viam.Service.Navigation.V1.ResumeRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Cancel stops all motion and discards both the active goal and any
+      /// suspended goal.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.CancelResponse> Cancel(global::Viam.Service.Navigation.V1.CancelRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetPosition returns the robot's current position on the active map. Use
+      /// this for frequent position polling; GetNavigationStatus reports the same position
+      /// alongside the rest of the navigation state.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetPositionResponse> GetPosition(global::Viam.Service.Navigation.V1.GetPositionRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetNavigationStatus returns the full navigation state, including the robot's
+      /// current position and the latest goal.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetNavigationStatusResponse> GetNavigationStatus(global::Viam.Service.Navigation.V1.GetNavigationStatusRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetProperties returns the map type the service operates on and robot
+      /// properties. These values do not change while the service is running.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetPropertiesResponse> GetProperties(global::Viam.Service.Navigation.V1.GetPropertiesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetCostmap returns the local or global costmap as a downsampled grid, for
+      /// display in UIs.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Navigation.V1.GetCostmapResponse> GetCostmap(global::Viam.Service.Navigation.V1.GetCostmapRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -248,6 +846,18 @@ namespace Viam.Service.Navigation.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.DoCommandResponse> DoCommand(global::Viam.Common.V1.DoCommandRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -281,169 +891,1473 @@ namespace Viam.Service.Navigation.V1 {
       {
       }
 
+      /// <summary>
+      /// AddLocation saves a named position on the active map. If position is
+      /// omitted, the robot's current position from GetPosition is saved.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetModeResponse GetMode(global::Viam.Service.Navigation.V1.GetModeRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual global::Viam.Service.Navigation.V1.AddLocationResponse AddLocation(global::Viam.Service.Navigation.V1.AddLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
-        return GetMode(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+        return AddLocation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
+      /// <summary>
+      /// AddLocation saves a named position on the active map. If position is
+      /// omitted, the robot's current position from GetPosition is saved.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetModeResponse GetMode(global::Viam.Service.Navigation.V1.GetModeRequest request, grpc::CallOptions options)
+      public virtual global::Viam.Service.Navigation.V1.AddLocationResponse AddLocation(global::Viam.Service.Navigation.V1.AddLocationRequest request, grpc::CallOptions options)
       {
-        return CallInvoker.BlockingUnaryCall(__Method_GetMode, null, options, request);
+        return CallInvoker.BlockingUnaryCall(__Method_AddLocation, null, options, request);
       }
+      /// <summary>
+      /// AddLocation saves a named position on the active map. If position is
+      /// omitted, the robot's current position from GetPosition is saved.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetModeResponse> GetModeAsync(global::Viam.Service.Navigation.V1.GetModeRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddLocationResponse> AddLocationAsync(global::Viam.Service.Navigation.V1.AddLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
-        return GetModeAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+        return AddLocationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
+      /// <summary>
+      /// AddLocation saves a named position on the active map. If position is
+      /// omitted, the robot's current position from GetPosition is saved.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetModeResponse> GetModeAsync(global::Viam.Service.Navigation.V1.GetModeRequest request, grpc::CallOptions options)
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddLocationResponse> AddLocationAsync(global::Viam.Service.Navigation.V1.AddLocationRequest request, grpc::CallOptions options)
       {
-        return CallInvoker.AsyncUnaryCall(__Method_GetMode, null, options, request);
+        return CallInvoker.AsyncUnaryCall(__Method_AddLocation, null, options, request);
       }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.SetModeResponse SetMode(global::Viam.Service.Navigation.V1.SetModeRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return SetMode(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.SetModeResponse SetMode(global::Viam.Service.Navigation.V1.SetModeRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_SetMode, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.SetModeResponse> SetModeAsync(global::Viam.Service.Navigation.V1.SetModeRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return SetModeAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.SetModeResponse> SetModeAsync(global::Viam.Service.Navigation.V1.SetModeRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_SetMode, null, options, request);
-      }
+      /// <summary>
+      /// GetLocation returns a saved location by name. This does not return the
+      /// robot's current position; use GetPosition for that.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::Viam.Service.Navigation.V1.GetLocationResponse GetLocation(global::Viam.Service.Navigation.V1.GetLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return GetLocation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
+      /// <summary>
+      /// GetLocation returns a saved location by name. This does not return the
+      /// robot's current position; use GetPosition for that.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::Viam.Service.Navigation.V1.GetLocationResponse GetLocation(global::Viam.Service.Navigation.V1.GetLocationRequest request, grpc::CallOptions options)
       {
         return CallInvoker.BlockingUnaryCall(__Method_GetLocation, null, options, request);
       }
+      /// <summary>
+      /// GetLocation returns a saved location by name. This does not return the
+      /// robot's current position; use GetPosition for that.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetLocationResponse> GetLocationAsync(global::Viam.Service.Navigation.V1.GetLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return GetLocationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
+      /// <summary>
+      /// GetLocation returns a saved location by name. This does not return the
+      /// robot's current position; use GetPosition for that.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetLocationResponse> GetLocationAsync(global::Viam.Service.Navigation.V1.GetLocationRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_GetLocation, null, options, request);
       }
+      /// <summary>
+      /// ListLocations lists all saved locations on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetWaypointsResponse GetWaypoints(global::Viam.Service.Navigation.V1.GetWaypointsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      public virtual global::Viam.Service.Navigation.V1.ListLocationsResponse ListLocations(global::Viam.Service.Navigation.V1.ListLocationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
-        return GetWaypoints(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetWaypointsResponse GetWaypoints(global::Viam.Service.Navigation.V1.GetWaypointsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_GetWaypoints, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetWaypointsResponse> GetWaypointsAsync(global::Viam.Service.Navigation.V1.GetWaypointsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return GetWaypointsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetWaypointsResponse> GetWaypointsAsync(global::Viam.Service.Navigation.V1.GetWaypointsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_GetWaypoints, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.AddWaypointResponse AddWaypoint(global::Viam.Service.Navigation.V1.AddWaypointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return AddWaypoint(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.AddWaypointResponse AddWaypoint(global::Viam.Service.Navigation.V1.AddWaypointRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_AddWaypoint, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddWaypointResponse> AddWaypointAsync(global::Viam.Service.Navigation.V1.AddWaypointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return AddWaypointAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddWaypointResponse> AddWaypointAsync(global::Viam.Service.Navigation.V1.AddWaypointRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_AddWaypoint, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.RemoveWaypointResponse RemoveWaypoint(global::Viam.Service.Navigation.V1.RemoveWaypointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return RemoveWaypoint(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.RemoveWaypointResponse RemoveWaypoint(global::Viam.Service.Navigation.V1.RemoveWaypointRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_RemoveWaypoint, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.RemoveWaypointResponse> RemoveWaypointAsync(global::Viam.Service.Navigation.V1.RemoveWaypointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return RemoveWaypointAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.RemoveWaypointResponse> RemoveWaypointAsync(global::Viam.Service.Navigation.V1.RemoveWaypointRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_RemoveWaypoint, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetObstaclesResponse GetObstacles(global::Viam.Service.Navigation.V1.GetObstaclesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return GetObstacles(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetObstaclesResponse GetObstacles(global::Viam.Service.Navigation.V1.GetObstaclesRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_GetObstacles, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetObstaclesResponse> GetObstaclesAsync(global::Viam.Service.Navigation.V1.GetObstaclesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return GetObstaclesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetObstaclesResponse> GetObstaclesAsync(global::Viam.Service.Navigation.V1.GetObstaclesRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_GetObstacles, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetPathsResponse GetPaths(global::Viam.Service.Navigation.V1.GetPathsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return GetPaths(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Service.Navigation.V1.GetPathsResponse GetPaths(global::Viam.Service.Navigation.V1.GetPathsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_GetPaths, null, options, request);
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetPathsResponse> GetPathsAsync(global::Viam.Service.Navigation.V1.GetPathsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return GetPathsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetPathsResponse> GetPathsAsync(global::Viam.Service.Navigation.V1.GetPathsRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_GetPaths, null, options, request);
+        return ListLocations(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetProperties returns properties of the current navigation service, including the
-      /// map_type being operated on.
+      /// ListLocations lists all saved locations on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ListLocationsResponse ListLocations(global::Viam.Service.Navigation.V1.ListLocationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListLocations, null, options, request);
+      }
+      /// <summary>
+      /// ListLocations lists all saved locations on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ListLocationsResponse> ListLocationsAsync(global::Viam.Service.Navigation.V1.ListLocationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListLocationsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListLocations lists all saved locations on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ListLocationsResponse> ListLocationsAsync(global::Viam.Service.Navigation.V1.ListLocationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListLocations, null, options, request);
+      }
+      /// <summary>
+      /// UpdateLocation changes a saved location's position or name. Renaming a
+      /// location updates every route waypoint that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.UpdateLocationResponse UpdateLocation(global::Viam.Service.Navigation.V1.UpdateLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateLocation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateLocation changes a saved location's position or name. Renaming a
+      /// location updates every route waypoint that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.UpdateLocationResponse UpdateLocation(global::Viam.Service.Navigation.V1.UpdateLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateLocation, null, options, request);
+      }
+      /// <summary>
+      /// UpdateLocation changes a saved location's position or name. Renaming a
+      /// location updates every route waypoint that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.UpdateLocationResponse> UpdateLocationAsync(global::Viam.Service.Navigation.V1.UpdateLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateLocationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateLocation changes a saved location's position or name. Renaming a
+      /// location updates every route waypoint that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.UpdateLocationResponse> UpdateLocationAsync(global::Viam.Service.Navigation.V1.UpdateLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateLocation, null, options, request);
+      }
+      /// <summary>
+      /// DeleteLocation deletes a saved location. The location is also removed from
+      /// every route that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.DeleteLocationResponse DeleteLocation(global::Viam.Service.Navigation.V1.DeleteLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteLocation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteLocation deletes a saved location. The location is also removed from
+      /// every route that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.DeleteLocationResponse DeleteLocation(global::Viam.Service.Navigation.V1.DeleteLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteLocation, null, options, request);
+      }
+      /// <summary>
+      /// DeleteLocation deletes a saved location. The location is also removed from
+      /// every route that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.DeleteLocationResponse> DeleteLocationAsync(global::Viam.Service.Navigation.V1.DeleteLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteLocationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteLocation deletes a saved location. The location is also removed from
+      /// every route that references it.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.DeleteLocationResponse> DeleteLocationAsync(global::Viam.Service.Navigation.V1.DeleteLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteLocation, null, options, request);
+      }
+      /// <summary>
+      /// AddRoute creates a named route from an ordered list of waypoints. Every
+      /// referenced location must already exist.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.AddRouteResponse AddRoute(global::Viam.Service.Navigation.V1.AddRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddRoute(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddRoute creates a named route from an ordered list of waypoints. Every
+      /// referenced location must already exist.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.AddRouteResponse AddRoute(global::Viam.Service.Navigation.V1.AddRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AddRoute, null, options, request);
+      }
+      /// <summary>
+      /// AddRoute creates a named route from an ordered list of waypoints. Every
+      /// referenced location must already exist.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddRouteResponse> AddRouteAsync(global::Viam.Service.Navigation.V1.AddRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddRouteAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddRoute creates a named route from an ordered list of waypoints. Every
+      /// referenced location must already exist.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddRouteResponse> AddRouteAsync(global::Viam.Service.Navigation.V1.AddRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AddRoute, null, options, request);
+      }
+      /// <summary>
+      /// GetRoute returns a route by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetRouteResponse GetRoute(global::Viam.Service.Navigation.V1.GetRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRoute(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetRoute returns a route by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetRouteResponse GetRoute(global::Viam.Service.Navigation.V1.GetRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetRoute, null, options, request);
+      }
+      /// <summary>
+      /// GetRoute returns a route by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetRouteResponse> GetRouteAsync(global::Viam.Service.Navigation.V1.GetRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRouteAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetRoute returns a route by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetRouteResponse> GetRouteAsync(global::Viam.Service.Navigation.V1.GetRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetRoute, null, options, request);
+      }
+      /// <summary>
+      /// ListRoutes lists all routes on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ListRoutesResponse ListRoutes(global::Viam.Service.Navigation.V1.ListRoutesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRoutes(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListRoutes lists all routes on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ListRoutesResponse ListRoutes(global::Viam.Service.Navigation.V1.ListRoutesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListRoutes, null, options, request);
+      }
+      /// <summary>
+      /// ListRoutes lists all routes on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ListRoutesResponse> ListRoutesAsync(global::Viam.Service.Navigation.V1.ListRoutesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRoutesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListRoutes lists all routes on the active map.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ListRoutesResponse> ListRoutesAsync(global::Viam.Service.Navigation.V1.ListRoutesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListRoutes, null, options, request);
+      }
+      /// <summary>
+      /// UpdateRoute renames a route and/or replaces its waypoints. An unset
+      /// waypoints list leaves the waypoints unchanged. A set list, including an
+      /// empty one, replaces them.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.UpdateRouteResponse UpdateRoute(global::Viam.Service.Navigation.V1.UpdateRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateRoute(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateRoute renames a route and/or replaces its waypoints. An unset
+      /// waypoints list leaves the waypoints unchanged. A set list, including an
+      /// empty one, replaces them.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.UpdateRouteResponse UpdateRoute(global::Viam.Service.Navigation.V1.UpdateRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateRoute, null, options, request);
+      }
+      /// <summary>
+      /// UpdateRoute renames a route and/or replaces its waypoints. An unset
+      /// waypoints list leaves the waypoints unchanged. A set list, including an
+      /// empty one, replaces them.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.UpdateRouteResponse> UpdateRouteAsync(global::Viam.Service.Navigation.V1.UpdateRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateRouteAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateRoute renames a route and/or replaces its waypoints. An unset
+      /// waypoints list leaves the waypoints unchanged. A set list, including an
+      /// empty one, replaces them.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.UpdateRouteResponse> UpdateRouteAsync(global::Viam.Service.Navigation.V1.UpdateRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateRoute, null, options, request);
+      }
+      /// <summary>
+      /// DeleteRoute deletes a route. The locations it references are not affected.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.DeleteRouteResponse DeleteRoute(global::Viam.Service.Navigation.V1.DeleteRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRoute(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteRoute deletes a route. The locations it references are not affected.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.DeleteRouteResponse DeleteRoute(global::Viam.Service.Navigation.V1.DeleteRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteRoute, null, options, request);
+      }
+      /// <summary>
+      /// DeleteRoute deletes a route. The locations it references are not affected.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.DeleteRouteResponse> DeleteRouteAsync(global::Viam.Service.Navigation.V1.DeleteRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRouteAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteRoute deletes a route. The locations it references are not affected.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.DeleteRouteResponse> DeleteRouteAsync(global::Viam.Service.Navigation.V1.DeleteRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteRoute, null, options, request);
+      }
+      /// <summary>
+      /// AddZone creates a keep-out or speed-limit zone on the active map. The
+      /// planner avoids keep-out zones and caps speed inside speed-limit zones.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.AddZoneResponse AddZone(global::Viam.Service.Navigation.V1.AddZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddZone(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddZone creates a keep-out or speed-limit zone on the active map. The
+      /// planner avoids keep-out zones and caps speed inside speed-limit zones.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.AddZoneResponse AddZone(global::Viam.Service.Navigation.V1.AddZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AddZone, null, options, request);
+      }
+      /// <summary>
+      /// AddZone creates a keep-out or speed-limit zone on the active map. The
+      /// planner avoids keep-out zones and caps speed inside speed-limit zones.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddZoneResponse> AddZoneAsync(global::Viam.Service.Navigation.V1.AddZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddZoneAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddZone creates a keep-out or speed-limit zone on the active map. The
+      /// planner avoids keep-out zones and caps speed inside speed-limit zones.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.AddZoneResponse> AddZoneAsync(global::Viam.Service.Navigation.V1.AddZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AddZone, null, options, request);
+      }
+      /// <summary>
+      /// GetZone returns a zone by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetZoneResponse GetZone(global::Viam.Service.Navigation.V1.GetZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetZone(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetZone returns a zone by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetZoneResponse GetZone(global::Viam.Service.Navigation.V1.GetZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetZone, null, options, request);
+      }
+      /// <summary>
+      /// GetZone returns a zone by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetZoneResponse> GetZoneAsync(global::Viam.Service.Navigation.V1.GetZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetZoneAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetZone returns a zone by name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetZoneResponse> GetZoneAsync(global::Viam.Service.Navigation.V1.GetZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetZone, null, options, request);
+      }
+      /// <summary>
+      /// ListZones lists zones on the active map, optionally filtered by type.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ListZonesResponse ListZones(global::Viam.Service.Navigation.V1.ListZonesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListZones(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListZones lists zones on the active map, optionally filtered by type.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ListZonesResponse ListZones(global::Viam.Service.Navigation.V1.ListZonesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListZones, null, options, request);
+      }
+      /// <summary>
+      /// ListZones lists zones on the active map, optionally filtered by type.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ListZonesResponse> ListZonesAsync(global::Viam.Service.Navigation.V1.ListZonesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListZonesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListZones lists zones on the active map, optionally filtered by type.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ListZonesResponse> ListZonesAsync(global::Viam.Service.Navigation.V1.ListZonesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListZones, null, options, request);
+      }
+      /// <summary>
+      /// UpdateZone changes a zone's type, geometry, speed limit, or name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.UpdateZoneResponse UpdateZone(global::Viam.Service.Navigation.V1.UpdateZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateZone(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateZone changes a zone's type, geometry, speed limit, or name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.UpdateZoneResponse UpdateZone(global::Viam.Service.Navigation.V1.UpdateZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateZone, null, options, request);
+      }
+      /// <summary>
+      /// UpdateZone changes a zone's type, geometry, speed limit, or name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.UpdateZoneResponse> UpdateZoneAsync(global::Viam.Service.Navigation.V1.UpdateZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateZoneAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateZone changes a zone's type, geometry, speed limit, or name.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.UpdateZoneResponse> UpdateZoneAsync(global::Viam.Service.Navigation.V1.UpdateZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateZone, null, options, request);
+      }
+      /// <summary>
+      /// DeleteZone deletes a zone.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.DeleteZoneResponse DeleteZone(global::Viam.Service.Navigation.V1.DeleteZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteZone(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteZone deletes a zone.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.DeleteZoneResponse DeleteZone(global::Viam.Service.Navigation.V1.DeleteZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteZone, null, options, request);
+      }
+      /// <summary>
+      /// DeleteZone deletes a zone.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.DeleteZoneResponse> DeleteZoneAsync(global::Viam.Service.Navigation.V1.DeleteZoneRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteZoneAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteZone deletes a zone.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.DeleteZoneResponse> DeleteZoneAsync(global::Viam.Service.Navigation.V1.DeleteZoneRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteZone, null, options, request);
+      }
+      /// <summary>
+      /// NavigateToLocation plans an obstacle-aware path to a saved location and
+      /// starts driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.NavigateToLocationResponse NavigateToLocation(global::Viam.Service.Navigation.V1.NavigateToLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return NavigateToLocation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// NavigateToLocation plans an obstacle-aware path to a saved location and
+      /// starts driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.NavigateToLocationResponse NavigateToLocation(global::Viam.Service.Navigation.V1.NavigateToLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_NavigateToLocation, null, options, request);
+      }
+      /// <summary>
+      /// NavigateToLocation plans an obstacle-aware path to a saved location and
+      /// starts driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.NavigateToLocationResponse> NavigateToLocationAsync(global::Viam.Service.Navigation.V1.NavigateToLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return NavigateToLocationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// NavigateToLocation plans an obstacle-aware path to a saved location and
+      /// starts driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.NavigateToLocationResponse> NavigateToLocationAsync(global::Viam.Service.Navigation.V1.NavigateToLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_NavigateToLocation, null, options, request);
+      }
+      /// <summary>
+      /// NavigateToPoint plans an obstacle-aware path to a Position and starts
+      /// driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus. On a Pose, theta defaults to 0 if omitted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.NavigateToPointResponse NavigateToPoint(global::Viam.Service.Navigation.V1.NavigateToPointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return NavigateToPoint(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// NavigateToPoint plans an obstacle-aware path to a Position and starts
+      /// driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus. On a Pose, theta defaults to 0 if omitted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.NavigateToPointResponse NavigateToPoint(global::Viam.Service.Navigation.V1.NavigateToPointRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_NavigateToPoint, null, options, request);
+      }
+      /// <summary>
+      /// NavigateToPoint plans an obstacle-aware path to a Position and starts
+      /// driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus. On a Pose, theta defaults to 0 if omitted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.NavigateToPointResponse> NavigateToPointAsync(global::Viam.Service.Navigation.V1.NavigateToPointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return NavigateToPointAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// NavigateToPoint plans an obstacle-aware path to a Position and starts
+      /// driving it. Returns once the goal is accepted; track progress with
+      /// GetNavigationStatus. On a Pose, theta defaults to 0 if omitted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.NavigateToPointResponse> NavigateToPointAsync(global::Viam.Service.Navigation.V1.NavigateToPointRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_NavigateToPoint, null, options, request);
+      }
+      /// <summary>
+      /// NavigateRoute drives a route one waypoint at a time using the
+      /// obstacle-aware planner. Provide either route_name (a saved route) or
+      /// waypoints (an inline list).
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.NavigateRouteResponse NavigateRoute(global::Viam.Service.Navigation.V1.NavigateRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return NavigateRoute(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// NavigateRoute drives a route one waypoint at a time using the
+      /// obstacle-aware planner. Provide either route_name (a saved route) or
+      /// waypoints (an inline list).
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.NavigateRouteResponse NavigateRoute(global::Viam.Service.Navigation.V1.NavigateRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_NavigateRoute, null, options, request);
+      }
+      /// <summary>
+      /// NavigateRoute drives a route one waypoint at a time using the
+      /// obstacle-aware planner. Provide either route_name (a saved route) or
+      /// waypoints (an inline list).
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.NavigateRouteResponse> NavigateRouteAsync(global::Viam.Service.Navigation.V1.NavigateRouteRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return NavigateRouteAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// NavigateRoute drives a route one waypoint at a time using the
+      /// obstacle-aware planner. Provide either route_name (a saved route) or
+      /// waypoints (an inline list).
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.NavigateRouteResponse> NavigateRouteAsync(global::Viam.Service.Navigation.V1.NavigateRouteRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_NavigateRoute, null, options, request);
+      }
+      /// <summary>
+      /// PlanToPoint computes a path from the robot (or a given start) to a
+      /// Position without moving. Pass a feasible result to ExecutePlan to drive it.
+      /// Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.PlanToPointResponse PlanToPoint(global::Viam.Service.Navigation.V1.PlanToPointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return PlanToPoint(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// PlanToPoint computes a path from the robot (or a given start) to a
+      /// Position without moving. Pass a feasible result to ExecutePlan to drive it.
+      /// Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.PlanToPointResponse PlanToPoint(global::Viam.Service.Navigation.V1.PlanToPointRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_PlanToPoint, null, options, request);
+      }
+      /// <summary>
+      /// PlanToPoint computes a path from the robot (or a given start) to a
+      /// Position without moving. Pass a feasible result to ExecutePlan to drive it.
+      /// Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.PlanToPointResponse> PlanToPointAsync(global::Viam.Service.Navigation.V1.PlanToPointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return PlanToPointAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// PlanToPoint computes a path from the robot (or a given start) to a
+      /// Position without moving. Pass a feasible result to ExecutePlan to drive it.
+      /// Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.PlanToPointResponse> PlanToPointAsync(global::Viam.Service.Navigation.V1.PlanToPointRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_PlanToPoint, null, options, request);
+      }
+      /// <summary>
+      /// PlanToLocation computes a path to a saved location without moving. Accepts
+      /// the same optional start as PlanToPoint. Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.PlanToLocationResponse PlanToLocation(global::Viam.Service.Navigation.V1.PlanToLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return PlanToLocation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// PlanToLocation computes a path to a saved location without moving. Accepts
+      /// the same optional start as PlanToPoint. Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.PlanToLocationResponse PlanToLocation(global::Viam.Service.Navigation.V1.PlanToLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_PlanToLocation, null, options, request);
+      }
+      /// <summary>
+      /// PlanToLocation computes a path to a saved location without moving. Accepts
+      /// the same optional start as PlanToPoint. Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.PlanToLocationResponse> PlanToLocationAsync(global::Viam.Service.Navigation.V1.PlanToLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return PlanToLocationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// PlanToLocation computes a path to a saved location without moving. Accepts
+      /// the same optional start as PlanToPoint. Raises an error if no path exists.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.PlanToLocationResponse> PlanToLocationAsync(global::Viam.Service.Navigation.V1.PlanToLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_PlanToLocation, null, options, request);
+      }
+      /// <summary>
+      /// ExecutePlan drives a Plan (typically from PlanToPoint or PlanToLocation).
+      /// While navigating, the active path is available on GetNavigationStatus. Rejected if
+      /// the path is empty.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ExecutePlanResponse ExecutePlan(global::Viam.Service.Navigation.V1.ExecutePlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ExecutePlan(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ExecutePlan drives a Plan (typically from PlanToPoint or PlanToLocation).
+      /// While navigating, the active path is available on GetNavigationStatus. Rejected if
+      /// the path is empty.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ExecutePlanResponse ExecutePlan(global::Viam.Service.Navigation.V1.ExecutePlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ExecutePlan, null, options, request);
+      }
+      /// <summary>
+      /// ExecutePlan drives a Plan (typically from PlanToPoint or PlanToLocation).
+      /// While navigating, the active path is available on GetNavigationStatus. Rejected if
+      /// the path is empty.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ExecutePlanResponse> ExecutePlanAsync(global::Viam.Service.Navigation.V1.ExecutePlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ExecutePlanAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ExecutePlan drives a Plan (typically from PlanToPoint or PlanToLocation).
+      /// While navigating, the active path is available on GetNavigationStatus. Rejected if
+      /// the path is empty.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ExecutePlanResponse> ExecutePlanAsync(global::Viam.Service.Navigation.V1.ExecutePlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ExecutePlan, null, options, request);
+      }
+      /// <summary>
+      /// GoToLocation drives directly to a saved location with a closed-loop
+      /// controller, without full path planning. Intended for short hops and
+      /// docking. With wait false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GoToLocationResponse GoToLocation(global::Viam.Service.Navigation.V1.GoToLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GoToLocation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GoToLocation drives directly to a saved location with a closed-loop
+      /// controller, without full path planning. Intended for short hops and
+      /// docking. With wait false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GoToLocationResponse GoToLocation(global::Viam.Service.Navigation.V1.GoToLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GoToLocation, null, options, request);
+      }
+      /// <summary>
+      /// GoToLocation drives directly to a saved location with a closed-loop
+      /// controller, without full path planning. Intended for short hops and
+      /// docking. With wait false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GoToLocationResponse> GoToLocationAsync(global::Viam.Service.Navigation.V1.GoToLocationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GoToLocationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GoToLocation drives directly to a saved location with a closed-loop
+      /// controller, without full path planning. Intended for short hops and
+      /// docking. With wait false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GoToLocationResponse> GoToLocationAsync(global::Viam.Service.Navigation.V1.GoToLocationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GoToLocation, null, options, request);
+      }
+      /// <summary>
+      /// GoToPoint drives directly to a Position with a closed-loop controller,
+      /// without full path planning. Intended for short hops and docking. With wait
+      /// false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GoToPointResponse GoToPoint(global::Viam.Service.Navigation.V1.GoToPointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GoToPoint(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GoToPoint drives directly to a Position with a closed-loop controller,
+      /// without full path planning. Intended for short hops and docking. With wait
+      /// false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GoToPointResponse GoToPoint(global::Viam.Service.Navigation.V1.GoToPointRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GoToPoint, null, options, request);
+      }
+      /// <summary>
+      /// GoToPoint drives directly to a Position with a closed-loop controller,
+      /// without full path planning. Intended for short hops and docking. With wait
+      /// false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GoToPointResponse> GoToPointAsync(global::Viam.Service.Navigation.V1.GoToPointRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GoToPointAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GoToPoint drives directly to a Position with a closed-loop controller,
+      /// without full path planning. Intended for short hops and docking. With wait
+      /// false, returns immediately while navigating.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GoToPointResponse> GoToPointAsync(global::Viam.Service.Navigation.V1.GoToPointRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GoToPoint, null, options, request);
+      }
+      /// <summary>
+      /// Suspend stops motion but remembers the current goal, including the current
+      /// waypoint and loop setting for routes. A suspended goal must be canceled
+      /// before a new one starts.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.SuspendResponse Suspend(global::Viam.Service.Navigation.V1.SuspendRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return Suspend(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Suspend stops motion but remembers the current goal, including the current
+      /// waypoint and loop setting for routes. A suspended goal must be canceled
+      /// before a new one starts.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.SuspendResponse Suspend(global::Viam.Service.Navigation.V1.SuspendRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_Suspend, null, options, request);
+      }
+      /// <summary>
+      /// Suspend stops motion but remembers the current goal, including the current
+      /// waypoint and loop setting for routes. A suspended goal must be canceled
+      /// before a new one starts.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.SuspendResponse> SuspendAsync(global::Viam.Service.Navigation.V1.SuspendRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SuspendAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Suspend stops motion but remembers the current goal, including the current
+      /// waypoint and loop setting for routes. A suspended goal must be canceled
+      /// before a new one starts.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.SuspendResponse> SuspendAsync(global::Viam.Service.Navigation.V1.SuspendRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_Suspend, null, options, request);
+      }
+      /// <summary>
+      /// Resume resumes the suspended goal the same way it was started: planned
+      /// navigation, simple go-to, or a route from its current waypoint.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ResumeResponse Resume(global::Viam.Service.Navigation.V1.ResumeRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return Resume(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Resume resumes the suspended goal the same way it was started: planned
+      /// navigation, simple go-to, or a route from its current waypoint.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.ResumeResponse Resume(global::Viam.Service.Navigation.V1.ResumeRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_Resume, null, options, request);
+      }
+      /// <summary>
+      /// Resume resumes the suspended goal the same way it was started: planned
+      /// navigation, simple go-to, or a route from its current waypoint.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ResumeResponse> ResumeAsync(global::Viam.Service.Navigation.V1.ResumeRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ResumeAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Resume resumes the suspended goal the same way it was started: planned
+      /// navigation, simple go-to, or a route from its current waypoint.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.ResumeResponse> ResumeAsync(global::Viam.Service.Navigation.V1.ResumeRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_Resume, null, options, request);
+      }
+      /// <summary>
+      /// Cancel stops all motion and discards both the active goal and any
+      /// suspended goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.CancelResponse Cancel(global::Viam.Service.Navigation.V1.CancelRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return Cancel(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Cancel stops all motion and discards both the active goal and any
+      /// suspended goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.CancelResponse Cancel(global::Viam.Service.Navigation.V1.CancelRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_Cancel, null, options, request);
+      }
+      /// <summary>
+      /// Cancel stops all motion and discards both the active goal and any
+      /// suspended goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.CancelResponse> CancelAsync(global::Viam.Service.Navigation.V1.CancelRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CancelAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Cancel stops all motion and discards both the active goal and any
+      /// suspended goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.CancelResponse> CancelAsync(global::Viam.Service.Navigation.V1.CancelRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_Cancel, null, options, request);
+      }
+      /// <summary>
+      /// GetPosition returns the robot's current position on the active map. Use
+      /// this for frequent position polling; GetNavigationStatus reports the same position
+      /// alongside the rest of the navigation state.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetPositionResponse GetPosition(global::Viam.Service.Navigation.V1.GetPositionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetPosition(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetPosition returns the robot's current position on the active map. Use
+      /// this for frequent position polling; GetNavigationStatus reports the same position
+      /// alongside the rest of the navigation state.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetPositionResponse GetPosition(global::Viam.Service.Navigation.V1.GetPositionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetPosition, null, options, request);
+      }
+      /// <summary>
+      /// GetPosition returns the robot's current position on the active map. Use
+      /// this for frequent position polling; GetNavigationStatus reports the same position
+      /// alongside the rest of the navigation state.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetPositionResponse> GetPositionAsync(global::Viam.Service.Navigation.V1.GetPositionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetPositionAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetPosition returns the robot's current position on the active map. Use
+      /// this for frequent position polling; GetNavigationStatus reports the same position
+      /// alongside the rest of the navigation state.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetPositionResponse> GetPositionAsync(global::Viam.Service.Navigation.V1.GetPositionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetPosition, null, options, request);
+      }
+      /// <summary>
+      /// GetNavigationStatus returns the full navigation state, including the robot's
+      /// current position and the latest goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetNavigationStatusResponse GetNavigationStatus(global::Viam.Service.Navigation.V1.GetNavigationStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetNavigationStatus(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetNavigationStatus returns the full navigation state, including the robot's
+      /// current position and the latest goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetNavigationStatusResponse GetNavigationStatus(global::Viam.Service.Navigation.V1.GetNavigationStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetNavigationStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetNavigationStatus returns the full navigation state, including the robot's
+      /// current position and the latest goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetNavigationStatusResponse> GetNavigationStatusAsync(global::Viam.Service.Navigation.V1.GetNavigationStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetNavigationStatusAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetNavigationStatus returns the full navigation state, including the robot's
+      /// current position and the latest goal.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetNavigationStatusResponse> GetNavigationStatusAsync(global::Viam.Service.Navigation.V1.GetNavigationStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetNavigationStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetProperties returns the map type the service operates on and robot
+      /// properties. These values do not change while the service is running.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -456,8 +2370,8 @@ namespace Viam.Service.Navigation.V1 {
         return GetProperties(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetProperties returns properties of the current navigation service, including the
-      /// map_type being operated on.
+      /// GetProperties returns the map type the service operates on and robot
+      /// properties. These values do not change while the service is running.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -468,8 +2382,8 @@ namespace Viam.Service.Navigation.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetProperties, null, options, request);
       }
       /// <summary>
-      /// GetProperties returns properties of the current navigation service, including the
-      /// map_type being operated on.
+      /// GetProperties returns the map type the service operates on and robot
+      /// properties. These values do not change while the service is running.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -482,8 +2396,8 @@ namespace Viam.Service.Navigation.V1 {
         return GetPropertiesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetProperties returns properties of the current navigation service, including the
-      /// map_type being operated on.
+      /// GetProperties returns the map type the service operates on and robot
+      /// properties. These values do not change while the service is running.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -492,6 +2406,58 @@ namespace Viam.Service.Navigation.V1 {
       public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetPropertiesResponse> GetPropertiesAsync(global::Viam.Service.Navigation.V1.GetPropertiesRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_GetProperties, null, options, request);
+      }
+      /// <summary>
+      /// GetCostmap returns the local or global costmap as a downsampled grid, for
+      /// display in UIs.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetCostmapResponse GetCostmap(global::Viam.Service.Navigation.V1.GetCostmapRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetCostmap(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetCostmap returns the local or global costmap as a downsampled grid, for
+      /// display in UIs.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Navigation.V1.GetCostmapResponse GetCostmap(global::Viam.Service.Navigation.V1.GetCostmapRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetCostmap, null, options, request);
+      }
+      /// <summary>
+      /// GetCostmap returns the local or global costmap as a downsampled grid, for
+      /// display in UIs.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetCostmapResponse> GetCostmapAsync(global::Viam.Service.Navigation.V1.GetCostmapRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetCostmapAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetCostmap returns the local or global costmap as a downsampled grid, for
+      /// display in UIs.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Navigation.V1.GetCostmapResponse> GetCostmapAsync(global::Viam.Service.Navigation.V1.GetCostmapRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetCostmap, null, options, request);
       }
       /// <summary>
       /// DoCommand sends/receives arbitrary commands
@@ -541,6 +2507,54 @@ namespace Viam.Service.Navigation.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_DoCommand, null, options, request);
       }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatus(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatusAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetStatus, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override NavigationServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -555,16 +2569,38 @@ namespace Viam.Service.Navigation.V1 {
     public static grpc::ServerServiceDefinition BindService(NavigationServiceBase serviceImpl)
     {
       return grpc::ServerServiceDefinition.CreateBuilder()
-          .AddMethod(__Method_GetMode, serviceImpl.GetMode)
-          .AddMethod(__Method_SetMode, serviceImpl.SetMode)
+          .AddMethod(__Method_AddLocation, serviceImpl.AddLocation)
           .AddMethod(__Method_GetLocation, serviceImpl.GetLocation)
-          .AddMethod(__Method_GetWaypoints, serviceImpl.GetWaypoints)
-          .AddMethod(__Method_AddWaypoint, serviceImpl.AddWaypoint)
-          .AddMethod(__Method_RemoveWaypoint, serviceImpl.RemoveWaypoint)
-          .AddMethod(__Method_GetObstacles, serviceImpl.GetObstacles)
-          .AddMethod(__Method_GetPaths, serviceImpl.GetPaths)
+          .AddMethod(__Method_ListLocations, serviceImpl.ListLocations)
+          .AddMethod(__Method_UpdateLocation, serviceImpl.UpdateLocation)
+          .AddMethod(__Method_DeleteLocation, serviceImpl.DeleteLocation)
+          .AddMethod(__Method_AddRoute, serviceImpl.AddRoute)
+          .AddMethod(__Method_GetRoute, serviceImpl.GetRoute)
+          .AddMethod(__Method_ListRoutes, serviceImpl.ListRoutes)
+          .AddMethod(__Method_UpdateRoute, serviceImpl.UpdateRoute)
+          .AddMethod(__Method_DeleteRoute, serviceImpl.DeleteRoute)
+          .AddMethod(__Method_AddZone, serviceImpl.AddZone)
+          .AddMethod(__Method_GetZone, serviceImpl.GetZone)
+          .AddMethod(__Method_ListZones, serviceImpl.ListZones)
+          .AddMethod(__Method_UpdateZone, serviceImpl.UpdateZone)
+          .AddMethod(__Method_DeleteZone, serviceImpl.DeleteZone)
+          .AddMethod(__Method_NavigateToLocation, serviceImpl.NavigateToLocation)
+          .AddMethod(__Method_NavigateToPoint, serviceImpl.NavigateToPoint)
+          .AddMethod(__Method_NavigateRoute, serviceImpl.NavigateRoute)
+          .AddMethod(__Method_PlanToPoint, serviceImpl.PlanToPoint)
+          .AddMethod(__Method_PlanToLocation, serviceImpl.PlanToLocation)
+          .AddMethod(__Method_ExecutePlan, serviceImpl.ExecutePlan)
+          .AddMethod(__Method_GoToLocation, serviceImpl.GoToLocation)
+          .AddMethod(__Method_GoToPoint, serviceImpl.GoToPoint)
+          .AddMethod(__Method_Suspend, serviceImpl.Suspend)
+          .AddMethod(__Method_Resume, serviceImpl.Resume)
+          .AddMethod(__Method_Cancel, serviceImpl.Cancel)
+          .AddMethod(__Method_GetPosition, serviceImpl.GetPosition)
+          .AddMethod(__Method_GetNavigationStatus, serviceImpl.GetNavigationStatus)
           .AddMethod(__Method_GetProperties, serviceImpl.GetProperties)
-          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand).Build();
+          .AddMethod(__Method_GetCostmap, serviceImpl.GetCostmap)
+          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand)
+          .AddMethod(__Method_GetStatus, serviceImpl.GetStatus).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -574,16 +2610,38 @@ namespace Viam.Service.Navigation.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     public static void BindService(grpc::ServiceBinderBase serviceBinder, NavigationServiceBase serviceImpl)
     {
-      serviceBinder.AddMethod(__Method_GetMode, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetModeRequest, global::Viam.Service.Navigation.V1.GetModeResponse>(serviceImpl.GetMode));
-      serviceBinder.AddMethod(__Method_SetMode, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.SetModeRequest, global::Viam.Service.Navigation.V1.SetModeResponse>(serviceImpl.SetMode));
+      serviceBinder.AddMethod(__Method_AddLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.AddLocationRequest, global::Viam.Service.Navigation.V1.AddLocationResponse>(serviceImpl.AddLocation));
       serviceBinder.AddMethod(__Method_GetLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetLocationRequest, global::Viam.Service.Navigation.V1.GetLocationResponse>(serviceImpl.GetLocation));
-      serviceBinder.AddMethod(__Method_GetWaypoints, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetWaypointsRequest, global::Viam.Service.Navigation.V1.GetWaypointsResponse>(serviceImpl.GetWaypoints));
-      serviceBinder.AddMethod(__Method_AddWaypoint, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.AddWaypointRequest, global::Viam.Service.Navigation.V1.AddWaypointResponse>(serviceImpl.AddWaypoint));
-      serviceBinder.AddMethod(__Method_RemoveWaypoint, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.RemoveWaypointRequest, global::Viam.Service.Navigation.V1.RemoveWaypointResponse>(serviceImpl.RemoveWaypoint));
-      serviceBinder.AddMethod(__Method_GetObstacles, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetObstaclesRequest, global::Viam.Service.Navigation.V1.GetObstaclesResponse>(serviceImpl.GetObstacles));
-      serviceBinder.AddMethod(__Method_GetPaths, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetPathsRequest, global::Viam.Service.Navigation.V1.GetPathsResponse>(serviceImpl.GetPaths));
+      serviceBinder.AddMethod(__Method_ListLocations, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.ListLocationsRequest, global::Viam.Service.Navigation.V1.ListLocationsResponse>(serviceImpl.ListLocations));
+      serviceBinder.AddMethod(__Method_UpdateLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.UpdateLocationRequest, global::Viam.Service.Navigation.V1.UpdateLocationResponse>(serviceImpl.UpdateLocation));
+      serviceBinder.AddMethod(__Method_DeleteLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.DeleteLocationRequest, global::Viam.Service.Navigation.V1.DeleteLocationResponse>(serviceImpl.DeleteLocation));
+      serviceBinder.AddMethod(__Method_AddRoute, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.AddRouteRequest, global::Viam.Service.Navigation.V1.AddRouteResponse>(serviceImpl.AddRoute));
+      serviceBinder.AddMethod(__Method_GetRoute, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetRouteRequest, global::Viam.Service.Navigation.V1.GetRouteResponse>(serviceImpl.GetRoute));
+      serviceBinder.AddMethod(__Method_ListRoutes, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.ListRoutesRequest, global::Viam.Service.Navigation.V1.ListRoutesResponse>(serviceImpl.ListRoutes));
+      serviceBinder.AddMethod(__Method_UpdateRoute, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.UpdateRouteRequest, global::Viam.Service.Navigation.V1.UpdateRouteResponse>(serviceImpl.UpdateRoute));
+      serviceBinder.AddMethod(__Method_DeleteRoute, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.DeleteRouteRequest, global::Viam.Service.Navigation.V1.DeleteRouteResponse>(serviceImpl.DeleteRoute));
+      serviceBinder.AddMethod(__Method_AddZone, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.AddZoneRequest, global::Viam.Service.Navigation.V1.AddZoneResponse>(serviceImpl.AddZone));
+      serviceBinder.AddMethod(__Method_GetZone, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetZoneRequest, global::Viam.Service.Navigation.V1.GetZoneResponse>(serviceImpl.GetZone));
+      serviceBinder.AddMethod(__Method_ListZones, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.ListZonesRequest, global::Viam.Service.Navigation.V1.ListZonesResponse>(serviceImpl.ListZones));
+      serviceBinder.AddMethod(__Method_UpdateZone, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.UpdateZoneRequest, global::Viam.Service.Navigation.V1.UpdateZoneResponse>(serviceImpl.UpdateZone));
+      serviceBinder.AddMethod(__Method_DeleteZone, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.DeleteZoneRequest, global::Viam.Service.Navigation.V1.DeleteZoneResponse>(serviceImpl.DeleteZone));
+      serviceBinder.AddMethod(__Method_NavigateToLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.NavigateToLocationRequest, global::Viam.Service.Navigation.V1.NavigateToLocationResponse>(serviceImpl.NavigateToLocation));
+      serviceBinder.AddMethod(__Method_NavigateToPoint, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.NavigateToPointRequest, global::Viam.Service.Navigation.V1.NavigateToPointResponse>(serviceImpl.NavigateToPoint));
+      serviceBinder.AddMethod(__Method_NavigateRoute, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.NavigateRouteRequest, global::Viam.Service.Navigation.V1.NavigateRouteResponse>(serviceImpl.NavigateRoute));
+      serviceBinder.AddMethod(__Method_PlanToPoint, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.PlanToPointRequest, global::Viam.Service.Navigation.V1.PlanToPointResponse>(serviceImpl.PlanToPoint));
+      serviceBinder.AddMethod(__Method_PlanToLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.PlanToLocationRequest, global::Viam.Service.Navigation.V1.PlanToLocationResponse>(serviceImpl.PlanToLocation));
+      serviceBinder.AddMethod(__Method_ExecutePlan, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.ExecutePlanRequest, global::Viam.Service.Navigation.V1.ExecutePlanResponse>(serviceImpl.ExecutePlan));
+      serviceBinder.AddMethod(__Method_GoToLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GoToLocationRequest, global::Viam.Service.Navigation.V1.GoToLocationResponse>(serviceImpl.GoToLocation));
+      serviceBinder.AddMethod(__Method_GoToPoint, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GoToPointRequest, global::Viam.Service.Navigation.V1.GoToPointResponse>(serviceImpl.GoToPoint));
+      serviceBinder.AddMethod(__Method_Suspend, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.SuspendRequest, global::Viam.Service.Navigation.V1.SuspendResponse>(serviceImpl.Suspend));
+      serviceBinder.AddMethod(__Method_Resume, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.ResumeRequest, global::Viam.Service.Navigation.V1.ResumeResponse>(serviceImpl.Resume));
+      serviceBinder.AddMethod(__Method_Cancel, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.CancelRequest, global::Viam.Service.Navigation.V1.CancelResponse>(serviceImpl.Cancel));
+      serviceBinder.AddMethod(__Method_GetPosition, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetPositionRequest, global::Viam.Service.Navigation.V1.GetPositionResponse>(serviceImpl.GetPosition));
+      serviceBinder.AddMethod(__Method_GetNavigationStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetNavigationStatusRequest, global::Viam.Service.Navigation.V1.GetNavigationStatusResponse>(serviceImpl.GetNavigationStatus));
       serviceBinder.AddMethod(__Method_GetProperties, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetPropertiesRequest, global::Viam.Service.Navigation.V1.GetPropertiesResponse>(serviceImpl.GetProperties));
+      serviceBinder.AddMethod(__Method_GetCostmap, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Navigation.V1.GetCostmapRequest, global::Viam.Service.Navigation.V1.GetCostmapResponse>(serviceImpl.GetCostmap));
       serviceBinder.AddMethod(__Method_DoCommand, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(serviceImpl.DoCommand));
+      serviceBinder.AddMethod(__Method_GetStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(serviceImpl.GetStatus));
     }
 
   }

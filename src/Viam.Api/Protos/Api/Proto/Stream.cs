@@ -72,9 +72,11 @@ namespace Viam.Api.Proto {
 
   }
   #region Messages
-  /// <summary>
-  /// ListStreamsRequest requests all streams registered.
-  /// </summary>
+  /**
+   * <summary>
+   *  ListStreamsRequest requests all streams registered.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListStreamsRequest : pb::IMessage<ListStreamsRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -236,9 +238,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// A ListStreamsResponse details streams registered.
-  /// </summary>
+  /**
+   * <summary>
+   *  A ListStreamsResponse details streams registered.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListStreamsResponse : pb::IMessage<ListStreamsResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -426,9 +430,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// A AddStreamRequest requests the given stream be added to the connection.
-  /// </summary>
+  /**
+   * <summary>
+   *  A AddStreamRequest requests the given stream be added to the connection.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AddStreamRequest : pb::IMessage<AddStreamRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -627,9 +633,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// AddStreamResponse is returned after a successful AddStreamRequest.
-  /// </summary>
+  /**
+   * <summary>
+   *  AddStreamResponse is returned after a successful AddStreamRequest.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AddStreamResponse : pb::IMessage<AddStreamResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -791,9 +799,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// A RemoveStreamRequest requests the given stream be removed from the connection.
-  /// </summary>
+  /**
+   * <summary>
+   *  A RemoveStreamRequest requests the given stream be removed from the connection.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class RemoveStreamRequest : pb::IMessage<RemoveStreamRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -992,9 +1002,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// RemoveStreamResponse is returned after a successful RemoveStreamRequest.
-  /// </summary>
+  /**
+   * <summary>
+   *  RemoveStreamResponse is returned after a successful RemoveStreamRequest.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class RemoveStreamResponse : pb::IMessage<RemoveStreamResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1156,9 +1168,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// Resolution details the width and height of a stream.
-  /// </summary>
+  /**
+   * <summary>
+   *  Resolution details the width and height of a stream.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Resolution : pb::IMessage<Resolution>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1394,9 +1408,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// GetStreamOptionsRequest requests the options for a particular stream.
-  /// </summary>
+  /**
+   * <summary>
+   *  GetStreamOptionsRequest requests the options for a particular stream.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetStreamOptionsRequest : pb::IMessage<GetStreamOptionsRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1595,9 +1611,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// GetStreamOptionsResponse details the options for a particular stream.
-  /// </summary>
+  /**
+   * <summary>
+   *  GetStreamOptionsResponse details the options for a particular stream.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetStreamOptionsResponse : pb::IMessage<GetStreamOptionsResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1785,9 +1803,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// SetStreamOptionsRequest sets the options for a particular stream.
-  /// </summary>
+  /**
+   * <summary>
+   *  SetStreamOptionsRequest sets the options for a particular stream.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SetStreamOptionsRequest : pb::IMessage<SetStreamOptionsRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2032,9 +2052,11 @@ namespace Viam.Api.Proto {
 
   }
 
-  /// <summary>
-  /// SetStreamOptionsResponse is returned after a successful SetStreamOptionsRequest.
-  /// </summary>
+  /**
+   * <summary>
+   *  SetStreamOptionsResponse is returned after a successful SetStreamOptionsRequest.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SetStreamOptionsResponse : pb::IMessage<SetStreamOptionsResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE

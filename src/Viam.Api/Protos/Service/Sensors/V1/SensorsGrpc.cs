@@ -61,6 +61,10 @@ namespace Viam.Service.Sensors.V1 {
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandRequest> __Marshaller_viam_common_v1_DoCommandRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandResponse> __Marshaller_viam_common_v1_DoCommandResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusRequest> __Marshaller_viam_common_v1_GetStatusRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusResponse> __Marshaller_viam_common_v1_GetStatusResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Service.Sensors.V1.GetSensorsRequest, global::Viam.Service.Sensors.V1.GetSensorsResponse> __Method_GetSensors = new grpc::Method<global::Viam.Service.Sensors.V1.GetSensorsRequest, global::Viam.Service.Sensors.V1.GetSensorsResponse>(
@@ -85,6 +89,14 @@ namespace Viam.Service.Sensors.V1 {
         "DoCommand",
         __Marshaller_viam_common_v1_DoCommandRequest,
         __Marshaller_viam_common_v1_DoCommandResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse> __Method_GetStatus = new grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetStatus",
+        __Marshaller_viam_common_v1_GetStatusRequest,
+        __Marshaller_viam_common_v1_GetStatusResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -131,6 +143,18 @@ namespace Viam.Service.Sensors.V1 {
       [global::System.ObsoleteAttribute]
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.DoCommandResponse> DoCommand(global::Viam.Common.V1.DoCommandRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -320,6 +344,54 @@ namespace Viam.Service.Sensors.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_DoCommand, null, options, request);
       }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatus(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatusAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetStatus, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override SensorsServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -336,7 +408,8 @@ namespace Viam.Service.Sensors.V1 {
       return grpc::ServerServiceDefinition.CreateBuilder()
           .AddMethod(__Method_GetSensors, serviceImpl.GetSensors)
           .AddMethod(__Method_GetReadings, serviceImpl.GetReadings)
-          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand).Build();
+          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand)
+          .AddMethod(__Method_GetStatus, serviceImpl.GetStatus).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -349,6 +422,7 @@ namespace Viam.Service.Sensors.V1 {
       serviceBinder.AddMethod(__Method_GetSensors, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Sensors.V1.GetSensorsRequest, global::Viam.Service.Sensors.V1.GetSensorsResponse>(serviceImpl.GetSensors));
       serviceBinder.AddMethod(__Method_GetReadings, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Sensors.V1.GetReadingsRequest, global::Viam.Service.Sensors.V1.GetReadingsResponse>(serviceImpl.GetReadings));
       serviceBinder.AddMethod(__Method_DoCommand, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(serviceImpl.DoCommand));
+      serviceBinder.AddMethod(__Method_GetStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(serviceImpl.GetStatus));
     }
 
   }

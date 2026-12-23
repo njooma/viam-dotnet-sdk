@@ -25,82 +25,86 @@ namespace Viam.Service.Mlmodel.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "CiBzZXJ2aWNlL21sbW9kZWwvdjEvbWxtb2RlbC5wcm90bxIXdmlhbS5zZXJ2",
-            "aWNlLm1sbW9kZWwudjEaHGdvb2dsZS9hcGkvYW5ub3RhdGlvbnMucHJvdG8a",
-            "HGdvb2dsZS9wcm90b2J1Zi9zdHJ1Y3QucHJvdG8irgEKDEluZmVyUmVxdWVz",
-            "dBISCgRuYW1lGAEgASgJUgRuYW1lEkkKDWlucHV0X3RlbnNvcnMYAyABKAsy",
-            "JC52aWFtLnNlcnZpY2UubWxtb2RlbC52MS5GbGF0VGVuc29yc1IMaW5wdXRU",
-            "ZW5zb3JzEi0KBWV4dHJhGGMgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVj",
-            "dFIFZXh0cmFKBAgCEANSCmlucHV0X2RhdGEiewoNSW5mZXJSZXNwb25zZRJL",
-            "Cg5vdXRwdXRfdGVuc29ycxgDIAEoCzIkLnZpYW0uc2VydmljZS5tbG1vZGVs",
-            "LnYxLkZsYXRUZW5zb3JzUg1vdXRwdXRUZW5zb3JzSgQIARACSgQIAhADUgRu",
-            "YW1lUgtvdXRwdXRfZGF0YSJUCg9NZXRhZGF0YVJlcXVlc3QSEgoEbmFtZRgB",
-            "IAEoCVIEbmFtZRItCgVleHRyYRhjIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5T",
-            "dHJ1Y3RSBWV4dHJhIlEKEE1ldGFkYXRhUmVzcG9uc2USPQoIbWV0YWRhdGEY",
-            "ASABKAsyIS52aWFtLnNlcnZpY2UubWxtb2RlbC52MS5NZXRhZGF0YVIIbWV0",
-            "YWRhdGEi3gEKCE1ldGFkYXRhEhIKBG5hbWUYASABKAlSBG5hbWUSEgoEdHlw",
-            "ZRgCIAEoCVIEdHlwZRIgCgtkZXNjcmlwdGlvbhgDIAEoCVILZGVzY3JpcHRp",
-            "b24SQgoKaW5wdXRfaW5mbxgEIAMoCzIjLnZpYW0uc2VydmljZS5tbG1vZGVs",
-            "LnYxLlRlbnNvckluZm9SCWlucHV0SW5mbxJECgtvdXRwdXRfaW5mbxgFIAMo",
-            "CzIjLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLlRlbnNvckluZm9SCm91dHB1",
-            "dEluZm8i7gEKClRlbnNvckluZm8SEgoEbmFtZRgBIAEoCVIEbmFtZRIgCgtk",
-            "ZXNjcmlwdGlvbhgCIAEoCVILZGVzY3JpcHRpb24SGwoJZGF0YV90eXBlGAMg",
-            "ASgJUghkYXRhVHlwZRIUCgVzaGFwZRgEIAMoBVIFc2hhcGUSSAoQYXNzb2Np",
-            "YXRlZF9maWxlcxgFIAMoCzIdLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkZp",
-            "bGVSD2Fzc29jaWF0ZWRGaWxlcxItCgVleHRyYRhjIAEoCzIXLmdvb2dsZS5w",
-            "cm90b2J1Zi5TdHJ1Y3RSBWV4dHJhIn8KBEZpbGUSEgoEbmFtZRgBIAEoCVIE",
-            "bmFtZRIgCgtkZXNjcmlwdGlvbhgCIAEoCVILZGVzY3JpcHRpb24SQQoKbGFi",
-            "ZWxfdHlwZRgDIAEoDjIiLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkxhYmVs",
-            "VHlwZVIJbGFiZWxUeXBlIigKEkZsYXRUZW5zb3JEYXRhSW50OBISCgRkYXRh",
-            "GAEgASgMUgRkYXRhIikKE0ZsYXRUZW5zb3JEYXRhVUludDgSEgoEZGF0YRgB",
-            "IAEoDFIEZGF0YSItChNGbGF0VGVuc29yRGF0YUludDE2EhYKBGRhdGEYASAD",
-            "KAdCAhABUgRkYXRhIi4KFEZsYXRUZW5zb3JEYXRhVUludDE2EhYKBGRhdGEY",
-            "ASADKAdCAhABUgRkYXRhIi0KE0ZsYXRUZW5zb3JEYXRhSW50MzISFgoEZGF0",
-            "YRgBIAMoD0ICEAFSBGRhdGEiLgoURmxhdFRlbnNvckRhdGFVSW50MzISFgoE",
-            "ZGF0YRgBIAMoB0ICEAFSBGRhdGEiLQoTRmxhdFRlbnNvckRhdGFJbnQ2NBIW",
-            "CgRkYXRhGAEgAygQQgIQAVIEZGF0YSIuChRGbGF0VGVuc29yRGF0YVVJbnQ2",
-            "NBIWCgRkYXRhGAEgAygGQgIQAVIEZGF0YSItChNGbGF0VGVuc29yRGF0YUZs",
-            "b2F0EhYKBGRhdGEYASADKAJCAhABUgRkYXRhIi4KFEZsYXRUZW5zb3JEYXRh",
-            "RG91YmxlEhYKBGRhdGEYASADKAFCAhABUgRkYXRhIvMGCgpGbGF0VGVuc29y",
-            "EhQKBXNoYXBlGAEgAygGUgVzaGFwZRJOCgtpbnQ4X3RlbnNvchgCIAEoCzIr",
-            "LnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkZsYXRUZW5zb3JEYXRhSW50OEgA",
-            "UgppbnQ4VGVuc29yElEKDHVpbnQ4X3RlbnNvchgDIAEoCzIsLnZpYW0uc2Vy",
-            "dmljZS5tbG1vZGVsLnYxLkZsYXRUZW5zb3JEYXRhVUludDhIAFILdWludDhU",
-            "ZW5zb3ISUQoMaW50MTZfdGVuc29yGAQgASgLMiwudmlhbS5zZXJ2aWNlLm1s",
-            "bW9kZWwudjEuRmxhdFRlbnNvckRhdGFJbnQxNkgAUgtpbnQxNlRlbnNvchJU",
-            "Cg11aW50MTZfdGVuc29yGAUgASgLMi0udmlhbS5zZXJ2aWNlLm1sbW9kZWwu",
-            "djEuRmxhdFRlbnNvckRhdGFVSW50MTZIAFIMdWludDE2VGVuc29yElEKDGlu",
-            "dDMyX3RlbnNvchgGIAEoCzIsLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkZs",
-            "YXRUZW5zb3JEYXRhSW50MzJIAFILaW50MzJUZW5zb3ISVAoNdWludDMyX3Rl",
-            "bnNvchgHIAEoCzItLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkZsYXRUZW5z",
-            "b3JEYXRhVUludDMySABSDHVpbnQzMlRlbnNvchJRCgxpbnQ2NF90ZW5zb3IY",
-            "CCABKAsyLC52aWFtLnNlcnZpY2UubWxtb2RlbC52MS5GbGF0VGVuc29yRGF0",
-            "YUludDY0SABSC2ludDY0VGVuc29yElQKDXVpbnQ2NF90ZW5zb3IYCSABKAsy",
-            "LS52aWFtLnNlcnZpY2UubWxtb2RlbC52MS5GbGF0VGVuc29yRGF0YVVJbnQ2",
-            "NEgAUgx1aW50NjRUZW5zb3ISUQoMZmxvYXRfdGVuc29yGAogASgLMiwudmlh",
-            "bS5zZXJ2aWNlLm1sbW9kZWwudjEuRmxhdFRlbnNvckRhdGFGbG9hdEgAUgtm",
-            "bG9hdFRlbnNvchJUCg1kb3VibGVfdGVuc29yGAsgASgLMi0udmlhbS5zZXJ2",
-            "aWNlLm1sbW9kZWwudjEuRmxhdFRlbnNvckRhdGFEb3VibGVIAFIMZG91Ymxl",
-            "VGVuc29yQggKBnRlbnNvciK7AQoLRmxhdFRlbnNvcnMSSwoHdGVuc29ycxgB",
-            "IAMoCzIxLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkZsYXRUZW5zb3JzLlRl",
-            "bnNvcnNFbnRyeVIHdGVuc29ycxpfCgxUZW5zb3JzRW50cnkSEAoDa2V5GAEg",
-            "ASgJUgNrZXkSOQoFdmFsdWUYAiABKAsyIy52aWFtLnNlcnZpY2UubWxtb2Rl",
-            "bC52MS5GbGF0VGVuc29yUgV2YWx1ZToCOAEqYAoJTGFiZWxUeXBlEhoKFkxB",
-            "QkVMX1RZUEVfVU5TUEVDSUZJRUQQABIbChdMQUJFTF9UWVBFX1RFTlNPUl9W",
-            "QUxVRRABEhoKFkxBQkVMX1RZUEVfVEVOU09SX0FYSVMQAjK0AgoOTUxNb2Rl",
-            "bFNlcnZpY2USiQEKBUluZmVyEiUudmlhbS5zZXJ2aWNlLm1sbW9kZWwudjEu",
-            "SW5mZXJSZXF1ZXN0GiYudmlhbS5zZXJ2aWNlLm1sbW9kZWwudjEuSW5mZXJS",
-            "ZXNwb25zZSIxgtPkkwIrIikvdmlhbS9hcGkvdjEvc2VydmljZS9tbG1vZGVs",
-            "L3tuYW1lfS9pbmZlchKVAQoITWV0YWRhdGESKC52aWFtLnNlcnZpY2UubWxt",
-            "b2RlbC52MS5NZXRhZGF0YVJlcXVlc3QaKS52aWFtLnNlcnZpY2UubWxtb2Rl",
-            "bC52MS5NZXRhZGF0YVJlc3BvbnNlIjSC0+STAi4SLC92aWFtL2FwaS92MS9z",
-            "ZXJ2aWNlL21sbW9kZWwve25hbWV9L21ldGFkYXRhQs4BChtjb20udmlhbS5z",
-            "ZXJ2aWNlLm1sbW9kZWwudjFCDE1sbW9kZWxQcm90b1ABWiJnby52aWFtLmNv",
-            "bS9hcGkvc2VydmljZS9tbG1vZGVsL3YxogIDVlNNqgIXVmlhbS5TZXJ2aWNl",
-            "Lk1sbW9kZWwuVjHKAhdWaWFtXFNlcnZpY2VcTWxtb2RlbFxWMeICI1ZpYW1c",
-            "U2VydmljZVxNbG1vZGVsXFYxXEdQQk1ldGFkYXRh6gIaVmlhbTo6U2Vydmlj",
-            "ZTo6TWxtb2RlbDo6VjFiBnByb3RvMw=="));
+            "aWNlLm1sbW9kZWwudjEaFmNvbW1vbi92MS9jb21tb24ucHJvdG8aHGdvb2ds",
+            "ZS9hcGkvYW5ub3RhdGlvbnMucHJvdG8aHGdvb2dsZS9wcm90b2J1Zi9zdHJ1",
+            "Y3QucHJvdG8irgEKDEluZmVyUmVxdWVzdBISCgRuYW1lGAEgASgJUgRuYW1l",
+            "EkkKDWlucHV0X3RlbnNvcnMYAyABKAsyJC52aWFtLnNlcnZpY2UubWxtb2Rl",
+            "bC52MS5GbGF0VGVuc29yc1IMaW5wdXRUZW5zb3JzEi0KBWV4dHJhGGMgASgL",
+            "MhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdFIFZXh0cmFKBAgCEANSCmlucHV0",
+            "X2RhdGEiewoNSW5mZXJSZXNwb25zZRJLCg5vdXRwdXRfdGVuc29ycxgDIAEo",
+            "CzIkLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkZsYXRUZW5zb3JzUg1vdXRw",
+            "dXRUZW5zb3JzSgQIARACSgQIAhADUgRuYW1lUgtvdXRwdXRfZGF0YSJUCg9N",
+            "ZXRhZGF0YVJlcXVlc3QSEgoEbmFtZRgBIAEoCVIEbmFtZRItCgVleHRyYRhj",
+            "IAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhIlEKEE1ldGFk",
+            "YXRhUmVzcG9uc2USPQoIbWV0YWRhdGEYASABKAsyIS52aWFtLnNlcnZpY2Uu",
+            "bWxtb2RlbC52MS5NZXRhZGF0YVIIbWV0YWRhdGEi3gEKCE1ldGFkYXRhEhIK",
+            "BG5hbWUYASABKAlSBG5hbWUSEgoEdHlwZRgCIAEoCVIEdHlwZRIgCgtkZXNj",
+            "cmlwdGlvbhgDIAEoCVILZGVzY3JpcHRpb24SQgoKaW5wdXRfaW5mbxgEIAMo",
+            "CzIjLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLlRlbnNvckluZm9SCWlucHV0",
+            "SW5mbxJECgtvdXRwdXRfaW5mbxgFIAMoCzIjLnZpYW0uc2VydmljZS5tbG1v",
+            "ZGVsLnYxLlRlbnNvckluZm9SCm91dHB1dEluZm8i7gEKClRlbnNvckluZm8S",
+            "EgoEbmFtZRgBIAEoCVIEbmFtZRIgCgtkZXNjcmlwdGlvbhgCIAEoCVILZGVz",
+            "Y3JpcHRpb24SGwoJZGF0YV90eXBlGAMgASgJUghkYXRhVHlwZRIUCgVzaGFw",
+            "ZRgEIAMoBVIFc2hhcGUSSAoQYXNzb2NpYXRlZF9maWxlcxgFIAMoCzIdLnZp",
+            "YW0uc2VydmljZS5tbG1vZGVsLnYxLkZpbGVSD2Fzc29jaWF0ZWRGaWxlcxIt",
+            "CgVleHRyYRhjIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJh",
+            "In8KBEZpbGUSEgoEbmFtZRgBIAEoCVIEbmFtZRIgCgtkZXNjcmlwdGlvbhgC",
+            "IAEoCVILZGVzY3JpcHRpb24SQQoKbGFiZWxfdHlwZRgDIAEoDjIiLnZpYW0u",
+            "c2VydmljZS5tbG1vZGVsLnYxLkxhYmVsVHlwZVIJbGFiZWxUeXBlIigKEkZs",
+            "YXRUZW5zb3JEYXRhSW50OBISCgRkYXRhGAEgASgMUgRkYXRhIikKE0ZsYXRU",
+            "ZW5zb3JEYXRhVUludDgSEgoEZGF0YRgBIAEoDFIEZGF0YSItChNGbGF0VGVu",
+            "c29yRGF0YUludDE2EhYKBGRhdGEYASADKAdCAhABUgRkYXRhIi4KFEZsYXRU",
+            "ZW5zb3JEYXRhVUludDE2EhYKBGRhdGEYASADKAdCAhABUgRkYXRhIi0KE0Zs",
+            "YXRUZW5zb3JEYXRhSW50MzISFgoEZGF0YRgBIAMoD0ICEAFSBGRhdGEiLgoU",
+            "RmxhdFRlbnNvckRhdGFVSW50MzISFgoEZGF0YRgBIAMoB0ICEAFSBGRhdGEi",
+            "LQoTRmxhdFRlbnNvckRhdGFJbnQ2NBIWCgRkYXRhGAEgAygQQgIQAVIEZGF0",
+            "YSIuChRGbGF0VGVuc29yRGF0YVVJbnQ2NBIWCgRkYXRhGAEgAygGQgIQAVIE",
+            "ZGF0YSItChNGbGF0VGVuc29yRGF0YUZsb2F0EhYKBGRhdGEYASADKAJCAhAB",
+            "UgRkYXRhIi4KFEZsYXRUZW5zb3JEYXRhRG91YmxlEhYKBGRhdGEYASADKAFC",
+            "AhABUgRkYXRhIvMGCgpGbGF0VGVuc29yEhQKBXNoYXBlGAEgAygGUgVzaGFw",
+            "ZRJOCgtpbnQ4X3RlbnNvchgCIAEoCzIrLnZpYW0uc2VydmljZS5tbG1vZGVs",
+            "LnYxLkZsYXRUZW5zb3JEYXRhSW50OEgAUgppbnQ4VGVuc29yElEKDHVpbnQ4",
+            "X3RlbnNvchgDIAEoCzIsLnZpYW0uc2VydmljZS5tbG1vZGVsLnYxLkZsYXRU",
+            "ZW5zb3JEYXRhVUludDhIAFILdWludDhUZW5zb3ISUQoMaW50MTZfdGVuc29y",
+            "GAQgASgLMiwudmlhbS5zZXJ2aWNlLm1sbW9kZWwudjEuRmxhdFRlbnNvckRh",
+            "dGFJbnQxNkgAUgtpbnQxNlRlbnNvchJUCg11aW50MTZfdGVuc29yGAUgASgL",
+            "Mi0udmlhbS5zZXJ2aWNlLm1sbW9kZWwudjEuRmxhdFRlbnNvckRhdGFVSW50",
+            "MTZIAFIMdWludDE2VGVuc29yElEKDGludDMyX3RlbnNvchgGIAEoCzIsLnZp",
+            "YW0uc2VydmljZS5tbG1vZGVsLnYxLkZsYXRUZW5zb3JEYXRhSW50MzJIAFIL",
+            "aW50MzJUZW5zb3ISVAoNdWludDMyX3RlbnNvchgHIAEoCzItLnZpYW0uc2Vy",
+            "dmljZS5tbG1vZGVsLnYxLkZsYXRUZW5zb3JEYXRhVUludDMySABSDHVpbnQz",
+            "MlRlbnNvchJRCgxpbnQ2NF90ZW5zb3IYCCABKAsyLC52aWFtLnNlcnZpY2Uu",
+            "bWxtb2RlbC52MS5GbGF0VGVuc29yRGF0YUludDY0SABSC2ludDY0VGVuc29y",
+            "ElQKDXVpbnQ2NF90ZW5zb3IYCSABKAsyLS52aWFtLnNlcnZpY2UubWxtb2Rl",
+            "bC52MS5GbGF0VGVuc29yRGF0YVVJbnQ2NEgAUgx1aW50NjRUZW5zb3ISUQoM",
+            "ZmxvYXRfdGVuc29yGAogASgLMiwudmlhbS5zZXJ2aWNlLm1sbW9kZWwudjEu",
+            "RmxhdFRlbnNvckRhdGFGbG9hdEgAUgtmbG9hdFRlbnNvchJUCg1kb3VibGVf",
+            "dGVuc29yGAsgASgLMi0udmlhbS5zZXJ2aWNlLm1sbW9kZWwudjEuRmxhdFRl",
+            "bnNvckRhdGFEb3VibGVIAFIMZG91YmxlVGVuc29yQggKBnRlbnNvciK7AQoL",
+            "RmxhdFRlbnNvcnMSSwoHdGVuc29ycxgBIAMoCzIxLnZpYW0uc2VydmljZS5t",
+            "bG1vZGVsLnYxLkZsYXRUZW5zb3JzLlRlbnNvcnNFbnRyeVIHdGVuc29ycxpf",
+            "CgxUZW5zb3JzRW50cnkSEAoDa2V5GAEgASgJUgNrZXkSOQoFdmFsdWUYAiAB",
+            "KAsyIy52aWFtLnNlcnZpY2UubWxtb2RlbC52MS5GbGF0VGVuc29yUgV2YWx1",
+            "ZToCOAEqYAoJTGFiZWxUeXBlEhoKFkxBQkVMX1RZUEVfVU5TUEVDSUZJRUQQ",
+            "ABIbChdMQUJFTF9UWVBFX1RFTlNPUl9WQUxVRRABEhoKFkxBQkVMX1RZUEVf",
+            "VEVOU09SX0FYSVMQAjK/AwoOTUxNb2RlbFNlcnZpY2USiQEKBUluZmVyEiUu",
+            "dmlhbS5zZXJ2aWNlLm1sbW9kZWwudjEuSW5mZXJSZXF1ZXN0GiYudmlhbS5z",
+            "ZXJ2aWNlLm1sbW9kZWwudjEuSW5mZXJSZXNwb25zZSIxgtPkkwIrIikvdmlh",
+            "bS9hcGkvdjEvc2VydmljZS9tbG1vZGVsL3tuYW1lfS9pbmZlchKVAQoITWV0",
+            "YWRhdGESKC52aWFtLnNlcnZpY2UubWxtb2RlbC52MS5NZXRhZGF0YVJlcXVl",
+            "c3QaKS52aWFtLnNlcnZpY2UubWxtb2RlbC52MS5NZXRhZGF0YVJlc3BvbnNl",
+            "IjSC0+STAi4SLC92aWFtL2FwaS92MS9zZXJ2aWNlL21sbW9kZWwve25hbWV9",
+            "L21ldGFkYXRhEogBCglHZXRTdGF0dXMSIC52aWFtLmNvbW1vbi52MS5HZXRT",
+            "dGF0dXNSZXF1ZXN0GiEudmlhbS5jb21tb24udjEuR2V0U3RhdHVzUmVzcG9u",
+            "c2UiNoLT5JMCMBIuL3ZpYW0vYXBpL3YxL3NlcnZpY2UvbWxtb2RlbC97bmFt",
+            "ZX0vZ2V0X3N0YXR1c0LOAQobY29tLnZpYW0uc2VydmljZS5tbG1vZGVsLnYx",
+            "QgxNbG1vZGVsUHJvdG9QAVoiZ28udmlhbS5jb20vYXBpL3NlcnZpY2UvbWxt",
+            "b2RlbC92MaICA1ZTTaoCF1ZpYW0uU2VydmljZS5NbG1vZGVsLlYxygIXVmlh",
+            "bVxTZXJ2aWNlXE1sbW9kZWxcVjHiAiNWaWFtXFNlcnZpY2VcTWxtb2RlbFxW",
+            "MVxHUEJNZXRhZGF0YeoCGlZpYW06OlNlcnZpY2U6Ok1sbW9kZWw6OlYxYgZw",
+            "cm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.Service.Mlmodel.V1.LabelType), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Mlmodel.V1.InferRequest), global::Viam.Service.Mlmodel.V1.InferRequest.Parser, new[]{ "Name", "InputTensors", "Extra" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Mlmodel.V1.InferResponse), global::Viam.Service.Mlmodel.V1.InferResponse.Parser, new[]{ "OutputTensors" }, null, null, null, null),
@@ -129,13 +133,17 @@ namespace Viam.Service.Mlmodel.V1 {
   #region Enums
   public enum LabelType {
     [pbr::OriginalName("LABEL_TYPE_UNSPECIFIED")] Unspecified = 0,
-    /// <summary>
-    /// the value of the arrays/tensor is the label index
-    /// </summary>
+    /**
+     * <summary>
+     *  the value of the arrays/tensor is the label index
+     * </summary>
+     */
     [pbr::OriginalName("LABEL_TYPE_TENSOR_VALUE")] TensorValue = 1,
-    /// <summary>
-    /// the position of the tensor value in the axis is the label index
-    /// </summary>
+    /**
+     * <summary>
+     *  the position of the tensor value in the axis is the label index
+     * </summary>
+     */
     [pbr::OriginalName("LABEL_TYPE_TENSOR_AXIS")] TensorAxis = 2,
   }
 
@@ -192,9 +200,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the model service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the model service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -207,9 +217,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "input_tensors" field.</summary>
     public const int InputTensorsFieldNumber = 3;
     private global::Viam.Service.Mlmodel.V1.FlatTensors inputTensors_;
-    /// <summary>
-    /// the input data is provided as set of named flat tensors
-    /// </summary>
+    /**
+     * <summary>
+     *  the input data is provided as set of named flat tensors
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Mlmodel.V1.FlatTensors InputTensors {
@@ -222,9 +234,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -489,9 +503,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "output_tensors" field.</summary>
     public const int OutputTensorsFieldNumber = 3;
     private global::Viam.Service.Mlmodel.V1.FlatTensors outputTensors_;
-    /// <summary>
-    /// the output data is provided as a set of named flat tensors
-    /// </summary>
+    /**
+     * <summary>
+     *  the output data is provided as a set of named flat tensors
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Mlmodel.V1.FlatTensors OutputTensors {
@@ -700,9 +716,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the model service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the model service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -715,9 +733,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -949,9 +969,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "metadata" field.</summary>
     public const int MetadataFieldNumber = 1;
     private global::Viam.Service.Mlmodel.V1.Metadata metadata_;
-    /// <summary>
-    /// this is the metadata associated with the ML model
-    /// </summary>
+    /**
+     * <summary>
+     *  this is the metadata associated with the ML model
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Mlmodel.V1.Metadata Metadata {
@@ -1163,9 +1185,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the model
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the model
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1178,9 +1202,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "type" field.</summary>
     public const int TypeFieldNumber = 2;
     private string type_ = "";
-    /// <summary>
-    /// type of model e.g. object_detector, text_classifier
-    /// </summary>
+    /**
+     * <summary>
+     *  type of model e.g. object_detector, text_classifier
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Type {
@@ -1193,9 +1219,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "description" field.</summary>
     public const int DescriptionFieldNumber = 3;
     private string description_ = "";
-    /// <summary>
-    /// description of the model
-    /// </summary>
+    /**
+     * <summary>
+     *  description of the model
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Description {
@@ -1210,9 +1238,11 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Mlmodel.V1.TensorInfo> _repeated_inputInfo_codec
         = pb::FieldCodec.ForMessage(34, global::Viam.Service.Mlmodel.V1.TensorInfo.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.TensorInfo> inputInfo_ = new pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.TensorInfo>();
-    /// <summary>
-    /// the necessary input arrays/tensors for an inference, order matters
-    /// </summary>
+    /**
+     * <summary>
+     *  the necessary input arrays/tensors for an inference, order matters
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.TensorInfo> InputInfo {
@@ -1224,9 +1254,11 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Mlmodel.V1.TensorInfo> _repeated_outputInfo_codec
         = pb::FieldCodec.ForMessage(42, global::Viam.Service.Mlmodel.V1.TensorInfo.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.TensorInfo> outputInfo_ = new pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.TensorInfo>();
-    /// <summary>
-    /// the output arrays/tensors of the model, order matters
-    /// </summary>
+    /**
+     * <summary>
+     *  the output arrays/tensors of the model, order matters
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.TensorInfo> OutputInfo {
@@ -1503,9 +1535,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the data in the array/tensor
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the data in the array/tensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1518,9 +1552,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "description" field.</summary>
     public const int DescriptionFieldNumber = 2;
     private string description_ = "";
-    /// <summary>
-    /// description of the data in the array/tensor
-    /// </summary>
+    /**
+     * <summary>
+     *  description of the data in the array/tensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Description {
@@ -1533,9 +1569,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "data_type" field.</summary>
     public const int DataTypeFieldNumber = 3;
     private string dataType_ = "";
-    /// <summary>
-    /// data type of the array/tensor, e.g. float32, float64, uint8
-    /// </summary>
+    /**
+     * <summary>
+     *  data type of the array/tensor, e.g. float32, float64, uint8
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string DataType {
@@ -1550,9 +1588,11 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pb::FieldCodec<int> _repeated_shape_codec
         = pb::FieldCodec.ForInt32(34);
     private readonly pbc::RepeatedField<int> shape_ = new pbc::RepeatedField<int>();
-    /// <summary>
-    /// shape of the array/tensor (-1 for unknown)
-    /// </summary>
+    /**
+     * <summary>
+     *  shape of the array/tensor (-1 for unknown)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<int> Shape {
@@ -1564,9 +1604,11 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Mlmodel.V1.File> _repeated_associatedFiles_codec
         = pb::FieldCodec.ForMessage(42, global::Viam.Service.Mlmodel.V1.File.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.File> associatedFiles_ = new pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.File>();
-    /// <summary>
-    /// files associated with the array/tensor, like for category labels
-    /// </summary>
+    /**
+     * <summary>
+     *  files associated with the array/tensor, like for category labels
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Mlmodel.V1.File> AssociatedFiles {
@@ -1576,9 +1618,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// anything else you want to say
-    /// </summary>
+    /**
+     * <summary>
+     *  anything else you want to say
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1890,9 +1934,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the file, with file extension
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the file, with file extension
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1905,9 +1951,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "description" field.</summary>
     public const int DescriptionFieldNumber = 2;
     private string description_ = "";
-    /// <summary>
-    /// description of what the file contains
-    /// </summary>
+    /**
+     * <summary>
+     *  description of what the file contains
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Description {
@@ -1920,9 +1968,11 @@ namespace Viam.Service.Mlmodel.V1 {
     /// <summary>Field number for the "label_type" field.</summary>
     public const int LabelTypeFieldNumber = 3;
     private global::Viam.Service.Mlmodel.V1.LabelType labelType_ = global::Viam.Service.Mlmodel.V1.LabelType.Unspecified;
-    /// <summary>
-    /// How to associate the arrays/tensors to the labels in the file
-    /// </summary>
+    /**
+     * <summary>
+     *  How to associate the arrays/tensors to the labels in the file
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Mlmodel.V1.LabelType LabelType {
@@ -2567,10 +2617,12 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pb::FieldCodec<uint> _repeated_data_codec
         = pb::FieldCodec.ForFixed32(10);
     private readonly pbc::RepeatedField<uint> data_ = new pbc::RepeatedField<uint>();
-    /// <summary>
-    /// packs two 16-bit numbers per entry - explicitly little-endian
-    /// so big-endian producers/consumers must compensate
-    /// </summary>
+    /**
+     * <summary>
+     *  packs two 16-bit numbers per entry - explicitly little-endian
+     *  so big-endian producers/consumers must compensate
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<uint> Data {
@@ -2760,10 +2812,12 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pb::FieldCodec<uint> _repeated_data_codec
         = pb::FieldCodec.ForFixed32(10);
     private readonly pbc::RepeatedField<uint> data_ = new pbc::RepeatedField<uint>();
-    /// <summary>
-    /// packs two 16-bit numbers per entry - explicitly little-endian
-    /// so big-endian producers/consumers must compensate
-    /// </summary>
+    /**
+     * <summary>
+     *  packs two 16-bit numbers per entry - explicitly little-endian
+     *  so big-endian producers/consumers must compensate
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<uint> Data {
@@ -4120,9 +4174,11 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pb::FieldCodec<ulong> _repeated_shape_codec
         = pb::FieldCodec.ForFixed64(10);
     private readonly pbc::RepeatedField<ulong> shape_ = new pbc::RepeatedField<ulong>();
-    /// <summary>
-    /// the shape of the provided tensor as a list of integer extents
-    /// </summary>
+    /**
+     * <summary>
+     *  the shape of the provided tensor as a list of integer extents
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<ulong> Shape {
@@ -4836,9 +4892,11 @@ namespace Viam.Service.Mlmodel.V1 {
     private static readonly pbc::MapField<string, global::Viam.Service.Mlmodel.V1.FlatTensor>.Codec _map_tensors_codec
         = new pbc::MapField<string, global::Viam.Service.Mlmodel.V1.FlatTensor>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Viam.Service.Mlmodel.V1.FlatTensor.Parser), 10);
     private readonly pbc::MapField<string, global::Viam.Service.Mlmodel.V1.FlatTensor> tensors_ = new pbc::MapField<string, global::Viam.Service.Mlmodel.V1.FlatTensor>();
-    /// <summary>
-    /// A name-indexed collection of flat tensor objects
-    /// </summary>
+    /**
+     * <summary>
+     *  A name-indexed collection of flat tensor objects
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::MapField<string, global::Viam.Service.Mlmodel.V1.FlatTensor> Tensors {

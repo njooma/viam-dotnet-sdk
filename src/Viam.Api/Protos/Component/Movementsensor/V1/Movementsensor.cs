@@ -75,7 +75,7 @@ namespace Viam.Component.Movementsensor.V1 {
             "eHRyYRhjIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhImkK",
             "HUdldExpbmVhckFjY2VsZXJhdGlvblJlc3BvbnNlEkgKE2xpbmVhcl9hY2Nl",
             "bGVyYXRpb24YASABKAsyFy52aWFtLmNvbW1vbi52MS5WZWN0b3IzUhJsaW5l",
-            "YXJBY2NlbGVyYXRpb24yzxAKFU1vdmVtZW50U2Vuc29yU2VydmljZRLSAQoR",
+            "YXJBY2NlbGVyYXRpb24y4xEKFU1vdmVtZW50U2Vuc29yU2VydmljZRLSAQoR",
             "R2V0TGluZWFyVmVsb2NpdHkSOi52aWFtLmNvbXBvbmVudC5tb3ZlbWVudHNl",
             "bnNvci52MS5HZXRMaW5lYXJWZWxvY2l0eVJlcXVlc3QaOy52aWFtLmNvbXBv",
             "bmVudC5tb3ZlbWVudHNlbnNvci52MS5HZXRMaW5lYXJWZWxvY2l0eVJlc3Bv",
@@ -115,20 +115,24 @@ namespace Viam.Component.Movementsensor.V1 {
             "bGluZWFyX2FjY2VsZXJhdGlvbhKRAQoJRG9Db21tYW5kEiAudmlhbS5jb21t",
             "b24udjEuRG9Db21tYW5kUmVxdWVzdBohLnZpYW0uY29tbW9uLnYxLkRvQ29t",
             "bWFuZFJlc3BvbnNlIj+C0+STAjkiNy92aWFtL2FwaS92MS9jb21wb25lbnQv",
-            "bW92ZW1lbnRzZW5zb3Ive25hbWV9L2RvX2NvbW1hbmQSnQEKDUdldEdlb21l",
-            "dHJpZXMSJC52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVxdWVzdBol",
-            "LnZpYW0uY29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXNwb25zZSI/gtPkkwI5",
-            "EjcvdmlhbS9hcGkvdjEvY29tcG9uZW50L21vdmVtZW50c2Vuc29yL3tuYW1l",
-            "fS9nZW9tZXRyaWVzEpUBCgtHZXRSZWFkaW5ncxIiLnZpYW0uY29tbW9uLnYx",
-            "LkdldFJlYWRpbmdzUmVxdWVzdBojLnZpYW0uY29tbW9uLnYxLkdldFJlYWRp",
-            "bmdzUmVzcG9uc2UiPYLT5JMCNxI1L3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9t",
-            "b3ZlbWVudHNlbnNvci97bmFtZX0vcmVhZGluZ3NCiwIKJGNvbS52aWFtLmNv",
-            "bXBvbmVudC5tb3ZlbWVudHNlbnNvci52MUITTW92ZW1lbnRzZW5zb3JQcm90",
-            "b1ABWitnby52aWFtLmNvbS9hcGkvY29tcG9uZW50L21vdmVtZW50c2Vuc29y",
-            "L3YxogIDVkNNqgIgVmlhbS5Db21wb25lbnQuTW92ZW1lbnRzZW5zb3IuVjHK",
-            "AiBWaWFtXENvbXBvbmVudFxNb3ZlbWVudHNlbnNvclxWMeICLFZpYW1cQ29t",
-            "cG9uZW50XE1vdmVtZW50c2Vuc29yXFYxXEdQQk1ldGFkYXRh6gIjVmlhbTo6",
-            "Q29tcG9uZW50OjpNb3ZlbWVudHNlbnNvcjo6VjFiBnByb3RvMw=="));
+            "bW92ZW1lbnRzZW5zb3Ive25hbWV9L2RvX2NvbW1hbmQSkQEKCUdldFN0YXR1",
+            "cxIgLnZpYW0uY29tbW9uLnYxLkdldFN0YXR1c1JlcXVlc3QaIS52aWFtLmNv",
+            "bW1vbi52MS5HZXRTdGF0dXNSZXNwb25zZSI/gtPkkwI5EjcvdmlhbS9hcGkv",
+            "djEvY29tcG9uZW50L21vdmVtZW50c2Vuc29yL3tuYW1lfS9nZXRfc3RhdHVz",
+            "Ep0BCg1HZXRHZW9tZXRyaWVzEiQudmlhbS5jb21tb24udjEuR2V0R2VvbWV0",
+            "cmllc1JlcXVlc3QaJS52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVz",
+            "cG9uc2UiP4LT5JMCORI3L3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9tb3ZlbWVu",
+            "dHNlbnNvci97bmFtZX0vZ2VvbWV0cmllcxKVAQoLR2V0UmVhZGluZ3MSIi52",
+            "aWFtLmNvbW1vbi52MS5HZXRSZWFkaW5nc1JlcXVlc3QaIy52aWFtLmNvbW1v",
+            "bi52MS5HZXRSZWFkaW5nc1Jlc3BvbnNlIj2C0+STAjcSNS92aWFtL2FwaS92",
+            "MS9jb21wb25lbnQvbW92ZW1lbnRzZW5zb3Ive25hbWV9L3JlYWRpbmdzQosC",
+            "CiRjb20udmlhbS5jb21wb25lbnQubW92ZW1lbnRzZW5zb3IudjFCE01vdmVt",
+            "ZW50c2Vuc29yUHJvdG9QAVorZ28udmlhbS5jb20vYXBpL2NvbXBvbmVudC9t",
+            "b3ZlbWVudHNlbnNvci92MaICA1ZDTaoCIFZpYW0uQ29tcG9uZW50Lk1vdmVt",
+            "ZW50c2Vuc29yLlYxygIgVmlhbVxDb21wb25lbnRcTW92ZW1lbnRzZW5zb3Jc",
+            "VjHiAixWaWFtXENvbXBvbmVudFxNb3ZlbWVudHNlbnNvclxWMVxHUEJNZXRh",
+            "ZGF0YeoCI1ZpYW06OkNvbXBvbmVudDo6TW92ZW1lbnRzZW5zb3I6OlYxYgZw",
+            "cm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -203,9 +207,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -218,9 +224,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -452,9 +460,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "linear_velocity" field.</summary>
     public const int LinearVelocityFieldNumber = 1;
     private global::Viam.Common.V1.Vector3 linearVelocity_;
-    /// <summary>
-    /// Linear velocity in m/s across x/y/z axes
-    /// </summary>
+    /**
+     * <summary>
+     *  Linear velocity in m/s across x/y/z axes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Vector3 LinearVelocity {
@@ -663,9 +673,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -678,9 +690,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -912,9 +926,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "angular_velocity" field.</summary>
     public const int AngularVelocityFieldNumber = 1;
     private global::Viam.Common.V1.Vector3 angularVelocity_;
-    /// <summary>
-    /// Angular velocity in degrees/s across x/y/z axes
-    /// </summary>
+    /**
+     * <summary>
+     *  Angular velocity in degrees/s across x/y/z axes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Vector3 AngularVelocity {
@@ -1123,9 +1139,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1138,9 +1156,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1372,10 +1392,12 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "value" field.</summary>
     public const int ValueFieldNumber = 1;
     private double value_;
-    /// <summary>
-    /// A number from 0-359 in degrees where
-    /// 0 is North, 90 is East, 180 is South, and 270 is   West
-    /// </summary>
+    /**
+     * <summary>
+     *  A number from 0-359 in degrees where
+     *  0 is North, 90 is East, 180 is South, and 270 is   West
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Value {
@@ -1575,9 +1597,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1590,9 +1614,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1824,10 +1850,12 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "orientation" field.</summary>
     public const int OrientationFieldNumber = 1;
     private global::Viam.Common.V1.Orientation orientation_;
-    /// <summary>
-    /// Orientation is returned as an orientation message with
-    /// OX OY OZ as unit-normalized components of the axis of the vector, and Theta in degrees
-    /// </summary>
+    /**
+     * <summary>
+     *  Orientation is returned as an orientation message with
+     *  OX OY OZ as unit-normalized components of the axis of the vector, and Theta in degrees
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Orientation Orientation {
@@ -2036,9 +2064,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2051,9 +2081,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2286,10 +2318,12 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "coordinate" field.</summary>
     public const int CoordinateFieldNumber = 1;
     private global::Viam.Common.V1.GeoPoint coordinate_;
-    /// <summary>
-    /// Position is returned in a coordinate of latitute and longitude
-    /// and an altidue in meters
-    /// </summary>
+    /**
+     * <summary>
+     *  Position is returned in a coordinate of latitute and longitude
+     *  and an altidue in meters
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.GeoPoint Coordinate {
@@ -2534,9 +2568,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2549,9 +2585,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3167,9 +3205,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -3182,9 +3222,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3814,9 +3856,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a movement sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a movement sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -3829,9 +3873,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4063,9 +4109,11 @@ namespace Viam.Component.Movementsensor.V1 {
     /// <summary>Field number for the "linear_acceleration" field.</summary>
     public const int LinearAccelerationFieldNumber = 1;
     private global::Viam.Common.V1.Vector3 linearAcceleration_;
-    /// <summary>
-    /// Linear acceleration in m/s across x/y/z axes
-    /// </summary>
+    /**
+     * <summary>
+     *  Linear acceleration in m/s across x/y/z axes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Vector3 LinearAcceleration {

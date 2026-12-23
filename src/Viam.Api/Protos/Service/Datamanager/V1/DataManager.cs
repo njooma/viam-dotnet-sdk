@@ -36,25 +36,28 @@ namespace Viam.Service.Datamanager.V1 {
             "YXNldF9pZHMYBCADKAlSCmRhdGFzZXRJZHMSOwoJbWltZV90eXBlGAUgASgO",
             "Mh4udmlhbS5hcHAuZGF0YXN5bmMudjEuTWltZVR5cGVSCG1pbWVUeXBlEi0K",
             "BWV4dHJhGGMgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdFIFZXh0cmEi",
-            "JAoiVXBsb2FkQmluYXJ5RGF0YVRvRGF0YXNldHNSZXNwb25zZTKrBAoSRGF0",
+            "JAoiVXBsb2FkQmluYXJ5RGF0YVRvRGF0YXNldHNSZXNwb25zZTK6BQoSRGF0",
             "YU1hbmFnZXJTZXJ2aWNlEpUBCgRTeW5jEigudmlhbS5zZXJ2aWNlLmRhdGFt",
             "YW5hZ2VyLnYxLlN5bmNSZXF1ZXN0GikudmlhbS5zZXJ2aWNlLmRhdGFtYW5h",
             "Z2VyLnYxLlN5bmNSZXNwb25zZSI4gtPkkwIyIjAvdmlhbS9hcGkvdjEvc2Vy",
             "dmljZS9kYXRhbWFuYWdlci97bmFtZX0vZGF0YXN5bmMSjAEKCURvQ29tbWFu",
             "ZBIgLnZpYW0uY29tbW9uLnYxLkRvQ29tbWFuZFJlcXVlc3QaIS52aWFtLmNv",
             "bW1vbi52MS5Eb0NvbW1hbmRSZXNwb25zZSI6gtPkkwI0IjIvdmlhbS9hcGkv",
-            "djEvc2VydmljZS9kYXRhbWFuYWdlci97bmFtZX0vZG9fY29tbWFuZBLtAQoa",
-            "VXBsb2FkQmluYXJ5RGF0YVRvRGF0YXNldHMSPi52aWFtLnNlcnZpY2UuZGF0",
-            "YW1hbmFnZXIudjEuVXBsb2FkQmluYXJ5RGF0YVRvRGF0YXNldHNSZXF1ZXN0",
-            "Gj8udmlhbS5zZXJ2aWNlLmRhdGFtYW5hZ2VyLnYxLlVwbG9hZEJpbmFyeURh",
-            "dGFUb0RhdGFzZXRzUmVzcG9uc2UiToLT5JMCSCJGL3ZpYW0vYXBpL3YxL3Nl",
-            "cnZpY2UvZGF0YW1hbmFnZXIve25hbWV9L3VwbG9hZF9iaW5hcnlfZGF0YV90",
-            "b19kYXRhc2V0c0LqAQofY29tLnZpYW0uc2VydmljZS5kYXRhbWFuYWdlci52",
-            "MUIQRGF0YU1hbmFnZXJQcm90b1ABWiZnby52aWFtLmNvbS9hcGkvc2Vydmlj",
-            "ZS9kYXRhbWFuYWdlci92MaICA1ZTRKoCG1ZpYW0uU2VydmljZS5EYXRhbWFu",
-            "YWdlci5WMcoCG1ZpYW1cU2VydmljZVxEYXRhbWFuYWdlclxWMeICJ1ZpYW1c",
-            "U2VydmljZVxEYXRhbWFuYWdlclxWMVxHUEJNZXRhZGF0YeoCHlZpYW06OlNl",
-            "cnZpY2U6OkRhdGFtYW5hZ2VyOjpWMWIGcHJvdG8z"));
+            "djEvc2VydmljZS9kYXRhbWFuYWdlci97bmFtZX0vZG9fY29tbWFuZBKMAQoJ",
+            "R2V0U3RhdHVzEiAudmlhbS5jb21tb24udjEuR2V0U3RhdHVzUmVxdWVzdBoh",
+            "LnZpYW0uY29tbW9uLnYxLkdldFN0YXR1c1Jlc3BvbnNlIjqC0+STAjQSMi92",
+            "aWFtL2FwaS92MS9zZXJ2aWNlL2RhdGFtYW5hZ2VyL3tuYW1lfS9nZXRfc3Rh",
+            "dHVzEu0BChpVcGxvYWRCaW5hcnlEYXRhVG9EYXRhc2V0cxI+LnZpYW0uc2Vy",
+            "dmljZS5kYXRhbWFuYWdlci52MS5VcGxvYWRCaW5hcnlEYXRhVG9EYXRhc2V0",
+            "c1JlcXVlc3QaPy52aWFtLnNlcnZpY2UuZGF0YW1hbmFnZXIudjEuVXBsb2Fk",
+            "QmluYXJ5RGF0YVRvRGF0YXNldHNSZXNwb25zZSJOgtPkkwJIIkYvdmlhbS9h",
+            "cGkvdjEvc2VydmljZS9kYXRhbWFuYWdlci97bmFtZX0vdXBsb2FkX2JpbmFy",
+            "eV9kYXRhX3RvX2RhdGFzZXRzQuoBCh9jb20udmlhbS5zZXJ2aWNlLmRhdGFt",
+            "YW5hZ2VyLnYxQhBEYXRhTWFuYWdlclByb3RvUAFaJmdvLnZpYW0uY29tL2Fw",
+            "aS9zZXJ2aWNlL2RhdGFtYW5hZ2VyL3YxogIDVlNEqgIbVmlhbS5TZXJ2aWNl",
+            "LkRhdGFtYW5hZ2VyLlYxygIbVmlhbVxTZXJ2aWNlXERhdGFtYW5hZ2VyXFYx",
+            "4gInVmlhbVxTZXJ2aWNlXERhdGFtYW5hZ2VyXFYxXEdQQk1ldGFkYXRh6gIe",
+            "VmlhbTo6U2VydmljZTo6RGF0YW1hbmFnZXI6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.App.Datasync.V1.DataSyncReflection.Descriptor, global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -129,9 +132,11 @@ namespace Viam.Service.Datamanager.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -587,9 +592,11 @@ namespace Viam.Service.Datamanager.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {

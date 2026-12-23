@@ -74,6 +74,18 @@ namespace Viam.App.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.UpdateOrganizationBillingTierResponse> __Marshaller_viam_app_v1_UpdateOrganizationBillingTierResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UpdateOrganizationBillingTierResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.GetLocationBillingOrganizationRequest> __Marshaller_viam_app_v1_GetLocationBillingOrganizationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetLocationBillingOrganizationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.GetLocationBillingOrganizationResponse> __Marshaller_viam_app_v1_GetLocationBillingOrganizationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetLocationBillingOrganizationResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UpdateLocationBillingOrganizationRequest> __Marshaller_viam_app_v1_UpdateLocationBillingOrganizationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UpdateLocationBillingOrganizationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UpdateLocationBillingOrganizationResponse> __Marshaller_viam_app_v1_UpdateLocationBillingOrganizationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UpdateLocationBillingOrganizationResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.ChargeOrganizationRequest> __Marshaller_viam_app_v1_ChargeOrganizationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ChargeOrganizationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.ChargeOrganizationResponse> __Marshaller_viam_app_v1_ChargeOrganizationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ChargeOrganizationResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyRequest> __Marshaller_viam_app_v1_CreateInvoiceAndChargeImmediatelyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyResponse> __Marshaller_viam_app_v1_CreateInvoiceAndChargeImmediatelyResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyResponse.Parser));
@@ -133,6 +145,30 @@ namespace Viam.App.V1 {
         "UpdateOrganizationBillingTier",
         __Marshaller_viam_app_v1_UpdateOrganizationBillingTierRequest,
         __Marshaller_viam_app_v1_UpdateOrganizationBillingTierResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.GetLocationBillingOrganizationRequest, global::Viam.App.V1.GetLocationBillingOrganizationResponse> __Method_GetLocationBillingOrganization = new grpc::Method<global::Viam.App.V1.GetLocationBillingOrganizationRequest, global::Viam.App.V1.GetLocationBillingOrganizationResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetLocationBillingOrganization",
+        __Marshaller_viam_app_v1_GetLocationBillingOrganizationRequest,
+        __Marshaller_viam_app_v1_GetLocationBillingOrganizationResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.UpdateLocationBillingOrganizationRequest, global::Viam.App.V1.UpdateLocationBillingOrganizationResponse> __Method_UpdateLocationBillingOrganization = new grpc::Method<global::Viam.App.V1.UpdateLocationBillingOrganizationRequest, global::Viam.App.V1.UpdateLocationBillingOrganizationResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateLocationBillingOrganization",
+        __Marshaller_viam_app_v1_UpdateLocationBillingOrganizationRequest,
+        __Marshaller_viam_app_v1_UpdateLocationBillingOrganizationResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.ChargeOrganizationRequest, global::Viam.App.V1.ChargeOrganizationResponse> __Method_ChargeOrganization = new grpc::Method<global::Viam.App.V1.ChargeOrganizationRequest, global::Viam.App.V1.ChargeOrganizationResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ChargeOrganization",
+        __Marshaller_viam_app_v1_ChargeOrganizationRequest,
+        __Marshaller_viam_app_v1_ChargeOrganizationResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyRequest, global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyResponse> __Method_CreateInvoiceAndChargeImmediately = new grpc::Method<global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyRequest, global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyResponse>(
@@ -238,7 +274,43 @@ namespace Viam.App.V1 {
       }
 
       /// <summary>
-      /// Directly create a flat fee invoice for an organization and charge on the spot
+      /// Get the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.GetLocationBillingOrganizationResponse> GetLocationBillingOrganization(global::Viam.App.V1.GetLocationBillingOrganizationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Update the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.UpdateLocationBillingOrganizationResponse> UpdateLocationBillingOrganization(global::Viam.App.V1.UpdateLocationBillingOrganizationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Charge an organization on the spot
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.ChargeOrganizationResponse> ChargeOrganization(global::Viam.App.V1.ChargeOrganizationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deprecated: Use ChargeOrganization instead
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -591,7 +663,151 @@ namespace Viam.App.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_UpdateOrganizationBillingTier, null, options, request);
       }
       /// <summary>
-      /// Directly create a flat fee invoice for an organization and charge on the spot
+      /// Get the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.GetLocationBillingOrganizationResponse GetLocationBillingOrganization(global::Viam.App.V1.GetLocationBillingOrganizationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetLocationBillingOrganization(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Get the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.GetLocationBillingOrganizationResponse GetLocationBillingOrganization(global::Viam.App.V1.GetLocationBillingOrganizationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetLocationBillingOrganization, null, options, request);
+      }
+      /// <summary>
+      /// Get the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.GetLocationBillingOrganizationResponse> GetLocationBillingOrganizationAsync(global::Viam.App.V1.GetLocationBillingOrganizationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetLocationBillingOrganizationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Get the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.GetLocationBillingOrganizationResponse> GetLocationBillingOrganizationAsync(global::Viam.App.V1.GetLocationBillingOrganizationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetLocationBillingOrganization, null, options, request);
+      }
+      /// <summary>
+      /// Update the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UpdateLocationBillingOrganizationResponse UpdateLocationBillingOrganization(global::Viam.App.V1.UpdateLocationBillingOrganizationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateLocationBillingOrganization(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Update the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UpdateLocationBillingOrganizationResponse UpdateLocationBillingOrganization(global::Viam.App.V1.UpdateLocationBillingOrganizationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateLocationBillingOrganization, null, options, request);
+      }
+      /// <summary>
+      /// Update the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UpdateLocationBillingOrganizationResponse> UpdateLocationBillingOrganizationAsync(global::Viam.App.V1.UpdateLocationBillingOrganizationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateLocationBillingOrganizationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Update the billing organization for a location
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UpdateLocationBillingOrganizationResponse> UpdateLocationBillingOrganizationAsync(global::Viam.App.V1.UpdateLocationBillingOrganizationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateLocationBillingOrganization, null, options, request);
+      }
+      /// <summary>
+      /// Charge an organization on the spot
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.ChargeOrganizationResponse ChargeOrganization(global::Viam.App.V1.ChargeOrganizationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ChargeOrganization(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Charge an organization on the spot
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.ChargeOrganizationResponse ChargeOrganization(global::Viam.App.V1.ChargeOrganizationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ChargeOrganization, null, options, request);
+      }
+      /// <summary>
+      /// Charge an organization on the spot
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.ChargeOrganizationResponse> ChargeOrganizationAsync(global::Viam.App.V1.ChargeOrganizationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ChargeOrganizationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Charge an organization on the spot
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.ChargeOrganizationResponse> ChargeOrganizationAsync(global::Viam.App.V1.ChargeOrganizationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ChargeOrganization, null, options, request);
+      }
+      /// <summary>
+      /// Deprecated: Use ChargeOrganization instead
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -604,7 +820,7 @@ namespace Viam.App.V1 {
         return CreateInvoiceAndChargeImmediately(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Directly create a flat fee invoice for an organization and charge on the spot
+      /// Deprecated: Use ChargeOrganization instead
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -615,7 +831,7 @@ namespace Viam.App.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_CreateInvoiceAndChargeImmediately, null, options, request);
       }
       /// <summary>
-      /// Directly create a flat fee invoice for an organization and charge on the spot
+      /// Deprecated: Use ChargeOrganization instead
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -628,7 +844,7 @@ namespace Viam.App.V1 {
         return CreateInvoiceAndChargeImmediatelyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// Directly create a flat fee invoice for an organization and charge on the spot
+      /// Deprecated: Use ChargeOrganization instead
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -659,6 +875,9 @@ namespace Viam.App.V1 {
           .AddMethod(__Method_SendPaymentRequiredEmail, serviceImpl.SendPaymentRequiredEmail)
           .AddMethod(__Method_GetAvailableBillingTiers, serviceImpl.GetAvailableBillingTiers)
           .AddMethod(__Method_UpdateOrganizationBillingTier, serviceImpl.UpdateOrganizationBillingTier)
+          .AddMethod(__Method_GetLocationBillingOrganization, serviceImpl.GetLocationBillingOrganization)
+          .AddMethod(__Method_UpdateLocationBillingOrganization, serviceImpl.UpdateLocationBillingOrganization)
+          .AddMethod(__Method_ChargeOrganization, serviceImpl.ChargeOrganization)
           .AddMethod(__Method_CreateInvoiceAndChargeImmediately, serviceImpl.CreateInvoiceAndChargeImmediately).Build();
     }
 
@@ -676,6 +895,9 @@ namespace Viam.App.V1 {
       serviceBinder.AddMethod(__Method_SendPaymentRequiredEmail, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.SendPaymentRequiredEmailRequest, global::Viam.App.V1.SendPaymentRequiredEmailResponse>(serviceImpl.SendPaymentRequiredEmail));
       serviceBinder.AddMethod(__Method_GetAvailableBillingTiers, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetAvailableBillingTiersRequest, global::Viam.App.V1.GetAvailableBillingTiersResponse>(serviceImpl.GetAvailableBillingTiers));
       serviceBinder.AddMethod(__Method_UpdateOrganizationBillingTier, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UpdateOrganizationBillingTierRequest, global::Viam.App.V1.UpdateOrganizationBillingTierResponse>(serviceImpl.UpdateOrganizationBillingTier));
+      serviceBinder.AddMethod(__Method_GetLocationBillingOrganization, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetLocationBillingOrganizationRequest, global::Viam.App.V1.GetLocationBillingOrganizationResponse>(serviceImpl.GetLocationBillingOrganization));
+      serviceBinder.AddMethod(__Method_UpdateLocationBillingOrganization, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UpdateLocationBillingOrganizationRequest, global::Viam.App.V1.UpdateLocationBillingOrganizationResponse>(serviceImpl.UpdateLocationBillingOrganization));
+      serviceBinder.AddMethod(__Method_ChargeOrganization, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.ChargeOrganizationRequest, global::Viam.App.V1.ChargeOrganizationResponse>(serviceImpl.ChargeOrganization));
       serviceBinder.AddMethod(__Method_CreateInvoiceAndChargeImmediately, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyRequest, global::Viam.App.V1.CreateInvoiceAndChargeImmediatelyResponse>(serviceImpl.CreateInvoiceAndChargeImmediately));
     }
 

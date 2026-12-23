@@ -73,6 +73,26 @@ namespace Viam.App.Mltraining.V1 {
     static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.GetTrainingJobLogsRequest> __Marshaller_viam_app_mltraining_v1_GetTrainingJobLogsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.GetTrainingJobLogsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.GetTrainingJobLogsResponse> __Marshaller_viam_app_mltraining_v1_GetTrainingJobLogsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.GetTrainingJobLogsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.ListSupportedContainersRequest> __Marshaller_viam_app_mltraining_v1_ListSupportedContainersRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.ListSupportedContainersRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.ListSupportedContainersResponse> __Marshaller_viam_app_mltraining_v1_ListSupportedContainersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.ListSupportedContainersResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.ListContainersRequest> __Marshaller_viam_app_mltraining_v1_ListContainersRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.ListContainersRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.ListContainersResponse> __Marshaller_viam_app_mltraining_v1_ListContainersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.ListContainersResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.GetContainerRequest> __Marshaller_viam_app_mltraining_v1_GetContainerRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.GetContainerRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.GetContainerResponse> __Marshaller_viam_app_mltraining_v1_GetContainerResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.GetContainerResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest> __Marshaller_viam_app_mltraining_v1_RegisterCustomTrainingContainerRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse> __Marshaller_viam_app_mltraining_v1_RegisterCustomTrainingContainerResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest> __Marshaller_viam_app_mltraining_v1_DeleteCustomTrainingContainerRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse> __Marshaller_viam_app_mltraining_v1_DeleteCustomTrainingContainerResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.Mltraining.V1.SubmitTrainingJobRequest, global::Viam.App.Mltraining.V1.SubmitTrainingJobResponse> __Method_SubmitTrainingJob = new grpc::Method<global::Viam.App.Mltraining.V1.SubmitTrainingJobRequest, global::Viam.App.Mltraining.V1.SubmitTrainingJobResponse>(
@@ -129,6 +149,46 @@ namespace Viam.App.Mltraining.V1 {
         "GetTrainingJobLogs",
         __Marshaller_viam_app_mltraining_v1_GetTrainingJobLogsRequest,
         __Marshaller_viam_app_mltraining_v1_GetTrainingJobLogsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Mltraining.V1.ListSupportedContainersRequest, global::Viam.App.Mltraining.V1.ListSupportedContainersResponse> __Method_ListSupportedContainers = new grpc::Method<global::Viam.App.Mltraining.V1.ListSupportedContainersRequest, global::Viam.App.Mltraining.V1.ListSupportedContainersResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListSupportedContainers",
+        __Marshaller_viam_app_mltraining_v1_ListSupportedContainersRequest,
+        __Marshaller_viam_app_mltraining_v1_ListSupportedContainersResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Mltraining.V1.ListContainersRequest, global::Viam.App.Mltraining.V1.ListContainersResponse> __Method_ListContainers = new grpc::Method<global::Viam.App.Mltraining.V1.ListContainersRequest, global::Viam.App.Mltraining.V1.ListContainersResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListContainers",
+        __Marshaller_viam_app_mltraining_v1_ListContainersRequest,
+        __Marshaller_viam_app_mltraining_v1_ListContainersResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Mltraining.V1.GetContainerRequest, global::Viam.App.Mltraining.V1.GetContainerResponse> __Method_GetContainer = new grpc::Method<global::Viam.App.Mltraining.V1.GetContainerRequest, global::Viam.App.Mltraining.V1.GetContainerResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetContainer",
+        __Marshaller_viam_app_mltraining_v1_GetContainerRequest,
+        __Marshaller_viam_app_mltraining_v1_GetContainerResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest, global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse> __Method_RegisterCustomTrainingContainer = new grpc::Method<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest, global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "RegisterCustomTrainingContainer",
+        __Marshaller_viam_app_mltraining_v1_RegisterCustomTrainingContainerRequest,
+        __Marshaller_viam_app_mltraining_v1_RegisterCustomTrainingContainerResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest, global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse> __Method_DeleteCustomTrainingContainer = new grpc::Method<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest, global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteCustomTrainingContainer",
+        __Marshaller_viam_app_mltraining_v1_DeleteCustomTrainingContainerRequest,
+        __Marshaller_viam_app_mltraining_v1_DeleteCustomTrainingContainerResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -220,6 +280,66 @@ namespace Viam.App.Mltraining.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.Mltraining.V1.GetTrainingJobLogsResponse> GetTrainingJobLogs(global::Viam.App.Mltraining.V1.GetTrainingJobLogsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ListSupportedContainers gets all the Viam-supported containers available for a custom training job.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Mltraining.V1.ListSupportedContainersResponse> ListSupportedContainers(global::Viam.App.Mltraining.V1.ListSupportedContainersRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ListContainers lists the containers available for a custom training job for a given organization.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Mltraining.V1.ListContainersResponse> ListContainers(global::Viam.App.Mltraining.V1.ListContainersRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetContainer retrieves a container by its ID.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Mltraining.V1.GetContainerResponse> GetContainer(global::Viam.App.Mltraining.V1.GetContainerRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// RegisterCustomTrainingContainer registers a custom container in the database for custom training jobs
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse> RegisterCustomTrainingContainer(global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// DeleteCustomTrainingContainer deletes a custom container from the database
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse> DeleteCustomTrainingContainer(global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -589,6 +709,246 @@ namespace Viam.App.Mltraining.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_GetTrainingJobLogs, null, options, request);
       }
+      /// <summary>
+      /// ListSupportedContainers gets all the Viam-supported containers available for a custom training job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.ListSupportedContainersResponse ListSupportedContainers(global::Viam.App.Mltraining.V1.ListSupportedContainersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListSupportedContainers(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListSupportedContainers gets all the Viam-supported containers available for a custom training job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.ListSupportedContainersResponse ListSupportedContainers(global::Viam.App.Mltraining.V1.ListSupportedContainersRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListSupportedContainers, null, options, request);
+      }
+      /// <summary>
+      /// ListSupportedContainers gets all the Viam-supported containers available for a custom training job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.ListSupportedContainersResponse> ListSupportedContainersAsync(global::Viam.App.Mltraining.V1.ListSupportedContainersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListSupportedContainersAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListSupportedContainers gets all the Viam-supported containers available for a custom training job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.ListSupportedContainersResponse> ListSupportedContainersAsync(global::Viam.App.Mltraining.V1.ListSupportedContainersRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListSupportedContainers, null, options, request);
+      }
+      /// <summary>
+      /// ListContainers lists the containers available for a custom training job for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.ListContainersResponse ListContainers(global::Viam.App.Mltraining.V1.ListContainersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListContainers(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListContainers lists the containers available for a custom training job for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.ListContainersResponse ListContainers(global::Viam.App.Mltraining.V1.ListContainersRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListContainers, null, options, request);
+      }
+      /// <summary>
+      /// ListContainers lists the containers available for a custom training job for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.ListContainersResponse> ListContainersAsync(global::Viam.App.Mltraining.V1.ListContainersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListContainersAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListContainers lists the containers available for a custom training job for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.ListContainersResponse> ListContainersAsync(global::Viam.App.Mltraining.V1.ListContainersRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListContainers, null, options, request);
+      }
+      /// <summary>
+      /// GetContainer retrieves a container by its ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.GetContainerResponse GetContainer(global::Viam.App.Mltraining.V1.GetContainerRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetContainer(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetContainer retrieves a container by its ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.GetContainerResponse GetContainer(global::Viam.App.Mltraining.V1.GetContainerRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetContainer, null, options, request);
+      }
+      /// <summary>
+      /// GetContainer retrieves a container by its ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.GetContainerResponse> GetContainerAsync(global::Viam.App.Mltraining.V1.GetContainerRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetContainerAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetContainer retrieves a container by its ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.GetContainerResponse> GetContainerAsync(global::Viam.App.Mltraining.V1.GetContainerRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetContainer, null, options, request);
+      }
+      /// <summary>
+      /// RegisterCustomTrainingContainer registers a custom container in the database for custom training jobs
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse RegisterCustomTrainingContainer(global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RegisterCustomTrainingContainer(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// RegisterCustomTrainingContainer registers a custom container in the database for custom training jobs
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse RegisterCustomTrainingContainer(global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_RegisterCustomTrainingContainer, null, options, request);
+      }
+      /// <summary>
+      /// RegisterCustomTrainingContainer registers a custom container in the database for custom training jobs
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse> RegisterCustomTrainingContainerAsync(global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RegisterCustomTrainingContainerAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// RegisterCustomTrainingContainer registers a custom container in the database for custom training jobs
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse> RegisterCustomTrainingContainerAsync(global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_RegisterCustomTrainingContainer, null, options, request);
+      }
+      /// <summary>
+      /// DeleteCustomTrainingContainer deletes a custom container from the database
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse DeleteCustomTrainingContainer(global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteCustomTrainingContainer(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteCustomTrainingContainer deletes a custom container from the database
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse DeleteCustomTrainingContainer(global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteCustomTrainingContainer, null, options, request);
+      }
+      /// <summary>
+      /// DeleteCustomTrainingContainer deletes a custom container from the database
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse> DeleteCustomTrainingContainerAsync(global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteCustomTrainingContainerAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteCustomTrainingContainer deletes a custom container from the database
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse> DeleteCustomTrainingContainerAsync(global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteCustomTrainingContainer, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override MLTrainingServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -609,7 +969,12 @@ namespace Viam.App.Mltraining.V1 {
           .AddMethod(__Method_ListTrainingJobs, serviceImpl.ListTrainingJobs)
           .AddMethod(__Method_CancelTrainingJob, serviceImpl.CancelTrainingJob)
           .AddMethod(__Method_DeleteCompletedTrainingJob, serviceImpl.DeleteCompletedTrainingJob)
-          .AddMethod(__Method_GetTrainingJobLogs, serviceImpl.GetTrainingJobLogs).Build();
+          .AddMethod(__Method_GetTrainingJobLogs, serviceImpl.GetTrainingJobLogs)
+          .AddMethod(__Method_ListSupportedContainers, serviceImpl.ListSupportedContainers)
+          .AddMethod(__Method_ListContainers, serviceImpl.ListContainers)
+          .AddMethod(__Method_GetContainer, serviceImpl.GetContainer)
+          .AddMethod(__Method_RegisterCustomTrainingContainer, serviceImpl.RegisterCustomTrainingContainer)
+          .AddMethod(__Method_DeleteCustomTrainingContainer, serviceImpl.DeleteCustomTrainingContainer).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -626,6 +991,11 @@ namespace Viam.App.Mltraining.V1 {
       serviceBinder.AddMethod(__Method_CancelTrainingJob, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.CancelTrainingJobRequest, global::Viam.App.Mltraining.V1.CancelTrainingJobResponse>(serviceImpl.CancelTrainingJob));
       serviceBinder.AddMethod(__Method_DeleteCompletedTrainingJob, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.DeleteCompletedTrainingJobRequest, global::Viam.App.Mltraining.V1.DeleteCompletedTrainingJobResponse>(serviceImpl.DeleteCompletedTrainingJob));
       serviceBinder.AddMethod(__Method_GetTrainingJobLogs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.GetTrainingJobLogsRequest, global::Viam.App.Mltraining.V1.GetTrainingJobLogsResponse>(serviceImpl.GetTrainingJobLogs));
+      serviceBinder.AddMethod(__Method_ListSupportedContainers, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.ListSupportedContainersRequest, global::Viam.App.Mltraining.V1.ListSupportedContainersResponse>(serviceImpl.ListSupportedContainers));
+      serviceBinder.AddMethod(__Method_ListContainers, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.ListContainersRequest, global::Viam.App.Mltraining.V1.ListContainersResponse>(serviceImpl.ListContainers));
+      serviceBinder.AddMethod(__Method_GetContainer, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.GetContainerRequest, global::Viam.App.Mltraining.V1.GetContainerResponse>(serviceImpl.GetContainer));
+      serviceBinder.AddMethod(__Method_RegisterCustomTrainingContainer, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerRequest, global::Viam.App.Mltraining.V1.RegisterCustomTrainingContainerResponse>(serviceImpl.RegisterCustomTrainingContainer));
+      serviceBinder.AddMethod(__Method_DeleteCustomTrainingContainer, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerRequest, global::Viam.App.Mltraining.V1.DeleteCustomTrainingContainerResponse>(serviceImpl.DeleteCustomTrainingContainer));
     }
 
   }

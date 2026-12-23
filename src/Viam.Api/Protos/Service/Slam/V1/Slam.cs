@@ -50,7 +50,7 @@ namespace Viam.Service.Slam.V1 {
             "UFBJTkdfTU9ERV9MT0NBTElaRV9PTkxZEAISJAogTUFQUElOR19NT0RFX1VQ",
             "REFURV9FWElTVElOR19NQVAQAypiCgpTZW5zb3JUeXBlEhsKF1NFTlNPUl9U",
             "WVBFX1VOU1BFQ0lGSUVEEAASFgoSU0VOU09SX1RZUEVfQ0FNRVJBEAESHwob",
-            "U0VOU09SX1RZUEVfTU9WRU1FTlRfU0VOU09SEAIyrAYKC1NMQU1TZXJ2aWNl",
+            "U0VOU09SX1RZUEVfTU9WRU1FTlRfU0VOU09SEAIytAcKC1NMQU1TZXJ2aWNl",
             "EpUBCgtHZXRQb3NpdGlvbhIoLnZpYW0uc2VydmljZS5zbGFtLnYxLkdldFBv",
             "c2l0aW9uUmVxdWVzdBopLnZpYW0uc2VydmljZS5zbGFtLnYxLkdldFBvc2l0",
             "aW9uUmVzcG9uc2UiMYLT5JMCKxIpL3ZpYW0vYXBpL3YxL3NlcnZpY2Uvc2xh",
@@ -68,12 +68,15 @@ namespace Viam.Service.Slam.V1 {
             "djEvc2VydmljZS9zbGFtL3tuYW1lfS9wcm9wZXJ0aWVzEoUBCglEb0NvbW1h",
             "bmQSIC52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRSZXF1ZXN0GiEudmlhbS5j",
             "b21tb24udjEuRG9Db21tYW5kUmVzcG9uc2UiM4LT5JMCLSIrL3ZpYW0vYXBp",
-            "L3YxL3NlcnZpY2Uvc2xhbS97bmFtZX0vZG9fY29tbWFuZEK5AQoYY29tLnZp",
-            "YW0uc2VydmljZS5zbGFtLnYxQglTbGFtUHJvdG9QAVofZ28udmlhbS5jb20v",
-            "YXBpL3NlcnZpY2Uvc2xhbS92MaICA1ZTU6oCFFZpYW0uU2VydmljZS5TbGFt",
-            "LlYxygIUVmlhbVxTZXJ2aWNlXFNsYW1cVjHiAiBWaWFtXFNlcnZpY2VcU2xh",
-            "bVxWMVxHUEJNZXRhZGF0YeoCF1ZpYW06OlNlcnZpY2U6OlNsYW06OlYxYgZw",
-            "cm90bzM="));
+            "L3YxL3NlcnZpY2Uvc2xhbS97bmFtZX0vZG9fY29tbWFuZBKFAQoJR2V0U3Rh",
+            "dHVzEiAudmlhbS5jb21tb24udjEuR2V0U3RhdHVzUmVxdWVzdBohLnZpYW0u",
+            "Y29tbW9uLnYxLkdldFN0YXR1c1Jlc3BvbnNlIjOC0+STAi0SKy92aWFtL2Fw",
+            "aS92MS9zZXJ2aWNlL3NsYW0ve25hbWV9L2dldF9zdGF0dXNCuQEKGGNvbS52",
+            "aWFtLnNlcnZpY2Uuc2xhbS52MUIJU2xhbVByb3RvUAFaH2dvLnZpYW0uY29t",
+            "L2FwaS9zZXJ2aWNlL3NsYW0vdjGiAgNWU1OqAhRWaWFtLlNlcnZpY2UuU2xh",
+            "bS5WMcoCFFZpYW1cU2VydmljZVxTbGFtXFYx4gIgVmlhbVxTZXJ2aWNlXFNs",
+            "YW1cVjFcR1BCTWV0YWRhdGHqAhdWaWFtOjpTZXJ2aWNlOjpTbGFtOjpWMWIG",
+            "cHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.Service.Slam.V1.MappingMode), typeof(global::Viam.Service.Slam.V1.SensorType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -92,11 +95,13 @@ namespace Viam.Service.Slam.V1 {
 
   }
   #region Enums
-  /// <summary>
-  /// MappingMode represnts the various form of mapping and localizing SLAM can perform.
-  /// These include, creating a new map, localizing on an existiing map and updating an
-  /// exisiting map.
-  /// </summary>
+  /**
+   * <summary>
+   *  MappingMode represnts the various form of mapping and localizing SLAM can perform.
+   *  These include, creating a new map, localizing on an existiing map and updating an
+   *  exisiting map.
+   * </summary>
+   */
   public enum MappingMode {
     [pbr::OriginalName("MAPPING_MODE_UNSPECIFIED")] Unspecified = 0,
     [pbr::OriginalName("MAPPING_MODE_CREATE_NEW_MAP")] CreateNewMap = 1,
@@ -161,9 +166,11 @@ namespace Viam.Service.Slam.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of slam service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of slam service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -362,9 +369,11 @@ namespace Viam.Service.Slam.V1 {
     /// <summary>Field number for the "pose" field.</summary>
     public const int PoseFieldNumber = 1;
     private global::Viam.Common.V1.Pose pose_;
-    /// <summary>
-    /// Current position of the specified component in the SLAM Map
-    /// </summary>
+    /**
+     * <summary>
+     *  Current position of the specified component in the SLAM Map
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Pose Pose {
@@ -575,9 +584,11 @@ namespace Viam.Service.Slam.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of slam service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of slam service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -592,11 +603,13 @@ namespace Viam.Service.Slam.V1 {
     private readonly static bool ReturnEditedMapDefaultValue = false;
 
     private bool returnEditedMap_;
-    /// <summary>
-    /// For SLAM services that implement handling an edited map, this boolean
-    /// should indicate whether to return that edited map. If the SLAM service
-    /// does not handle edited maps, the unedited map will be returned instead.
-    /// </summary>
+    /**
+     * <summary>
+     *  For SLAM services that implement handling an edited map, this boolean
+     *  should indicate whether to return that edited map. If the SLAM service
+     *  does not handle edited maps, the unedited map will be returned instead.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ReturnEditedMap {
@@ -832,26 +845,28 @@ namespace Viam.Service.Slam.V1 {
     /// <summary>Field number for the "point_cloud_pcd_chunk" field.</summary>
     public const int PointCloudPcdChunkFieldNumber = 1;
     private pb::ByteString pointCloudPcdChunk_ = pb::ByteString.Empty;
-    /// <summary>
-    /// One chunk of the PointCloud.
-    /// For a given GetPointCloudMap request, concatenating all
-    /// GetPointCloudMapResponse.point_cloud_pcd_chunk values in the
-    /// order received result in the complete pointcloud in standard PCD
-    /// format where XY is the ground plane and positive Z is up, following
-    /// the Right Hand Rule.
-    ///
-    /// Read more about the pointcloud format
-    /// [in the docs](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)
-    ///
-    /// Viam expects pointcloud data with fields "x y z" or "x y z rgb", and for
-    /// this to be specified in the pointcloud header in the FIELDS entry. If color
-    /// data is included in the pointcloud, Viam's services assume that the color
-    /// value encodes a confidence score for that data point. Viam expects the
-    /// confidence score to be encoded in the blue parameter of the RGB value, on a
-    /// scale from 1-100.
-    ///
-    /// Pointclouds are little endian encoded.
-    /// </summary>
+    /**
+     * <summary>
+     *  One chunk of the PointCloud.
+     *  For a given GetPointCloudMap request, concatenating all
+     *  GetPointCloudMapResponse.point_cloud_pcd_chunk values in the
+     *  order received result in the complete pointcloud in standard PCD
+     *  format where XY is the ground plane and positive Z is up, following
+     *  the Right Hand Rule.
+     * 
+     *  Read more about the pointcloud format
+     *  [in the docs](https://pointclouds.org/documentation/tutorials/pcd_file_format.html)
+     * 
+     *  Viam expects pointcloud data with fields "x y z" or "x y z rgb", and for
+     *  this to be specified in the pointcloud header in the FIELDS entry. If color
+     *  data is included in the pointcloud, Viam's services assume that the color
+     *  value encodes a confidence score for that data point. Viam expects the
+     *  confidence score to be encoded in the blue parameter of the RGB value, on a
+     *  scale from 1-100.
+     * 
+     *  Pointclouds are little endian encoded.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString PointCloudPcdChunk {
@@ -1050,9 +1065,11 @@ namespace Viam.Service.Slam.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of slam service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of slam service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1251,10 +1268,12 @@ namespace Viam.Service.Slam.V1 {
     /// <summary>Field number for the "internal_state_chunk" field.</summary>
     public const int InternalStateChunkFieldNumber = 1;
     private pb::ByteString internalStateChunk_ = pb::ByteString.Empty;
-    /// <summary>
-    /// Chunk of the internal state of the SLAM algorithm required to continue
-    /// mapping/localization
-    /// </summary>
+    /**
+     * <summary>
+     *  Chunk of the internal state of the SLAM algorithm required to continue
+     *  mapping/localization
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString InternalStateChunk {
@@ -1453,9 +1472,11 @@ namespace Viam.Service.Slam.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the slam service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the slam service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1606,9 +1627,11 @@ namespace Viam.Service.Slam.V1 {
 
   }
 
-  /// <summary>
-  /// Returns properties information for the named slam service
-  /// </summary>
+  /**
+   * <summary>
+   *  Returns properties information for the named slam service
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetPropertiesResponse : pb::IMessage<GetPropertiesResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE

@@ -141,6 +141,14 @@ namespace Viam.App.Data.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.Data.V1.RemoveBinaryDataFromDatasetByIDsResponse> __Marshaller_viam_app_data_v1_RemoveBinaryDataFromDatasetByIDsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.RemoveBinaryDataFromDatasetByIDsResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.AddSequencesToDatasetRequest> __Marshaller_viam_app_data_v1_AddSequencesToDatasetRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.AddSequencesToDatasetRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.AddSequencesToDatasetResponse> __Marshaller_viam_app_data_v1_AddSequencesToDatasetResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.AddSequencesToDatasetResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest> __Marshaller_viam_app_data_v1_RemoveSequencesFromDatasetRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse> __Marshaller_viam_app_data_v1_RemoveSequencesFromDatasetResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateIndexRequest> __Marshaller_viam_app_data_v1_CreateIndexRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateIndexRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateIndexResponse> __Marshaller_viam_app_data_v1_CreateIndexResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateIndexResponse.Parser));
@@ -152,6 +160,58 @@ namespace Viam.App.Data.V1 {
     static readonly grpc::Marshaller<global::Viam.App.Data.V1.DeleteIndexRequest> __Marshaller_viam_app_data_v1_DeleteIndexRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.DeleteIndexRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.Data.V1.DeleteIndexResponse> __Marshaller_viam_app_data_v1_DeleteIndexResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.DeleteIndexResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateSavedQueryRequest> __Marshaller_viam_app_data_v1_CreateSavedQueryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateSavedQueryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateSavedQueryResponse> __Marshaller_viam_app_data_v1_CreateSavedQueryResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateSavedQueryResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.UpdateSavedQueryRequest> __Marshaller_viam_app_data_v1_UpdateSavedQueryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.UpdateSavedQueryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.UpdateSavedQueryResponse> __Marshaller_viam_app_data_v1_UpdateSavedQueryResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.UpdateSavedQueryResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.GetSavedQueryRequest> __Marshaller_viam_app_data_v1_GetSavedQueryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.GetSavedQueryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.GetSavedQueryResponse> __Marshaller_viam_app_data_v1_GetSavedQueryResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.GetSavedQueryResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.DeleteSavedQueryRequest> __Marshaller_viam_app_data_v1_DeleteSavedQueryRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.DeleteSavedQueryRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.DeleteSavedQueryResponse> __Marshaller_viam_app_data_v1_DeleteSavedQueryResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.DeleteSavedQueryResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.ListSavedQueriesRequest> __Marshaller_viam_app_data_v1_ListSavedQueriesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.ListSavedQueriesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.ListSavedQueriesResponse> __Marshaller_viam_app_data_v1_ListSavedQueriesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.ListSavedQueriesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest> __Marshaller_viam_app_data_v1_CreateBinaryDataSignedURLRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse> __Marshaller_viam_app_data_v1_CreateBinaryDataSignedURLResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateSequenceRequest> __Marshaller_viam_app_data_v1_CreateSequenceRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateSequenceRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.CreateSequenceResponse> __Marshaller_viam_app_data_v1_CreateSequenceResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.CreateSequenceResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.GetSequenceRequest> __Marshaller_viam_app_data_v1_GetSequenceRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.GetSequenceRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.GetSequenceResponse> __Marshaller_viam_app_data_v1_GetSequenceResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.GetSequenceResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.UpdateSequenceRequest> __Marshaller_viam_app_data_v1_UpdateSequenceRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.UpdateSequenceRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.UpdateSequenceResponse> __Marshaller_viam_app_data_v1_UpdateSequenceResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.UpdateSequenceResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.DeleteSequenceRequest> __Marshaller_viam_app_data_v1_DeleteSequenceRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.DeleteSequenceRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.DeleteSequenceResponse> __Marshaller_viam_app_data_v1_DeleteSequenceResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.DeleteSequenceResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.ListSequencesRequest> __Marshaller_viam_app_data_v1_ListSequencesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.ListSequencesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.ListSequencesResponse> __Marshaller_viam_app_data_v1_ListSequencesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.ListSequencesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.SequencesByDatasetIDRequest> __Marshaller_viam_app_data_v1_SequencesByDatasetIDRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.SequencesByDatasetIDRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.SequencesByDatasetIDResponse> __Marshaller_viam_app_data_v1_SequencesByDatasetIDResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.SequencesByDatasetIDResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.GetSequenceBinaryDataRequest> __Marshaller_viam_app_data_v1_GetSequenceBinaryDataRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.GetSequenceBinaryDataRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Data.V1.GetSequenceBinaryDataResponse> __Marshaller_viam_app_data_v1_GetSequenceBinaryDataResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Data.V1.GetSequenceBinaryDataResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.Data.V1.TabularDataByFilterRequest, global::Viam.App.Data.V1.TabularDataByFilterResponse> __Method_TabularDataByFilter = new grpc::Method<global::Viam.App.Data.V1.TabularDataByFilterRequest, global::Viam.App.Data.V1.TabularDataByFilterResponse>(
@@ -338,6 +398,22 @@ namespace Viam.App.Data.V1 {
         __Marshaller_viam_app_data_v1_RemoveBinaryDataFromDatasetByIDsResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.AddSequencesToDatasetRequest, global::Viam.App.Data.V1.AddSequencesToDatasetResponse> __Method_AddSequencesToDataset = new grpc::Method<global::Viam.App.Data.V1.AddSequencesToDatasetRequest, global::Viam.App.Data.V1.AddSequencesToDatasetResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AddSequencesToDataset",
+        __Marshaller_viam_app_data_v1_AddSequencesToDatasetRequest,
+        __Marshaller_viam_app_data_v1_AddSequencesToDatasetResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest, global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse> __Method_RemoveSequencesFromDataset = new grpc::Method<global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest, global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "RemoveSequencesFromDataset",
+        __Marshaller_viam_app_data_v1_RemoveSequencesFromDatasetRequest,
+        __Marshaller_viam_app_data_v1_RemoveSequencesFromDatasetResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.Data.V1.CreateIndexRequest, global::Viam.App.Data.V1.CreateIndexResponse> __Method_CreateIndex = new grpc::Method<global::Viam.App.Data.V1.CreateIndexRequest, global::Viam.App.Data.V1.CreateIndexResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -360,6 +436,110 @@ namespace Viam.App.Data.V1 {
         "DeleteIndex",
         __Marshaller_viam_app_data_v1_DeleteIndexRequest,
         __Marshaller_viam_app_data_v1_DeleteIndexResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.CreateSavedQueryRequest, global::Viam.App.Data.V1.CreateSavedQueryResponse> __Method_CreateSavedQuery = new grpc::Method<global::Viam.App.Data.V1.CreateSavedQueryRequest, global::Viam.App.Data.V1.CreateSavedQueryResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateSavedQuery",
+        __Marshaller_viam_app_data_v1_CreateSavedQueryRequest,
+        __Marshaller_viam_app_data_v1_CreateSavedQueryResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.UpdateSavedQueryRequest, global::Viam.App.Data.V1.UpdateSavedQueryResponse> __Method_UpdateSavedQuery = new grpc::Method<global::Viam.App.Data.V1.UpdateSavedQueryRequest, global::Viam.App.Data.V1.UpdateSavedQueryResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateSavedQuery",
+        __Marshaller_viam_app_data_v1_UpdateSavedQueryRequest,
+        __Marshaller_viam_app_data_v1_UpdateSavedQueryResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.GetSavedQueryRequest, global::Viam.App.Data.V1.GetSavedQueryResponse> __Method_GetSavedQuery = new grpc::Method<global::Viam.App.Data.V1.GetSavedQueryRequest, global::Viam.App.Data.V1.GetSavedQueryResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetSavedQuery",
+        __Marshaller_viam_app_data_v1_GetSavedQueryRequest,
+        __Marshaller_viam_app_data_v1_GetSavedQueryResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.DeleteSavedQueryRequest, global::Viam.App.Data.V1.DeleteSavedQueryResponse> __Method_DeleteSavedQuery = new grpc::Method<global::Viam.App.Data.V1.DeleteSavedQueryRequest, global::Viam.App.Data.V1.DeleteSavedQueryResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteSavedQuery",
+        __Marshaller_viam_app_data_v1_DeleteSavedQueryRequest,
+        __Marshaller_viam_app_data_v1_DeleteSavedQueryResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.ListSavedQueriesRequest, global::Viam.App.Data.V1.ListSavedQueriesResponse> __Method_ListSavedQueries = new grpc::Method<global::Viam.App.Data.V1.ListSavedQueriesRequest, global::Viam.App.Data.V1.ListSavedQueriesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListSavedQueries",
+        __Marshaller_viam_app_data_v1_ListSavedQueriesRequest,
+        __Marshaller_viam_app_data_v1_ListSavedQueriesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest, global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse> __Method_CreateBinaryDataSignedURL = new grpc::Method<global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest, global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateBinaryDataSignedURL",
+        __Marshaller_viam_app_data_v1_CreateBinaryDataSignedURLRequest,
+        __Marshaller_viam_app_data_v1_CreateBinaryDataSignedURLResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.CreateSequenceRequest, global::Viam.App.Data.V1.CreateSequenceResponse> __Method_CreateSequence = new grpc::Method<global::Viam.App.Data.V1.CreateSequenceRequest, global::Viam.App.Data.V1.CreateSequenceResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateSequence",
+        __Marshaller_viam_app_data_v1_CreateSequenceRequest,
+        __Marshaller_viam_app_data_v1_CreateSequenceResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.GetSequenceRequest, global::Viam.App.Data.V1.GetSequenceResponse> __Method_GetSequence = new grpc::Method<global::Viam.App.Data.V1.GetSequenceRequest, global::Viam.App.Data.V1.GetSequenceResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetSequence",
+        __Marshaller_viam_app_data_v1_GetSequenceRequest,
+        __Marshaller_viam_app_data_v1_GetSequenceResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.UpdateSequenceRequest, global::Viam.App.Data.V1.UpdateSequenceResponse> __Method_UpdateSequence = new grpc::Method<global::Viam.App.Data.V1.UpdateSequenceRequest, global::Viam.App.Data.V1.UpdateSequenceResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateSequence",
+        __Marshaller_viam_app_data_v1_UpdateSequenceRequest,
+        __Marshaller_viam_app_data_v1_UpdateSequenceResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.DeleteSequenceRequest, global::Viam.App.Data.V1.DeleteSequenceResponse> __Method_DeleteSequence = new grpc::Method<global::Viam.App.Data.V1.DeleteSequenceRequest, global::Viam.App.Data.V1.DeleteSequenceResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteSequence",
+        __Marshaller_viam_app_data_v1_DeleteSequenceRequest,
+        __Marshaller_viam_app_data_v1_DeleteSequenceResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.ListSequencesRequest, global::Viam.App.Data.V1.ListSequencesResponse> __Method_ListSequences = new grpc::Method<global::Viam.App.Data.V1.ListSequencesRequest, global::Viam.App.Data.V1.ListSequencesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListSequences",
+        __Marshaller_viam_app_data_v1_ListSequencesRequest,
+        __Marshaller_viam_app_data_v1_ListSequencesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.SequencesByDatasetIDRequest, global::Viam.App.Data.V1.SequencesByDatasetIDResponse> __Method_SequencesByDatasetID = new grpc::Method<global::Viam.App.Data.V1.SequencesByDatasetIDRequest, global::Viam.App.Data.V1.SequencesByDatasetIDResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SequencesByDatasetID",
+        __Marshaller_viam_app_data_v1_SequencesByDatasetIDRequest,
+        __Marshaller_viam_app_data_v1_SequencesByDatasetIDResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Data.V1.GetSequenceBinaryDataRequest, global::Viam.App.Data.V1.GetSequenceBinaryDataResponse> __Method_GetSequenceBinaryData = new grpc::Method<global::Viam.App.Data.V1.GetSequenceBinaryDataRequest, global::Viam.App.Data.V1.GetSequenceBinaryDataResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetSequenceBinaryData",
+        __Marshaller_viam_app_data_v1_GetSequenceBinaryDataRequest,
+        __Marshaller_viam_app_data_v1_GetSequenceBinaryDataResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -656,6 +836,30 @@ namespace Viam.App.Data.V1 {
       }
 
       /// <summary>
+      /// AddSequencesToDataset adds the sequences with the given IDs to the dataset.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.AddSequencesToDatasetResponse> AddSequencesToDataset(global::Viam.App.Data.V1.AddSequencesToDatasetRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// RemoveSequencesFromDataset removes the sequences with the given IDs from the dataset.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse> RemoveSequencesFromDataset(global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
       /// CreateIndex starts a custom index build
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -687,6 +891,163 @@ namespace Viam.App.Data.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.DeleteIndexResponse> DeleteIndex(global::Viam.App.Data.V1.DeleteIndexRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// CreateSavedQuery saves a mql query.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.CreateSavedQueryResponse> CreateSavedQuery(global::Viam.App.Data.V1.CreateSavedQueryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// UpdateSavedQuery updates the saved query with the given id.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.UpdateSavedQueryResponse> UpdateSavedQuery(global::Viam.App.Data.V1.UpdateSavedQueryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetSavedQuery retrieves a saved query by id.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.GetSavedQueryResponse> GetSavedQuery(global::Viam.App.Data.V1.GetSavedQueryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// DeleteSavedQuery deletes a saved query based on the given id.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.DeleteSavedQueryResponse> DeleteSavedQuery(global::Viam.App.Data.V1.DeleteSavedQueryRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ListSavedQueries lists saved queries for a given organization.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.ListSavedQueriesResponse> ListSavedQueries(global::Viam.App.Data.V1.ListSavedQueriesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// CreateBinaryDataSignedURL creates a temporary public URL for a binary data file.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse> CreateBinaryDataSignedURL(global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// CreateSequence creates a new sequence.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.CreateSequenceResponse> CreateSequence(global::Viam.App.Data.V1.CreateSequenceRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetSequence retrieves a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.GetSequenceResponse> GetSequence(global::Viam.App.Data.V1.GetSequenceRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// UpdateSequence updates the mutable fields of a sequence.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.UpdateSequenceResponse> UpdateSequence(global::Viam.App.Data.V1.UpdateSequenceRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// DeleteSequence deletes a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.DeleteSequenceResponse> DeleteSequence(global::Viam.App.Data.V1.DeleteSequenceRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ListSequences lists sequences for a given organization.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.ListSequencesResponse> ListSequences(global::Viam.App.Data.V1.ListSequencesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// SequencesByDatasetID lists sequences that belong to the given dataset.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.SequencesByDatasetIDResponse> SequencesByDatasetID(global::Viam.App.Data.V1.SequencesByDatasetIDRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetSequenceBinaryData returns paginated binary data records matching the
+      /// sequence's time range and binary resources.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Data.V1.GetSequenceBinaryDataResponse> GetSequenceBinaryData(global::Viam.App.Data.V1.GetSequenceBinaryDataRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -1829,6 +2190,102 @@ namespace Viam.App.Data.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_RemoveBinaryDataFromDatasetByIDs, null, options, request);
       }
       /// <summary>
+      /// AddSequencesToDataset adds the sequences with the given IDs to the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.AddSequencesToDatasetResponse AddSequencesToDataset(global::Viam.App.Data.V1.AddSequencesToDatasetRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddSequencesToDataset(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddSequencesToDataset adds the sequences with the given IDs to the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.AddSequencesToDatasetResponse AddSequencesToDataset(global::Viam.App.Data.V1.AddSequencesToDatasetRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AddSequencesToDataset, null, options, request);
+      }
+      /// <summary>
+      /// AddSequencesToDataset adds the sequences with the given IDs to the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.AddSequencesToDatasetResponse> AddSequencesToDatasetAsync(global::Viam.App.Data.V1.AddSequencesToDatasetRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddSequencesToDatasetAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddSequencesToDataset adds the sequences with the given IDs to the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.AddSequencesToDatasetResponse> AddSequencesToDatasetAsync(global::Viam.App.Data.V1.AddSequencesToDatasetRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AddSequencesToDataset, null, options, request);
+      }
+      /// <summary>
+      /// RemoveSequencesFromDataset removes the sequences with the given IDs from the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse RemoveSequencesFromDataset(global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RemoveSequencesFromDataset(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// RemoveSequencesFromDataset removes the sequences with the given IDs from the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse RemoveSequencesFromDataset(global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_RemoveSequencesFromDataset, null, options, request);
+      }
+      /// <summary>
+      /// RemoveSequencesFromDataset removes the sequences with the given IDs from the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse> RemoveSequencesFromDatasetAsync(global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RemoveSequencesFromDatasetAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// RemoveSequencesFromDataset removes the sequences with the given IDs from the dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse> RemoveSequencesFromDatasetAsync(global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_RemoveSequencesFromDataset, null, options, request);
+      }
+      /// <summary>
       /// CreateIndex starts a custom index build
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -1972,6 +2429,634 @@ namespace Viam.App.Data.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_DeleteIndex, null, options, request);
       }
+      /// <summary>
+      /// CreateSavedQuery saves a mql query.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.CreateSavedQueryResponse CreateSavedQuery(global::Viam.App.Data.V1.CreateSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateSavedQuery(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// CreateSavedQuery saves a mql query.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.CreateSavedQueryResponse CreateSavedQuery(global::Viam.App.Data.V1.CreateSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// CreateSavedQuery saves a mql query.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.CreateSavedQueryResponse> CreateSavedQueryAsync(global::Viam.App.Data.V1.CreateSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateSavedQueryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// CreateSavedQuery saves a mql query.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.CreateSavedQueryResponse> CreateSavedQueryAsync(global::Viam.App.Data.V1.CreateSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// UpdateSavedQuery updates the saved query with the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.UpdateSavedQueryResponse UpdateSavedQuery(global::Viam.App.Data.V1.UpdateSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateSavedQuery(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateSavedQuery updates the saved query with the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.UpdateSavedQueryResponse UpdateSavedQuery(global::Viam.App.Data.V1.UpdateSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// UpdateSavedQuery updates the saved query with the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.UpdateSavedQueryResponse> UpdateSavedQueryAsync(global::Viam.App.Data.V1.UpdateSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateSavedQueryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateSavedQuery updates the saved query with the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.UpdateSavedQueryResponse> UpdateSavedQueryAsync(global::Viam.App.Data.V1.UpdateSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// GetSavedQuery retrieves a saved query by id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.GetSavedQueryResponse GetSavedQuery(global::Viam.App.Data.V1.GetSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSavedQuery(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSavedQuery retrieves a saved query by id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.GetSavedQueryResponse GetSavedQuery(global::Viam.App.Data.V1.GetSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// GetSavedQuery retrieves a saved query by id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.GetSavedQueryResponse> GetSavedQueryAsync(global::Viam.App.Data.V1.GetSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSavedQueryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSavedQuery retrieves a saved query by id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.GetSavedQueryResponse> GetSavedQueryAsync(global::Viam.App.Data.V1.GetSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// DeleteSavedQuery deletes a saved query based on the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.DeleteSavedQueryResponse DeleteSavedQuery(global::Viam.App.Data.V1.DeleteSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteSavedQuery(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteSavedQuery deletes a saved query based on the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.DeleteSavedQueryResponse DeleteSavedQuery(global::Viam.App.Data.V1.DeleteSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// DeleteSavedQuery deletes a saved query based on the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.DeleteSavedQueryResponse> DeleteSavedQueryAsync(global::Viam.App.Data.V1.DeleteSavedQueryRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteSavedQueryAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteSavedQuery deletes a saved query based on the given id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.DeleteSavedQueryResponse> DeleteSavedQueryAsync(global::Viam.App.Data.V1.DeleteSavedQueryRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteSavedQuery, null, options, request);
+      }
+      /// <summary>
+      /// ListSavedQueries lists saved queries for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.ListSavedQueriesResponse ListSavedQueries(global::Viam.App.Data.V1.ListSavedQueriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListSavedQueries(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListSavedQueries lists saved queries for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.ListSavedQueriesResponse ListSavedQueries(global::Viam.App.Data.V1.ListSavedQueriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListSavedQueries, null, options, request);
+      }
+      /// <summary>
+      /// ListSavedQueries lists saved queries for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.ListSavedQueriesResponse> ListSavedQueriesAsync(global::Viam.App.Data.V1.ListSavedQueriesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListSavedQueriesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListSavedQueries lists saved queries for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.ListSavedQueriesResponse> ListSavedQueriesAsync(global::Viam.App.Data.V1.ListSavedQueriesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListSavedQueries, null, options, request);
+      }
+      /// <summary>
+      /// CreateBinaryDataSignedURL creates a temporary public URL for a binary data file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse CreateBinaryDataSignedURL(global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateBinaryDataSignedURL(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// CreateBinaryDataSignedURL creates a temporary public URL for a binary data file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse CreateBinaryDataSignedURL(global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateBinaryDataSignedURL, null, options, request);
+      }
+      /// <summary>
+      /// CreateBinaryDataSignedURL creates a temporary public URL for a binary data file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse> CreateBinaryDataSignedURLAsync(global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateBinaryDataSignedURLAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// CreateBinaryDataSignedURL creates a temporary public URL for a binary data file.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse> CreateBinaryDataSignedURLAsync(global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateBinaryDataSignedURL, null, options, request);
+      }
+      /// <summary>
+      /// CreateSequence creates a new sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.CreateSequenceResponse CreateSequence(global::Viam.App.Data.V1.CreateSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateSequence(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// CreateSequence creates a new sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.CreateSequenceResponse CreateSequence(global::Viam.App.Data.V1.CreateSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateSequence, null, options, request);
+      }
+      /// <summary>
+      /// CreateSequence creates a new sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.CreateSequenceResponse> CreateSequenceAsync(global::Viam.App.Data.V1.CreateSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateSequenceAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// CreateSequence creates a new sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.CreateSequenceResponse> CreateSequenceAsync(global::Viam.App.Data.V1.CreateSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateSequence, null, options, request);
+      }
+      /// <summary>
+      /// GetSequence retrieves a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.GetSequenceResponse GetSequence(global::Viam.App.Data.V1.GetSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSequence(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSequence retrieves a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.GetSequenceResponse GetSequence(global::Viam.App.Data.V1.GetSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetSequence, null, options, request);
+      }
+      /// <summary>
+      /// GetSequence retrieves a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.GetSequenceResponse> GetSequenceAsync(global::Viam.App.Data.V1.GetSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSequenceAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSequence retrieves a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.GetSequenceResponse> GetSequenceAsync(global::Viam.App.Data.V1.GetSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetSequence, null, options, request);
+      }
+      /// <summary>
+      /// UpdateSequence updates the mutable fields of a sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.UpdateSequenceResponse UpdateSequence(global::Viam.App.Data.V1.UpdateSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateSequence(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateSequence updates the mutable fields of a sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.UpdateSequenceResponse UpdateSequence(global::Viam.App.Data.V1.UpdateSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateSequence, null, options, request);
+      }
+      /// <summary>
+      /// UpdateSequence updates the mutable fields of a sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.UpdateSequenceResponse> UpdateSequenceAsync(global::Viam.App.Data.V1.UpdateSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateSequenceAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UpdateSequence updates the mutable fields of a sequence.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.UpdateSequenceResponse> UpdateSequenceAsync(global::Viam.App.Data.V1.UpdateSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateSequence, null, options, request);
+      }
+      /// <summary>
+      /// DeleteSequence deletes a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.DeleteSequenceResponse DeleteSequence(global::Viam.App.Data.V1.DeleteSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteSequence(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteSequence deletes a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.DeleteSequenceResponse DeleteSequence(global::Viam.App.Data.V1.DeleteSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteSequence, null, options, request);
+      }
+      /// <summary>
+      /// DeleteSequence deletes a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.DeleteSequenceResponse> DeleteSequenceAsync(global::Viam.App.Data.V1.DeleteSequenceRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteSequenceAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// DeleteSequence deletes a sequence by ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.DeleteSequenceResponse> DeleteSequenceAsync(global::Viam.App.Data.V1.DeleteSequenceRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteSequence, null, options, request);
+      }
+      /// <summary>
+      /// ListSequences lists sequences for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.ListSequencesResponse ListSequences(global::Viam.App.Data.V1.ListSequencesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListSequences(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListSequences lists sequences for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.ListSequencesResponse ListSequences(global::Viam.App.Data.V1.ListSequencesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListSequences, null, options, request);
+      }
+      /// <summary>
+      /// ListSequences lists sequences for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.ListSequencesResponse> ListSequencesAsync(global::Viam.App.Data.V1.ListSequencesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListSequencesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListSequences lists sequences for a given organization.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.ListSequencesResponse> ListSequencesAsync(global::Viam.App.Data.V1.ListSequencesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListSequences, null, options, request);
+      }
+      /// <summary>
+      /// SequencesByDatasetID lists sequences that belong to the given dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.SequencesByDatasetIDResponse SequencesByDatasetID(global::Viam.App.Data.V1.SequencesByDatasetIDRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SequencesByDatasetID(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// SequencesByDatasetID lists sequences that belong to the given dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.SequencesByDatasetIDResponse SequencesByDatasetID(global::Viam.App.Data.V1.SequencesByDatasetIDRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SequencesByDatasetID, null, options, request);
+      }
+      /// <summary>
+      /// SequencesByDatasetID lists sequences that belong to the given dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.SequencesByDatasetIDResponse> SequencesByDatasetIDAsync(global::Viam.App.Data.V1.SequencesByDatasetIDRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SequencesByDatasetIDAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// SequencesByDatasetID lists sequences that belong to the given dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.SequencesByDatasetIDResponse> SequencesByDatasetIDAsync(global::Viam.App.Data.V1.SequencesByDatasetIDRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SequencesByDatasetID, null, options, request);
+      }
+      /// <summary>
+      /// GetSequenceBinaryData returns paginated binary data records matching the
+      /// sequence's time range and binary resources.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.GetSequenceBinaryDataResponse GetSequenceBinaryData(global::Viam.App.Data.V1.GetSequenceBinaryDataRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSequenceBinaryData(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSequenceBinaryData returns paginated binary data records matching the
+      /// sequence's time range and binary resources.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Data.V1.GetSequenceBinaryDataResponse GetSequenceBinaryData(global::Viam.App.Data.V1.GetSequenceBinaryDataRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetSequenceBinaryData, null, options, request);
+      }
+      /// <summary>
+      /// GetSequenceBinaryData returns paginated binary data records matching the
+      /// sequence's time range and binary resources.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.GetSequenceBinaryDataResponse> GetSequenceBinaryDataAsync(global::Viam.App.Data.V1.GetSequenceBinaryDataRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSequenceBinaryDataAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSequenceBinaryData returns paginated binary data records matching the
+      /// sequence's time range and binary resources.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Data.V1.GetSequenceBinaryDataResponse> GetSequenceBinaryDataAsync(global::Viam.App.Data.V1.GetSequenceBinaryDataRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetSequenceBinaryData, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override DataServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -2009,9 +3094,24 @@ namespace Viam.App.Data.V1 {
           .AddMethod(__Method_ConfigureDatabaseUser, serviceImpl.ConfigureDatabaseUser)
           .AddMethod(__Method_AddBinaryDataToDatasetByIDs, serviceImpl.AddBinaryDataToDatasetByIDs)
           .AddMethod(__Method_RemoveBinaryDataFromDatasetByIDs, serviceImpl.RemoveBinaryDataFromDatasetByIDs)
+          .AddMethod(__Method_AddSequencesToDataset, serviceImpl.AddSequencesToDataset)
+          .AddMethod(__Method_RemoveSequencesFromDataset, serviceImpl.RemoveSequencesFromDataset)
           .AddMethod(__Method_CreateIndex, serviceImpl.CreateIndex)
           .AddMethod(__Method_ListIndexes, serviceImpl.ListIndexes)
-          .AddMethod(__Method_DeleteIndex, serviceImpl.DeleteIndex).Build();
+          .AddMethod(__Method_DeleteIndex, serviceImpl.DeleteIndex)
+          .AddMethod(__Method_CreateSavedQuery, serviceImpl.CreateSavedQuery)
+          .AddMethod(__Method_UpdateSavedQuery, serviceImpl.UpdateSavedQuery)
+          .AddMethod(__Method_GetSavedQuery, serviceImpl.GetSavedQuery)
+          .AddMethod(__Method_DeleteSavedQuery, serviceImpl.DeleteSavedQuery)
+          .AddMethod(__Method_ListSavedQueries, serviceImpl.ListSavedQueries)
+          .AddMethod(__Method_CreateBinaryDataSignedURL, serviceImpl.CreateBinaryDataSignedURL)
+          .AddMethod(__Method_CreateSequence, serviceImpl.CreateSequence)
+          .AddMethod(__Method_GetSequence, serviceImpl.GetSequence)
+          .AddMethod(__Method_UpdateSequence, serviceImpl.UpdateSequence)
+          .AddMethod(__Method_DeleteSequence, serviceImpl.DeleteSequence)
+          .AddMethod(__Method_ListSequences, serviceImpl.ListSequences)
+          .AddMethod(__Method_SequencesByDatasetID, serviceImpl.SequencesByDatasetID)
+          .AddMethod(__Method_GetSequenceBinaryData, serviceImpl.GetSequenceBinaryData).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -2044,9 +3144,24 @@ namespace Viam.App.Data.V1 {
       serviceBinder.AddMethod(__Method_ConfigureDatabaseUser, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.ConfigureDatabaseUserRequest, global::Viam.App.Data.V1.ConfigureDatabaseUserResponse>(serviceImpl.ConfigureDatabaseUser));
       serviceBinder.AddMethod(__Method_AddBinaryDataToDatasetByIDs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.AddBinaryDataToDatasetByIDsRequest, global::Viam.App.Data.V1.AddBinaryDataToDatasetByIDsResponse>(serviceImpl.AddBinaryDataToDatasetByIDs));
       serviceBinder.AddMethod(__Method_RemoveBinaryDataFromDatasetByIDs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.RemoveBinaryDataFromDatasetByIDsRequest, global::Viam.App.Data.V1.RemoveBinaryDataFromDatasetByIDsResponse>(serviceImpl.RemoveBinaryDataFromDatasetByIDs));
+      serviceBinder.AddMethod(__Method_AddSequencesToDataset, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.AddSequencesToDatasetRequest, global::Viam.App.Data.V1.AddSequencesToDatasetResponse>(serviceImpl.AddSequencesToDataset));
+      serviceBinder.AddMethod(__Method_RemoveSequencesFromDataset, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.RemoveSequencesFromDatasetRequest, global::Viam.App.Data.V1.RemoveSequencesFromDatasetResponse>(serviceImpl.RemoveSequencesFromDataset));
       serviceBinder.AddMethod(__Method_CreateIndex, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.CreateIndexRequest, global::Viam.App.Data.V1.CreateIndexResponse>(serviceImpl.CreateIndex));
       serviceBinder.AddMethod(__Method_ListIndexes, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.ListIndexesRequest, global::Viam.App.Data.V1.ListIndexesResponse>(serviceImpl.ListIndexes));
       serviceBinder.AddMethod(__Method_DeleteIndex, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.DeleteIndexRequest, global::Viam.App.Data.V1.DeleteIndexResponse>(serviceImpl.DeleteIndex));
+      serviceBinder.AddMethod(__Method_CreateSavedQuery, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.CreateSavedQueryRequest, global::Viam.App.Data.V1.CreateSavedQueryResponse>(serviceImpl.CreateSavedQuery));
+      serviceBinder.AddMethod(__Method_UpdateSavedQuery, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.UpdateSavedQueryRequest, global::Viam.App.Data.V1.UpdateSavedQueryResponse>(serviceImpl.UpdateSavedQuery));
+      serviceBinder.AddMethod(__Method_GetSavedQuery, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.GetSavedQueryRequest, global::Viam.App.Data.V1.GetSavedQueryResponse>(serviceImpl.GetSavedQuery));
+      serviceBinder.AddMethod(__Method_DeleteSavedQuery, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.DeleteSavedQueryRequest, global::Viam.App.Data.V1.DeleteSavedQueryResponse>(serviceImpl.DeleteSavedQuery));
+      serviceBinder.AddMethod(__Method_ListSavedQueries, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.ListSavedQueriesRequest, global::Viam.App.Data.V1.ListSavedQueriesResponse>(serviceImpl.ListSavedQueries));
+      serviceBinder.AddMethod(__Method_CreateBinaryDataSignedURL, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.CreateBinaryDataSignedURLRequest, global::Viam.App.Data.V1.CreateBinaryDataSignedURLResponse>(serviceImpl.CreateBinaryDataSignedURL));
+      serviceBinder.AddMethod(__Method_CreateSequence, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.CreateSequenceRequest, global::Viam.App.Data.V1.CreateSequenceResponse>(serviceImpl.CreateSequence));
+      serviceBinder.AddMethod(__Method_GetSequence, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.GetSequenceRequest, global::Viam.App.Data.V1.GetSequenceResponse>(serviceImpl.GetSequence));
+      serviceBinder.AddMethod(__Method_UpdateSequence, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.UpdateSequenceRequest, global::Viam.App.Data.V1.UpdateSequenceResponse>(serviceImpl.UpdateSequence));
+      serviceBinder.AddMethod(__Method_DeleteSequence, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.DeleteSequenceRequest, global::Viam.App.Data.V1.DeleteSequenceResponse>(serviceImpl.DeleteSequence));
+      serviceBinder.AddMethod(__Method_ListSequences, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.ListSequencesRequest, global::Viam.App.Data.V1.ListSequencesResponse>(serviceImpl.ListSequences));
+      serviceBinder.AddMethod(__Method_SequencesByDatasetID, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.SequencesByDatasetIDRequest, global::Viam.App.Data.V1.SequencesByDatasetIDResponse>(serviceImpl.SequencesByDatasetID));
+      serviceBinder.AddMethod(__Method_GetSequenceBinaryData, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Data.V1.GetSequenceBinaryDataRequest, global::Viam.App.Data.V1.GetSequenceBinaryDataResponse>(serviceImpl.GetSequenceBinaryData));
     }
 
   }

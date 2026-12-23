@@ -26,15 +26,18 @@ namespace Viam.Service.Generic.V1 {
           string.Concat(
             "CiBzZXJ2aWNlL2dlbmVyaWMvdjEvZ2VuZXJpYy5wcm90bxIXdmlhbS5zZXJ2",
             "aWNlLmdlbmVyaWMudjEaFmNvbW1vbi92MS9jb21tb24ucHJvdG8aHGdvb2ds",
-            "ZS9hcGkvYW5ub3RhdGlvbnMucHJvdG8ymwEKDkdlbmVyaWNTZXJ2aWNlEogB",
+            "ZS9hcGkvYW5ub3RhdGlvbnMucHJvdG8ypgIKDkdlbmVyaWNTZXJ2aWNlEogB",
             "CglEb0NvbW1hbmQSIC52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRSZXF1ZXN0",
             "GiEudmlhbS5jb21tb24udjEuRG9Db21tYW5kUmVzcG9uc2UiNoLT5JMCMCIu",
             "L3ZpYW0vYXBpL3YxL3NlcnZpY2UvZ2VuZXJpYy97bmFtZX0vZG9fY29tbWFu",
-            "ZELOAQobY29tLnZpYW0uc2VydmljZS5nZW5lcmljLnYxQgxHZW5lcmljUHJv",
-            "dG9QAVoiZ28udmlhbS5jb20vYXBpL3NlcnZpY2UvZ2VuZXJpYy92MaICA1ZT",
-            "R6oCF1ZpYW0uU2VydmljZS5HZW5lcmljLlYxygIXVmlhbVxTZXJ2aWNlXEdl",
-            "bmVyaWNcVjHiAiNWaWFtXFNlcnZpY2VcR2VuZXJpY1xWMVxHUEJNZXRhZGF0",
-            "YeoCGlZpYW06OlNlcnZpY2U6OkdlbmVyaWM6OlYxYgZwcm90bzM="));
+            "ZBKIAQoJR2V0U3RhdHVzEiAudmlhbS5jb21tb24udjEuR2V0U3RhdHVzUmVx",
+            "dWVzdBohLnZpYW0uY29tbW9uLnYxLkdldFN0YXR1c1Jlc3BvbnNlIjaC0+ST",
+            "AjASLi92aWFtL2FwaS92MS9zZXJ2aWNlL2dlbmVyaWMve25hbWV9L2dldF9z",
+            "dGF0dXNCzgEKG2NvbS52aWFtLnNlcnZpY2UuZ2VuZXJpYy52MUIMR2VuZXJp",
+            "Y1Byb3RvUAFaImdvLnZpYW0uY29tL2FwaS9zZXJ2aWNlL2dlbmVyaWMvdjGi",
+            "AgNWU0eqAhdWaWFtLlNlcnZpY2UuR2VuZXJpYy5WMcoCF1ZpYW1cU2Vydmlj",
+            "ZVxHZW5lcmljXFYx4gIjVmlhbVxTZXJ2aWNlXEdlbmVyaWNcVjFcR1BCTWV0",
+            "YWRhdGHqAhpWaWFtOjpTZXJ2aWNlOjpHZW5lcmljOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, null));

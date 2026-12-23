@@ -53,9 +53,5 @@ namespace Viam.Core
         public ImageFormatNotSupportedException(MimeType mimeType) : this(mimeType.ToString())
         {
         }
-
-        public ImageFormatNotSupportedException(Format protoImageFormat) : this(protoImageFormat.ToString())
-        {
-        }
     }
 }

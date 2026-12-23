@@ -144,6 +144,14 @@ namespace Viam.Robot.V1 {
     static readonly grpc::Marshaller<global::Viam.Robot.V1.TransformPCDRequest> __Marshaller_viam_robot_v1_TransformPCDRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Robot.V1.TransformPCDRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Robot.V1.TransformPCDResponse> __Marshaller_viam_robot_v1_TransformPCDResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Robot.V1.TransformPCDResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Robot.V1.SendTracesRequest> __Marshaller_viam_robot_v1_SendTracesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Robot.V1.SendTracesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Robot.V1.SendTracesResponse> __Marshaller_viam_robot_v1_SendTracesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Robot.V1.SendTracesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Robot.V1.UploadDataFromPathRequest> __Marshaller_viam_robot_v1_UploadDataFromPathRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Robot.V1.UploadDataFromPathRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Robot.V1.UploadDataFromPathResponse> __Marshaller_viam_robot_v1_UploadDataFromPathResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Robot.V1.UploadDataFromPathResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Robot.V1.GetOperationsRequest, global::Viam.Robot.V1.GetOperationsResponse> __Method_GetOperations = new grpc::Method<global::Viam.Robot.V1.GetOperationsRequest, global::Viam.Robot.V1.GetOperationsResponse>(
@@ -336,6 +344,22 @@ namespace Viam.Robot.V1 {
         "TransformPCD",
         __Marshaller_viam_robot_v1_TransformPCDRequest,
         __Marshaller_viam_robot_v1_TransformPCDResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Robot.V1.SendTracesRequest, global::Viam.Robot.V1.SendTracesResponse> __Method_SendTraces = new grpc::Method<global::Viam.Robot.V1.SendTracesRequest, global::Viam.Robot.V1.SendTracesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SendTraces",
+        __Marshaller_viam_robot_v1_SendTracesRequest,
+        __Marshaller_viam_robot_v1_SendTracesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Robot.V1.UploadDataFromPathRequest, global::Viam.Robot.V1.UploadDataFromPathResponse> __Method_UploadDataFromPath = new grpc::Method<global::Viam.Robot.V1.UploadDataFromPathRequest, global::Viam.Robot.V1.UploadDataFromPathResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UploadDataFromPath",
+        __Marshaller_viam_robot_v1_UploadDataFromPathRequest,
+        __Marshaller_viam_robot_v1_UploadDataFromPathResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -608,6 +632,25 @@ namespace Viam.Robot.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Robot.V1.TransformPCDResponse> TransformPCD(global::Viam.Robot.V1.TransformPCDRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Robot.V1.SendTracesResponse> SendTraces(global::Viam.Robot.V1.SendTracesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// UploadDataFromPath uploads a file or directory from the robot to the cloud
+      /// via the configured data manager service.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Robot.V1.UploadDataFromPathResponse> UploadDataFromPath(global::Viam.Robot.V1.UploadDataFromPathRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -1621,6 +1664,78 @@ namespace Viam.Robot.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_TransformPCD, null, options, request);
       }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Robot.V1.SendTracesResponse SendTraces(global::Viam.Robot.V1.SendTracesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SendTraces(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Robot.V1.SendTracesResponse SendTraces(global::Viam.Robot.V1.SendTracesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SendTraces, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Robot.V1.SendTracesResponse> SendTracesAsync(global::Viam.Robot.V1.SendTracesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SendTracesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Robot.V1.SendTracesResponse> SendTracesAsync(global::Viam.Robot.V1.SendTracesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SendTraces, null, options, request);
+      }
+      /// <summary>
+      /// UploadDataFromPath uploads a file or directory from the robot to the cloud
+      /// via the configured data manager service.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Robot.V1.UploadDataFromPathResponse UploadDataFromPath(global::Viam.Robot.V1.UploadDataFromPathRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UploadDataFromPath(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UploadDataFromPath uploads a file or directory from the robot to the cloud
+      /// via the configured data manager service.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Robot.V1.UploadDataFromPathResponse UploadDataFromPath(global::Viam.Robot.V1.UploadDataFromPathRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UploadDataFromPath, null, options, request);
+      }
+      /// <summary>
+      /// UploadDataFromPath uploads a file or directory from the robot to the cloud
+      /// via the configured data manager service.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Robot.V1.UploadDataFromPathResponse> UploadDataFromPathAsync(global::Viam.Robot.V1.UploadDataFromPathRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UploadDataFromPathAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// UploadDataFromPath uploads a file or directory from the robot to the cloud
+      /// via the configured data manager service.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Robot.V1.UploadDataFromPathResponse> UploadDataFromPathAsync(global::Viam.Robot.V1.UploadDataFromPathRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UploadDataFromPath, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override RobotServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -1658,7 +1773,9 @@ namespace Viam.Robot.V1 {
           .AddMethod(__Method_FrameSystemConfig, serviceImpl.FrameSystemConfig)
           .AddMethod(__Method_GetPose, serviceImpl.GetPose)
           .AddMethod(__Method_TransformPose, serviceImpl.TransformPose)
-          .AddMethod(__Method_TransformPCD, serviceImpl.TransformPCD).Build();
+          .AddMethod(__Method_TransformPCD, serviceImpl.TransformPCD)
+          .AddMethod(__Method_SendTraces, serviceImpl.SendTraces)
+          .AddMethod(__Method_UploadDataFromPath, serviceImpl.UploadDataFromPath).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -1692,6 +1809,8 @@ namespace Viam.Robot.V1 {
       serviceBinder.AddMethod(__Method_GetPose, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Robot.V1.GetPoseRequest, global::Viam.Robot.V1.GetPoseResponse>(serviceImpl.GetPose));
       serviceBinder.AddMethod(__Method_TransformPose, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Robot.V1.TransformPoseRequest, global::Viam.Robot.V1.TransformPoseResponse>(serviceImpl.TransformPose));
       serviceBinder.AddMethod(__Method_TransformPCD, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Robot.V1.TransformPCDRequest, global::Viam.Robot.V1.TransformPCDResponse>(serviceImpl.TransformPCD));
+      serviceBinder.AddMethod(__Method_SendTraces, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Robot.V1.SendTracesRequest, global::Viam.Robot.V1.SendTracesResponse>(serviceImpl.SendTraces));
+      serviceBinder.AddMethod(__Method_UploadDataFromPath, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Robot.V1.UploadDataFromPathRequest, global::Viam.Robot.V1.UploadDataFromPathResponse>(serviceImpl.UploadDataFromPath));
     }
 
   }

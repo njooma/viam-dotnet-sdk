@@ -42,7 +42,7 @@ namespace Viam.Service.Sensors.V1 {
             "EAoDa2V5GAEgASgJUgNrZXkSLAoFdmFsdWUYAiABKAsyFi5nb29nbGUucHJv",
             "dG9idWYuVmFsdWVSBXZhbHVlOgI4AToCGAEiXAoTR2V0UmVhZGluZ3NSZXNw",
             "b25zZRJBCghyZWFkaW5ncxgBIAMoCzIhLnZpYW0uc2VydmljZS5zZW5zb3Jz",
-            "LnYxLlJlYWRpbmdzQgIYAVIIcmVhZGluZ3M6AhgBMtoDCg5TZW5zb3JzU2Vy",
+            "LnYxLlJlYWRpbmdzQgIYAVIIcmVhZGluZ3M6AhgBMuUECg5TZW5zb3JzU2Vy",
             "dmljZRKVAQoKR2V0U2Vuc29ycxIqLnZpYW0uc2VydmljZS5zZW5zb3JzLnYx",
             "LkdldFNlbnNvcnNSZXF1ZXN0GisudmlhbS5zZXJ2aWNlLnNlbnNvcnMudjEu",
             "R2V0U2Vuc29yc1Jlc3BvbnNlIi6IAgGC0+STAiUSIy92aWFtL2FwaS92MS9z",
@@ -53,12 +53,15 @@ namespace Viam.Service.Sensors.V1 {
             "ZGluZ3MSiwEKCURvQ29tbWFuZBIgLnZpYW0uY29tbW9uLnYxLkRvQ29tbWFu",
             "ZFJlcXVlc3QaIS52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRSZXNwb25zZSI5",
             "iAIBgtPkkwIwIi4vdmlhbS9hcGkvdjEvc2VydmljZS9zZW5zb3JzL3tuYW1l",
-            "fS9kb19jb21tYW5kQtEBChtjb20udmlhbS5zZXJ2aWNlLnNlbnNvcnMudjFC",
-            "DFNlbnNvcnNQcm90b1ABWiJnby52aWFtLmNvbS9hcGkvc2VydmljZS9zZW5z",
-            "b3JzL3YxuAEBogIDVlNTqgIXVmlhbS5TZXJ2aWNlLlNlbnNvcnMuVjHKAhdW",
-            "aWFtXFNlcnZpY2VcU2Vuc29yc1xWMeICI1ZpYW1cU2VydmljZVxTZW5zb3Jz",
-            "XFYxXEdQQk1ldGFkYXRh6gIaVmlhbTo6U2VydmljZTo6U2Vuc29yczo6VjFi",
-            "BnByb3RvMw=="));
+            "fS9kb19jb21tYW5kEogBCglHZXRTdGF0dXMSIC52aWFtLmNvbW1vbi52MS5H",
+            "ZXRTdGF0dXNSZXF1ZXN0GiEudmlhbS5jb21tb24udjEuR2V0U3RhdHVzUmVz",
+            "cG9uc2UiNoLT5JMCMBIuL3ZpYW0vYXBpL3YxL3NlcnZpY2Uvc2Vuc29ycy97",
+            "bmFtZX0vZ2V0X3N0YXR1c0LRAQobY29tLnZpYW0uc2VydmljZS5zZW5zb3Jz",
+            "LnYxQgxTZW5zb3JzUHJvdG9QAVoiZ28udmlhbS5jb20vYXBpL3NlcnZpY2Uv",
+            "c2Vuc29ycy92MbgBAaICA1ZTU6oCF1ZpYW0uU2VydmljZS5TZW5zb3JzLlYx",
+            "ygIXVmlhbVxTZXJ2aWNlXFNlbnNvcnNcVjHiAiNWaWFtXFNlcnZpY2VcU2Vu",
+            "c29yc1xWMVxHUEJNZXRhZGF0YeoCGlZpYW06OlNlcnZpY2U6OlNlbnNvcnM6",
+            "OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -73,9 +76,11 @@ namespace Viam.Service.Sensors.V1 {
 
   }
   #region Messages
-  /// <summary>
-  /// The sensors service messages are deprecated
-  /// </summary>
+  /**
+   * <summary>
+   *  The sensors service messages are deprecated
+   * </summary>
+   */
   [global::System.ObsoleteAttribute]
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetSensorsRequest : pb::IMessage<GetSensorsRequest>
@@ -139,9 +144,11 @@ namespace Viam.Service.Sensors.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -591,9 +598,11 @@ namespace Viam.Service.Sensors.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

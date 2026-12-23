@@ -53,7 +53,7 @@ namespace Viam.Component.Inputcontroller.V1 {
             "UmVzcG9uc2USPgoFZXZlbnQYASABKAsyKC52aWFtLmNvbXBvbmVudC5pbnB1",
             "dGNvbnRyb2xsZXIudjEuRXZlbnRSBWV2ZW50IkoKBlN0YXR1cxJACgZldmVu",
             "dHMYASADKAsyKC52aWFtLmNvbXBvbmVudC5pbnB1dGNvbnRyb2xsZXIudjEu",
-            "RXZlbnRSBmV2ZW50czKnCAoWSW5wdXRDb250cm9sbGVyU2VydmljZRK4AQoL",
+            "RXZlbnRSBmV2ZW50czKyCQoWSW5wdXRDb250cm9sbGVyU2VydmljZRK4AQoL",
             "R2V0Q29udHJvbHMSNS52aWFtLmNvbXBvbmVudC5pbnB1dGNvbnRyb2xsZXIu",
             "djEuR2V0Q29udHJvbHNSZXF1ZXN0GjYudmlhbS5jb21wb25lbnQuaW5wdXRj",
             "b250cm9sbGVyLnYxLkdldENvbnRyb2xzUmVzcG9uc2UiOoLT5JMCNBIyL3Zp",
@@ -73,17 +73,20 @@ namespace Viam.Component.Inputcontroller.V1 {
             "aW5wdXQve2NvbnRyb2xsZXJ9L2V2ZW50EogBCglEb0NvbW1hbmQSIC52aWFt",
             "LmNvbW1vbi52MS5Eb0NvbW1hbmRSZXF1ZXN0GiEudmlhbS5jb21tb24udjEu",
             "RG9Db21tYW5kUmVzcG9uc2UiNoLT5JMCMCIuL3ZpYW0vYXBpL3YxL2NvbXBv",
-            "bmVudC9pbnB1dC97bmFtZX0vZG9fY29tbWFuZBKUAQoNR2V0R2VvbWV0cmll",
-            "cxIkLnZpYW0uY29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXF1ZXN0GiUudmlh",
-            "bS5jb21tb24udjEuR2V0R2VvbWV0cmllc1Jlc3BvbnNlIjaC0+STAjASLi92",
-            "aWFtL2FwaS92MS9jb21wb25lbnQvaW5wdXQve25hbWV9L2dlb21ldHJpZXNC",
-            "kgIKJWNvbS52aWFtLmNvbXBvbmVudC5pbnB1dGNvbnRyb2xsZXIudjFCFElu",
-            "cHV0Q29udHJvbGxlclByb3RvUAFaLGdvLnZpYW0uY29tL2FwaS9jb21wb25l",
-            "bnQvaW5wdXRjb250cm9sbGVyL3YxogIDVkNJqgIhVmlhbS5Db21wb25lbnQu",
-            "SW5wdXRjb250cm9sbGVyLlYxygIhVmlhbVxDb21wb25lbnRcSW5wdXRjb250",
-            "cm9sbGVyXFYx4gItVmlhbVxDb21wb25lbnRcSW5wdXRjb250cm9sbGVyXFYx",
-            "XEdQQk1ldGFkYXRh6gIkVmlhbTo6Q29tcG9uZW50OjpJbnB1dGNvbnRyb2xs",
-            "ZXI6OlYxYgZwcm90bzM="));
+            "bmVudC9pbnB1dC97bmFtZX0vZG9fY29tbWFuZBKIAQoJR2V0U3RhdHVzEiAu",
+            "dmlhbS5jb21tb24udjEuR2V0U3RhdHVzUmVxdWVzdBohLnZpYW0uY29tbW9u",
+            "LnYxLkdldFN0YXR1c1Jlc3BvbnNlIjaC0+STAjASLi92aWFtL2FwaS92MS9j",
+            "b21wb25lbnQvaW5wdXQve25hbWV9L2dldF9zdGF0dXMSlAEKDUdldEdlb21l",
+            "dHJpZXMSJC52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVxdWVzdBol",
+            "LnZpYW0uY29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXNwb25zZSI2gtPkkwIw",
+            "Ei4vdmlhbS9hcGkvdjEvY29tcG9uZW50L2lucHV0L3tuYW1lfS9nZW9tZXRy",
+            "aWVzQpICCiVjb20udmlhbS5jb21wb25lbnQuaW5wdXRjb250cm9sbGVyLnYx",
+            "QhRJbnB1dENvbnRyb2xsZXJQcm90b1ABWixnby52aWFtLmNvbS9hcGkvY29t",
+            "cG9uZW50L2lucHV0Y29udHJvbGxlci92MaICA1ZDSaoCIVZpYW0uQ29tcG9u",
+            "ZW50LklucHV0Y29udHJvbGxlci5WMcoCIVZpYW1cQ29tcG9uZW50XElucHV0",
+            "Y29udHJvbGxlclxWMeICLVZpYW1cQ29tcG9uZW50XElucHV0Y29udHJvbGxl",
+            "clxWMVxHUEJNZXRhZGF0YeoCJFZpYW06OkNvbXBvbmVudDo6SW5wdXRjb250",
+            "cm9sbGVyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -152,9 +155,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "controller" field.</summary>
     public const int ControllerFieldNumber = 1;
     private string controller_ = "";
-    /// <summary>
-    /// Name of an input controller
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of an input controller
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Controller {
@@ -167,9 +172,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -403,10 +410,12 @@ namespace Viam.Component.Inputcontroller.V1 {
     private static readonly pb::FieldCodec<string> _repeated_controls_codec
         = pb::FieldCodec.ForString(10);
     private readonly pbc::RepeatedField<string> controls_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// Returns a list of all the controls (buttons and axes) that are
-    /// available to a given Input Controller
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns a list of all the controls (buttons and axes) that are
+     *  available to a given Input Controller
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> Controls {
@@ -593,9 +602,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "controller" field.</summary>
     public const int ControllerFieldNumber = 1;
     private string controller_ = "";
-    /// <summary>
-    /// Name of an input controller
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of an input controller
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Controller {
@@ -608,9 +619,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -844,10 +857,12 @@ namespace Viam.Component.Inputcontroller.V1 {
     private static readonly pb::FieldCodec<global::Viam.Component.Inputcontroller.V1.Event> _repeated_events_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.Component.Inputcontroller.V1.Event.Parser);
     private readonly pbc::RepeatedField<global::Viam.Component.Inputcontroller.V1.Event> events_ = new pbc::RepeatedField<global::Viam.Component.Inputcontroller.V1.Event>();
-    /// <summary>
-    /// Returns a list of the most recent event for each control on a given InputController. Effectively provides the current "state" of all
-    /// buttons/axes on a given input controller
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns a list of the most recent event for each control on a given InputController. Effectively provides the current "state" of all
+     *  buttons/axes on a given input controller
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Component.Inputcontroller.V1.Event> Events {
@@ -1035,9 +1050,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "controller" field.</summary>
     public const int ControllerFieldNumber = 1;
     private string controller_ = "";
-    /// <summary>
-    /// Name of an input controller
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of an input controller
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Controller {
@@ -1050,9 +1067,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "event" field.</summary>
     public const int EventFieldNumber = 2;
     private global::Viam.Component.Inputcontroller.V1.Event event_;
-    /// <summary>
-    /// Digitally assert a given event
-    /// </summary>
+    /**
+     * <summary>
+     *  Digitally assert a given event
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Component.Inputcontroller.V1.Event Event {
@@ -1065,9 +1084,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1496,9 +1517,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "time" field.</summary>
     public const int TimeFieldNumber = 1;
     private global::Google.Protobuf.WellKnownTypes.Timestamp time_;
-    /// <summary>
-    /// Timestamp of event
-    /// </summary>
+    /**
+     * <summary>
+     *  Timestamp of event
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp Time {
@@ -1511,9 +1534,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "event" field.</summary>
     public const int Event_FieldNumber = 2;
     private string event_ = "";
-    /// <summary>
-    /// An event type (eg: ButtonPress, ButtonRelease)
-    /// </summary>
+    /**
+     * <summary>
+     *  An event type (eg: ButtonPress, ButtonRelease)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Event_ {
@@ -1526,9 +1551,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "control" field.</summary>
     public const int ControlFieldNumber = 3;
     private string control_ = "";
-    /// <summary>
-    /// A control, can be a button (eg: ButtonSouth) or an axis (eg: AbsoluteX)
-    /// </summary>
+    /**
+     * <summary>
+     *  A control, can be a button (eg: ButtonSouth) or an axis (eg: AbsoluteX)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Control {
@@ -1541,9 +1568,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "value" field.</summary>
     public const int ValueFieldNumber = 4;
     private double value_;
-    /// <summary>
-    /// 0 or 1 for buttons, -1.0 to +1.0 for axes
-    /// </summary>
+    /**
+     * <summary>
+     *  0 or 1 for buttons, -1.0 to +1.0 for axes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Value {
@@ -1825,9 +1854,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "controller" field.</summary>
     public const int ControllerFieldNumber = 1;
     private string controller_ = "";
-    /// <summary>
-    /// Name of an input controller
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of an input controller
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Controller {
@@ -1842,9 +1873,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     private static readonly pb::FieldCodec<global::Viam.Component.Inputcontroller.V1.StreamEventsRequest.Types.Events> _repeated_events_codec
         = pb::FieldCodec.ForMessage(18, global::Viam.Component.Inputcontroller.V1.StreamEventsRequest.Types.Events.Parser);
     private readonly pbc::RepeatedField<global::Viam.Component.Inputcontroller.V1.StreamEventsRequest.Types.Events> events_ = new pbc::RepeatedField<global::Viam.Component.Inputcontroller.V1.StreamEventsRequest.Types.Events>();
-    /// <summary>
-    /// A list of Events
-    /// </summary>
+    /**
+     * <summary>
+     *  A list of Events
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Component.Inputcontroller.V1.StreamEventsRequest.Types.Events> Events {
@@ -1854,9 +1887,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2107,9 +2142,11 @@ namespace Viam.Component.Inputcontroller.V1 {
         /// <summary>Field number for the "control" field.</summary>
         public const int ControlFieldNumber = 1;
         private string control_ = "";
-        /// <summary>
-        /// Name of a control (button or axis)
-        /// </summary>
+        /**
+         * <summary>
+         *  Name of a control (button or axis)
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public string Control {
@@ -2124,9 +2161,11 @@ namespace Viam.Component.Inputcontroller.V1 {
         private static readonly pb::FieldCodec<string> _repeated_events_codec
             = pb::FieldCodec.ForString(18);
         private readonly pbc::RepeatedField<string> events_ = new pbc::RepeatedField<string>();
-        /// <summary>
-        /// Specify which event types to recieve events for
-        /// </summary>
+        /**
+         * <summary>
+         *  Specify which event types to recieve events for
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<string> Events_ {
@@ -2138,10 +2177,12 @@ namespace Viam.Component.Inputcontroller.V1 {
         private static readonly pb::FieldCodec<string> _repeated_cancelledEvents_codec
             = pb::FieldCodec.ForString(26);
         private readonly pbc::RepeatedField<string> cancelledEvents_ = new pbc::RepeatedField<string>();
-        /// <summary>
-        /// Specify which event types to stop recieving events for
-        /// This can be an empty list
-        /// </summary>
+        /**
+         * <summary>
+         *  Specify which event types to stop recieving events for
+         *  This can be an empty list
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<string> CancelledEvents {
@@ -2370,9 +2411,11 @@ namespace Viam.Component.Inputcontroller.V1 {
     /// <summary>Field number for the "event" field.</summary>
     public const int EventFieldNumber = 1;
     private global::Viam.Component.Inputcontroller.V1.Event event_;
-    /// <summary>
-    /// Event for a controller
-    /// </summary>
+    /**
+     * <summary>
+     *  Event for a controller
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Component.Inputcontroller.V1.Event Event {

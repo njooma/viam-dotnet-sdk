@@ -37,31 +37,32 @@ namespace Viam.Module.V1 {
             "RGVmaW5pdGlvbhI7CgdzdWJ0eXBlGAEgASgLMiEudmlhbS5yb2JvdC52MS5S",
             "ZXNvdXJjZVJQQ1N1YnR5cGVSB3N1YnR5cGUSFgoGbW9kZWxzGAIgAygJUgZt",
             "b2RlbHMiSwoKSGFuZGxlck1hcBI9CghoYW5kbGVycxgBIAMoCzIhLnZpYW0u",
-            "bW9kdWxlLnYxLkhhbmRsZXJEZWZpbml0aW9uUghoYW5kbGVycyJYCgxSZWFk",
-            "eVJlcXVlc3QSJQoOcGFyZW50X2FkZHJlc3MYASABKAlSDXBhcmVudEFkZHJl",
-            "c3MSIQoMd2VicnRjX29mZmVyGAIgASgJUgt3ZWJydGNPZmZlciKGAQoNUmVh",
-            "ZHlSZXNwb25zZRIUCgVyZWFkeRgBIAEoCFIFcmVhZHkSOgoKaGFuZGxlcm1h",
-            "cBgCIAEoCzIaLnZpYW0ubW9kdWxlLnYxLkhhbmRsZXJNYXBSCmhhbmRsZXJt",
-            "YXASIwoNd2VicnRjX2Fuc3dlchgDIAEoCVIMd2VicnRjQW5zd2VyIk0KFVZh",
-            "bGlkYXRlQ29uZmlnUmVxdWVzdBI0CgZjb25maWcYASABKAsyHC52aWFtLmFw",
-            "cC52MS5Db21wb25lbnRDb25maWdSBmNvbmZpZyJxChZWYWxpZGF0ZUNvbmZp",
-            "Z1Jlc3BvbnNlEiIKDGRlcGVuZGVuY2llcxgBIAMoCVIMZGVwZW5kZW5jaWVz",
-            "EjMKFW9wdGlvbmFsX2RlcGVuZGVuY2llcxgCIAMoCVIUb3B0aW9uYWxEZXBl",
-            "bmRlbmNpZXMy3wMKDU1vZHVsZVNlcnZpY2USVgoLQWRkUmVzb3VyY2USIi52",
-            "aWFtLm1vZHVsZS52MS5BZGRSZXNvdXJjZVJlcXVlc3QaIy52aWFtLm1vZHVs",
-            "ZS52MS5BZGRSZXNvdXJjZVJlc3BvbnNlEm4KE1JlY29uZmlndXJlUmVzb3Vy",
-            "Y2USKi52aWFtLm1vZHVsZS52MS5SZWNvbmZpZ3VyZVJlc291cmNlUmVxdWVz",
-            "dBorLnZpYW0ubW9kdWxlLnYxLlJlY29uZmlndXJlUmVzb3VyY2VSZXNwb25z",
-            "ZRJfCg5SZW1vdmVSZXNvdXJjZRIlLnZpYW0ubW9kdWxlLnYxLlJlbW92ZVJl",
-            "c291cmNlUmVxdWVzdBomLnZpYW0ubW9kdWxlLnYxLlJlbW92ZVJlc291cmNl",
-            "UmVzcG9uc2USRAoFUmVhZHkSHC52aWFtLm1vZHVsZS52MS5SZWFkeVJlcXVl",
-            "c3QaHS52aWFtLm1vZHVsZS52MS5SZWFkeVJlc3BvbnNlEl8KDlZhbGlkYXRl",
-            "Q29uZmlnEiUudmlhbS5tb2R1bGUudjEuVmFsaWRhdGVDb25maWdSZXF1ZXN0",
-            "GiYudmlhbS5tb2R1bGUudjEuVmFsaWRhdGVDb25maWdSZXNwb25zZUKWAQoS",
-            "Y29tLnZpYW0ubW9kdWxlLnYxQgtNb2R1bGVQcm90b1ABWhlnby52aWFtLmNv",
-            "bS9hcGkvbW9kdWxlL3YxogIDVk1YqgIOVmlhbS5Nb2R1bGUuVjHKAg5WaWFt",
-            "XE1vZHVsZVxWMeICGlZpYW1cTW9kdWxlXFYxXEdQQk1ldGFkYXRh6gIQVmlh",
-            "bTo6TW9kdWxlOjpWMWIGcHJvdG8z"));
+            "bW9kdWxlLnYxLkhhbmRsZXJEZWZpbml0aW9uUghoYW5kbGVycyKKAQoMUmVh",
+            "ZHlSZXF1ZXN0EikKDnBhcmVudF9hZGRyZXNzGAEgASgJQgIYAVINcGFyZW50",
+            "QWRkcmVzcxIsChJyYXdfcGFyZW50X2FkZHJlc3MYAyABKAlSEHJhd1BhcmVu",
+            "dEFkZHJlc3MSIQoMd2VicnRjX29mZmVyGAIgASgJUgt3ZWJydGNPZmZlciKG",
+            "AQoNUmVhZHlSZXNwb25zZRIUCgVyZWFkeRgBIAEoCFIFcmVhZHkSOgoKaGFu",
+            "ZGxlcm1hcBgCIAEoCzIaLnZpYW0ubW9kdWxlLnYxLkhhbmRsZXJNYXBSCmhh",
+            "bmRsZXJtYXASIwoNd2VicnRjX2Fuc3dlchgDIAEoCVIMd2VicnRjQW5zd2Vy",
+            "Ik0KFVZhbGlkYXRlQ29uZmlnUmVxdWVzdBI0CgZjb25maWcYASABKAsyHC52",
+            "aWFtLmFwcC52MS5Db21wb25lbnRDb25maWdSBmNvbmZpZyJxChZWYWxpZGF0",
+            "ZUNvbmZpZ1Jlc3BvbnNlEiIKDGRlcGVuZGVuY2llcxgBIAMoCVIMZGVwZW5k",
+            "ZW5jaWVzEjMKFW9wdGlvbmFsX2RlcGVuZGVuY2llcxgCIAMoCVIUb3B0aW9u",
+            "YWxEZXBlbmRlbmNpZXMy3wMKDU1vZHVsZVNlcnZpY2USVgoLQWRkUmVzb3Vy",
+            "Y2USIi52aWFtLm1vZHVsZS52MS5BZGRSZXNvdXJjZVJlcXVlc3QaIy52aWFt",
+            "Lm1vZHVsZS52MS5BZGRSZXNvdXJjZVJlc3BvbnNlEm4KE1JlY29uZmlndXJl",
+            "UmVzb3VyY2USKi52aWFtLm1vZHVsZS52MS5SZWNvbmZpZ3VyZVJlc291cmNl",
+            "UmVxdWVzdBorLnZpYW0ubW9kdWxlLnYxLlJlY29uZmlndXJlUmVzb3VyY2VS",
+            "ZXNwb25zZRJfCg5SZW1vdmVSZXNvdXJjZRIlLnZpYW0ubW9kdWxlLnYxLlJl",
+            "bW92ZVJlc291cmNlUmVxdWVzdBomLnZpYW0ubW9kdWxlLnYxLlJlbW92ZVJl",
+            "c291cmNlUmVzcG9uc2USRAoFUmVhZHkSHC52aWFtLm1vZHVsZS52MS5SZWFk",
+            "eVJlcXVlc3QaHS52aWFtLm1vZHVsZS52MS5SZWFkeVJlc3BvbnNlEl8KDlZh",
+            "bGlkYXRlQ29uZmlnEiUudmlhbS5tb2R1bGUudjEuVmFsaWRhdGVDb25maWdS",
+            "ZXF1ZXN0GiYudmlhbS5tb2R1bGUudjEuVmFsaWRhdGVDb25maWdSZXNwb25z",
+            "ZUKWAQoSY29tLnZpYW0ubW9kdWxlLnYxQgtNb2R1bGVQcm90b1ABWhlnby52",
+            "aWFtLmNvbS9hcGkvbW9kdWxlL3YxogIDVk1YqgIOVmlhbS5Nb2R1bGUuVjHK",
+            "Ag5WaWFtXE1vZHVsZVxWMeICGlZpYW1cTW9kdWxlXFYxXEdQQk1ldGFkYXRh",
+            "6gIQVmlhbTo6TW9kdWxlOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.App.V1.RobotReflection.Descriptor, global::Viam.Robot.V1.RobotReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -73,7 +74,7 @@ namespace Viam.Module.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.RemoveResourceResponse), global::Viam.Module.V1.RemoveResourceResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.HandlerDefinition), global::Viam.Module.V1.HandlerDefinition.Parser, new[]{ "Subtype", "Models" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.HandlerMap), global::Viam.Module.V1.HandlerMap.Parser, new[]{ "Handlers" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.ReadyRequest), global::Viam.Module.V1.ReadyRequest.Parser, new[]{ "ParentAddress", "WebrtcOffer" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.ReadyRequest), global::Viam.Module.V1.ReadyRequest.Parser, new[]{ "ParentAddress", "RawParentAddress", "WebrtcOffer" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.ReadyResponse), global::Viam.Module.V1.ReadyResponse.Parser, new[]{ "Ready", "Handlermap", "WebrtcAnswer" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.ValidateConfigRequest), global::Viam.Module.V1.ValidateConfigRequest.Parser, new[]{ "Config" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Module.V1.ValidateConfigResponse), global::Viam.Module.V1.ValidateConfigResponse.Parser, new[]{ "Dependencies", "OptionalDependencies" }, null, null, null, null)
@@ -1686,6 +1687,7 @@ namespace Viam.Module.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public ReadyRequest(ReadyRequest other) : this() {
       parentAddress_ = other.parentAddress_;
+      rawParentAddress_ = other.rawParentAddress_;
       webrtcOffer_ = other.webrtcOffer_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -1699,12 +1701,25 @@ namespace Viam.Module.V1 {
     /// <summary>Field number for the "parent_address" field.</summary>
     public const int ParentAddressFieldNumber = 1;
     private string parentAddress_ = "";
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ParentAddress {
       get { return parentAddress_; }
       set {
         parentAddress_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "raw_parent_address" field.</summary>
+    public const int RawParentAddressFieldNumber = 3;
+    private string rawParentAddress_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RawParentAddress {
+      get { return rawParentAddress_; }
+      set {
+        rawParentAddress_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
     }
 
@@ -1736,6 +1751,7 @@ namespace Viam.Module.V1 {
         return true;
       }
       if (ParentAddress != other.ParentAddress) return false;
+      if (RawParentAddress != other.RawParentAddress) return false;
       if (WebrtcOffer != other.WebrtcOffer) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -1745,6 +1761,7 @@ namespace Viam.Module.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (ParentAddress.Length != 0) hash ^= ParentAddress.GetHashCode();
+      if (RawParentAddress.Length != 0) hash ^= RawParentAddress.GetHashCode();
       if (WebrtcOffer.Length != 0) hash ^= WebrtcOffer.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -1772,6 +1789,10 @@ namespace Viam.Module.V1 {
         output.WriteRawTag(18);
         output.WriteString(WebrtcOffer);
       }
+      if (RawParentAddress.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(RawParentAddress);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1790,6 +1811,10 @@ namespace Viam.Module.V1 {
         output.WriteRawTag(18);
         output.WriteString(WebrtcOffer);
       }
+      if (RawParentAddress.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(RawParentAddress);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1802,6 +1827,9 @@ namespace Viam.Module.V1 {
       int size = 0;
       if (ParentAddress.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ParentAddress);
+      }
+      if (RawParentAddress.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RawParentAddress);
       }
       if (WebrtcOffer.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(WebrtcOffer);
@@ -1820,6 +1848,9 @@ namespace Viam.Module.V1 {
       }
       if (other.ParentAddress.Length != 0) {
         ParentAddress = other.ParentAddress;
+      }
+      if (other.RawParentAddress.Length != 0) {
+        RawParentAddress = other.RawParentAddress;
       }
       if (other.WebrtcOffer.Length != 0) {
         WebrtcOffer = other.WebrtcOffer;
@@ -1851,6 +1882,10 @@ namespace Viam.Module.V1 {
             WebrtcOffer = input.ReadString();
             break;
           }
+          case 26: {
+            RawParentAddress = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -1876,6 +1911,10 @@ namespace Viam.Module.V1 {
           }
           case 18: {
             WebrtcOffer = input.ReadString();
+            break;
+          }
+          case 26: {
+            RawParentAddress = input.ReadString();
             break;
           }
         }

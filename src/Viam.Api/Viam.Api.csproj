@@ -38,7 +38,7 @@
 		<!-- Pinned Viam API version: a buf.build label (vX.Y.Z) or a commit hash. Bumped by the
 		     update-protos workflow, which then runs `make buf` to regenerate src/Viam.Api/Protos.
 		     Surfaced to runtime as [AssemblyMetadata] below and read by Viam.Core's ApiInfo.ApiVersion. -->
-		<ViamApiVersion>5e9057122703e5890f82a5774864cccb5f4664a4</ViamApiVersion>
+		<ViamApiVersion>v0.1.603</ViamApiVersion>
 	</PropertyGroup>
 	<ItemGroup>
 		<!-- Emits [assembly: AssemblyMetadata("ViamApiVersion", "<value>")] so the pinned API

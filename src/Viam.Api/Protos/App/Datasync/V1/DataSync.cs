@@ -46,68 +46,73 @@ namespace Viam.App.Datasync.V1 {
             "IAEoDEgAUgRkYXRhQg8KDXVwbG9hZF9wYWNrZXQiZwoiU3RyZWFtaW5nRGF0",
             "YUNhcHR1cmVVcGxvYWRSZXNwb25zZRIbCgdmaWxlX2lkGAEgASgJQgIYAVIG",
             "ZmlsZUlkEiQKDmJpbmFyeV9kYXRhX2lkGAIgASgJUgxiaW5hcnlEYXRhSWQi",
-            "kgIKDlNlbnNvck1ldGFkYXRhEkEKDnRpbWVfcmVxdWVzdGVkGAEgASgLMhou",
+            "lgIKDlNlbnNvck1ldGFkYXRhEkEKDnRpbWVfcmVxdWVzdGVkGAEgASgLMhou",
             "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFINdGltZVJlcXVlc3RlZBI/Cg10",
             "aW1lX3JlY2VpdmVkGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
-            "cFIMdGltZVJlY2VpdmVkEjsKCW1pbWVfdHlwZRgDIAEoDjIeLnZpYW0uYXBw",
-            "LmRhdGFzeW5jLnYxLk1pbWVUeXBlUghtaW1lVHlwZRI/Cgthbm5vdGF0aW9u",
-            "cxgEIAEoCzIdLnZpYW0uYXBwLmRhdGEudjEuQW5ub3RhdGlvbnNSC2Fubm90",
-            "YXRpb25zIqMBCgpTZW5zb3JEYXRhEkAKCG1ldGFkYXRhGAEgASgLMiQudmlh",
-            "bS5hcHAuZGF0YXN5bmMudjEuU2Vuc29yTWV0YWRhdGFSCG1ldGFkYXRhEjEK",
-            "BnN0cnVjdBgCIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RIAFIGc3Ry",
-            "dWN0EhgKBmJpbmFyeRgDIAEoDEgAUgZiaW5hcnlCBgoEZGF0YSIeCghGaWxl",
-            "RGF0YRISCgRkYXRhGAEgASgMUgRkYXRhIrIECg5VcGxvYWRNZXRhZGF0YRIX",
-            "CgdwYXJ0X2lkGAEgASgJUgZwYXJ0SWQSJQoOY29tcG9uZW50X3R5cGUYAiAB",
-            "KAlSDWNvbXBvbmVudFR5cGUSJQoOY29tcG9uZW50X25hbWUYAyABKAlSDWNv",
-            "bXBvbmVudE5hbWUSHwoLbWV0aG9kX25hbWUYBSABKAlSCm1ldGhvZE5hbWUS",
-            "MgoEdHlwZRgGIAEoDjIeLnZpYW0uYXBwLmRhdGFzeW5jLnYxLkRhdGFUeXBl",
-            "UgR0eXBlEhsKCWZpbGVfbmFtZRgHIAEoCVIIZmlsZU5hbWUSZwoRbWV0aG9k",
-            "X3BhcmFtZXRlcnMYCCADKAsyOi52aWFtLmFwcC5kYXRhc3luYy52MS5VcGxv",
-            "YWRNZXRhZGF0YS5NZXRob2RQYXJhbWV0ZXJzRW50cnlSEG1ldGhvZFBhcmFt",
-            "ZXRlcnMSJQoOZmlsZV9leHRlbnNpb24YCSABKAlSDWZpbGVFeHRlbnNpb24S",
-            "EgoEdGFncxgKIAMoCVIEdGFncxIfCgtkYXRhc2V0X2lkcxgMIAMoCVIKZGF0",
-            "YXNldElkcxpZChVNZXRob2RQYXJhbWV0ZXJzRW50cnkSEAoDa2V5GAEgASgJ",
-            "UgNrZXkSKgoFdmFsdWUYAiABKAsyFC5nb29nbGUucHJvdG9idWYuQW55UgV2",
-            "YWx1ZToCOAFKBAgEEAVKBAgLEAxSD2NvbXBvbmVudF9tb2RlbFIKc2Vzc2lv",
-            "bl9pZCJxCg9DYXB0dXJlSW50ZXJ2YWwSMAoFc3RhcnQYASABKAsyGi5nb29n",
-            "bGUucHJvdG9idWYuVGltZXN0YW1wUgVzdGFydBIsCgNlbmQYAiABKAsyGi5n",
-            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wUgNlbmQi5QMKE0RhdGFDYXB0dXJl",
-            "TWV0YWRhdGESJQoOY29tcG9uZW50X3R5cGUYASABKAlSDWNvbXBvbmVudFR5",
-            "cGUSJQoOY29tcG9uZW50X25hbWUYAiABKAlSDWNvbXBvbmVudE5hbWUSHwoL",
-            "bWV0aG9kX25hbWUYBCABKAlSCm1ldGhvZE5hbWUSMgoEdHlwZRgFIAEoDjIe",
-            "LnZpYW0uYXBwLmRhdGFzeW5jLnYxLkRhdGFUeXBlUgR0eXBlEmwKEW1ldGhv",
-            "ZF9wYXJhbWV0ZXJzGAYgAygLMj8udmlhbS5hcHAuZGF0YXN5bmMudjEuRGF0",
-            "YUNhcHR1cmVNZXRhZGF0YS5NZXRob2RQYXJhbWV0ZXJzRW50cnlSEG1ldGhv",
-            "ZFBhcmFtZXRlcnMSJQoOZmlsZV9leHRlbnNpb24YByABKAlSDWZpbGVFeHRl",
-            "bnNpb24SEgoEdGFncxgIIAMoCVIEdGFncxpZChVNZXRob2RQYXJhbWV0ZXJz",
-            "RW50cnkSEAoDa2V5GAEgASgJUgNrZXkSKgoFdmFsdWUYAiABKAsyFC5nb29n",
-            "bGUucHJvdG9idWYuQW55UgV2YWx1ZToCOAFKBAgDEARKBAgJEApSD2NvbXBv",
-            "bmVudF9tb2RlbFIKc2Vzc2lvbl9pZCK5AQoZRGF0YUNhcHR1cmVVcGxvYWRN",
-            "ZXRhZGF0YRJNCg91cGxvYWRfbWV0YWRhdGEYASABKAsyJC52aWFtLmFwcC5k",
-            "YXRhc3luYy52MS5VcGxvYWRNZXRhZGF0YVIOdXBsb2FkTWV0YWRhdGESTQoP",
-            "c2Vuc29yX21ldGFkYXRhGAIgASgLMiQudmlhbS5hcHAuZGF0YXN5bmMudjEu",
-            "U2Vuc29yTWV0YWRhdGFSDnNlbnNvck1ldGFkYXRhKncKCE1pbWVUeXBlEhkK",
-            "FU1JTUVfVFlQRV9VTlNQRUNJRklFRBAAEhgKFE1JTUVfVFlQRV9JTUFHRV9K",
-            "UEVHEAESFwoTTUlNRV9UWVBFX0lNQUdFX1BORxACEh0KGU1JTUVfVFlQRV9B",
-            "UFBMSUNBVElPTl9QQ0QQAyp0CghEYXRhVHlwZRIZChVEQVRBX1RZUEVfVU5T",
-            "UEVDSUZJRUQQABIbChdEQVRBX1RZUEVfQklOQVJZX1NFTlNPUhABEhwKGERB",
-            "VEFfVFlQRV9UQUJVTEFSX1NFTlNPUhACEhIKDkRBVEFfVFlQRV9GSUxFEAMy",
-            "gAQKD0RhdGFTeW5jU2VydmljZRKeAQoRRGF0YUNhcHR1cmVVcGxvYWQSLi52",
-            "aWFtLmFwcC5kYXRhc3luYy52MS5EYXRhQ2FwdHVyZVVwbG9hZFJlcXVlc3Qa",
-            "Ly52aWFtLmFwcC5kYXRhc3luYy52MS5EYXRhQ2FwdHVyZVVwbG9hZFJlc3Bv",
-            "bnNlIiiC0+STAiIiIC9kYXRhc3luYy92MS9kYXRhX2NhcHR1cmVfdXBsb2Fk",
-            "EoMBCgpGaWxlVXBsb2FkEicudmlhbS5hcHAuZGF0YXN5bmMudjEuRmlsZVVw",
-            "bG9hZFJlcXVlc3QaKC52aWFtLmFwcC5kYXRhc3luYy52MS5GaWxlVXBsb2Fk",
-            "UmVzcG9uc2UiIILT5JMCGiIYL2RhdGFzeW5jL3YxL2ZpbGVfdXBsb2FkKAES",
-            "xQEKGlN0cmVhbWluZ0RhdGFDYXB0dXJlVXBsb2FkEjcudmlhbS5hcHAuZGF0",
-            "YXN5bmMudjEuU3RyZWFtaW5nRGF0YUNhcHR1cmVVcGxvYWRSZXF1ZXN0Gjgu",
-            "dmlhbS5hcHAuZGF0YXN5bmMudjEuU3RyZWFtaW5nRGF0YUNhcHR1cmVVcGxv",
-            "YWRSZXNwb25zZSIygtPkkwIsIiovZGF0YXN5bmMvdjEvc3RyZWFtaW5nX2Rh",
-            "dGFfY2FwdHVyZV91cGxvYWQoAUK9AQoYY29tLnZpYW0uYXBwLmRhdGFzeW5j",
-            "LnYxQg1EYXRhU3luY1Byb3RvUAFaH2dvLnZpYW0uY29tL2FwaS9hcHAvZGF0",
-            "YXN5bmMvdjGiAgNWQUSqAhRWaWFtLkFwcC5EYXRhc3luYy5WMcoCFFZpYW1c",
-            "QXBwXERhdGFzeW5jXFYx4gIgVmlhbVxBcHBcRGF0YXN5bmNcVjFcR1BCTWV0",
-            "YWRhdGHqAhdWaWFtOjpBcHA6OkRhdGFzeW5jOjpWMWIGcHJvdG8z"));
+            "cFIMdGltZVJlY2VpdmVkEj8KCW1pbWVfdHlwZRgDIAEoDjIeLnZpYW0uYXBw",
+            "LmRhdGFzeW5jLnYxLk1pbWVUeXBlQgIYAVIIbWltZVR5cGUSPwoLYW5ub3Rh",
+            "dGlvbnMYBCABKAsyHS52aWFtLmFwcC5kYXRhLnYxLkFubm90YXRpb25zUgth",
+            "bm5vdGF0aW9ucyKjAQoKU2Vuc29yRGF0YRJACghtZXRhZGF0YRgBIAEoCzIk",
+            "LnZpYW0uYXBwLmRhdGFzeW5jLnYxLlNlbnNvck1ldGFkYXRhUghtZXRhZGF0",
+            "YRIxCgZzdHJ1Y3QYAiABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0SABS",
+            "BnN0cnVjdBIYCgZiaW5hcnkYAyABKAxIAFIGYmluYXJ5QgYKBGRhdGEiHgoI",
+            "RmlsZURhdGESEgoEZGF0YRgBIAEoDFIEZGF0YSLbBQoOVXBsb2FkTWV0YWRh",
+            "dGESFwoHcGFydF9pZBgBIAEoCVIGcGFydElkEiUKDmNvbXBvbmVudF90eXBl",
+            "GAIgASgJUg1jb21wb25lbnRUeXBlEiUKDmNvbXBvbmVudF9uYW1lGAMgASgJ",
+            "Ug1jb21wb25lbnROYW1lEh8KC21ldGhvZF9uYW1lGAUgASgJUgptZXRob2RO",
+            "YW1lEjIKBHR5cGUYBiABKA4yHi52aWFtLmFwcC5kYXRhc3luYy52MS5EYXRh",
+            "VHlwZVIEdHlwZRJnChFtZXRob2RfcGFyYW1ldGVycxgIIAMoCzI6LnZpYW0u",
+            "YXBwLmRhdGFzeW5jLnYxLlVwbG9hZE1ldGFkYXRhLk1ldGhvZFBhcmFtZXRl",
+            "cnNFbnRyeVIQbWV0aG9kUGFyYW1ldGVycxIbCglmaWxlX25hbWUYByABKAlS",
+            "CGZpbGVOYW1lEiUKDmZpbGVfZXh0ZW5zaW9uGAkgASgJUg1maWxlRXh0ZW5z",
+            "aW9uEkQKEGZpbGVfY3JlYXRlX3RpbWUYDiABKAsyGi5nb29nbGUucHJvdG9i",
+            "dWYuVGltZXN0YW1wUg5maWxlQ3JlYXRlVGltZRJEChBmaWxlX21vZGlmeV90",
+            "aW1lGA8gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFIOZmlsZU1v",
+            "ZGlmeVRpbWUSEgoEdGFncxgKIAMoCVIEdGFncxIfCgtkYXRhc2V0X2lkcxgM",
+            "IAMoCVIKZGF0YXNldElkcxIbCgltaW1lX3R5cGUYDSABKAlSCG1pbWVUeXBl",
+            "GlkKFU1ldGhvZFBhcmFtZXRlcnNFbnRyeRIQCgNrZXkYASABKAlSA2tleRIq",
+            "CgV2YWx1ZRgCIAEoCzIULmdvb2dsZS5wcm90b2J1Zi5BbnlSBXZhbHVlOgI4",
+            "AUoECAQQBUoECAsQDFIPY29tcG9uZW50X21vZGVsUgpzZXNzaW9uX2lkInEK",
+            "D0NhcHR1cmVJbnRlcnZhbBIwCgVzdGFydBgBIAEoCzIaLmdvb2dsZS5wcm90",
+            "b2J1Zi5UaW1lc3RhbXBSBXN0YXJ0EiwKA2VuZBgCIAEoCzIaLmdvb2dsZS5w",
+            "cm90b2J1Zi5UaW1lc3RhbXBSA2VuZCKCBAoTRGF0YUNhcHR1cmVNZXRhZGF0",
+            "YRIlCg5jb21wb25lbnRfdHlwZRgBIAEoCVINY29tcG9uZW50VHlwZRIlCg5j",
+            "b21wb25lbnRfbmFtZRgCIAEoCVINY29tcG9uZW50TmFtZRIfCgttZXRob2Rf",
+            "bmFtZRgEIAEoCVIKbWV0aG9kTmFtZRIyCgR0eXBlGAUgASgOMh4udmlhbS5h",
+            "cHAuZGF0YXN5bmMudjEuRGF0YVR5cGVSBHR5cGUSbAoRbWV0aG9kX3BhcmFt",
+            "ZXRlcnMYBiADKAsyPy52aWFtLmFwcC5kYXRhc3luYy52MS5EYXRhQ2FwdHVy",
+            "ZU1ldGFkYXRhLk1ldGhvZFBhcmFtZXRlcnNFbnRyeVIQbWV0aG9kUGFyYW1l",
+            "dGVycxIlCg5maWxlX2V4dGVuc2lvbhgHIAEoCVINZmlsZUV4dGVuc2lvbhIS",
+            "CgR0YWdzGAggAygJUgR0YWdzEhsKCW1pbWVfdHlwZRgKIAEoCVIIbWltZVR5",
+            "cGUaWQoVTWV0aG9kUGFyYW1ldGVyc0VudHJ5EhAKA2tleRgBIAEoCVIDa2V5",
+            "EioKBXZhbHVlGAIgASgLMhQuZ29vZ2xlLnByb3RvYnVmLkFueVIFdmFsdWU6",
+            "AjgBSgQIAxAESgQICRAKUg9jb21wb25lbnRfbW9kZWxSCnNlc3Npb25faWQi",
+            "uQEKGURhdGFDYXB0dXJlVXBsb2FkTWV0YWRhdGESTQoPdXBsb2FkX21ldGFk",
+            "YXRhGAEgASgLMiQudmlhbS5hcHAuZGF0YXN5bmMudjEuVXBsb2FkTWV0YWRh",
+            "dGFSDnVwbG9hZE1ldGFkYXRhEk0KD3NlbnNvcl9tZXRhZGF0YRgCIAEoCzIk",
+            "LnZpYW0uYXBwLmRhdGFzeW5jLnYxLlNlbnNvck1ldGFkYXRhUg5zZW5zb3JN",
+            "ZXRhZGF0YSqQAQoITWltZVR5cGUSGQoVTUlNRV9UWVBFX1VOU1BFQ0lGSUVE",
+            "EAASGAoUTUlNRV9UWVBFX0lNQUdFX0pQRUcQARIXChNNSU1FX1RZUEVfSU1B",
+            "R0VfUE5HEAISHQoZTUlNRV9UWVBFX0FQUExJQ0FUSU9OX1BDRBADEhcKE01J",
+            "TUVfVFlQRV9WSURFT19NUDQQBCp0CghEYXRhVHlwZRIZChVEQVRBX1RZUEVf",
+            "VU5TUEVDSUZJRUQQABIbChdEQVRBX1RZUEVfQklOQVJZX1NFTlNPUhABEhwK",
+            "GERBVEFfVFlQRV9UQUJVTEFSX1NFTlNPUhACEhIKDkRBVEFfVFlQRV9GSUxF",
+            "EAMygAQKD0RhdGFTeW5jU2VydmljZRKeAQoRRGF0YUNhcHR1cmVVcGxvYWQS",
+            "Li52aWFtLmFwcC5kYXRhc3luYy52MS5EYXRhQ2FwdHVyZVVwbG9hZFJlcXVl",
+            "c3QaLy52aWFtLmFwcC5kYXRhc3luYy52MS5EYXRhQ2FwdHVyZVVwbG9hZFJl",
+            "c3BvbnNlIiiC0+STAiIiIC9kYXRhc3luYy92MS9kYXRhX2NhcHR1cmVfdXBs",
+            "b2FkEoMBCgpGaWxlVXBsb2FkEicudmlhbS5hcHAuZGF0YXN5bmMudjEuRmls",
+            "ZVVwbG9hZFJlcXVlc3QaKC52aWFtLmFwcC5kYXRhc3luYy52MS5GaWxlVXBs",
+            "b2FkUmVzcG9uc2UiIILT5JMCGiIYL2RhdGFzeW5jL3YxL2ZpbGVfdXBsb2Fk",
+            "KAESxQEKGlN0cmVhbWluZ0RhdGFDYXB0dXJlVXBsb2FkEjcudmlhbS5hcHAu",
+            "ZGF0YXN5bmMudjEuU3RyZWFtaW5nRGF0YUNhcHR1cmVVcGxvYWRSZXF1ZXN0",
+            "GjgudmlhbS5hcHAuZGF0YXN5bmMudjEuU3RyZWFtaW5nRGF0YUNhcHR1cmVV",
+            "cGxvYWRSZXNwb25zZSIygtPkkwIsIiovZGF0YXN5bmMvdjEvc3RyZWFtaW5n",
+            "X2RhdGFfY2FwdHVyZV91cGxvYWQoAUK9AQoYY29tLnZpYW0uYXBwLmRhdGFz",
+            "eW5jLnYxQg1EYXRhU3luY1Byb3RvUAFaH2dvLnZpYW0uY29tL2FwaS9hcHAv",
+            "ZGF0YXN5bmMvdjGiAgNWQUSqAhRWaWFtLkFwcC5EYXRhc3luYy5WMcoCFFZp",
+            "YW1cQXBwXERhdGFzeW5jXFYx4gIgVmlhbVxBcHBcRGF0YXN5bmNcVjFcR1BC",
+            "TWV0YWRhdGHqAhdWaWFtOjpBcHA6OkRhdGFzeW5jOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.App.Data.V1.DataReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.AnyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.App.Datasync.V1.MimeType), typeof(global::Viam.App.Datasync.V1.DataType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -120,9 +125,9 @@ namespace Viam.App.Datasync.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.SensorMetadata), global::Viam.App.Datasync.V1.SensorMetadata.Parser, new[]{ "TimeRequested", "TimeReceived", "MimeType", "Annotations" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.SensorData), global::Viam.App.Datasync.V1.SensorData.Parser, new[]{ "Metadata", "Struct", "Binary" }, new[]{ "Data" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.FileData), global::Viam.App.Datasync.V1.FileData.Parser, new[]{ "Data" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.UploadMetadata), global::Viam.App.Datasync.V1.UploadMetadata.Parser, new[]{ "PartId", "ComponentType", "ComponentName", "MethodName", "Type", "FileName", "MethodParameters", "FileExtension", "Tags", "DatasetIds" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.UploadMetadata), global::Viam.App.Datasync.V1.UploadMetadata.Parser, new[]{ "PartId", "ComponentType", "ComponentName", "MethodName", "Type", "MethodParameters", "FileName", "FileExtension", "FileCreateTime", "FileModifyTime", "Tags", "DatasetIds", "MimeType" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.CaptureInterval), global::Viam.App.Datasync.V1.CaptureInterval.Parser, new[]{ "Start", "End" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.DataCaptureMetadata), global::Viam.App.Datasync.V1.DataCaptureMetadata.Parser, new[]{ "ComponentType", "ComponentName", "MethodName", "Type", "MethodParameters", "FileExtension", "Tags" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.DataCaptureMetadata), global::Viam.App.Datasync.V1.DataCaptureMetadata.Parser, new[]{ "ComponentType", "ComponentName", "MethodName", "Type", "MethodParameters", "FileExtension", "Tags", "MimeType" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datasync.V1.DataCaptureUploadMetadata), global::Viam.App.Datasync.V1.DataCaptureUploadMetadata.Parser, new[]{ "UploadMetadata", "SensorMetadata" }, null, null, null, null)
           }));
     }
@@ -135,11 +140,14 @@ namespace Viam.App.Datasync.V1 {
     [pbr::OriginalName("MIME_TYPE_IMAGE_JPEG")] ImageJpeg = 1,
     [pbr::OriginalName("MIME_TYPE_IMAGE_PNG")] ImagePng = 2,
     [pbr::OriginalName("MIME_TYPE_APPLICATION_PCD")] ApplicationPcd = 3,
+    [pbr::OriginalName("MIME_TYPE_VIDEO_MP4")] VideoMp4 = 4,
   }
 
-  /// <summary>
-  /// DataType specifies the type of data uploaded.
-  /// </summary>
+  /**
+   * <summary>
+   *  DataType specifies the type of data uploaded.
+   * </summary>
+   */
   public enum DataType {
     [pbr::OriginalName("DATA_TYPE_UNSPECIFIED")] Unspecified = 0,
     [pbr::OriginalName("DATA_TYPE_BINARY_SENSOR")] BinarySensor = 1,
@@ -150,9 +158,11 @@ namespace Viam.App.Datasync.V1 {
   #endregion
 
   #region Messages
-  /// <summary>
-  /// DataCaptureUploadRequest requests to upload the contents and metadata for tabular data.
-  /// </summary>
+  /**
+   * <summary>
+   *  DataCaptureUploadRequest requests to upload the contents and metadata for tabular data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DataCaptureUploadRequest : pb::IMessage<DataCaptureUploadRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -386,9 +396,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// DataCaptureUploadResponse returns the file id of the uploaded contents and metadata for tabular data.
-  /// </summary>
+  /**
+   * <summary>
+   *  DataCaptureUploadResponse returns the file id of the uploaded contents and metadata for tabular data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DataCaptureUploadResponse : pb::IMessage<DataCaptureUploadResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -624,10 +636,12 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// FileUploadRequest requests to upload the contents and metadata for binary (image + file) data.
-  /// The first packet must be the UploadMetadata associated with the binary data.
-  /// </summary>
+  /**
+   * <summary>
+   *  FileUploadRequest requests to upload the contents and metadata for binary (image + file) data.
+   *  The first packet must be the UploadMetadata associated with the binary data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class FileUploadRequest : pb::IMessage<FileUploadRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -922,9 +936,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// FileUploadResponse returns the file id of the uploaded contents and metadata for binary (image + file) data.
-  /// </summary>
+  /**
+   * <summary>
+   *  FileUploadResponse returns the file id of the uploaded contents and metadata for binary (image + file) data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class FileUploadResponse : pb::IMessage<FileUploadResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1161,10 +1177,12 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// StreamingDataCaptureUploadRequest requests to upload the contents and metadata for streaming binary (image + file) data.
-  /// The first packet must be the DataCaptureUploadMetadata associated with the data.
-  /// </summary>
+  /**
+   * <summary>
+   *  StreamingDataCaptureUploadRequest requests to upload the contents and metadata for streaming binary (image + file) data.
+   *  The first packet must be the DataCaptureUploadMetadata associated with the data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class StreamingDataCaptureUploadRequest : pb::IMessage<StreamingDataCaptureUploadRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1460,9 +1478,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// StreamingDataCaptureUploadResponse returns the file id of the uploaded contents and metadata for streaming binary (image + file) data.
-  /// </summary>
+  /**
+   * <summary>
+   *  StreamingDataCaptureUploadResponse returns the file id of the uploaded contents and metadata for streaming binary (image + file) data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class StreamingDataCaptureUploadResponse : pb::IMessage<StreamingDataCaptureUploadResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1699,10 +1719,12 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// SensorMetadata contains the time the sensor data was requested and was
-  /// received.
-  /// </summary>
+  /**
+   * <summary>
+   *  SensorMetadata contains the time the sensor data was requested and was
+   *  received.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SensorMetadata : pb::IMessage<SensorMetadata>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1778,6 +1800,7 @@ namespace Viam.App.Datasync.V1 {
     /// <summary>Field number for the "mime_type" field.</summary>
     public const int MimeTypeFieldNumber = 3;
     private global::Viam.App.Datasync.V1.MimeType mimeType_ = global::Viam.App.Datasync.V1.MimeType.Unspecified;
+    [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Datasync.V1.MimeType MimeType {
@@ -2039,9 +2062,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// SensorData contains the contents and metadata for tabular data.
-  /// </summary>
+  /**
+   * <summary>
+   *  SensorData contains the contents and metadata for tabular data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class SensorData : pb::IMessage<SensorData>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2383,9 +2408,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// FileData contains the contents of binary (image + file) data.
-  /// </summary>
+  /**
+   * <summary>
+   *  FileData contains the contents of binary (image + file) data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class FileData : pb::IMessage<FileData>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2584,9 +2611,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// UploadMetadata contains the metadata for binary (image + file) data.
-  /// </summary>
+  /**
+   * <summary>
+   *  UploadMetadata contains the metadata for binary (image + file) data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class UploadMetadata : pb::IMessage<UploadMetadata>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2627,11 +2656,14 @@ namespace Viam.App.Datasync.V1 {
       componentName_ = other.componentName_;
       methodName_ = other.methodName_;
       type_ = other.type_;
-      fileName_ = other.fileName_;
       methodParameters_ = other.methodParameters_.Clone();
+      fileName_ = other.fileName_;
       fileExtension_ = other.fileExtension_;
+      fileCreateTime_ = other.fileCreateTime_ != null ? other.fileCreateTime_.Clone() : null;
+      fileModifyTime_ = other.fileModifyTime_ != null ? other.fileModifyTime_.Clone() : null;
       tags_ = other.tags_.Clone();
       datasetIds_ = other.datasetIds_.Clone();
+      mimeType_ = other.mimeType_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2701,6 +2733,17 @@ namespace Viam.App.Datasync.V1 {
       }
     }
 
+    /// <summary>Field number for the "method_parameters" field.</summary>
+    public const int MethodParametersFieldNumber = 8;
+    private static readonly pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any>.Codec _map_methodParameters_codec
+        = new pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Google.Protobuf.WellKnownTypes.Any.Parser), 66);
+    private readonly pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any> methodParameters_ = new pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any> MethodParameters {
+      get { return methodParameters_; }
+    }
+
     /// <summary>Field number for the "file_name" field.</summary>
     public const int FileNameFieldNumber = 7;
     private string fileName_ = "";
@@ -2713,17 +2756,6 @@ namespace Viam.App.Datasync.V1 {
       }
     }
 
-    /// <summary>Field number for the "method_parameters" field.</summary>
-    public const int MethodParametersFieldNumber = 8;
-    private static readonly pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any>.Codec _map_methodParameters_codec
-        = new pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Google.Protobuf.WellKnownTypes.Any.Parser), 66);
-    private readonly pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any> methodParameters_ = new pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any>();
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::MapField<string, global::Google.Protobuf.WellKnownTypes.Any> MethodParameters {
-      get { return methodParameters_; }
-    }
-
     /// <summary>Field number for the "file_extension" field.</summary>
     public const int FileExtensionFieldNumber = 9;
     private string fileExtension_ = "";
@@ -2733,6 +2765,30 @@ namespace Viam.App.Datasync.V1 {
       get { return fileExtension_; }
       set {
         fileExtension_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "file_create_time" field.</summary>
+    public const int FileCreateTimeFieldNumber = 14;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp fileCreateTime_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp FileCreateTime {
+      get { return fileCreateTime_; }
+      set {
+        fileCreateTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "file_modify_time" field.</summary>
+    public const int FileModifyTimeFieldNumber = 15;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp fileModifyTime_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp FileModifyTime {
+      get { return fileModifyTime_; }
+      set {
+        fileModifyTime_ = value;
       }
     }
 
@@ -2758,6 +2814,18 @@ namespace Viam.App.Datasync.V1 {
       get { return datasetIds_; }
     }
 
+    /// <summary>Field number for the "mime_type" field.</summary>
+    public const int MimeTypeFieldNumber = 13;
+    private string mimeType_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string MimeType {
+      get { return mimeType_; }
+      set {
+        mimeType_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -2778,11 +2846,14 @@ namespace Viam.App.Datasync.V1 {
       if (ComponentName != other.ComponentName) return false;
       if (MethodName != other.MethodName) return false;
       if (Type != other.Type) return false;
-      if (FileName != other.FileName) return false;
       if (!MethodParameters.Equals(other.MethodParameters)) return false;
+      if (FileName != other.FileName) return false;
       if (FileExtension != other.FileExtension) return false;
+      if (!object.Equals(FileCreateTime, other.FileCreateTime)) return false;
+      if (!object.Equals(FileModifyTime, other.FileModifyTime)) return false;
       if(!tags_.Equals(other.tags_)) return false;
       if(!datasetIds_.Equals(other.datasetIds_)) return false;
+      if (MimeType != other.MimeType) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2795,11 +2866,14 @@ namespace Viam.App.Datasync.V1 {
       if (ComponentName.Length != 0) hash ^= ComponentName.GetHashCode();
       if (MethodName.Length != 0) hash ^= MethodName.GetHashCode();
       if (Type != global::Viam.App.Datasync.V1.DataType.Unspecified) hash ^= Type.GetHashCode();
-      if (FileName.Length != 0) hash ^= FileName.GetHashCode();
       hash ^= MethodParameters.GetHashCode();
+      if (FileName.Length != 0) hash ^= FileName.GetHashCode();
       if (FileExtension.Length != 0) hash ^= FileExtension.GetHashCode();
+      if (fileCreateTime_ != null) hash ^= FileCreateTime.GetHashCode();
+      if (fileModifyTime_ != null) hash ^= FileModifyTime.GetHashCode();
       hash ^= tags_.GetHashCode();
       hash ^= datasetIds_.GetHashCode();
+      if (MimeType.Length != 0) hash ^= MimeType.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2849,6 +2923,18 @@ namespace Viam.App.Datasync.V1 {
       }
       tags_.WriteTo(output, _repeated_tags_codec);
       datasetIds_.WriteTo(output, _repeated_datasetIds_codec);
+      if (MimeType.Length != 0) {
+        output.WriteRawTag(106);
+        output.WriteString(MimeType);
+      }
+      if (fileCreateTime_ != null) {
+        output.WriteRawTag(114);
+        output.WriteMessage(FileCreateTime);
+      }
+      if (fileModifyTime_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(FileModifyTime);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2890,6 +2976,18 @@ namespace Viam.App.Datasync.V1 {
       }
       tags_.WriteTo(ref output, _repeated_tags_codec);
       datasetIds_.WriteTo(ref output, _repeated_datasetIds_codec);
+      if (MimeType.Length != 0) {
+        output.WriteRawTag(106);
+        output.WriteString(MimeType);
+      }
+      if (fileCreateTime_ != null) {
+        output.WriteRawTag(114);
+        output.WriteMessage(FileCreateTime);
+      }
+      if (fileModifyTime_ != null) {
+        output.WriteRawTag(122);
+        output.WriteMessage(FileModifyTime);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2915,15 +3013,24 @@ namespace Viam.App.Datasync.V1 {
       if (Type != global::Viam.App.Datasync.V1.DataType.Unspecified) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
       }
+      size += methodParameters_.CalculateSize(_map_methodParameters_codec);
       if (FileName.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(FileName);
       }
-      size += methodParameters_.CalculateSize(_map_methodParameters_codec);
       if (FileExtension.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(FileExtension);
       }
+      if (fileCreateTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(FileCreateTime);
+      }
+      if (fileModifyTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(FileModifyTime);
+      }
       size += tags_.CalculateSize(_repeated_tags_codec);
       size += datasetIds_.CalculateSize(_repeated_datasetIds_codec);
+      if (MimeType.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(MimeType);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -2951,15 +3058,30 @@ namespace Viam.App.Datasync.V1 {
       if (other.Type != global::Viam.App.Datasync.V1.DataType.Unspecified) {
         Type = other.Type;
       }
+      methodParameters_.MergeFrom(other.methodParameters_);
       if (other.FileName.Length != 0) {
         FileName = other.FileName;
       }
-      methodParameters_.MergeFrom(other.methodParameters_);
       if (other.FileExtension.Length != 0) {
         FileExtension = other.FileExtension;
       }
+      if (other.fileCreateTime_ != null) {
+        if (fileCreateTime_ == null) {
+          FileCreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        FileCreateTime.MergeFrom(other.FileCreateTime);
+      }
+      if (other.fileModifyTime_ != null) {
+        if (fileModifyTime_ == null) {
+          FileModifyTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        FileModifyTime.MergeFrom(other.FileModifyTime);
+      }
       tags_.Add(other.tags_);
       datasetIds_.Add(other.datasetIds_);
+      if (other.MimeType.Length != 0) {
+        MimeType = other.MimeType;
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -3017,6 +3139,24 @@ namespace Viam.App.Datasync.V1 {
           }
           case 98: {
             datasetIds_.AddEntriesFrom(input, _repeated_datasetIds_codec);
+            break;
+          }
+          case 106: {
+            MimeType = input.ReadString();
+            break;
+          }
+          case 114: {
+            if (fileCreateTime_ == null) {
+              FileCreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(FileCreateTime);
+            break;
+          }
+          case 122: {
+            if (fileModifyTime_ == null) {
+              FileModifyTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(FileModifyTime);
             break;
           }
         }
@@ -3078,6 +3218,24 @@ namespace Viam.App.Datasync.V1 {
             datasetIds_.AddEntriesFrom(ref input, _repeated_datasetIds_codec);
             break;
           }
+          case 106: {
+            MimeType = input.ReadString();
+            break;
+          }
+          case 114: {
+            if (fileCreateTime_ == null) {
+              FileCreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(FileCreateTime);
+            break;
+          }
+          case 122: {
+            if (fileModifyTime_ == null) {
+              FileModifyTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(FileModifyTime);
+            break;
+          }
         }
       }
     }
@@ -3085,9 +3243,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// CaptureInterval specifies the start and end times of the data capture.
-  /// </summary>
+  /**
+   * <summary>
+   *  CaptureInterval specifies the start and end times of the data capture.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CaptureInterval : pb::IMessage<CaptureInterval>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3341,9 +3501,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// DataCaptureMetadata contains the metadata for data captured by collectors.
-  /// </summary>
+  /**
+   * <summary>
+   *  DataCaptureMetadata contains the metadata for data captured by collectors.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DataCaptureMetadata : pb::IMessage<DataCaptureMetadata>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3386,6 +3548,7 @@ namespace Viam.App.Datasync.V1 {
       methodParameters_ = other.methodParameters_.Clone();
       fileExtension_ = other.fileExtension_;
       tags_ = other.tags_.Clone();
+      mimeType_ = other.mimeType_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3477,6 +3640,18 @@ namespace Viam.App.Datasync.V1 {
       get { return tags_; }
     }
 
+    /// <summary>Field number for the "mime_type" field.</summary>
+    public const int MimeTypeFieldNumber = 10;
+    private string mimeType_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string MimeType {
+      get { return mimeType_; }
+      set {
+        mimeType_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3499,6 +3674,7 @@ namespace Viam.App.Datasync.V1 {
       if (!MethodParameters.Equals(other.MethodParameters)) return false;
       if (FileExtension != other.FileExtension) return false;
       if(!tags_.Equals(other.tags_)) return false;
+      if (MimeType != other.MimeType) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3513,6 +3689,7 @@ namespace Viam.App.Datasync.V1 {
       hash ^= MethodParameters.GetHashCode();
       if (FileExtension.Length != 0) hash ^= FileExtension.GetHashCode();
       hash ^= tags_.GetHashCode();
+      if (MimeType.Length != 0) hash ^= MimeType.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3553,6 +3730,10 @@ namespace Viam.App.Datasync.V1 {
         output.WriteString(FileExtension);
       }
       tags_.WriteTo(output, _repeated_tags_codec);
+      if (MimeType.Length != 0) {
+        output.WriteRawTag(82);
+        output.WriteString(MimeType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3585,6 +3766,10 @@ namespace Viam.App.Datasync.V1 {
         output.WriteString(FileExtension);
       }
       tags_.WriteTo(ref output, _repeated_tags_codec);
+      if (MimeType.Length != 0) {
+        output.WriteRawTag(82);
+        output.WriteString(MimeType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3612,6 +3797,9 @@ namespace Viam.App.Datasync.V1 {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(FileExtension);
       }
       size += tags_.CalculateSize(_repeated_tags_codec);
+      if (MimeType.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(MimeType);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -3641,6 +3829,9 @@ namespace Viam.App.Datasync.V1 {
         FileExtension = other.FileExtension;
       }
       tags_.Add(other.tags_);
+      if (other.MimeType.Length != 0) {
+        MimeType = other.MimeType;
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -3686,6 +3877,10 @@ namespace Viam.App.Datasync.V1 {
           }
           case 66: {
             tags_.AddEntriesFrom(input, _repeated_tags_codec);
+            break;
+          }
+          case 82: {
+            MimeType = input.ReadString();
             break;
           }
         }
@@ -3735,6 +3930,10 @@ namespace Viam.App.Datasync.V1 {
             tags_.AddEntriesFrom(ref input, _repeated_tags_codec);
             break;
           }
+          case 82: {
+            MimeType = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -3742,9 +3941,11 @@ namespace Viam.App.Datasync.V1 {
 
   }
 
-  /// <summary>
-  /// DataCaptureUploadMetadata contains the metadata for streaming binary (image + file) data.
-  /// </summary>
+  /**
+   * <summary>
+   *  DataCaptureUploadMetadata contains the metadata for streaming binary (image + file) data.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DataCaptureUploadMetadata : pb::IMessage<DataCaptureUploadMetadata>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE

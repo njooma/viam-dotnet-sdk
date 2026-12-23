@@ -49,17 +49,9 @@ namespace Viam.Component.Camera.V1 {
     }
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Component.Camera.V1.GetImageRequest> __Marshaller_viam_component_camera_v1_GetImageRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Camera.V1.GetImageRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Component.Camera.V1.GetImageResponse> __Marshaller_viam_component_camera_v1_GetImageResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Camera.V1.GetImageResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Component.Camera.V1.GetImagesRequest> __Marshaller_viam_component_camera_v1_GetImagesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Camera.V1.GetImagesRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Component.Camera.V1.GetImagesResponse> __Marshaller_viam_component_camera_v1_GetImagesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Camera.V1.GetImagesResponse.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Viam.Component.Camera.V1.RenderFrameRequest> __Marshaller_viam_component_camera_v1_RenderFrameRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Camera.V1.RenderFrameRequest.Parser));
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Marshaller<global::Google.Api.HttpBody> __Marshaller_google_api_HttpBody = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Api.HttpBody.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Component.Camera.V1.GetPointCloudRequest> __Marshaller_viam_component_camera_v1_GetPointCloudRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Camera.V1.GetPointCloudRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -73,17 +65,13 @@ namespace Viam.Component.Camera.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandResponse> __Marshaller_viam_common_v1_DoCommandResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusRequest> __Marshaller_viam_common_v1_GetStatusRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusResponse> __Marshaller_viam_common_v1_GetStatusResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.GetGeometriesRequest> __Marshaller_viam_common_v1_GetGeometriesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetGeometriesRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.GetGeometriesResponse> __Marshaller_viam_common_v1_GetGeometriesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetGeometriesResponse.Parser));
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Component.Camera.V1.GetImageRequest, global::Viam.Component.Camera.V1.GetImageResponse> __Method_GetImage = new grpc::Method<global::Viam.Component.Camera.V1.GetImageRequest, global::Viam.Component.Camera.V1.GetImageResponse>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "GetImage",
-        __Marshaller_viam_component_camera_v1_GetImageRequest,
-        __Marshaller_viam_component_camera_v1_GetImageResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Component.Camera.V1.GetImagesRequest, global::Viam.Component.Camera.V1.GetImagesResponse> __Method_GetImages = new grpc::Method<global::Viam.Component.Camera.V1.GetImagesRequest, global::Viam.Component.Camera.V1.GetImagesResponse>(
@@ -92,14 +80,6 @@ namespace Viam.Component.Camera.V1 {
         "GetImages",
         __Marshaller_viam_component_camera_v1_GetImagesRequest,
         __Marshaller_viam_component_camera_v1_GetImagesResponse);
-
-    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-    static readonly grpc::Method<global::Viam.Component.Camera.V1.RenderFrameRequest, global::Google.Api.HttpBody> __Method_RenderFrame = new grpc::Method<global::Viam.Component.Camera.V1.RenderFrameRequest, global::Google.Api.HttpBody>(
-        grpc::MethodType.Unary,
-        __ServiceName,
-        "RenderFrame",
-        __Marshaller_viam_component_camera_v1_RenderFrameRequest,
-        __Marshaller_google_api_HttpBody);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Component.Camera.V1.GetPointCloudRequest, global::Viam.Component.Camera.V1.GetPointCloudResponse> __Method_GetPointCloud = new grpc::Method<global::Viam.Component.Camera.V1.GetPointCloudRequest, global::Viam.Component.Camera.V1.GetPointCloudResponse>(
@@ -126,6 +106,14 @@ namespace Viam.Component.Camera.V1 {
         __Marshaller_viam_common_v1_DoCommandResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse> __Method_GetStatus = new grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetStatus",
+        __Marshaller_viam_common_v1_GetStatusRequest,
+        __Marshaller_viam_common_v1_GetStatusResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Common.V1.GetGeometriesRequest, global::Viam.Common.V1.GetGeometriesResponse> __Method_GetGeometries = new grpc::Method<global::Viam.Common.V1.GetGeometriesRequest, global::Viam.Common.V1.GetGeometriesResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -143,34 +131,8 @@ namespace Viam.Component.Camera.V1 {
     [grpc::BindServiceMethod(typeof(CameraService), "BindService")]
     public abstract partial class CameraServiceBase
     {
-      /// <summary>
-      /// GetImage returns a frame from a camera of the underlying robot. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request received from the client.</param>
-      /// <param name="context">The context of the server-side call handler being invoked.</param>
-      /// <returns>The response to send back to the client (wrapped by a task).</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Viam.Component.Camera.V1.GetImageResponse> GetImage(global::Viam.Component.Camera.V1.GetImageRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Component.Camera.V1.GetImagesResponse> GetImages(global::Viam.Component.Camera.V1.GetImagesRequest request, grpc::ServerCallContext context)
-      {
-        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
-      }
-
-      /// <summary>
-      /// RenderFrame renders a frame from a camera of the underlying robot to an HTTP response. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request received from the client.</param>
-      /// <param name="context">The context of the server-side call handler being invoked.</param>
-      /// <returns>The response to send back to the client (wrapped by a task).</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::System.Threading.Tasks.Task<global::Google.Api.HttpBody> RenderFrame(global::Viam.Component.Camera.V1.RenderFrameRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -189,7 +151,7 @@ namespace Viam.Component.Camera.V1 {
       }
 
       /// <summary>
-      /// GetProperties returns the camera intrinsic parameters and camera distortion parameters from a camera of the underlying robot, if available.
+      /// GetProperties returns the camera intrinsic parameters, camera distortion parameters, and extrinsic parameters from a camera of the underlying robot, if available.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -208,6 +170,18 @@ namespace Viam.Component.Camera.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.DoCommandResponse> DoCommand(global::Viam.Common.V1.DoCommandRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -253,58 +227,6 @@ namespace Viam.Component.Camera.V1 {
       {
       }
 
-      /// <summary>
-      /// GetImage returns a frame from a camera of the underlying robot. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Component.Camera.V1.GetImageResponse GetImage(global::Viam.Component.Camera.V1.GetImageRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return GetImage(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// GetImage returns a frame from a camera of the underlying robot. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Viam.Component.Camera.V1.GetImageResponse GetImage(global::Viam.Component.Camera.V1.GetImageRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_GetImage, null, options, request);
-      }
-      /// <summary>
-      /// GetImage returns a frame from a camera of the underlying robot. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Component.Camera.V1.GetImageResponse> GetImageAsync(global::Viam.Component.Camera.V1.GetImageRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return GetImageAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// GetImage returns a frame from a camera of the underlying robot. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Viam.Component.Camera.V1.GetImageResponse> GetImageAsync(global::Viam.Component.Camera.V1.GetImageRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_GetImage, null, options, request);
-      }
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::Viam.Component.Camera.V1.GetImagesResponse GetImages(global::Viam.Component.Camera.V1.GetImagesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
@@ -324,58 +246,6 @@ namespace Viam.Component.Camera.V1 {
       public virtual grpc::AsyncUnaryCall<global::Viam.Component.Camera.V1.GetImagesResponse> GetImagesAsync(global::Viam.Component.Camera.V1.GetImagesRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_GetImages, null, options, request);
-      }
-      /// <summary>
-      /// RenderFrame renders a frame from a camera of the underlying robot to an HTTP response. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Api.HttpBody RenderFrame(global::Viam.Component.Camera.V1.RenderFrameRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return RenderFrame(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// RenderFrame renders a frame from a camera of the underlying robot to an HTTP response. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The response received from the server.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual global::Google.Api.HttpBody RenderFrame(global::Viam.Component.Camera.V1.RenderFrameRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.BlockingUnaryCall(__Method_RenderFrame, null, options, request);
-      }
-      /// <summary>
-      /// RenderFrame renders a frame from a camera of the underlying robot to an HTTP response. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
-      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
-      /// <param name="cancellationToken">An optional token for canceling the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Api.HttpBody> RenderFrameAsync(global::Viam.Component.Camera.V1.RenderFrameRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
-      {
-        return RenderFrameAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
-      }
-      /// <summary>
-      /// RenderFrame renders a frame from a camera of the underlying robot to an HTTP response. A specific MIME type
-      /// can be requested but may not necessarily be the same one returned.
-      /// </summary>
-      /// <param name="request">The request to send to the server.</param>
-      /// <param name="options">The options for the call.</param>
-      /// <returns>The call object.</returns>
-      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
-      public virtual grpc::AsyncUnaryCall<global::Google.Api.HttpBody> RenderFrameAsync(global::Viam.Component.Camera.V1.RenderFrameRequest request, grpc::CallOptions options)
-      {
-        return CallInvoker.AsyncUnaryCall(__Method_RenderFrame, null, options, request);
       }
       /// <summary>
       /// GetPointCloud returns a point cloud from a camera of the underlying robot. A specific MIME type
@@ -430,7 +300,7 @@ namespace Viam.Component.Camera.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetPointCloud, null, options, request);
       }
       /// <summary>
-      /// GetProperties returns the camera intrinsic parameters and camera distortion parameters from a camera of the underlying robot, if available.
+      /// GetProperties returns the camera intrinsic parameters, camera distortion parameters, and extrinsic parameters from a camera of the underlying robot, if available.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -443,7 +313,7 @@ namespace Viam.Component.Camera.V1 {
         return GetProperties(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetProperties returns the camera intrinsic parameters and camera distortion parameters from a camera of the underlying robot, if available.
+      /// GetProperties returns the camera intrinsic parameters, camera distortion parameters, and extrinsic parameters from a camera of the underlying robot, if available.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -454,7 +324,7 @@ namespace Viam.Component.Camera.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetProperties, null, options, request);
       }
       /// <summary>
-      /// GetProperties returns the camera intrinsic parameters and camera distortion parameters from a camera of the underlying robot, if available.
+      /// GetProperties returns the camera intrinsic parameters, camera distortion parameters, and extrinsic parameters from a camera of the underlying robot, if available.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -467,7 +337,7 @@ namespace Viam.Component.Camera.V1 {
         return GetPropertiesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetProperties returns the camera intrinsic parameters and camera distortion parameters from a camera of the underlying robot, if available.
+      /// GetProperties returns the camera intrinsic parameters, camera distortion parameters, and extrinsic parameters from a camera of the underlying robot, if available.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -524,6 +394,54 @@ namespace Viam.Component.Camera.V1 {
       public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.DoCommandResponse> DoCommandAsync(global::Viam.Common.V1.DoCommandRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_DoCommand, null, options, request);
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatus(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatusAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetStatus, null, options, request);
       }
       /// <summary>
       /// GetGeometries returns the geometries of the component in their current configuration
@@ -587,12 +505,11 @@ namespace Viam.Component.Camera.V1 {
     public static grpc::ServerServiceDefinition BindService(CameraServiceBase serviceImpl)
     {
       return grpc::ServerServiceDefinition.CreateBuilder()
-          .AddMethod(__Method_GetImage, serviceImpl.GetImage)
           .AddMethod(__Method_GetImages, serviceImpl.GetImages)
-          .AddMethod(__Method_RenderFrame, serviceImpl.RenderFrame)
           .AddMethod(__Method_GetPointCloud, serviceImpl.GetPointCloud)
           .AddMethod(__Method_GetProperties, serviceImpl.GetProperties)
           .AddMethod(__Method_DoCommand, serviceImpl.DoCommand)
+          .AddMethod(__Method_GetStatus, serviceImpl.GetStatus)
           .AddMethod(__Method_GetGeometries, serviceImpl.GetGeometries).Build();
     }
 
@@ -603,12 +520,11 @@ namespace Viam.Component.Camera.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     public static void BindService(grpc::ServiceBinderBase serviceBinder, CameraServiceBase serviceImpl)
     {
-      serviceBinder.AddMethod(__Method_GetImage, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Camera.V1.GetImageRequest, global::Viam.Component.Camera.V1.GetImageResponse>(serviceImpl.GetImage));
       serviceBinder.AddMethod(__Method_GetImages, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Camera.V1.GetImagesRequest, global::Viam.Component.Camera.V1.GetImagesResponse>(serviceImpl.GetImages));
-      serviceBinder.AddMethod(__Method_RenderFrame, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Camera.V1.RenderFrameRequest, global::Google.Api.HttpBody>(serviceImpl.RenderFrame));
       serviceBinder.AddMethod(__Method_GetPointCloud, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Camera.V1.GetPointCloudRequest, global::Viam.Component.Camera.V1.GetPointCloudResponse>(serviceImpl.GetPointCloud));
       serviceBinder.AddMethod(__Method_GetProperties, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Camera.V1.GetPropertiesRequest, global::Viam.Component.Camera.V1.GetPropertiesResponse>(serviceImpl.GetProperties));
       serviceBinder.AddMethod(__Method_DoCommand, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(serviceImpl.DoCommand));
+      serviceBinder.AddMethod(__Method_GetStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(serviceImpl.GetStatus));
       serviceBinder.AddMethod(__Method_GetGeometries, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.GetGeometriesRequest, global::Viam.Common.V1.GetGeometriesResponse>(serviceImpl.GetGeometries));
     }
 

@@ -44,7 +44,7 @@ namespace Viam.Component.Encoder.V1 {
             "dXBwb3J0ZWQYAiABKAhSFWFuZ2xlRGVncmVlc1N1cHBvcnRlZCptCgxQb3Np",
             "dGlvblR5cGUSHQoZUE9TSVRJT05fVFlQRV9VTlNQRUNJRklFRBAAEh0KGVBP",
             "U0lUSU9OX1RZUEVfVElDS1NfQ09VTlQQARIfChtQT1NJVElPTl9UWVBFX0FO",
-            "R0xFX0RFR1JFRVMQAjLHBgoORW5jb2RlclNlcnZpY2USqAEKC0dldFBvc2l0",
+            "R0xFX0RFR1JFRVMQAjLUBwoORW5jb2RlclNlcnZpY2USqAEKC0dldFBvc2l0",
             "aW9uEi0udmlhbS5jb21wb25lbnQuZW5jb2Rlci52MS5HZXRQb3NpdGlvblJl",
             "cXVlc3QaLi52aWFtLmNvbXBvbmVudC5lbmNvZGVyLnYxLkdldFBvc2l0aW9u",
             "UmVzcG9uc2UiOoLT5JMCNBIyL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9lbmNv",
@@ -59,16 +59,19 @@ namespace Viam.Component.Encoder.V1 {
             "e25hbWV9L2dldF9wcm9wZXJ0aWVzEooBCglEb0NvbW1hbmQSIC52aWFtLmNv",
             "bW1vbi52MS5Eb0NvbW1hbmRSZXF1ZXN0GiEudmlhbS5jb21tb24udjEuRG9D",
             "b21tYW5kUmVzcG9uc2UiOILT5JMCMiIwL3ZpYW0vYXBpL3YxL2NvbXBvbmVu",
-            "dC9lbmNvZGVyL3tuYW1lfS9kb19jb21tYW5kEpYBCg1HZXRHZW9tZXRyaWVz",
-            "EiQudmlhbS5jb21tb24udjEuR2V0R2VvbWV0cmllc1JlcXVlc3QaJS52aWFt",
-            "LmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVzcG9uc2UiOILT5JMCMhIwL3Zp",
-            "YW0vYXBpL3YxL2NvbXBvbmVudC9lbmNvZGVyL3tuYW1lfS9nZW9tZXRyaWVz",
-            "QtoBCh1jb20udmlhbS5jb21wb25lbnQuZW5jb2Rlci52MUIMRW5jb2RlclBy",
-            "b3RvUAFaJGdvLnZpYW0uY29tL2FwaS9jb21wb25lbnQvZW5jb2Rlci92MaIC",
-            "A1ZDRaoCGVZpYW0uQ29tcG9uZW50LkVuY29kZXIuVjHKAhlWaWFtXENvbXBv",
-            "bmVudFxFbmNvZGVyXFYx4gIlVmlhbVxDb21wb25lbnRcRW5jb2RlclxWMVxH",
-            "UEJNZXRhZGF0YeoCHFZpYW06OkNvbXBvbmVudDo6RW5jb2Rlcjo6VjFiBnBy",
-            "b3RvMw=="));
+            "dC9lbmNvZGVyL3tuYW1lfS9kb19jb21tYW5kEooBCglHZXRTdGF0dXMSIC52",
+            "aWFtLmNvbW1vbi52MS5HZXRTdGF0dXNSZXF1ZXN0GiEudmlhbS5jb21tb24u",
+            "djEuR2V0U3RhdHVzUmVzcG9uc2UiOILT5JMCMhIwL3ZpYW0vYXBpL3YxL2Nv",
+            "bXBvbmVudC9lbmNvZGVyL3tuYW1lfS9nZXRfc3RhdHVzEpYBCg1HZXRHZW9t",
+            "ZXRyaWVzEiQudmlhbS5jb21tb24udjEuR2V0R2VvbWV0cmllc1JlcXVlc3Qa",
+            "JS52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVzcG9uc2UiOILT5JMC",
+            "MhIwL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9lbmNvZGVyL3tuYW1lfS9nZW9t",
+            "ZXRyaWVzQtoBCh1jb20udmlhbS5jb21wb25lbnQuZW5jb2Rlci52MUIMRW5j",
+            "b2RlclByb3RvUAFaJGdvLnZpYW0uY29tL2FwaS9jb21wb25lbnQvZW5jb2Rl",
+            "ci92MaICA1ZDRaoCGVZpYW0uQ29tcG9uZW50LkVuY29kZXIuVjHKAhlWaWFt",
+            "XENvbXBvbmVudFxFbmNvZGVyXFYx4gIlVmlhbVxDb21wb25lbnRcRW5jb2Rl",
+            "clxWMVxHUEJNZXRhZGF0YeoCHFZpYW06OkNvbXBvbmVudDo6RW5jb2Rlcjo6",
+            "VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.Component.Encoder.V1.PositionType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -86,15 +89,19 @@ namespace Viam.Component.Encoder.V1 {
   #region Enums
   public enum PositionType {
     [pbr::OriginalName("POSITION_TYPE_UNSPECIFIED")] Unspecified = 0,
-    /// <summary>
-    /// Return type for relative encoders that report
-    /// how far they've gone from a start position
-    /// </summary>
+    /**
+     * <summary>
+     *  Return type for relative encoders that report
+     *  how far they've gone from a start position
+     * </summary>
+     */
     [pbr::OriginalName("POSITION_TYPE_TICKS_COUNT")] TicksCount = 1,
-    /// <summary>
-    /// Return type for absolute encoders that report
-    /// their position in degrees along the radial axis
-    /// </summary>
+    /**
+     * <summary>
+     *  Return type for absolute encoders that report
+     *  their position in degrees along the radial axis
+     * </summary>
+     */
     [pbr::OriginalName("POSITION_TYPE_ANGLE_DEGREES")] AngleDegrees = 2,
   }
 
@@ -153,9 +160,11 @@ namespace Viam.Component.Encoder.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of encoder
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of encoder
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -170,13 +179,15 @@ namespace Viam.Component.Encoder.V1 {
     private readonly static global::Viam.Component.Encoder.V1.PositionType PositionTypeDefaultValue = global::Viam.Component.Encoder.V1.PositionType.Unspecified;
 
     private global::Viam.Component.Encoder.V1.PositionType positionType_;
-    /// <summary>
-    /// If supplied, the response will return the specified
-    /// position type. If the driver does not implement
-    /// the requested type, this call will return an error.
-    /// If position type is not specified, the response
-    /// will return a default according to the driver.
-    /// </summary>
+    /**
+     * <summary>
+     *  If supplied, the response will return the specified
+     *  position type. If the driver does not implement
+     *  the requested type, this call will return an error.
+     *  If position type is not specified, the response
+     *  will return a default according to the driver.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Component.Encoder.V1.PositionType PositionType {
@@ -202,9 +213,11 @@ namespace Viam.Component.Encoder.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -696,9 +709,11 @@ namespace Viam.Component.Encoder.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of an encoder
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of an encoder
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -711,9 +726,11 @@ namespace Viam.Component.Encoder.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1107,9 +1124,11 @@ namespace Viam.Component.Encoder.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the encoder
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the encoder
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1122,9 +1141,11 @@ namespace Viam.Component.Encoder.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {

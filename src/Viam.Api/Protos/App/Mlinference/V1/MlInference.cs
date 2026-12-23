@@ -107,11 +107,13 @@ namespace Viam.App.Mlinference.V1 {
     /// <summary>Field number for the "registry_item_id" field.</summary>
     public const int RegistryItemIdFieldNumber = 1;
     private string registryItemId_ = "";
-    /// <summary>
-    /// The model framework and model type are inferred from the ML model registry item;
-    /// For valid model types (classification, detections) we will return the formatted
-    /// labels or annotations from the associated inference outputs.
-    /// </summary>
+    /**
+     * <summary>
+     *  The model framework and model type are inferred from the ML model registry item;
+     *  For valid model types (classification, detections) we will return the formatted
+     *  labels or annotations from the associated inference outputs.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string RegistryItemId {

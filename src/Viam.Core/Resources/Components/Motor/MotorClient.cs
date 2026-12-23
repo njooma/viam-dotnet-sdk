@@ -13,6 +13,7 @@ using Viam.Core.Logging;
 using Viam.Core.Utils;
 using Viam.Api;
 using Viam.Api.Resources;
+using GetPropertiesRequest = Viam.Component.Motor.V1.GetPropertiesRequest;
 
 namespace Viam.Core.Resources.Components.Motor
 {

@@ -64,7 +64,7 @@ namespace Viam.App.Datapipelines.V1 {
             "c3REYXRhUGlwZWxpbmVSdW5zUmVzcG9uc2USHwoLcGlwZWxpbmVfaWQYASAB",
             "KAlSCnBpcGVsaW5lSWQSPgoEcnVucxgCIAMoCzIqLnZpYW0uYXBwLmRhdGFw",
             "aXBlbGluZXMudjEuRGF0YVBpcGVsaW5lUnVuUgRydW5zEiYKD25leHRfcGFn",
-            "ZV90b2tlbhgDIAEoCVINbmV4dFBhZ2VUb2tlbiKGAwoPRGF0YVBpcGVsaW5l",
+            "ZV90b2tlbhgDIAEoCVINbmV4dFBhZ2VUb2tlbiLZAwoPRGF0YVBpcGVsaW5l",
             "UnVuEg4KAmlkGAEgASgJUgJpZBI5CgpzdGFydF90aW1lGAIgASgLMhouZ29v",
             "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcFIJc3RhcnRUaW1lEjUKCGVuZF90aW1l",
             "GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFIHZW5kVGltZRJC",
@@ -73,41 +73,43 @@ namespace Viam.App.Datapipelines.V1 {
             "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wUgtkYXRhRW5kVGltZRJICgZz",
             "dGF0dXMYBiABKA4yMC52aWFtLmFwcC5kYXRhcGlwZWxpbmVzLnYxLkRhdGFQ",
             "aXBlbGluZVJ1blN0YXR1c1IGc3RhdHVzEiMKDWVycm9yX21lc3NhZ2UYByAB",
-            "KAlSDGVycm9yTWVzc2FnZSrcAQoVRGF0YVBpcGVsaW5lUnVuU3RhdHVzEigK",
-            "JERBVEFfUElQRUxJTkVfUlVOX1NUQVRVU19VTlNQRUNJRklFRBAAEiYKIkRB",
-            "VEFfUElQRUxJTkVfUlVOX1NUQVRVU19TQ0hFRFVMRUQQARIkCiBEQVRBX1BJ",
-            "UEVMSU5FX1JVTl9TVEFUVVNfU1RBUlRFRBACEiYKIkRBVEFfUElQRUxJTkVf",
-            "UlVOX1NUQVRVU19DT01QTEVURUQQAxIjCh9EQVRBX1BJUEVMSU5FX1JVTl9T",
-            "VEFUVVNfRkFJTEVEEAQysQgKFERhdGFQaXBlbGluZXNTZXJ2aWNlEngKD0dl",
-            "dERhdGFQaXBlbGluZRIxLnZpYW0uYXBwLmRhdGFwaXBlbGluZXMudjEuR2V0",
-            "RGF0YVBpcGVsaW5lUmVxdWVzdBoyLnZpYW0uYXBwLmRhdGFwaXBlbGluZXMu",
-            "djEuR2V0RGF0YVBpcGVsaW5lUmVzcG9uc2USfgoRTGlzdERhdGFQaXBlbGlu",
-            "ZXMSMy52aWFtLmFwcC5kYXRhcGlwZWxpbmVzLnYxLkxpc3REYXRhUGlwZWxp",
-            "bmVzUmVxdWVzdBo0LnZpYW0uYXBwLmRhdGFwaXBlbGluZXMudjEuTGlzdERh",
-            "dGFQaXBlbGluZXNSZXNwb25zZRKBAQoSQ3JlYXRlRGF0YVBpcGVsaW5lEjQu",
-            "dmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5DcmVhdGVEYXRhUGlwZWxpbmVS",
-            "ZXF1ZXN0GjUudmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5DcmVhdGVEYXRh",
-            "UGlwZWxpbmVSZXNwb25zZRKBAQoSUmVuYW1lRGF0YVBpcGVsaW5lEjQudmlh",
-            "bS5hcHAuZGF0YXBpcGVsaW5lcy52MS5SZW5hbWVEYXRhUGlwZWxpbmVSZXF1",
-            "ZXN0GjUudmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5SZW5hbWVEYXRhUGlw",
-            "ZWxpbmVSZXNwb25zZRKBAQoSRGVsZXRlRGF0YVBpcGVsaW5lEjQudmlhbS5h",
-            "cHAuZGF0YXBpcGVsaW5lcy52MS5EZWxldGVEYXRhUGlwZWxpbmVSZXF1ZXN0",
-            "GjUudmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5EZWxldGVEYXRhUGlwZWxp",
-            "bmVSZXNwb25zZRKBAQoSRW5hYmxlRGF0YVBpcGVsaW5lEjQudmlhbS5hcHAu",
-            "ZGF0YXBpcGVsaW5lcy52MS5FbmFibGVEYXRhUGlwZWxpbmVSZXF1ZXN0GjUu",
-            "dmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5FbmFibGVEYXRhUGlwZWxpbmVS",
-            "ZXNwb25zZRKEAQoTRGlzYWJsZURhdGFQaXBlbGluZRI1LnZpYW0uYXBwLmRh",
-            "dGFwaXBlbGluZXMudjEuRGlzYWJsZURhdGFQaXBlbGluZVJlcXVlc3QaNi52",
-            "aWFtLmFwcC5kYXRhcGlwZWxpbmVzLnYxLkRpc2FibGVEYXRhUGlwZWxpbmVS",
-            "ZXNwb25zZRKHAQoUTGlzdERhdGFQaXBlbGluZVJ1bnMSNi52aWFtLmFwcC5k",
-            "YXRhcGlwZWxpbmVzLnYxLkxpc3REYXRhUGlwZWxpbmVSdW5zUmVxdWVzdBo3",
-            "LnZpYW0uYXBwLmRhdGFwaXBlbGluZXMudjEuTGlzdERhdGFQaXBlbGluZVJ1",
-            "bnNSZXNwb25zZULgAQodY29tLnZpYW0uYXBwLmRhdGFwaXBlbGluZXMudjFC",
-            "EkRhdGFQaXBlbGluZXNQcm90b1ABWiRnby52aWFtLmNvbS9hcGkvYXBwL2Rh",
-            "dGFwaXBlbGluZXMvdjGiAgNWQUSqAhlWaWFtLkFwcC5EYXRhcGlwZWxpbmVz",
-            "LlYxygIZVmlhbVxBcHBcRGF0YXBpcGVsaW5lc1xWMeICJVZpYW1cQXBwXERh",
-            "dGFwaXBlbGluZXNcVjFcR1BCTWV0YWRhdGHqAhxWaWFtOjpBcHA6OkRhdGFw",
-            "aXBlbGluZXM6OlYxYgZwcm90bzM="));
+            "KAlSDGVycm9yTWVzc2FnZRJRChBkYXRhX3NvdXJjZV90eXBlGAggASgOMicu",
+            "dmlhbS5hcHAuZGF0YS52MS5UYWJ1bGFyRGF0YVNvdXJjZVR5cGVSDmRhdGFT",
+            "b3VyY2VUeXBlKtwBChVEYXRhUGlwZWxpbmVSdW5TdGF0dXMSKAokREFUQV9Q",
+            "SVBFTElORV9SVU5fU1RBVFVTX1VOU1BFQ0lGSUVEEAASJgoiREFUQV9QSVBF",
+            "TElORV9SVU5fU1RBVFVTX1NDSEVEVUxFRBABEiQKIERBVEFfUElQRUxJTkVf",
+            "UlVOX1NUQVRVU19TVEFSVEVEEAISJgoiREFUQV9QSVBFTElORV9SVU5fU1RB",
+            "VFVTX0NPTVBMRVRFRBADEiMKH0RBVEFfUElQRUxJTkVfUlVOX1NUQVRVU19G",
+            "QUlMRUQQBDKxCAoURGF0YVBpcGVsaW5lc1NlcnZpY2USeAoPR2V0RGF0YVBp",
+            "cGVsaW5lEjEudmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5HZXREYXRhUGlw",
+            "ZWxpbmVSZXF1ZXN0GjIudmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5HZXRE",
+            "YXRhUGlwZWxpbmVSZXNwb25zZRJ+ChFMaXN0RGF0YVBpcGVsaW5lcxIzLnZp",
+            "YW0uYXBwLmRhdGFwaXBlbGluZXMudjEuTGlzdERhdGFQaXBlbGluZXNSZXF1",
+            "ZXN0GjQudmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MS5MaXN0RGF0YVBpcGVs",
+            "aW5lc1Jlc3BvbnNlEoEBChJDcmVhdGVEYXRhUGlwZWxpbmUSNC52aWFtLmFw",
+            "cC5kYXRhcGlwZWxpbmVzLnYxLkNyZWF0ZURhdGFQaXBlbGluZVJlcXVlc3Qa",
+            "NS52aWFtLmFwcC5kYXRhcGlwZWxpbmVzLnYxLkNyZWF0ZURhdGFQaXBlbGlu",
+            "ZVJlc3BvbnNlEoEBChJSZW5hbWVEYXRhUGlwZWxpbmUSNC52aWFtLmFwcC5k",
+            "YXRhcGlwZWxpbmVzLnYxLlJlbmFtZURhdGFQaXBlbGluZVJlcXVlc3QaNS52",
+            "aWFtLmFwcC5kYXRhcGlwZWxpbmVzLnYxLlJlbmFtZURhdGFQaXBlbGluZVJl",
+            "c3BvbnNlEoEBChJEZWxldGVEYXRhUGlwZWxpbmUSNC52aWFtLmFwcC5kYXRh",
+            "cGlwZWxpbmVzLnYxLkRlbGV0ZURhdGFQaXBlbGluZVJlcXVlc3QaNS52aWFt",
+            "LmFwcC5kYXRhcGlwZWxpbmVzLnYxLkRlbGV0ZURhdGFQaXBlbGluZVJlc3Bv",
+            "bnNlEoEBChJFbmFibGVEYXRhUGlwZWxpbmUSNC52aWFtLmFwcC5kYXRhcGlw",
+            "ZWxpbmVzLnYxLkVuYWJsZURhdGFQaXBlbGluZVJlcXVlc3QaNS52aWFtLmFw",
+            "cC5kYXRhcGlwZWxpbmVzLnYxLkVuYWJsZURhdGFQaXBlbGluZVJlc3BvbnNl",
+            "EoQBChNEaXNhYmxlRGF0YVBpcGVsaW5lEjUudmlhbS5hcHAuZGF0YXBpcGVs",
+            "aW5lcy52MS5EaXNhYmxlRGF0YVBpcGVsaW5lUmVxdWVzdBo2LnZpYW0uYXBw",
+            "LmRhdGFwaXBlbGluZXMudjEuRGlzYWJsZURhdGFQaXBlbGluZVJlc3BvbnNl",
+            "EocBChRMaXN0RGF0YVBpcGVsaW5lUnVucxI2LnZpYW0uYXBwLmRhdGFwaXBl",
+            "bGluZXMudjEuTGlzdERhdGFQaXBlbGluZVJ1bnNSZXF1ZXN0GjcudmlhbS5h",
+            "cHAuZGF0YXBpcGVsaW5lcy52MS5MaXN0RGF0YVBpcGVsaW5lUnVuc1Jlc3Bv",
+            "bnNlQuABCh1jb20udmlhbS5hcHAuZGF0YXBpcGVsaW5lcy52MUISRGF0YVBp",
+            "cGVsaW5lc1Byb3RvUAFaJGdvLnZpYW0uY29tL2FwaS9hcHAvZGF0YXBpcGVs",
+            "aW5lcy92MaICA1ZBRKoCGVZpYW0uQXBwLkRhdGFwaXBlbGluZXMuVjHKAhlW",
+            "aWFtXEFwcFxEYXRhcGlwZWxpbmVzXFYx4gIlVmlhbVxBcHBcRGF0YXBpcGVs",
+            "aW5lc1xWMVxHUEJNZXRhZGF0YeoCHFZpYW06OkFwcDo6RGF0YXBpcGVsaW5l",
+            "czo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.App.Data.V1.DataReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.App.Datapipelines.V1.DataPipelineRunStatus), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -128,7 +130,7 @@ namespace Viam.App.Datapipelines.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datapipelines.V1.DisableDataPipelineResponse), global::Viam.App.Datapipelines.V1.DisableDataPipelineResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datapipelines.V1.ListDataPipelineRunsRequest), global::Viam.App.Datapipelines.V1.ListDataPipelineRunsRequest.Parser, new[]{ "Id", "PageSize", "PageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datapipelines.V1.ListDataPipelineRunsResponse), global::Viam.App.Datapipelines.V1.ListDataPipelineRunsResponse.Parser, new[]{ "PipelineId", "Runs", "NextPageToken" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datapipelines.V1.DataPipelineRun), global::Viam.App.Datapipelines.V1.DataPipelineRun.Parser, new[]{ "Id", "StartTime", "EndTime", "DataStartTime", "DataEndTime", "Status", "ErrorMessage" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Datapipelines.V1.DataPipelineRun), global::Viam.App.Datapipelines.V1.DataPipelineRun.Parser, new[]{ "Id", "StartTime", "EndTime", "DataStartTime", "DataEndTime", "Status", "ErrorMessage", "DataSourceType" }, null, null, null, null)
           }));
     }
     #endregion
@@ -216,9 +218,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "organization_id" field.</summary>
     public const int OrganizationIdFieldNumber = 2;
     private string organizationId_ = "";
-    /// <summary>
-    /// The associated Viam organization ID.
-    /// </summary>
+    /**
+     * <summary>
+     *  The associated Viam organization ID.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OrganizationId {
@@ -231,9 +235,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 3;
     private string name_ = "";
-    /// <summary>
-    /// A unique identifier at the org level.
-    /// </summary>
+    /**
+     * <summary>
+     *  A unique identifier at the org level.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -248,10 +254,12 @@ namespace Viam.App.Datapipelines.V1 {
     private static readonly pb::FieldCodec<pb::ByteString> _repeated_mqlBinary_codec
         = pb::FieldCodec.ForBytes(34);
     private readonly pbc::RepeatedField<pb::ByteString> mqlBinary_ = new pbc::RepeatedField<pb::ByteString>();
-    /// <summary>
-    /// A MongoDB aggregation pipeline as a list of BSON documents, where
-    /// each document is one stage in the pipeline.
-    /// </summary>
+    /**
+     * <summary>
+     *  A MongoDB aggregation pipeline as a list of BSON documents, where
+     *  each document is one stage in the pipeline.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<pb::ByteString> MqlBinary {
@@ -261,10 +269,12 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "schedule" field.</summary>
     public const int ScheduleFieldNumber = 5;
     private string schedule_ = "";
-    /// <summary>
-    /// A cron expression representing the expected execution schedule in UTC (note this also
-    /// defines the input time window; an hourly schedule would process 1 hour of data at a time).
-    /// </summary>
+    /**
+     * <summary>
+     *  A cron expression representing the expected execution schedule in UTC (note this also
+     *  defines the input time window; an hourly schedule would process 1 hour of data at a time).
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Schedule {
@@ -277,9 +287,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "enabled" field.</summary>
     public const int EnabledFieldNumber = 6;
     private bool enabled_;
-    /// <summary>
-    /// Whether or not the pipeline is enabled.
-    /// </summary>
+    /**
+     * <summary>
+     *  Whether or not the pipeline is enabled.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool Enabled {
@@ -292,9 +304,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "created_on" field.</summary>
     public const int CreatedOnFieldNumber = 7;
     private global::Google.Protobuf.WellKnownTypes.Timestamp createdOn_;
-    /// <summary>
-    /// The time the pipeline was created.
-    /// </summary>
+    /**
+     * <summary>
+     *  The time the pipeline was created.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp CreatedOn {
@@ -307,9 +321,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "updated_at" field.</summary>
     public const int UpdatedAtFieldNumber = 8;
     private global::Google.Protobuf.WellKnownTypes.Timestamp updatedAt_;
-    /// <summary>
-    /// The time the pipeline was last updated.
-    /// </summary>
+    /**
+     * <summary>
+     *  The time the pipeline was last updated.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp UpdatedAt {
@@ -324,9 +340,11 @@ namespace Viam.App.Datapipelines.V1 {
     private readonly static global::Viam.App.Data.V1.TabularDataSourceType DataSourceTypeDefaultValue = global::Viam.App.Data.V1.TabularDataSourceType.Unspecified;
 
     private global::Viam.App.Data.V1.TabularDataSourceType dataSourceType_;
-    /// <summary>
-    /// The type of data source for the pipeline. If not specified, default is standard data storage.
-    /// </summary>
+    /**
+     * <summary>
+     *  The type of data source for the pipeline. If not specified, default is standard data storage.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Data.V1.TabularDataSourceType DataSourceType {
@@ -738,9 +756,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the data pipeline to retrieve.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the data pipeline to retrieve.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -1146,9 +1166,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "organization_id" field.</summary>
     public const int OrganizationIdFieldNumber = 1;
     private string organizationId_ = "";
-    /// <summary>
-    /// The associated Viam organization ID.
-    /// </summary>
+    /**
+     * <summary>
+     *  The associated Viam organization ID.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OrganizationId {
@@ -1541,9 +1563,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "organization_id" field.</summary>
     public const int OrganizationIdFieldNumber = 1;
     private string organizationId_ = "";
-    /// <summary>
-    /// The associated Viam organization ID.
-    /// </summary>
+    /**
+     * <summary>
+     *  The associated Viam organization ID.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OrganizationId {
@@ -1556,9 +1580,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 2;
     private string name_ = "";
-    /// <summary>
-    /// A unique identifier at the org level.
-    /// </summary>
+    /**
+     * <summary>
+     *  A unique identifier at the org level.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1573,10 +1599,12 @@ namespace Viam.App.Datapipelines.V1 {
     private static readonly pb::FieldCodec<pb::ByteString> _repeated_mqlBinary_codec
         = pb::FieldCodec.ForBytes(26);
     private readonly pbc::RepeatedField<pb::ByteString> mqlBinary_ = new pbc::RepeatedField<pb::ByteString>();
-    /// <summary>
-    /// A MongoDB aggregation pipeline as a list of BSON documents, where
-    /// each document is one stage in the pipeline.
-    /// </summary>
+    /**
+     * <summary>
+     *  A MongoDB aggregation pipeline as a list of BSON documents, where
+     *  each document is one stage in the pipeline.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<pb::ByteString> MqlBinary {
@@ -1586,10 +1614,12 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "schedule" field.</summary>
     public const int ScheduleFieldNumber = 4;
     private string schedule_ = "";
-    /// <summary>
-    /// A cron expression representing the expected execution schedule in UTC (note this also
-    /// defines the input time window; an hourly schedule would process 1 hour of data at a time).
-    /// </summary>
+    /**
+     * <summary>
+     *  A cron expression representing the expected execution schedule in UTC (note this also
+     *  defines the input time window; an hourly schedule would process 1 hour of data at a time).
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Schedule {
@@ -1604,9 +1634,11 @@ namespace Viam.App.Datapipelines.V1 {
     private readonly static bool EnableBackfillDefaultValue = false;
 
     private bool enableBackfill_;
-    /// <summary>
-    /// When true, pipeline runs will be scheduled for the organization's past data.
-    /// </summary>
+    /**
+     * <summary>
+     *  When true, pipeline runs will be scheduled for the organization's past data.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool EnableBackfill {
@@ -1634,9 +1666,11 @@ namespace Viam.App.Datapipelines.V1 {
     private readonly static global::Viam.App.Data.V1.TabularDataSourceType DataSourceTypeDefaultValue = global::Viam.App.Data.V1.TabularDataSourceType.Unspecified;
 
     private global::Viam.App.Data.V1.TabularDataSourceType dataSourceType_;
-    /// <summary>
-    /// The type of data source for the pipeline. If not specified, default is standard data storage.
-    /// </summary>
+    /**
+     * <summary>
+     *  The type of data source for the pipeline. If not specified, default is standard data storage.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Data.V1.TabularDataSourceType DataSourceType {
@@ -1958,9 +1992,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the newly created data pipeline.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the newly created data pipeline.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -2160,9 +2196,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the data pipeline to rename.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the data pipeline to rename.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -2175,9 +2213,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 2;
     private string name_ = "";
-    /// <summary>
-    /// A unique identifier at the organization level.
-    /// </summary>
+    /**
+     * <summary>
+     *  A unique identifier at the organization level.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2561,9 +2601,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the data pipeline to delete.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the data pipeline to delete.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -2923,9 +2965,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the data pipeline to enable.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the data pipeline to enable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -3285,9 +3329,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the data pipeline to disable.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the data pipeline to disable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -3649,9 +3695,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the data pipeline to list runs for.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the data pipeline to list runs for.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -3664,9 +3712,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "page_size" field.</summary>
     public const int PageSizeFieldNumber = 2;
     private uint pageSize_;
-    /// <summary>
-    /// pagination fields
-    /// </summary>
+    /**
+     * <summary>
+     *  pagination fields
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint PageSize {
@@ -3927,9 +3977,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "pipeline_id" field.</summary>
     public const int PipelineIdFieldNumber = 1;
     private string pipelineId_ = "";
-    /// <summary>
-    /// The ID of the data pipeline the runs are for.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the data pipeline the runs are for.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string PipelineId {
@@ -3944,9 +3996,11 @@ namespace Viam.App.Datapipelines.V1 {
     private static readonly pb::FieldCodec<global::Viam.App.Datapipelines.V1.DataPipelineRun> _repeated_runs_codec
         = pb::FieldCodec.ForMessage(18, global::Viam.App.Datapipelines.V1.DataPipelineRun.Parser);
     private readonly pbc::RepeatedField<global::Viam.App.Datapipelines.V1.DataPipelineRun> runs_ = new pbc::RepeatedField<global::Viam.App.Datapipelines.V1.DataPipelineRun>();
-    /// <summary>
-    /// The runs that were run.
-    /// </summary>
+    /**
+     * <summary>
+     *  The runs that were run.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.App.Datapipelines.V1.DataPipelineRun> Runs {
@@ -3956,9 +4010,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "next_page_token" field.</summary>
     public const int NextPageTokenFieldNumber = 3;
     private string nextPageToken_ = "";
-    /// <summary>
-    /// A token to retrieve the next page of results.
-    /// </summary>
+    /**
+     * <summary>
+     *  A token to retrieve the next page of results.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string NextPageToken {
@@ -4189,6 +4245,7 @@ namespace Viam.App.Datapipelines.V1 {
       dataEndTime_ = other.dataEndTime_ != null ? other.dataEndTime_.Clone() : null;
       status_ = other.status_;
       errorMessage_ = other.errorMessage_;
+      dataSourceType_ = other.dataSourceType_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4201,9 +4258,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The ID of the run.
-    /// </summary>
+    /**
+     * <summary>
+     *  The ID of the run.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -4216,9 +4275,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "start_time" field.</summary>
     public const int StartTimeFieldNumber = 2;
     private global::Google.Protobuf.WellKnownTypes.Timestamp startTime_;
-    /// <summary>
-    /// The time the run started.
-    /// </summary>
+    /**
+     * <summary>
+     *  The time the run started.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp StartTime {
@@ -4231,9 +4292,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "end_time" field.</summary>
     public const int EndTimeFieldNumber = 3;
     private global::Google.Protobuf.WellKnownTypes.Timestamp endTime_;
-    /// <summary>
-    /// The time the run ended.
-    /// </summary>
+    /**
+     * <summary>
+     *  The time the run ended.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp EndTime {
@@ -4246,9 +4309,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "data_start_time" field.</summary>
     public const int DataStartTimeFieldNumber = 4;
     private global::Google.Protobuf.WellKnownTypes.Timestamp dataStartTime_;
-    /// <summary>
-    /// The start time of the data that was processed in the run.
-    /// </summary>
+    /**
+     * <summary>
+     *  The start time of the data that was processed in the run.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp DataStartTime {
@@ -4261,9 +4326,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "data_end_time" field.</summary>
     public const int DataEndTimeFieldNumber = 5;
     private global::Google.Protobuf.WellKnownTypes.Timestamp dataEndTime_;
-    /// <summary>
-    /// The end time of the data that was processed in the run.
-    /// </summary>
+    /**
+     * <summary>
+     *  The end time of the data that was processed in the run.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp DataEndTime {
@@ -4276,9 +4343,11 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "status" field.</summary>
     public const int StatusFieldNumber = 6;
     private global::Viam.App.Datapipelines.V1.DataPipelineRunStatus status_ = global::Viam.App.Datapipelines.V1.DataPipelineRunStatus.Unspecified;
-    /// <summary>
-    /// The status of the run.
-    /// </summary>
+    /**
+     * <summary>
+     *  The status of the run.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Datapipelines.V1.DataPipelineRunStatus Status {
@@ -4291,15 +4360,35 @@ namespace Viam.App.Datapipelines.V1 {
     /// <summary>Field number for the "error_message" field.</summary>
     public const int ErrorMessageFieldNumber = 7;
     private string errorMessage_ = "";
-    /// <summary>
-    /// The error message if the run failed.
-    /// </summary>
+    /**
+     * <summary>
+     *  The error message if the run failed.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ErrorMessage {
       get { return errorMessage_; }
       set {
         errorMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "data_source_type" field.</summary>
+    public const int DataSourceTypeFieldNumber = 8;
+    private global::Viam.App.Data.V1.TabularDataSourceType dataSourceType_ = global::Viam.App.Data.V1.TabularDataSourceType.Unspecified;
+    /**
+     * <summary>
+     *  The data source type the run executed against. Runs that predate this field
+     *  report the pipeline's configured data source type.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Data.V1.TabularDataSourceType DataSourceType {
+      get { return dataSourceType_; }
+      set {
+        dataSourceType_ = value;
       }
     }
 
@@ -4325,6 +4414,7 @@ namespace Viam.App.Datapipelines.V1 {
       if (!object.Equals(DataEndTime, other.DataEndTime)) return false;
       if (Status != other.Status) return false;
       if (ErrorMessage != other.ErrorMessage) return false;
+      if (DataSourceType != other.DataSourceType) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4339,6 +4429,7 @@ namespace Viam.App.Datapipelines.V1 {
       if (dataEndTime_ != null) hash ^= DataEndTime.GetHashCode();
       if (Status != global::Viam.App.Datapipelines.V1.DataPipelineRunStatus.Unspecified) hash ^= Status.GetHashCode();
       if (ErrorMessage.Length != 0) hash ^= ErrorMessage.GetHashCode();
+      if (DataSourceType != global::Viam.App.Data.V1.TabularDataSourceType.Unspecified) hash ^= DataSourceType.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4385,6 +4476,10 @@ namespace Viam.App.Datapipelines.V1 {
         output.WriteRawTag(58);
         output.WriteString(ErrorMessage);
       }
+      if (DataSourceType != global::Viam.App.Data.V1.TabularDataSourceType.Unspecified) {
+        output.WriteRawTag(64);
+        output.WriteEnum((int) DataSourceType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4423,6 +4518,10 @@ namespace Viam.App.Datapipelines.V1 {
         output.WriteRawTag(58);
         output.WriteString(ErrorMessage);
       }
+      if (DataSourceType != global::Viam.App.Data.V1.TabularDataSourceType.Unspecified) {
+        output.WriteRawTag(64);
+        output.WriteEnum((int) DataSourceType);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4453,6 +4552,9 @@ namespace Viam.App.Datapipelines.V1 {
       }
       if (ErrorMessage.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ErrorMessage);
+      }
+      if (DataSourceType != global::Viam.App.Data.V1.TabularDataSourceType.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) DataSourceType);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -4498,6 +4600,9 @@ namespace Viam.App.Datapipelines.V1 {
       }
       if (other.ErrorMessage.Length != 0) {
         ErrorMessage = other.ErrorMessage;
+      }
+      if (other.DataSourceType != global::Viam.App.Data.V1.TabularDataSourceType.Unspecified) {
+        DataSourceType = other.DataSourceType;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -4558,6 +4663,10 @@ namespace Viam.App.Datapipelines.V1 {
             ErrorMessage = input.ReadString();
             break;
           }
+          case 64: {
+            DataSourceType = (global::Viam.App.Data.V1.TabularDataSourceType) input.ReadEnum();
+            break;
+          }
         }
       }
     #endif
@@ -4615,6 +4724,10 @@ namespace Viam.App.Datapipelines.V1 {
           }
           case 58: {
             ErrorMessage = input.ReadString();
+            break;
+          }
+          case 64: {
+            DataSourceType = (global::Viam.App.Data.V1.TabularDataSourceType) input.ReadEnum();
             break;
           }
         }

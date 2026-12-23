@@ -72,6 +72,14 @@ namespace Viam.App.Dataset.V1 {
     static readonly grpc::Marshaller<global::Viam.App.Dataset.V1.MergeDatasetsRequest> __Marshaller_viam_app_dataset_v1_MergeDatasetsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Dataset.V1.MergeDatasetsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.Dataset.V1.MergeDatasetsResponse> __Marshaller_viam_app_dataset_v1_MergeDatasetsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Dataset.V1.MergeDatasetsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest> __Marshaller_viam_app_dataset_v1_StartSequenceDatasetExportRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse> __Marshaller_viam_app_dataset_v1_StartSequenceDatasetExportResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest> __Marshaller_viam_app_dataset_v1_GetSequenceDatasetExportRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse> __Marshaller_viam_app_dataset_v1_GetSequenceDatasetExportResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.Dataset.V1.CreateDatasetRequest, global::Viam.App.Dataset.V1.CreateDatasetResponse> __Method_CreateDataset = new grpc::Method<global::Viam.App.Dataset.V1.CreateDatasetRequest, global::Viam.App.Dataset.V1.CreateDatasetResponse>(
@@ -121,6 +129,22 @@ namespace Viam.App.Dataset.V1 {
         __Marshaller_viam_app_dataset_v1_MergeDatasetsRequest,
         __Marshaller_viam_app_dataset_v1_MergeDatasetsResponse);
 
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest, global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse> __Method_StartSequenceDatasetExport = new grpc::Method<global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest, global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "StartSequenceDatasetExport",
+        __Marshaller_viam_app_dataset_v1_StartSequenceDatasetExportRequest,
+        __Marshaller_viam_app_dataset_v1_StartSequenceDatasetExportResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest, global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse> __Method_GetSequenceDatasetExport = new grpc::Method<global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest, global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetSequenceDatasetExport",
+        __Marshaller_viam_app_dataset_v1_GetSequenceDatasetExportRequest,
+        __Marshaller_viam_app_dataset_v1_GetSequenceDatasetExportResponse);
+
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
     {
@@ -168,7 +192,7 @@ namespace Viam.App.Dataset.V1 {
       }
 
       /// <summary>
-      /// ListDatasetsByOrganizationID lists all of the datasets for an organization.
+      /// ListDatasetsByOrganizationID lists all of the datasets for an organization, optionally filtering by DatasetType.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -199,6 +223,30 @@ namespace Viam.App.Dataset.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.Dataset.V1.MergeDatasetsResponse> MergeDatasets(global::Viam.App.Dataset.V1.MergeDatasetsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// StartSequenceDatasetExport kicks off an async export of all data for a sequence dataset.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse> StartSequenceDatasetExport(global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetSequenceDatasetExport returns the current status of an export job.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse> GetSequenceDatasetExport(global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -377,7 +425,7 @@ namespace Viam.App.Dataset.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_RenameDataset, null, options, request);
       }
       /// <summary>
-      /// ListDatasetsByOrganizationID lists all of the datasets for an organization.
+      /// ListDatasetsByOrganizationID lists all of the datasets for an organization, optionally filtering by DatasetType.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -390,7 +438,7 @@ namespace Viam.App.Dataset.V1 {
         return ListDatasetsByOrganizationID(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// ListDatasetsByOrganizationID lists all of the datasets for an organization.
+      /// ListDatasetsByOrganizationID lists all of the datasets for an organization, optionally filtering by DatasetType.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -401,7 +449,7 @@ namespace Viam.App.Dataset.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_ListDatasetsByOrganizationID, null, options, request);
       }
       /// <summary>
-      /// ListDatasetsByOrganizationID lists all of the datasets for an organization.
+      /// ListDatasetsByOrganizationID lists all of the datasets for an organization, optionally filtering by DatasetType.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -414,7 +462,7 @@ namespace Viam.App.Dataset.V1 {
         return ListDatasetsByOrganizationIDAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// ListDatasetsByOrganizationID lists all of the datasets for an organization.
+      /// ListDatasetsByOrganizationID lists all of the datasets for an organization, optionally filtering by DatasetType.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -520,6 +568,102 @@ namespace Viam.App.Dataset.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_MergeDatasets, null, options, request);
       }
+      /// <summary>
+      /// StartSequenceDatasetExport kicks off an async export of all data for a sequence dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse StartSequenceDatasetExport(global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return StartSequenceDatasetExport(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// StartSequenceDatasetExport kicks off an async export of all data for a sequence dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse StartSequenceDatasetExport(global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_StartSequenceDatasetExport, null, options, request);
+      }
+      /// <summary>
+      /// StartSequenceDatasetExport kicks off an async export of all data for a sequence dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse> StartSequenceDatasetExportAsync(global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return StartSequenceDatasetExportAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// StartSequenceDatasetExport kicks off an async export of all data for a sequence dataset.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse> StartSequenceDatasetExportAsync(global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_StartSequenceDatasetExport, null, options, request);
+      }
+      /// <summary>
+      /// GetSequenceDatasetExport returns the current status of an export job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse GetSequenceDatasetExport(global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSequenceDatasetExport(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSequenceDatasetExport returns the current status of an export job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse GetSequenceDatasetExport(global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetSequenceDatasetExport, null, options, request);
+      }
+      /// <summary>
+      /// GetSequenceDatasetExport returns the current status of an export job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse> GetSequenceDatasetExportAsync(global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetSequenceDatasetExportAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetSequenceDatasetExport returns the current status of an export job.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse> GetSequenceDatasetExportAsync(global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetSequenceDatasetExport, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override DatasetServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -539,7 +683,9 @@ namespace Viam.App.Dataset.V1 {
           .AddMethod(__Method_RenameDataset, serviceImpl.RenameDataset)
           .AddMethod(__Method_ListDatasetsByOrganizationID, serviceImpl.ListDatasetsByOrganizationID)
           .AddMethod(__Method_ListDatasetsByIDs, serviceImpl.ListDatasetsByIDs)
-          .AddMethod(__Method_MergeDatasets, serviceImpl.MergeDatasets).Build();
+          .AddMethod(__Method_MergeDatasets, serviceImpl.MergeDatasets)
+          .AddMethod(__Method_StartSequenceDatasetExport, serviceImpl.StartSequenceDatasetExport)
+          .AddMethod(__Method_GetSequenceDatasetExport, serviceImpl.GetSequenceDatasetExport).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -555,6 +701,8 @@ namespace Viam.App.Dataset.V1 {
       serviceBinder.AddMethod(__Method_ListDatasetsByOrganizationID, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDRequest, global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDResponse>(serviceImpl.ListDatasetsByOrganizationID));
       serviceBinder.AddMethod(__Method_ListDatasetsByIDs, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Dataset.V1.ListDatasetsByIDsRequest, global::Viam.App.Dataset.V1.ListDatasetsByIDsResponse>(serviceImpl.ListDatasetsByIDs));
       serviceBinder.AddMethod(__Method_MergeDatasets, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Dataset.V1.MergeDatasetsRequest, global::Viam.App.Dataset.V1.MergeDatasetsResponse>(serviceImpl.MergeDatasets));
+      serviceBinder.AddMethod(__Method_StartSequenceDatasetExport, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest, global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse>(serviceImpl.StartSequenceDatasetExport));
+      serviceBinder.AddMethod(__Method_GetSequenceDatasetExport, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest, global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse>(serviceImpl.GetSequenceDatasetExport));
     }
 
   }

@@ -25,73 +25,163 @@ namespace Viam.App.Dataset.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "ChxhcHAvZGF0YXNldC92MS9kYXRhc2V0LnByb3RvEhN2aWFtLmFwcC5kYXRh",
-            "c2V0LnYxGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvIpUBCgdE",
+            "c2V0LnYxGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvIssBCgdE",
             "YXRhc2V0Eg4KAmlkGAEgASgJUgJpZBISCgRuYW1lGAIgASgJUgRuYW1lEicK",
             "D29yZ2FuaXphdGlvbl9pZBgDIAEoCVIOb3JnYW5pemF0aW9uSWQSPQoMdGlt",
             "ZV9jcmVhdGVkGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFIL",
-            "dGltZUNyZWF0ZWQiUwoUQ3JlYXRlRGF0YXNldFJlcXVlc3QSEgoEbmFtZRgB",
-            "IAEoCVIEbmFtZRInCg9vcmdhbml6YXRpb25faWQYAiABKAlSDm9yZ2FuaXph",
-            "dGlvbklkIicKFUNyZWF0ZURhdGFzZXRSZXNwb25zZRIOCgJpZBgBIAEoCVIC",
-            "aWQiJgoURGVsZXRlRGF0YXNldFJlcXVlc3QSDgoCaWQYASABKAlSAmlkIhcK",
-            "FURlbGV0ZURhdGFzZXRSZXNwb25zZSI6ChRSZW5hbWVEYXRhc2V0UmVxdWVz",
-            "dBIOCgJpZBgBIAEoCVICaWQSEgoEbmFtZRgCIAEoCVIEbmFtZSIXChVSZW5h",
-            "bWVEYXRhc2V0UmVzcG9uc2UiTgojTGlzdERhdGFzZXRzQnlPcmdhbml6YXRp",
-            "b25JRFJlcXVlc3QSJwoPb3JnYW5pemF0aW9uX2lkGAEgASgJUg5vcmdhbml6",
-            "YXRpb25JZCJgCiRMaXN0RGF0YXNldHNCeU9yZ2FuaXphdGlvbklEUmVzcG9u",
-            "c2USOAoIZGF0YXNldHMYASADKAsyHC52aWFtLmFwcC5kYXRhc2V0LnYxLkRh",
-            "dGFzZXRSCGRhdGFzZXRzIiwKGExpc3REYXRhc2V0c0J5SURzUmVxdWVzdBIQ",
-            "CgNpZHMYASADKAlSA2lkcyJVChlMaXN0RGF0YXNldHNCeUlEc1Jlc3BvbnNl",
-            "EjgKCGRhdGFzZXRzGAEgAygLMhwudmlhbS5hcHAuZGF0YXNldC52MS5EYXRh",
-            "c2V0UghkYXRhc2V0cyJ0ChRNZXJnZURhdGFzZXRzUmVxdWVzdBIfCgtkYXRh",
-            "c2V0X2lkcxgBIAMoCVIKZGF0YXNldElkcxISCgRuYW1lGAIgASgJUgRuYW1l",
-            "EicKD29yZ2FuaXphdGlvbl9pZBgDIAEoCVIOb3JnYW5pemF0aW9uSWQiNgoV",
-            "TWVyZ2VEYXRhc2V0c1Jlc3BvbnNlEh0KCmRhdGFzZXRfaWQYASABKAlSCWRh",
-            "dGFzZXRJZDK6BQoORGF0YXNldFNlcnZpY2USZgoNQ3JlYXRlRGF0YXNldBIp",
-            "LnZpYW0uYXBwLmRhdGFzZXQudjEuQ3JlYXRlRGF0YXNldFJlcXVlc3QaKi52",
-            "aWFtLmFwcC5kYXRhc2V0LnYxLkNyZWF0ZURhdGFzZXRSZXNwb25zZRJmCg1E",
-            "ZWxldGVEYXRhc2V0EikudmlhbS5hcHAuZGF0YXNldC52MS5EZWxldGVEYXRh",
-            "c2V0UmVxdWVzdBoqLnZpYW0uYXBwLmRhdGFzZXQudjEuRGVsZXRlRGF0YXNl",
-            "dFJlc3BvbnNlEmYKDVJlbmFtZURhdGFzZXQSKS52aWFtLmFwcC5kYXRhc2V0",
-            "LnYxLlJlbmFtZURhdGFzZXRSZXF1ZXN0GioudmlhbS5hcHAuZGF0YXNldC52",
-            "MS5SZW5hbWVEYXRhc2V0UmVzcG9uc2USkwEKHExpc3REYXRhc2V0c0J5T3Jn",
-            "YW5pemF0aW9uSUQSOC52aWFtLmFwcC5kYXRhc2V0LnYxLkxpc3REYXRhc2V0",
-            "c0J5T3JnYW5pemF0aW9uSURSZXF1ZXN0GjkudmlhbS5hcHAuZGF0YXNldC52",
-            "MS5MaXN0RGF0YXNldHNCeU9yZ2FuaXphdGlvbklEUmVzcG9uc2UScgoRTGlz",
-            "dERhdGFzZXRzQnlJRHMSLS52aWFtLmFwcC5kYXRhc2V0LnYxLkxpc3REYXRh",
-            "c2V0c0J5SURzUmVxdWVzdBouLnZpYW0uYXBwLmRhdGFzZXQudjEuTGlzdERh",
-            "dGFzZXRzQnlJRHNSZXNwb25zZRJmCg1NZXJnZURhdGFzZXRzEikudmlhbS5h",
-            "cHAuZGF0YXNldC52MS5NZXJnZURhdGFzZXRzUmVxdWVzdBoqLnZpYW0uYXBw",
-            "LmRhdGFzZXQudjEuTWVyZ2VEYXRhc2V0c1Jlc3BvbnNlQrYBChdjb20udmlh",
-            "bS5hcHAuZGF0YXNldC52MUIMRGF0YXNldFByb3RvUAFaHmdvLnZpYW0uY29t",
-            "L2FwaS9hcHAvZGF0YXNldC92MaICA1ZBRKoCE1ZpYW0uQXBwLkRhdGFzZXQu",
-            "VjHKAhNWaWFtXEFwcFxEYXRhc2V0XFYx4gIfVmlhbVxBcHBcRGF0YXNldFxW",
-            "MVxHUEJNZXRhZGF0YeoCFlZpYW06OkFwcDo6RGF0YXNldDo6VjFiBnByb3Rv",
-            "Mw=="));
+            "dGltZUNyZWF0ZWQSNAoEdHlwZRgFIAEoDjIgLnZpYW0uYXBwLmRhdGFzZXQu",
+            "djEuRGF0YXNldFR5cGVSBHR5cGUilwEKFENyZWF0ZURhdGFzZXRSZXF1ZXN0",
+            "EhIKBG5hbWUYASABKAlSBG5hbWUSJwoPb3JnYW5pemF0aW9uX2lkGAIgASgJ",
+            "Ug5vcmdhbml6YXRpb25JZBI5CgR0eXBlGAMgASgOMiAudmlhbS5hcHAuZGF0",
+            "YXNldC52MS5EYXRhc2V0VHlwZUgAUgR0eXBliAEBQgcKBV90eXBlIicKFUNy",
+            "ZWF0ZURhdGFzZXRSZXNwb25zZRIOCgJpZBgBIAEoCVICaWQiJgoURGVsZXRl",
+            "RGF0YXNldFJlcXVlc3QSDgoCaWQYASABKAlSAmlkIhcKFURlbGV0ZURhdGFz",
+            "ZXRSZXNwb25zZSI6ChRSZW5hbWVEYXRhc2V0UmVxdWVzdBIOCgJpZBgBIAEo",
+            "CVICaWQSEgoEbmFtZRgCIAEoCVIEbmFtZSIXChVSZW5hbWVEYXRhc2V0UmVz",
+            "cG9uc2UikgEKI0xpc3REYXRhc2V0c0J5T3JnYW5pemF0aW9uSURSZXF1ZXN0",
+            "EicKD29yZ2FuaXphdGlvbl9pZBgBIAEoCVIOb3JnYW5pemF0aW9uSWQSOQoE",
+            "dHlwZRgCIAEoDjIgLnZpYW0uYXBwLmRhdGFzZXQudjEuRGF0YXNldFR5cGVI",
+            "AFIEdHlwZYgBAUIHCgVfdHlwZSJgCiRMaXN0RGF0YXNldHNCeU9yZ2FuaXph",
+            "dGlvbklEUmVzcG9uc2USOAoIZGF0YXNldHMYASADKAsyHC52aWFtLmFwcC5k",
+            "YXRhc2V0LnYxLkRhdGFzZXRSCGRhdGFzZXRzIiwKGExpc3REYXRhc2V0c0J5",
+            "SURzUmVxdWVzdBIQCgNpZHMYASADKAlSA2lkcyJVChlMaXN0RGF0YXNldHNC",
+            "eUlEc1Jlc3BvbnNlEjgKCGRhdGFzZXRzGAEgAygLMhwudmlhbS5hcHAuZGF0",
+            "YXNldC52MS5EYXRhc2V0UghkYXRhc2V0cyJ0ChRNZXJnZURhdGFzZXRzUmVx",
+            "dWVzdBIfCgtkYXRhc2V0X2lkcxgBIAMoCVIKZGF0YXNldElkcxISCgRuYW1l",
+            "GAIgASgJUgRuYW1lEicKD29yZ2FuaXphdGlvbl9pZBgDIAEoCVIOb3JnYW5p",
+            "emF0aW9uSWQiNgoVTWVyZ2VEYXRhc2V0c1Jlc3BvbnNlEh0KCmRhdGFzZXRf",
+            "aWQYASABKAlSCWRhdGFzZXRJZCJCCiFTdGFydFNlcXVlbmNlRGF0YXNldEV4",
+            "cG9ydFJlcXVlc3QSHQoKZGF0YXNldF9pZBgBIAEoCVIJZGF0YXNldElkIjsK",
+            "IlN0YXJ0U2VxdWVuY2VEYXRhc2V0RXhwb3J0UmVzcG9uc2USFQoGam9iX2lk",
+            "GAEgASgJUgVqb2JJZCI4Ch9HZXRTZXF1ZW5jZURhdGFzZXRFeHBvcnRSZXF1",
+            "ZXN0EhUKBmpvYl9pZBgBIAEoCVIFam9iSWQigAMKIEdldFNlcXVlbmNlRGF0",
+            "YXNldEV4cG9ydFJlc3BvbnNlEhUKBmpvYl9pZBgBIAEoCVIFam9iSWQSSAoG",
+            "c3RhdHVzGAIgASgOMjAudmlhbS5hcHAuZGF0YXNldC52MS5TZXF1ZW5jZURh",
+            "dGFzZXRFeHBvcnRTdGF0dXNSBnN0YXR1cxIhCgxkb3dubG9hZF91cmwYAyAB",
+            "KAlSC2Rvd25sb2FkVXJsEjkKCmV4cGlyZXNfYXQYBCABKAsyGi5nb29nbGUu",
+            "cHJvdG9idWYuVGltZXN0YW1wUglleHBpcmVzQXQSIwoNZXJyb3JfbWVzc2Fn",
+            "ZRgFIAEoCVIMZXJyb3JNZXNzYWdlEjkKCmNyZWF0ZWRfYXQYBiABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wUgljcmVhdGVkQXQSPQoMY29tcGxl",
+            "dGVkX2F0GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFILY29t",
+            "cGxldGVkQXQqSwoLRGF0YXNldFR5cGUSHAoYREFUQVNFVF9UWVBFX0JJTkFS",
+            "WV9EQVRBEAASHgoaREFUQVNFVF9UWVBFX1NFUVVFTkNFX0RBVEEQASrSAQob",
+            "U2VxdWVuY2VEYXRhc2V0RXhwb3J0U3RhdHVzEi4KKlNFUVVFTkNFX0RBVEFT",
+            "RVRfRVhQT1JUX1NUQVRVU19VTlNQRUNJRklFRBAAEioKJlNFUVVFTkNFX0RB",
+            "VEFTRVRfRVhQT1JUX1NUQVRVU19SVU5OSU5HEAESLAooU0VRVUVOQ0VfREFU",
+            "QVNFVF9FWFBPUlRfU1RBVFVTX0NPTVBMRVRFRBACEikKJVNFUVVFTkNFX0RB",
+            "VEFTRVRfRVhQT1JUX1NUQVRVU19GQUlMRUQQAzLUBwoORGF0YXNldFNlcnZp",
+            "Y2USZgoNQ3JlYXRlRGF0YXNldBIpLnZpYW0uYXBwLmRhdGFzZXQudjEuQ3Jl",
+            "YXRlRGF0YXNldFJlcXVlc3QaKi52aWFtLmFwcC5kYXRhc2V0LnYxLkNyZWF0",
+            "ZURhdGFzZXRSZXNwb25zZRJmCg1EZWxldGVEYXRhc2V0EikudmlhbS5hcHAu",
+            "ZGF0YXNldC52MS5EZWxldGVEYXRhc2V0UmVxdWVzdBoqLnZpYW0uYXBwLmRh",
+            "dGFzZXQudjEuRGVsZXRlRGF0YXNldFJlc3BvbnNlEmYKDVJlbmFtZURhdGFz",
+            "ZXQSKS52aWFtLmFwcC5kYXRhc2V0LnYxLlJlbmFtZURhdGFzZXRSZXF1ZXN0",
+            "GioudmlhbS5hcHAuZGF0YXNldC52MS5SZW5hbWVEYXRhc2V0UmVzcG9uc2US",
+            "kwEKHExpc3REYXRhc2V0c0J5T3JnYW5pemF0aW9uSUQSOC52aWFtLmFwcC5k",
+            "YXRhc2V0LnYxLkxpc3REYXRhc2V0c0J5T3JnYW5pemF0aW9uSURSZXF1ZXN0",
+            "GjkudmlhbS5hcHAuZGF0YXNldC52MS5MaXN0RGF0YXNldHNCeU9yZ2FuaXph",
+            "dGlvbklEUmVzcG9uc2UScgoRTGlzdERhdGFzZXRzQnlJRHMSLS52aWFtLmFw",
+            "cC5kYXRhc2V0LnYxLkxpc3REYXRhc2V0c0J5SURzUmVxdWVzdBouLnZpYW0u",
+            "YXBwLmRhdGFzZXQudjEuTGlzdERhdGFzZXRzQnlJRHNSZXNwb25zZRJmCg1N",
+            "ZXJnZURhdGFzZXRzEikudmlhbS5hcHAuZGF0YXNldC52MS5NZXJnZURhdGFz",
+            "ZXRzUmVxdWVzdBoqLnZpYW0uYXBwLmRhdGFzZXQudjEuTWVyZ2VEYXRhc2V0",
+            "c1Jlc3BvbnNlEo0BChpTdGFydFNlcXVlbmNlRGF0YXNldEV4cG9ydBI2LnZp",
+            "YW0uYXBwLmRhdGFzZXQudjEuU3RhcnRTZXF1ZW5jZURhdGFzZXRFeHBvcnRS",
+            "ZXF1ZXN0GjcudmlhbS5hcHAuZGF0YXNldC52MS5TdGFydFNlcXVlbmNlRGF0",
+            "YXNldEV4cG9ydFJlc3BvbnNlEocBChhHZXRTZXF1ZW5jZURhdGFzZXRFeHBv",
+            "cnQSNC52aWFtLmFwcC5kYXRhc2V0LnYxLkdldFNlcXVlbmNlRGF0YXNldEV4",
+            "cG9ydFJlcXVlc3QaNS52aWFtLmFwcC5kYXRhc2V0LnYxLkdldFNlcXVlbmNl",
+            "RGF0YXNldEV4cG9ydFJlc3BvbnNlQrYBChdjb20udmlhbS5hcHAuZGF0YXNl",
+            "dC52MUIMRGF0YXNldFByb3RvUAFaHmdvLnZpYW0uY29tL2FwaS9hcHAvZGF0",
+            "YXNldC92MaICA1ZBRKoCE1ZpYW0uQXBwLkRhdGFzZXQuVjHKAhNWaWFtXEFw",
+            "cFxEYXRhc2V0XFYx4gIfVmlhbVxBcHBcRGF0YXNldFxWMVxHUEJNZXRhZGF0",
+            "YeoCFlZpYW06OkFwcDo6RGF0YXNldDo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.Dataset), global::Viam.App.Dataset.V1.Dataset.Parser, new[]{ "Id", "Name", "OrganizationId", "TimeCreated" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.CreateDatasetRequest), global::Viam.App.Dataset.V1.CreateDatasetRequest.Parser, new[]{ "Name", "OrganizationId" }, null, null, null, null),
+          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.App.Dataset.V1.DatasetType), typeof(global::Viam.App.Dataset.V1.SequenceDatasetExportStatus), }, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.Dataset), global::Viam.App.Dataset.V1.Dataset.Parser, new[]{ "Id", "Name", "OrganizationId", "TimeCreated", "Type" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.CreateDatasetRequest), global::Viam.App.Dataset.V1.CreateDatasetRequest.Parser, new[]{ "Name", "OrganizationId", "Type" }, new[]{ "Type" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.CreateDatasetResponse), global::Viam.App.Dataset.V1.CreateDatasetResponse.Parser, new[]{ "Id" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.DeleteDatasetRequest), global::Viam.App.Dataset.V1.DeleteDatasetRequest.Parser, new[]{ "Id" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.DeleteDatasetResponse), global::Viam.App.Dataset.V1.DeleteDatasetResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.RenameDatasetRequest), global::Viam.App.Dataset.V1.RenameDatasetRequest.Parser, new[]{ "Id", "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.RenameDatasetResponse), global::Viam.App.Dataset.V1.RenameDatasetResponse.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDRequest), global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDRequest.Parser, new[]{ "OrganizationId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDRequest), global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDRequest.Parser, new[]{ "OrganizationId", "Type" }, new[]{ "Type" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDResponse), global::Viam.App.Dataset.V1.ListDatasetsByOrganizationIDResponse.Parser, new[]{ "Datasets" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.ListDatasetsByIDsRequest), global::Viam.App.Dataset.V1.ListDatasetsByIDsRequest.Parser, new[]{ "Ids" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.ListDatasetsByIDsResponse), global::Viam.App.Dataset.V1.ListDatasetsByIDsResponse.Parser, new[]{ "Datasets" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.MergeDatasetsRequest), global::Viam.App.Dataset.V1.MergeDatasetsRequest.Parser, new[]{ "DatasetIds", "Name", "OrganizationId" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.MergeDatasetsResponse), global::Viam.App.Dataset.V1.MergeDatasetsResponse.Parser, new[]{ "DatasetId" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.MergeDatasetsResponse), global::Viam.App.Dataset.V1.MergeDatasetsResponse.Parser, new[]{ "DatasetId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest), global::Viam.App.Dataset.V1.StartSequenceDatasetExportRequest.Parser, new[]{ "DatasetId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse), global::Viam.App.Dataset.V1.StartSequenceDatasetExportResponse.Parser, new[]{ "JobId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest), global::Viam.App.Dataset.V1.GetSequenceDatasetExportRequest.Parser, new[]{ "JobId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse), global::Viam.App.Dataset.V1.GetSequenceDatasetExportResponse.Parser, new[]{ "JobId", "Status", "DownloadUrl", "ExpiresAt", "ErrorMessage", "CreatedAt", "CompletedAt" }, null, null, null, null)
           }));
     }
     #endregion
 
   }
+  #region Enums
+  /**
+   * <summary>
+   *  DatasetType describes the kind of membership a dataset stores.
+   *  buf:lint:ignore ENUM_ZERO_VALUE_SUFFIX
+   * </summary>
+   */
+  public enum DatasetType {
+    /**
+     * <summary>
+     *  DATASET_TYPE_BINARY_DATA is a dataset whose members are individual binary data objects (frames).
+     *  This is the default for datasets created without an explicit type, including all pre-existing
+     *  datasets.
+     * </summary>
+     */
+    [pbr::OriginalName("DATASET_TYPE_BINARY_DATA")] BinaryData = 0,
+    /**
+     * <summary>
+     *  DATASET_TYPE_SEQUENCE_DATA is a dataset whose members are sequences. Binary-data writes
+     *  (AddBinaryDataToDatasetByIDs, AddBinaryDataToDatasetByFilter) are rejected against datasets
+     *  of this type; sequences are added/removed via AddSequencesToDataset / RemoveSequencesFromDataset.
+     * </summary>
+     */
+    [pbr::OriginalName("DATASET_TYPE_SEQUENCE_DATA")] SequenceData = 1,
+  }
+
+  /**
+   * <summary>
+   *  SequenceDatasetExportStatus is the lifecycle state of an export job.
+   * </summary>
+   */
+  public enum SequenceDatasetExportStatus {
+    [pbr::OriginalName("SEQUENCE_DATASET_EXPORT_STATUS_UNSPECIFIED")] Unspecified = 0,
+    /**
+     * <summary>
+     *  PENDING — accepted, not yet picked up.
+     * </summary>
+     */
+    [pbr::OriginalName("SEQUENCE_DATASET_EXPORT_STATUS_RUNNING")] Running = 1,
+    /**
+     * <summary>
+     *  COMPLETED — Parquet file is uploaded; download_url is set.
+     * </summary>
+     */
+    [pbr::OriginalName("SEQUENCE_DATASET_EXPORT_STATUS_COMPLETED")] Completed = 2,
+    /**
+     * <summary>
+     *  FAILED — terminal; error_message describes the cause.
+     * </summary>
+     */
+    [pbr::OriginalName("SEQUENCE_DATASET_EXPORT_STATUS_FAILED")] Failed = 3,
+  }
+
+  #endregion
+
   #region Messages
-  /// <summary>
-  /// Dataset stores the metadata of a dataset.
-  /// </summary>
+  /**
+   * <summary>
+   *  Dataset stores the metadata of a dataset.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Dataset : pb::IMessage<Dataset>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -131,6 +221,7 @@ namespace Viam.App.Dataset.V1 {
       name_ = other.name_;
       organizationId_ = other.organizationId_;
       timeCreated_ = other.timeCreated_ != null ? other.timeCreated_.Clone() : null;
+      type_ = other.type_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -188,6 +279,24 @@ namespace Viam.App.Dataset.V1 {
       }
     }
 
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 5;
+    private global::Viam.App.Dataset.V1.DatasetType type_ = global::Viam.App.Dataset.V1.DatasetType.BinaryData;
+    /**
+     * <summary>
+     *  type is the membership kind of this dataset. Immutable after creation; defaults to
+     *  DATASET_TYPE_BINARY_DATA when unset (including for pre-existing datasets).
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Dataset.V1.DatasetType Type {
+      get { return type_; }
+      set {
+        type_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -207,6 +316,7 @@ namespace Viam.App.Dataset.V1 {
       if (Name != other.Name) return false;
       if (OrganizationId != other.OrganizationId) return false;
       if (!object.Equals(TimeCreated, other.TimeCreated)) return false;
+      if (Type != other.Type) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -218,6 +328,7 @@ namespace Viam.App.Dataset.V1 {
       if (Name.Length != 0) hash ^= Name.GetHashCode();
       if (OrganizationId.Length != 0) hash ^= OrganizationId.GetHashCode();
       if (timeCreated_ != null) hash ^= TimeCreated.GetHashCode();
+      if (Type != global::Viam.App.Dataset.V1.DatasetType.BinaryData) hash ^= Type.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -252,6 +363,10 @@ namespace Viam.App.Dataset.V1 {
         output.WriteRawTag(34);
         output.WriteMessage(TimeCreated);
       }
+      if (Type != global::Viam.App.Dataset.V1.DatasetType.BinaryData) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -278,6 +393,10 @@ namespace Viam.App.Dataset.V1 {
         output.WriteRawTag(34);
         output.WriteMessage(TimeCreated);
       }
+      if (Type != global::Viam.App.Dataset.V1.DatasetType.BinaryData) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -299,6 +418,9 @@ namespace Viam.App.Dataset.V1 {
       }
       if (timeCreated_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(TimeCreated);
+      }
+      if (Type != global::Viam.App.Dataset.V1.DatasetType.BinaryData) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -326,6 +448,9 @@ namespace Viam.App.Dataset.V1 {
           TimeCreated = new global::Google.Protobuf.WellKnownTypes.Timestamp();
         }
         TimeCreated.MergeFrom(other.TimeCreated);
+      }
+      if (other.Type != global::Viam.App.Dataset.V1.DatasetType.BinaryData) {
+        Type = other.Type;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -363,6 +488,10 @@ namespace Viam.App.Dataset.V1 {
               TimeCreated = new global::Google.Protobuf.WellKnownTypes.Timestamp();
             }
             input.ReadMessage(TimeCreated);
+            break;
+          }
+          case 40: {
+            Type = (global::Viam.App.Dataset.V1.DatasetType) input.ReadEnum();
             break;
           }
         }
@@ -403,6 +532,10 @@ namespace Viam.App.Dataset.V1 {
             input.ReadMessage(TimeCreated);
             break;
           }
+          case 40: {
+            Type = (global::Viam.App.Dataset.V1.DatasetType) input.ReadEnum();
+            break;
+          }
         }
       }
     }
@@ -410,9 +543,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// CreateDatasetRequest defines the name and organization ID of a dataset.
-  /// </summary>
+  /**
+   * <summary>
+   *  CreateDatasetRequest defines the name and organization ID of a dataset.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CreateDatasetRequest : pb::IMessage<CreateDatasetRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -421,6 +556,7 @@ namespace Viam.App.Dataset.V1 {
   {
     private static readonly pb::MessageParser<CreateDatasetRequest> _parser = new pb::MessageParser<CreateDatasetRequest>(() => new CreateDatasetRequest());
     private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<CreateDatasetRequest> Parser { get { return _parser; } }
@@ -448,8 +584,10 @@ namespace Viam.App.Dataset.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CreateDatasetRequest(CreateDatasetRequest other) : this() {
+      _hasBits0 = other._hasBits0;
       name_ = other.name_;
       organizationId_ = other.organizationId_;
+      type_ = other.type_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -483,6 +621,38 @@ namespace Viam.App.Dataset.V1 {
       }
     }
 
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 3;
+    private readonly static global::Viam.App.Dataset.V1.DatasetType TypeDefaultValue = global::Viam.App.Dataset.V1.DatasetType.BinaryData;
+
+    private global::Viam.App.Dataset.V1.DatasetType type_;
+    /**
+     * <summary>
+     *  type is the membership kind for the new dataset. Defaults to DATASET_TYPE_BINARY_DATA when unset.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Dataset.V1.DatasetType Type {
+      get { if ((_hasBits0 & 1) != 0) { return type_; } else { return TypeDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        type_ = value;
+      }
+    }
+    /// <summary>Gets whether the "type" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasType {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "type" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearType() {
+      _hasBits0 &= ~1;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -500,6 +670,7 @@ namespace Viam.App.Dataset.V1 {
       }
       if (Name != other.Name) return false;
       if (OrganizationId != other.OrganizationId) return false;
+      if (Type != other.Type) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -509,6 +680,7 @@ namespace Viam.App.Dataset.V1 {
       int hash = 1;
       if (Name.Length != 0) hash ^= Name.GetHashCode();
       if (OrganizationId.Length != 0) hash ^= OrganizationId.GetHashCode();
+      if (HasType) hash ^= Type.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -535,6 +707,10 @@ namespace Viam.App.Dataset.V1 {
         output.WriteRawTag(18);
         output.WriteString(OrganizationId);
       }
+      if (HasType) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -553,6 +729,10 @@ namespace Viam.App.Dataset.V1 {
         output.WriteRawTag(18);
         output.WriteString(OrganizationId);
       }
+      if (HasType) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -568,6 +748,9 @@ namespace Viam.App.Dataset.V1 {
       }
       if (OrganizationId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(OrganizationId);
+      }
+      if (HasType) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -586,6 +769,9 @@ namespace Viam.App.Dataset.V1 {
       }
       if (other.OrganizationId.Length != 0) {
         OrganizationId = other.OrganizationId;
+      }
+      if (other.HasType) {
+        Type = other.Type;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -612,6 +798,10 @@ namespace Viam.App.Dataset.V1 {
           }
           case 18: {
             OrganizationId = input.ReadString();
+            break;
+          }
+          case 24: {
+            Type = (global::Viam.App.Dataset.V1.DatasetType) input.ReadEnum();
             break;
           }
         }
@@ -641,6 +831,10 @@ namespace Viam.App.Dataset.V1 {
             OrganizationId = input.ReadString();
             break;
           }
+          case 24: {
+            Type = (global::Viam.App.Dataset.V1.DatasetType) input.ReadEnum();
+            break;
+          }
         }
       }
     }
@@ -648,9 +842,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// CreateDatasetResponse returns the dataset ID of the created dataset.
-  /// </summary>
+  /**
+   * <summary>
+   *  CreateDatasetResponse returns the dataset ID of the created dataset.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CreateDatasetResponse : pb::IMessage<CreateDatasetResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -849,9 +1045,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// DeleteDatasetRequest deletes the dataset specified by the dataset ID.
-  /// </summary>
+  /**
+   * <summary>
+   *  DeleteDatasetRequest deletes the dataset specified by the dataset ID.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DeleteDatasetRequest : pb::IMessage<DeleteDatasetRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1211,9 +1409,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// RenameDatasetRequest applies the new name to the dataset specified by the dataset ID.
-  /// </summary>
+  /**
+   * <summary>
+   *  RenameDatasetRequest applies the new name to the dataset specified by the dataset ID.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class RenameDatasetRequest : pb::IMessage<RenameDatasetRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1610,9 +1810,12 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// ListDatasetsByOrganizationIDRequest requests all of the datasets for an organization.
-  /// </summary>
+  /**
+   * <summary>
+   *  ListDatasetsByOrganizationIDRequest requests all of the datasets for an organization,
+   *  optionally filtering on DatasetType
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListDatasetsByOrganizationIDRequest : pb::IMessage<ListDatasetsByOrganizationIDRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1621,6 +1824,7 @@ namespace Viam.App.Dataset.V1 {
   {
     private static readonly pb::MessageParser<ListDatasetsByOrganizationIDRequest> _parser = new pb::MessageParser<ListDatasetsByOrganizationIDRequest>(() => new ListDatasetsByOrganizationIDRequest());
     private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<ListDatasetsByOrganizationIDRequest> Parser { get { return _parser; } }
@@ -1648,7 +1852,9 @@ namespace Viam.App.Dataset.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public ListDatasetsByOrganizationIDRequest(ListDatasetsByOrganizationIDRequest other) : this() {
+      _hasBits0 = other._hasBits0;
       organizationId_ = other.organizationId_;
+      type_ = other.type_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1670,6 +1876,39 @@ namespace Viam.App.Dataset.V1 {
       }
     }
 
+    /// <summary>Field number for the "type" field.</summary>
+    public const int TypeFieldNumber = 2;
+    private readonly static global::Viam.App.Dataset.V1.DatasetType TypeDefaultValue = global::Viam.App.Dataset.V1.DatasetType.BinaryData;
+
+    private global::Viam.App.Dataset.V1.DatasetType type_;
+    /**
+     * <summary>
+     *  Optional DataseType to filter on.
+     *  If unset, will return all types.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Dataset.V1.DatasetType Type {
+      get { if ((_hasBits0 & 1) != 0) { return type_; } else { return TypeDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        type_ = value;
+      }
+    }
+    /// <summary>Gets whether the "type" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasType {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "type" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearType() {
+      _hasBits0 &= ~1;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1686,6 +1925,7 @@ namespace Viam.App.Dataset.V1 {
         return true;
       }
       if (OrganizationId != other.OrganizationId) return false;
+      if (Type != other.Type) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1694,6 +1934,7 @@ namespace Viam.App.Dataset.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (OrganizationId.Length != 0) hash ^= OrganizationId.GetHashCode();
+      if (HasType) hash ^= Type.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1716,6 +1957,10 @@ namespace Viam.App.Dataset.V1 {
         output.WriteRawTag(10);
         output.WriteString(OrganizationId);
       }
+      if (HasType) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1730,6 +1975,10 @@ namespace Viam.App.Dataset.V1 {
         output.WriteRawTag(10);
         output.WriteString(OrganizationId);
       }
+      if (HasType) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Type);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1742,6 +1991,9 @@ namespace Viam.App.Dataset.V1 {
       int size = 0;
       if (OrganizationId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(OrganizationId);
+      }
+      if (HasType) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1757,6 +2009,9 @@ namespace Viam.App.Dataset.V1 {
       }
       if (other.OrganizationId.Length != 0) {
         OrganizationId = other.OrganizationId;
+      }
+      if (other.HasType) {
+        Type = other.Type;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1779,6 +2034,10 @@ namespace Viam.App.Dataset.V1 {
             break;
           case 10: {
             OrganizationId = input.ReadString();
+            break;
+          }
+          case 16: {
+            Type = (global::Viam.App.Dataset.V1.DatasetType) input.ReadEnum();
             break;
           }
         }
@@ -1804,6 +2063,10 @@ namespace Viam.App.Dataset.V1 {
             OrganizationId = input.ReadString();
             break;
           }
+          case 16: {
+            Type = (global::Viam.App.Dataset.V1.DatasetType) input.ReadEnum();
+            break;
+          }
         }
       }
     }
@@ -1811,9 +2074,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// ListDatasetsByOrganizationIDResponse returns all the dataset metadata for the organization.
-  /// </summary>
+  /**
+   * <summary>
+   *  ListDatasetsByOrganizationIDResponse returns all the dataset metadata for the organization.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListDatasetsByOrganizationIDResponse : pb::IMessage<ListDatasetsByOrganizationIDResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2001,9 +2266,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// ListDatasetsByIDsRequest requests all of the datasets by their dataset IDs.
-  /// </summary>
+  /**
+   * <summary>
+   *  ListDatasetsByIDsRequest requests all of the datasets by their dataset IDs.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListDatasetsByIDsRequest : pb::IMessage<ListDatasetsByIDsRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2191,9 +2458,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// ListDatasetsByIDsResponse returns all the dataset metadata for the associated dataset IDs.
-  /// </summary>
+  /**
+   * <summary>
+   *  ListDatasetsByIDsResponse returns all the dataset metadata for the associated dataset IDs.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListDatasetsByIDsResponse : pb::IMessage<ListDatasetsByIDsResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2381,9 +2650,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// MergeDatasetsRequest merges multiple datasets specified by their dataset IDs into a new dataset.
-  /// </summary>
+  /**
+   * <summary>
+   *  MergeDatasetsRequest merges multiple datasets specified by their dataset IDs into a new dataset.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class MergeDatasetsRequest : pb::IMessage<MergeDatasetsRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2645,9 +2916,11 @@ namespace Viam.App.Dataset.V1 {
 
   }
 
-  /// <summary>
-  /// MergeDatasetsResponse returns the dataset ID of the newly created merged dataset.
-  /// </summary>
+  /**
+   * <summary>
+   *  MergeDatasetsResponse returns the dataset ID of the newly created merged dataset.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class MergeDatasetsResponse : pb::IMessage<MergeDatasetsResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2837,6 +3110,1085 @@ namespace Viam.App.Dataset.V1 {
             break;
           case 10: {
             DatasetId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  StartSequenceDatasetExportRequest specifies the sequence dataset to export.
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartSequenceDatasetExportRequest : pb::IMessage<StartSequenceDatasetExportRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartSequenceDatasetExportRequest> _parser = new pb::MessageParser<StartSequenceDatasetExportRequest>(() => new StartSequenceDatasetExportRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartSequenceDatasetExportRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Dataset.V1.DatasetReflection.Descriptor.MessageTypes[13]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSequenceDatasetExportRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSequenceDatasetExportRequest(StartSequenceDatasetExportRequest other) : this() {
+      datasetId_ = other.datasetId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSequenceDatasetExportRequest Clone() {
+      return new StartSequenceDatasetExportRequest(this);
+    }
+
+    /// <summary>Field number for the "dataset_id" field.</summary>
+    public const int DatasetIdFieldNumber = 1;
+    private string datasetId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DatasetId {
+      get { return datasetId_; }
+      set {
+        datasetId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartSequenceDatasetExportRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartSequenceDatasetExportRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (DatasetId != other.DatasetId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (DatasetId.Length != 0) hash ^= DatasetId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (DatasetId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(DatasetId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (DatasetId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(DatasetId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (DatasetId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DatasetId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartSequenceDatasetExportRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.DatasetId.Length != 0) {
+        DatasetId = other.DatasetId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            DatasetId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            DatasetId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  StartSequenceDatasetExportResponse returns the job_id to poll with
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartSequenceDatasetExportResponse : pb::IMessage<StartSequenceDatasetExportResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartSequenceDatasetExportResponse> _parser = new pb::MessageParser<StartSequenceDatasetExportResponse>(() => new StartSequenceDatasetExportResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartSequenceDatasetExportResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Dataset.V1.DatasetReflection.Descriptor.MessageTypes[14]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSequenceDatasetExportResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSequenceDatasetExportResponse(StartSequenceDatasetExportResponse other) : this() {
+      jobId_ = other.jobId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSequenceDatasetExportResponse Clone() {
+      return new StartSequenceDatasetExportResponse(this);
+    }
+
+    /// <summary>Field number for the "job_id" field.</summary>
+    public const int JobIdFieldNumber = 1;
+    private string jobId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string JobId {
+      get { return jobId_; }
+      set {
+        jobId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartSequenceDatasetExportResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartSequenceDatasetExportResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (JobId != other.JobId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (JobId.Length != 0) hash ^= JobId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (JobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(JobId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (JobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(JobId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (JobId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(JobId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartSequenceDatasetExportResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.JobId.Length != 0) {
+        JobId = other.JobId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            JobId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            JobId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  GetSequenceDatasetExportRequest looks up an export job by its job_id.
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetSequenceDatasetExportRequest : pb::IMessage<GetSequenceDatasetExportRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetSequenceDatasetExportRequest> _parser = new pb::MessageParser<GetSequenceDatasetExportRequest>(() => new GetSequenceDatasetExportRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetSequenceDatasetExportRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Dataset.V1.DatasetReflection.Descriptor.MessageTypes[15]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetSequenceDatasetExportRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetSequenceDatasetExportRequest(GetSequenceDatasetExportRequest other) : this() {
+      jobId_ = other.jobId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetSequenceDatasetExportRequest Clone() {
+      return new GetSequenceDatasetExportRequest(this);
+    }
+
+    /// <summary>Field number for the "job_id" field.</summary>
+    public const int JobIdFieldNumber = 1;
+    private string jobId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string JobId {
+      get { return jobId_; }
+      set {
+        jobId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetSequenceDatasetExportRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetSequenceDatasetExportRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (JobId != other.JobId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (JobId.Length != 0) hash ^= JobId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (JobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(JobId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (JobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(JobId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (JobId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(JobId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetSequenceDatasetExportRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.JobId.Length != 0) {
+        JobId = other.JobId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            JobId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            JobId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  GetSequenceDatasetExportResponse reports the current status of an export
+   *  job. download_url and expires_at are set only when status is COMPLETED;
+   *  error_message is set only when status is FAILED.
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetSequenceDatasetExportResponse : pb::IMessage<GetSequenceDatasetExportResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetSequenceDatasetExportResponse> _parser = new pb::MessageParser<GetSequenceDatasetExportResponse>(() => new GetSequenceDatasetExportResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetSequenceDatasetExportResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Dataset.V1.DatasetReflection.Descriptor.MessageTypes[16]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetSequenceDatasetExportResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetSequenceDatasetExportResponse(GetSequenceDatasetExportResponse other) : this() {
+      jobId_ = other.jobId_;
+      status_ = other.status_;
+      downloadUrl_ = other.downloadUrl_;
+      expiresAt_ = other.expiresAt_ != null ? other.expiresAt_.Clone() : null;
+      errorMessage_ = other.errorMessage_;
+      createdAt_ = other.createdAt_ != null ? other.createdAt_.Clone() : null;
+      completedAt_ = other.completedAt_ != null ? other.completedAt_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetSequenceDatasetExportResponse Clone() {
+      return new GetSequenceDatasetExportResponse(this);
+    }
+
+    /// <summary>Field number for the "job_id" field.</summary>
+    public const int JobIdFieldNumber = 1;
+    private string jobId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string JobId {
+      get { return jobId_; }
+      set {
+        jobId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "status" field.</summary>
+    public const int StatusFieldNumber = 2;
+    private global::Viam.App.Dataset.V1.SequenceDatasetExportStatus status_ = global::Viam.App.Dataset.V1.SequenceDatasetExportStatus.Unspecified;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Dataset.V1.SequenceDatasetExportStatus Status {
+      get { return status_; }
+      set {
+        status_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "download_url" field.</summary>
+    public const int DownloadUrlFieldNumber = 3;
+    private string downloadUrl_ = "";
+    /**
+     * <summary>
+     *  Short-lived (e.g. 1h) signed URL for direct download from backing
+     *  storage. Empty unless status is COMPLETED.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DownloadUrl {
+      get { return downloadUrl_; }
+      set {
+        downloadUrl_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "expires_at" field.</summary>
+    public const int ExpiresAtFieldNumber = 4;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp expiresAt_;
+    /**
+     * <summary>
+     *  When download_url stops working. Empty unless status is COMPLETED.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp ExpiresAt {
+      get { return expiresAt_; }
+      set {
+        expiresAt_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "error_message" field.</summary>
+    public const int ErrorMessageFieldNumber = 5;
+    private string errorMessage_ = "";
+    /**
+     * <summary>
+     *  Human-readable cause; empty unless status is FAILED.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ErrorMessage {
+      get { return errorMessage_; }
+      set {
+        errorMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "created_at" field.</summary>
+    public const int CreatedAtFieldNumber = 6;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createdAt_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreatedAt {
+      get { return createdAt_; }
+      set {
+        createdAt_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "completed_at" field.</summary>
+    public const int CompletedAtFieldNumber = 7;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp completedAt_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CompletedAt {
+      get { return completedAt_; }
+      set {
+        completedAt_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetSequenceDatasetExportResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetSequenceDatasetExportResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (JobId != other.JobId) return false;
+      if (Status != other.Status) return false;
+      if (DownloadUrl != other.DownloadUrl) return false;
+      if (!object.Equals(ExpiresAt, other.ExpiresAt)) return false;
+      if (ErrorMessage != other.ErrorMessage) return false;
+      if (!object.Equals(CreatedAt, other.CreatedAt)) return false;
+      if (!object.Equals(CompletedAt, other.CompletedAt)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (JobId.Length != 0) hash ^= JobId.GetHashCode();
+      if (Status != global::Viam.App.Dataset.V1.SequenceDatasetExportStatus.Unspecified) hash ^= Status.GetHashCode();
+      if (DownloadUrl.Length != 0) hash ^= DownloadUrl.GetHashCode();
+      if (expiresAt_ != null) hash ^= ExpiresAt.GetHashCode();
+      if (ErrorMessage.Length != 0) hash ^= ErrorMessage.GetHashCode();
+      if (createdAt_ != null) hash ^= CreatedAt.GetHashCode();
+      if (completedAt_ != null) hash ^= CompletedAt.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (JobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(JobId);
+      }
+      if (Status != global::Viam.App.Dataset.V1.SequenceDatasetExportStatus.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Status);
+      }
+      if (DownloadUrl.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(DownloadUrl);
+      }
+      if (expiresAt_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ExpiresAt);
+      }
+      if (ErrorMessage.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(ErrorMessage);
+      }
+      if (createdAt_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(CreatedAt);
+      }
+      if (completedAt_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CompletedAt);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (JobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(JobId);
+      }
+      if (Status != global::Viam.App.Dataset.V1.SequenceDatasetExportStatus.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Status);
+      }
+      if (DownloadUrl.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(DownloadUrl);
+      }
+      if (expiresAt_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ExpiresAt);
+      }
+      if (ErrorMessage.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(ErrorMessage);
+      }
+      if (createdAt_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(CreatedAt);
+      }
+      if (completedAt_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CompletedAt);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (JobId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(JobId);
+      }
+      if (Status != global::Viam.App.Dataset.V1.SequenceDatasetExportStatus.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Status);
+      }
+      if (DownloadUrl.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DownloadUrl);
+      }
+      if (expiresAt_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ExpiresAt);
+      }
+      if (ErrorMessage.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ErrorMessage);
+      }
+      if (createdAt_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreatedAt);
+      }
+      if (completedAt_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CompletedAt);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetSequenceDatasetExportResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.JobId.Length != 0) {
+        JobId = other.JobId;
+      }
+      if (other.Status != global::Viam.App.Dataset.V1.SequenceDatasetExportStatus.Unspecified) {
+        Status = other.Status;
+      }
+      if (other.DownloadUrl.Length != 0) {
+        DownloadUrl = other.DownloadUrl;
+      }
+      if (other.expiresAt_ != null) {
+        if (expiresAt_ == null) {
+          ExpiresAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        ExpiresAt.MergeFrom(other.ExpiresAt);
+      }
+      if (other.ErrorMessage.Length != 0) {
+        ErrorMessage = other.ErrorMessage;
+      }
+      if (other.createdAt_ != null) {
+        if (createdAt_ == null) {
+          CreatedAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreatedAt.MergeFrom(other.CreatedAt);
+      }
+      if (other.completedAt_ != null) {
+        if (completedAt_ == null) {
+          CompletedAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CompletedAt.MergeFrom(other.CompletedAt);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            JobId = input.ReadString();
+            break;
+          }
+          case 16: {
+            Status = (global::Viam.App.Dataset.V1.SequenceDatasetExportStatus) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            DownloadUrl = input.ReadString();
+            break;
+          }
+          case 34: {
+            if (expiresAt_ == null) {
+              ExpiresAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(ExpiresAt);
+            break;
+          }
+          case 42: {
+            ErrorMessage = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (createdAt_ == null) {
+              CreatedAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreatedAt);
+            break;
+          }
+          case 58: {
+            if (completedAt_ == null) {
+              CompletedAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompletedAt);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            JobId = input.ReadString();
+            break;
+          }
+          case 16: {
+            Status = (global::Viam.App.Dataset.V1.SequenceDatasetExportStatus) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            DownloadUrl = input.ReadString();
+            break;
+          }
+          case 34: {
+            if (expiresAt_ == null) {
+              ExpiresAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(ExpiresAt);
+            break;
+          }
+          case 42: {
+            ErrorMessage = input.ReadString();
+            break;
+          }
+          case 50: {
+            if (createdAt_ == null) {
+              CreatedAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreatedAt);
+            break;
+          }
+          case 58: {
+            if (completedAt_ == null) {
+              CompletedAt = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CompletedAt);
             break;
           }
         }

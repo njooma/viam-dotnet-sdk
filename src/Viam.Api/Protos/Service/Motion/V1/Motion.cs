@@ -25,190 +25,222 @@ namespace Viam.Service.Motion.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ch5zZXJ2aWNlL21vdGlvbi92MS9tb3Rpb24ucHJvdG8SFnZpYW0uc2Vydmlj",
-            "ZS5tb3Rpb24udjEaFmNvbW1vbi92MS9jb21tb24ucHJvdG8aHGdvb2dsZS9h",
-            "cGkvYW5ub3RhdGlvbnMucHJvdG8aHGdvb2dsZS9wcm90b2J1Zi9zdHJ1Y3Qu",
-            "cHJvdG8aH2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8iwgMKC01v",
-            "dmVSZXF1ZXN0EhIKBG5hbWUYASABKAlSBG5hbWUSPQoLZGVzdGluYXRpb24Y",
-            "AiABKAsyGy52aWFtLmNvbW1vbi52MS5Qb3NlSW5GcmFtZVILZGVzdGluYXRp",
-            "b24SXAoZY29tcG9uZW50X25hbWVfZGVwcmVjYXRlZBgDIAEoCzIcLnZpYW0u",
-            "Y29tbW9uLnYxLlJlc291cmNlTmFtZUICGAFSF2NvbXBvbmVudE5hbWVEZXBy",
-            "ZWNhdGVkEkAKC3dvcmxkX3N0YXRlGAQgASgLMhoudmlhbS5jb21tb24udjEu",
-            "V29ybGRTdGF0ZUgAUgp3b3JsZFN0YXRliAEBEkoKC2NvbnN0cmFpbnRzGAUg",
-            "ASgLMiMudmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5Db25zdHJhaW50c0gBUgtj",
-            "b25zdHJhaW50c4gBARIlCg5jb21wb25lbnRfbmFtZRgGIAEoCVINY29tcG9u",
+            "ZS5tb3Rpb24udjEaFmNvbW1vbi92MS9jb21tb24ucHJvdG8aGmNvbXBvbmVu",
+            "dC9hcm0vdjEvYXJtLnByb3RvGhxnb29nbGUvYXBpL2Fubm90YXRpb25zLnBy",
+            "b3RvGhxnb29nbGUvcHJvdG9idWYvc3RydWN0LnByb3RvGh9nb29nbGUvcHJv",
+            "dG9idWYvdGltZXN0YW1wLnByb3RvIsIDCgtNb3ZlUmVxdWVzdBISCgRuYW1l",
+            "GAEgASgJUgRuYW1lEj0KC2Rlc3RpbmF0aW9uGAIgASgLMhsudmlhbS5jb21t",
+            "b24udjEuUG9zZUluRnJhbWVSC2Rlc3RpbmF0aW9uElwKGWNvbXBvbmVudF9u",
+            "YW1lX2RlcHJlY2F0ZWQYAyABKAsyHC52aWFtLmNvbW1vbi52MS5SZXNvdXJj",
+            "ZU5hbWVCAhgBUhdjb21wb25lbnROYW1lRGVwcmVjYXRlZBJACgt3b3JsZF9z",
+            "dGF0ZRgEIAEoCzIaLnZpYW0uY29tbW9uLnYxLldvcmxkU3RhdGVIAFIKd29y",
+            "bGRTdGF0ZYgBARJKCgtjb25zdHJhaW50cxgFIAEoCzIjLnZpYW0uc2Vydmlj",
+            "ZS5tb3Rpb24udjEuQ29uc3RyYWludHNIAVILY29uc3RyYWludHOIAQESJQoO",
+            "Y29tcG9uZW50X25hbWUYBiABKAlSDWNvbXBvbmVudE5hbWUSLQoFZXh0cmEY",
+            "YyABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0UgVleHRyYUIOCgxfd29y",
+            "bGRfc3RhdGVCDgoMX2NvbnN0cmFpbnRzIigKDE1vdmVSZXNwb25zZRIYCgdz",
+            "dWNjZXNzGAEgASgIUgdzdWNjZXNzItcEChBNb3ZlT25NYXBSZXF1ZXN0EhIK",
+            "BG5hbWUYASABKAlSBG5hbWUSNgoLZGVzdGluYXRpb24YAiABKAsyFC52aWFt",
+            "LmNvbW1vbi52MS5Qb3NlUgtkZXN0aW5hdGlvbhJcChljb21wb25lbnRfbmFt",
+            "ZV9kZXByZWNhdGVkGAMgASgLMhwudmlhbS5jb21tb24udjEuUmVzb3VyY2VO",
+            "YW1lQgIYAVIXY29tcG9uZW50TmFtZURlcHJlY2F0ZWQSYQocc2xhbV9zZXJ2",
+            "aWNlX25hbWVfZGVwcmVjYXRlZBgEIAEoCzIcLnZpYW0uY29tbW9uLnYxLlJl",
+            "c291cmNlTmFtZUICGAFSGXNsYW1TZXJ2aWNlTmFtZURlcHJlY2F0ZWQSYwoU",
+            "bW90aW9uX2NvbmZpZ3VyYXRpb24YBSABKAsyKy52aWFtLnNlcnZpY2UubW90",
+            "aW9uLnYxLk1vdGlvbkNvbmZpZ3VyYXRpb25IAFITbW90aW9uQ29uZmlndXJh",
+            "dGlvbogBARI2CglvYnN0YWNsZXMYBiADKAsyGC52aWFtLmNvbW1vbi52MS5H",
+            "ZW9tZXRyeVIJb2JzdGFjbGVzEiUKDmNvbXBvbmVudF9uYW1lGAcgASgJUg1j",
+            "b21wb25lbnROYW1lEioKEXNsYW1fc2VydmljZV9uYW1lGAggASgJUg9zbGFt",
+            "U2VydmljZU5hbWUSLQoFZXh0cmEYYyABKAsyFy5nb29nbGUucHJvdG9idWYu",
+            "U3RydWN0UgVleHRyYUIXChVfbW90aW9uX2NvbmZpZ3VyYXRpb24iNgoRTW92",
+            "ZU9uTWFwUmVzcG9uc2USIQoMZXhlY3V0aW9uX2lkGAEgASgJUgtleGVjdXRp",
+            "b25JZCL+AQoQT2JzdGFjbGVEZXRlY3RvchJcChl2aXNpb25fc2VydmljZV9k",
+            "ZXByZWNhdGVkGAEgASgLMhwudmlhbS5jb21tb24udjEuUmVzb3VyY2VOYW1l",
+            "QgIYAVIXdmlzaW9uU2VydmljZURlcHJlY2F0ZWQSTQoRY2FtZXJhX2RlcHJl",
+            "Y2F0ZWQYAiABKAsyHC52aWFtLmNvbW1vbi52MS5SZXNvdXJjZU5hbWVCAhgB",
+            "UhBjYW1lcmFEZXByZWNhdGVkEiUKDnZpc2lvbl9zZXJ2aWNlGAMgASgJUg12",
+            "aXNpb25TZXJ2aWNlEhYKBmNhbWVyYRgEIAEoCVIGY2FtZXJhIpgEChNNb3Rp",
+            "b25Db25maWd1cmF0aW9uElcKEm9ic3RhY2xlX2RldGVjdG9ycxgBIAMoCzIo",
+            "LnZpYW0uc2VydmljZS5tb3Rpb24udjEuT2JzdGFjbGVEZXRlY3RvclIRb2Jz",
+            "dGFjbGVEZXRlY3RvcnMSRgodcG9zaXRpb25fcG9sbGluZ19mcmVxdWVuY3lf",
+            "aHoYAiABKAFIAFIacG9zaXRpb25Qb2xsaW5nRnJlcXVlbmN5SHqIAQESRgod",
+            "b2JzdGFjbGVfcG9sbGluZ19mcmVxdWVuY3lfaHoYAyABKAFIAVIab2JzdGFj",
+            "bGVQb2xsaW5nRnJlcXVlbmN5SHqIAQESLQoQcGxhbl9kZXZpYXRpb25fbRgE",
+            "IAEoAUgCUg5wbGFuRGV2aWF0aW9uTYgBARIsChBsaW5lYXJfbV9wZXJfc2Vj",
+            "GAUgASgBSANSDWxpbmVhck1QZXJTZWOIAQESNAoUYW5ndWxhcl9kZWdzX3Bl",
+            "cl9zZWMYBiABKAFIBFIRYW5ndWxhckRlZ3NQZXJTZWOIAQFCIAoeX3Bvc2l0",
+            "aW9uX3BvbGxpbmdfZnJlcXVlbmN5X2h6QiAKHl9vYnN0YWNsZV9wb2xsaW5n",
+            "X2ZyZXF1ZW5jeV9oekITChFfcGxhbl9kZXZpYXRpb25fbUITChFfbGluZWFy",
+            "X21fcGVyX3NlY0IXChVfYW5ndWxhcl9kZWdzX3Blcl9zZWMi3wUKEk1vdmVP",
+            "bkdsb2JlUmVxdWVzdBISCgRuYW1lGAEgASgJUgRuYW1lEjoKC2Rlc3RpbmF0",
+            "aW9uGAIgASgLMhgudmlhbS5jb21tb24udjEuR2VvUG9pbnRSC2Rlc3RpbmF0",
+            "aW9uEh0KB2hlYWRpbmcYAyABKAFIAFIHaGVhZGluZ4gBARJcChljb21wb25l",
+            "bnRfbmFtZV9kZXByZWNhdGVkGAQgASgLMhwudmlhbS5jb21tb24udjEuUmVz",
+            "b3VyY2VOYW1lQgIYAVIXY29tcG9uZW50TmFtZURlcHJlY2F0ZWQSZwofbW92",
+            "ZW1lbnRfc2Vuc29yX25hbWVfZGVwcmVjYXRlZBgFIAEoCzIcLnZpYW0uY29t",
+            "bW9uLnYxLlJlc291cmNlTmFtZUICGAFSHG1vdmVtZW50U2Vuc29yTmFtZURl",
+            "cHJlY2F0ZWQSOQoJb2JzdGFjbGVzGAYgAygLMhsudmlhbS5jb21tb24udjEu",
+            "R2VvR2VvbWV0cnlSCW9ic3RhY2xlcxJjChRtb3Rpb25fY29uZmlndXJhdGlv",
+            "bhgHIAEoCzIrLnZpYW0uc2VydmljZS5tb3Rpb24udjEuTW90aW9uQ29uZmln",
+            "dXJhdGlvbkgBUhNtb3Rpb25Db25maWd1cmF0aW9uiAEBEkYKEGJvdW5kaW5n",
+            "X3JlZ2lvbnMYCCADKAsyGy52aWFtLmNvbW1vbi52MS5HZW9HZW9tZXRyeVIP",
+            "Ym91bmRpbmdSZWdpb25zEiUKDmNvbXBvbmVudF9uYW1lGAkgASgJUg1jb21w",
+            "b25lbnROYW1lEjAKFG1vdmVtZW50X3NlbnNvcl9uYW1lGAogASgJUhJtb3Zl",
+            "bWVudFNlbnNvck5hbWUSLQoFZXh0cmEYYyABKAsyFy5nb29nbGUucHJvdG9i",
+            "dWYuU3RydWN0UgVleHRyYUIKCghfaGVhZGluZ0IXChVfbW90aW9uX2NvbmZp",
+            "Z3VyYXRpb24iOAoTTW92ZU9uR2xvYmVSZXNwb25zZRIhCgxleGVjdXRpb25f",
+            "aWQYASABKAlSC2V4ZWN1dGlvbklkIt0CCg5HZXRQb3NlUmVxdWVzdBISCgRu",
+            "YW1lGAEgASgJUgRuYW1lElwKGWNvbXBvbmVudF9uYW1lX2RlcHJlY2F0ZWQY",
+            "AiABKAsyHC52aWFtLmNvbW1vbi52MS5SZXNvdXJjZU5hbWVCAhgBUhdjb21w",
+            "b25lbnROYW1lRGVwcmVjYXRlZBIrChFkZXN0aW5hdGlvbl9mcmFtZRgDIAEo",
+            "CVIQZGVzdGluYXRpb25GcmFtZRJSChdzdXBwbGVtZW50YWxfdHJhbnNmb3Jt",
+            "cxgEIAMoCzIZLnZpYW0uY29tbW9uLnYxLlRyYW5zZm9ybVIWc3VwcGxlbWVu",
+            "dGFsVHJhbnNmb3JtcxIlCg5jb21wb25lbnRfbmFtZRgFIAEoCVINY29tcG9u",
             "ZW50TmFtZRItCgVleHRyYRhjIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1",
-            "Y3RSBWV4dHJhQg4KDF93b3JsZF9zdGF0ZUIOCgxfY29uc3RyYWludHMiKAoM",
-            "TW92ZVJlc3BvbnNlEhgKB3N1Y2Nlc3MYASABKAhSB3N1Y2Nlc3Mi1wQKEE1v",
-            "dmVPbk1hcFJlcXVlc3QSEgoEbmFtZRgBIAEoCVIEbmFtZRI2CgtkZXN0aW5h",
-            "dGlvbhgCIAEoCzIULnZpYW0uY29tbW9uLnYxLlBvc2VSC2Rlc3RpbmF0aW9u",
-            "ElwKGWNvbXBvbmVudF9uYW1lX2RlcHJlY2F0ZWQYAyABKAsyHC52aWFtLmNv",
-            "bW1vbi52MS5SZXNvdXJjZU5hbWVCAhgBUhdjb21wb25lbnROYW1lRGVwcmVj",
-            "YXRlZBJhChxzbGFtX3NlcnZpY2VfbmFtZV9kZXByZWNhdGVkGAQgASgLMhwu",
-            "dmlhbS5jb21tb24udjEuUmVzb3VyY2VOYW1lQgIYAVIZc2xhbVNlcnZpY2VO",
-            "YW1lRGVwcmVjYXRlZBJjChRtb3Rpb25fY29uZmlndXJhdGlvbhgFIAEoCzIr",
-            "LnZpYW0uc2VydmljZS5tb3Rpb24udjEuTW90aW9uQ29uZmlndXJhdGlvbkgA",
-            "UhNtb3Rpb25Db25maWd1cmF0aW9uiAEBEjYKCW9ic3RhY2xlcxgGIAMoCzIY",
-            "LnZpYW0uY29tbW9uLnYxLkdlb21ldHJ5UglvYnN0YWNsZXMSJQoOY29tcG9u",
-            "ZW50X25hbWUYByABKAlSDWNvbXBvbmVudE5hbWUSKgoRc2xhbV9zZXJ2aWNl",
-            "X25hbWUYCCABKAlSD3NsYW1TZXJ2aWNlTmFtZRItCgVleHRyYRhjIAEoCzIX",
-            "Lmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhQhcKFV9tb3Rpb25fY29u",
-            "ZmlndXJhdGlvbiI2ChFNb3ZlT25NYXBSZXNwb25zZRIhCgxleGVjdXRpb25f",
-            "aWQYASABKAlSC2V4ZWN1dGlvbklkIv4BChBPYnN0YWNsZURldGVjdG9yElwK",
-            "GXZpc2lvbl9zZXJ2aWNlX2RlcHJlY2F0ZWQYASABKAsyHC52aWFtLmNvbW1v",
-            "bi52MS5SZXNvdXJjZU5hbWVCAhgBUhd2aXNpb25TZXJ2aWNlRGVwcmVjYXRl",
-            "ZBJNChFjYW1lcmFfZGVwcmVjYXRlZBgCIAEoCzIcLnZpYW0uY29tbW9uLnYx",
-            "LlJlc291cmNlTmFtZUICGAFSEGNhbWVyYURlcHJlY2F0ZWQSJQoOdmlzaW9u",
-            "X3NlcnZpY2UYAyABKAlSDXZpc2lvblNlcnZpY2USFgoGY2FtZXJhGAQgASgJ",
-            "UgZjYW1lcmEimAQKE01vdGlvbkNvbmZpZ3VyYXRpb24SVwoSb2JzdGFjbGVf",
-            "ZGV0ZWN0b3JzGAEgAygLMigudmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5PYnN0",
-            "YWNsZURldGVjdG9yUhFvYnN0YWNsZURldGVjdG9ycxJGCh1wb3NpdGlvbl9w",
-            "b2xsaW5nX2ZyZXF1ZW5jeV9oehgCIAEoAUgAUhpwb3NpdGlvblBvbGxpbmdG",
-            "cmVxdWVuY3lIeogBARJGCh1vYnN0YWNsZV9wb2xsaW5nX2ZyZXF1ZW5jeV9o",
-            "ehgDIAEoAUgBUhpvYnN0YWNsZVBvbGxpbmdGcmVxdWVuY3lIeogBARItChBw",
-            "bGFuX2RldmlhdGlvbl9tGAQgASgBSAJSDnBsYW5EZXZpYXRpb25NiAEBEiwK",
-            "EGxpbmVhcl9tX3Blcl9zZWMYBSABKAFIA1INbGluZWFyTVBlclNlY4gBARI0",
-            "ChRhbmd1bGFyX2RlZ3NfcGVyX3NlYxgGIAEoAUgEUhFhbmd1bGFyRGVnc1Bl",
-            "clNlY4gBAUIgCh5fcG9zaXRpb25fcG9sbGluZ19mcmVxdWVuY3lfaHpCIAoe",
-            "X29ic3RhY2xlX3BvbGxpbmdfZnJlcXVlbmN5X2h6QhMKEV9wbGFuX2Rldmlh",
-            "dGlvbl9tQhMKEV9saW5lYXJfbV9wZXJfc2VjQhcKFV9hbmd1bGFyX2RlZ3Nf",
-            "cGVyX3NlYyLfBQoSTW92ZU9uR2xvYmVSZXF1ZXN0EhIKBG5hbWUYASABKAlS",
-            "BG5hbWUSOgoLZGVzdGluYXRpb24YAiABKAsyGC52aWFtLmNvbW1vbi52MS5H",
-            "ZW9Qb2ludFILZGVzdGluYXRpb24SHQoHaGVhZGluZxgDIAEoAUgAUgdoZWFk",
-            "aW5niAEBElwKGWNvbXBvbmVudF9uYW1lX2RlcHJlY2F0ZWQYBCABKAsyHC52",
-            "aWFtLmNvbW1vbi52MS5SZXNvdXJjZU5hbWVCAhgBUhdjb21wb25lbnROYW1l",
-            "RGVwcmVjYXRlZBJnCh9tb3ZlbWVudF9zZW5zb3JfbmFtZV9kZXByZWNhdGVk",
-            "GAUgASgLMhwudmlhbS5jb21tb24udjEuUmVzb3VyY2VOYW1lQgIYAVIcbW92",
-            "ZW1lbnRTZW5zb3JOYW1lRGVwcmVjYXRlZBI5CglvYnN0YWNsZXMYBiADKAsy",
-            "Gy52aWFtLmNvbW1vbi52MS5HZW9HZW9tZXRyeVIJb2JzdGFjbGVzEmMKFG1v",
-            "dGlvbl9jb25maWd1cmF0aW9uGAcgASgLMisudmlhbS5zZXJ2aWNlLm1vdGlv",
-            "bi52MS5Nb3Rpb25Db25maWd1cmF0aW9uSAFSE21vdGlvbkNvbmZpZ3VyYXRp",
-            "b26IAQESRgoQYm91bmRpbmdfcmVnaW9ucxgIIAMoCzIbLnZpYW0uY29tbW9u",
-            "LnYxLkdlb0dlb21ldHJ5Ug9ib3VuZGluZ1JlZ2lvbnMSJQoOY29tcG9uZW50",
-            "X25hbWUYCSABKAlSDWNvbXBvbmVudE5hbWUSMAoUbW92ZW1lbnRfc2Vuc29y",
-            "X25hbWUYCiABKAlSEm1vdmVtZW50U2Vuc29yTmFtZRItCgVleHRyYRhjIAEo",
-            "CzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhQgoKCF9oZWFkaW5n",
-            "QhcKFV9tb3Rpb25fY29uZmlndXJhdGlvbiI4ChNNb3ZlT25HbG9iZVJlc3Bv",
-            "bnNlEiEKDGV4ZWN1dGlvbl9pZBgBIAEoCVILZXhlY3V0aW9uSWQi3QIKDkdl",
-            "dFBvc2VSZXF1ZXN0EhIKBG5hbWUYASABKAlSBG5hbWUSXAoZY29tcG9uZW50",
-            "X25hbWVfZGVwcmVjYXRlZBgCIAEoCzIcLnZpYW0uY29tbW9uLnYxLlJlc291",
-            "cmNlTmFtZUICGAFSF2NvbXBvbmVudE5hbWVEZXByZWNhdGVkEisKEWRlc3Rp",
-            "bmF0aW9uX2ZyYW1lGAMgASgJUhBkZXN0aW5hdGlvbkZyYW1lElIKF3N1cHBs",
-            "ZW1lbnRhbF90cmFuc2Zvcm1zGAQgAygLMhkudmlhbS5jb21tb24udjEuVHJh",
-            "bnNmb3JtUhZzdXBwbGVtZW50YWxUcmFuc2Zvcm1zEiUKDmNvbXBvbmVudF9u",
-            "YW1lGAUgASgJUg1jb21wb25lbnROYW1lEi0KBWV4dHJhGGMgASgLMhcuZ29v",
-            "Z2xlLnByb3RvYnVmLlN0cnVjdFIFZXh0cmE6AhgBIkYKD0dldFBvc2VSZXNw",
-            "b25zZRIvCgRwb3NlGAEgASgLMhsudmlhbS5jb21tb24udjEuUG9zZUluRnJh",
-            "bWVSBHBvc2U6AhgBItkBCg9TdG9wUGxhblJlcXVlc3QSEgoEbmFtZRgBIAEo",
-            "CVIEbmFtZRJcChljb21wb25lbnRfbmFtZV9kZXByZWNhdGVkGAIgASgLMhwu",
-            "dmlhbS5jb21tb24udjEuUmVzb3VyY2VOYW1lQgIYAVIXY29tcG9uZW50TmFt",
-            "ZURlcHJlY2F0ZWQSJQoOY29tcG9uZW50X25hbWUYAyABKAlSDWNvbXBvbmVu",
-            "dE5hbWUSLQoFZXh0cmEYYyABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0",
-            "UgVleHRyYSISChBTdG9wUGxhblJlc3BvbnNlIogBChdMaXN0UGxhblN0YXR1",
-            "c2VzUmVxdWVzdBISCgRuYW1lGAEgASgJUgRuYW1lEioKEW9ubHlfYWN0aXZl",
-            "X3BsYW5zGAIgASgIUg9vbmx5QWN0aXZlUGxhbnMSLQoFZXh0cmEYYyABKAsy",
-            "Fy5nb29nbGUucHJvdG9idWYuU3RydWN0UgVleHRyYSJ5ChhMaXN0UGxhblN0",
-            "YXR1c2VzUmVzcG9uc2USXQoWcGxhbl9zdGF0dXNlc193aXRoX2lkcxgBIAMo",
-            "CzIoLnZpYW0uc2VydmljZS5tb3Rpb24udjEuUGxhblN0YXR1c1dpdGhJRFIT",
-            "cGxhblN0YXR1c2VzV2l0aElkcyK3AgoOR2V0UGxhblJlcXVlc3QSEgoEbmFt",
-            "ZRgBIAEoCVIEbmFtZRJcChljb21wb25lbnRfbmFtZV9kZXByZWNhdGVkGAIg",
-            "ASgLMhwudmlhbS5jb21tb24udjEuUmVzb3VyY2VOYW1lQgIYAVIXY29tcG9u",
-            "ZW50TmFtZURlcHJlY2F0ZWQSJAoObGFzdF9wbGFuX29ubHkYAyABKAhSDGxh",
-            "c3RQbGFuT25seRImCgxleGVjdXRpb25faWQYBCABKAlIAFILZXhlY3V0aW9u",
-            "SWSIAQESJQoOY29tcG9uZW50X25hbWUYBSABKAlSDWNvbXBvbmVudE5hbWUS",
-            "LQoFZXh0cmEYYyABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0UgVleHRy",
-            "YUIPCg1fZXhlY3V0aW9uX2lkIsEBCg9HZXRQbGFuUmVzcG9uc2USXwoYY3Vy",
-            "cmVudF9wbGFuX3dpdGhfc3RhdHVzGAEgASgLMiYudmlhbS5zZXJ2aWNlLm1v",
-            "dGlvbi52MS5QbGFuV2l0aFN0YXR1c1IVY3VycmVudFBsYW5XaXRoU3RhdHVz",
-            "Ek0KDnJlcGxhbl9oaXN0b3J5GAIgAygLMiYudmlhbS5zZXJ2aWNlLm1vdGlv",
-            "bi52MS5QbGFuV2l0aFN0YXR1c1INcmVwbGFuSGlzdG9yeSKcAwoLQ29uc3Ry",
-            "YWludHMSVQoRbGluZWFyX2NvbnN0cmFpbnQYASADKAsyKC52aWFtLnNlcnZp",
-            "Y2UubW90aW9uLnYxLkxpbmVhckNvbnN0cmFpbnRSEGxpbmVhckNvbnN0cmFp",
-            "bnQSZAoWb3JpZW50YXRpb25fY29uc3RyYWludBgCIAMoCzItLnZpYW0uc2Vy",
-            "dmljZS5tb3Rpb24udjEuT3JpZW50YXRpb25Db25zdHJhaW50UhVvcmllbnRh",
-            "dGlvbkNvbnN0cmFpbnQSZwoXY29sbGlzaW9uX3NwZWNpZmljYXRpb24YAyAD",
-            "KAsyLi52aWFtLnNlcnZpY2UubW90aW9uLnYxLkNvbGxpc2lvblNwZWNpZmlj",
-            "YXRpb25SFmNvbGxpc2lvblNwZWNpZmljYXRpb24SZwoXcHNldWRvbGluZWFy",
-            "X2NvbnN0cmFpbnQYBCADKAsyLi52aWFtLnNlcnZpY2UubW90aW9uLnYxLlBz",
-            "ZXVkb2xpbmVhckNvbnN0cmFpbnRSFnBzZXVkb2xpbmVhckNvbnN0cmFpbnQi",
-            "uwEKEExpbmVhckNvbnN0cmFpbnQSLwoRbGluZV90b2xlcmFuY2VfbW0YASAB",
-            "KAJIAFIPbGluZVRvbGVyYW5jZU1tiAEBEkEKGm9yaWVudGF0aW9uX3RvbGVy",
-            "YW5jZV9kZWdzGAIgASgCSAFSGG9yaWVudGF0aW9uVG9sZXJhbmNlRGVnc4gB",
-            "AUIUChJfbGluZV90b2xlcmFuY2VfbW1CHQobX29yaWVudGF0aW9uX3RvbGVy",
-            "YW5jZV9kZWdzItMBChZQc2V1ZG9saW5lYXJDb25zdHJhaW50EjcKFWxpbmVf",
-            "dG9sZXJhbmNlX2ZhY3RvchgBIAEoAkgAUhNsaW5lVG9sZXJhbmNlRmFjdG9y",
-            "iAEBEkUKHG9yaWVudGF0aW9uX3RvbGVyYW5jZV9mYWN0b3IYAiABKAJIAVIa",
-            "b3JpZW50YXRpb25Ub2xlcmFuY2VGYWN0b3KIAQFCGAoWX2xpbmVfdG9sZXJh",
-            "bmNlX2ZhY3RvckIfCh1fb3JpZW50YXRpb25fdG9sZXJhbmNlX2ZhY3RvciJ5",
-            "ChVPcmllbnRhdGlvbkNvbnN0cmFpbnQSQQoab3JpZW50YXRpb25fdG9sZXJh",
-            "bmNlX2RlZ3MYASABKAJIAFIYb3JpZW50YXRpb25Ub2xlcmFuY2VEZWdziAEB",
-            "Qh0KG19vcmllbnRhdGlvbl90b2xlcmFuY2VfZGVncyLBAQoWQ29sbGlzaW9u",
-            "U3BlY2lmaWNhdGlvbhJdCgZhbGxvd3MYASADKAsyRS52aWFtLnNlcnZpY2Uu",
-            "bW90aW9uLnYxLkNvbGxpc2lvblNwZWNpZmljYXRpb24uQWxsb3dlZEZyYW1l",
-            "Q29sbGlzaW9uc1IGYWxsb3dzGkgKFkFsbG93ZWRGcmFtZUNvbGxpc2lvbnMS",
-            "FgoGZnJhbWUxGAEgASgJUgZmcmFtZTESFgoGZnJhbWUyGAIgASgJUgZmcmFt",
-            "ZTIiyQEKDlBsYW5XaXRoU3RhdHVzEjAKBHBsYW4YASABKAsyHC52aWFtLnNl",
-            "cnZpY2UubW90aW9uLnYxLlBsYW5SBHBsYW4SOgoGc3RhdHVzGAIgASgLMiIu",
-            "dmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5QbGFuU3RhdHVzUgZzdGF0dXMSSQoO",
-            "c3RhdHVzX2hpc3RvcnkYAyADKAsyIi52aWFtLnNlcnZpY2UubW90aW9uLnYx",
-            "LlBsYW5TdGF0dXNSDXN0YXR1c0hpc3RvcnkijwIKEFBsYW5TdGF0dXNXaXRo",
-            "SUQSFwoHcGxhbl9pZBgBIAEoCVIGcGxhbklkElwKGWNvbXBvbmVudF9uYW1l",
-            "X2RlcHJlY2F0ZWQYAiABKAsyHC52aWFtLmNvbW1vbi52MS5SZXNvdXJjZU5h",
-            "bWVCAhgBUhdjb21wb25lbnROYW1lRGVwcmVjYXRlZBIhCgxleGVjdXRpb25f",
-            "aWQYAyABKAlSC2V4ZWN1dGlvbklkEjoKBnN0YXR1cxgEIAEoCzIiLnZpYW0u",
-            "c2VydmljZS5tb3Rpb24udjEuUGxhblN0YXR1c1IGc3RhdHVzEiUKDmNvbXBv",
-            "bmVudF9uYW1lGAUgASgJUg1jb21wb25lbnROYW1lIqcBCgpQbGFuU3RhdHVz",
-            "EjcKBXN0YXRlGAEgASgOMiEudmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5QbGFu",
-            "U3RhdGVSBXN0YXRlEjgKCXRpbWVzdGFtcBgCIAEoCzIaLmdvb2dsZS5wcm90",
-            "b2J1Zi5UaW1lc3RhbXBSCXRpbWVzdGFtcBIbCgZyZWFzb24YAyABKAlIAFIG",
-            "cmVhc29uiAEBQgkKB19yZWFzb24i9gEKBFBsYW4SDgoCaWQYASABKAlSAmlk",
-            "ElwKGWNvbXBvbmVudF9uYW1lX2RlcHJlY2F0ZWQYAiABKAsyHC52aWFtLmNv",
-            "bW1vbi52MS5SZXNvdXJjZU5hbWVCAhgBUhdjb21wb25lbnROYW1lRGVwcmVj",
-            "YXRlZBIhCgxleGVjdXRpb25faWQYAyABKAlSC2V4ZWN1dGlvbklkEjYKBXN0",
-            "ZXBzGAQgAygLMiAudmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5QbGFuU3RlcFIF",
-            "c3RlcHMSJQoOY29tcG9uZW50X25hbWUYBSABKAlSDWNvbXBvbmVudE5hbWUi",
-            "qwEKCFBsYW5TdGVwEj4KBHN0ZXAYASADKAsyKi52aWFtLnNlcnZpY2UubW90",
-            "aW9uLnYxLlBsYW5TdGVwLlN0ZXBFbnRyeVIEc3RlcBpfCglTdGVwRW50cnkS",
-            "EAoDa2V5GAEgASgJUgNrZXkSPAoFdmFsdWUYAiABKAsyJi52aWFtLnNlcnZp",
-            "Y2UubW90aW9uLnYxLkNvbXBvbmVudFN0YXRlUgV2YWx1ZToCOAEiOgoOQ29t",
-            "cG9uZW50U3RhdGUSKAoEcG9zZRgBIAEoCzIULnZpYW0uY29tbW9uLnYxLlBv",
-            "c2VSBHBvc2UqjAEKCVBsYW5TdGF0ZRIaChZQTEFOX1NUQVRFX1VOU1BFQ0lG",
-            "SUVEEAASGgoWUExBTl9TVEFURV9JTl9QUk9HUkVTUxABEhYKElBMQU5fU1RB",
-            "VEVfU1RPUFBFRBACEhgKFFBMQU5fU1RBVEVfU1VDQ0VFREVEEAMSFQoRUExB",
-            "Tl9TVEFURV9GQUlMRUQQBDLMCQoNTW90aW9uU2VydmljZRKCAQoETW92ZRIj",
-            "LnZpYW0uc2VydmljZS5tb3Rpb24udjEuTW92ZVJlcXVlc3QaJC52aWFtLnNl",
-            "cnZpY2UubW90aW9uLnYxLk1vdmVSZXNwb25zZSIvgtPkkwIpIicvdmlhbS9h",
-            "cGkvdjEvc2VydmljZS9tb3Rpb24ve25hbWV9L21vdmUSmAEKCU1vdmVPbk1h",
-            "cBIoLnZpYW0uc2VydmljZS5tb3Rpb24udjEuTW92ZU9uTWFwUmVxdWVzdBop",
-            "LnZpYW0uc2VydmljZS5tb3Rpb24udjEuTW92ZU9uTWFwUmVzcG9uc2UiNoLT",
-            "5JMCMCIuL3ZpYW0vYXBpL3YxL3NlcnZpY2UvbW90aW9uL3tuYW1lfS9tb3Zl",
-            "X29uX21hcBKgAQoLTW92ZU9uR2xvYmUSKi52aWFtLnNlcnZpY2UubW90aW9u",
-            "LnYxLk1vdmVPbkdsb2JlUmVxdWVzdBorLnZpYW0uc2VydmljZS5tb3Rpb24u",
-            "djEuTW92ZU9uR2xvYmVSZXNwb25zZSI4gtPkkwIyIjAvdmlhbS9hcGkvdjEv",
-            "c2VydmljZS9tb3Rpb24ve25hbWV9L21vdmVfb25fZ2xvYmUSjgEKB0dldFBv",
-            "c2USJi52aWFtLnNlcnZpY2UubW90aW9uLnYxLkdldFBvc2VSZXF1ZXN0Gicu",
-            "dmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5HZXRQb3NlUmVzcG9uc2UiMogCAYLT",
-            "5JMCKRInL3ZpYW0vYXBpL3YxL3NlcnZpY2UvbW90aW9uL3tuYW1lfS9wb3Nl",
-            "EpMBCghTdG9wUGxhbhInLnZpYW0uc2VydmljZS5tb3Rpb24udjEuU3RvcFBs",
-            "YW5SZXF1ZXN0GigudmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5TdG9wUGxhblJl",
-            "c3BvbnNlIjSC0+STAi4aLC92aWFtL2FwaS92MS9zZXJ2aWNlL21vdGlvbi97",
-            "bmFtZX0vc3RvcF9wbGFuErQBChBMaXN0UGxhblN0YXR1c2VzEi8udmlhbS5z",
-            "ZXJ2aWNlLm1vdGlvbi52MS5MaXN0UGxhblN0YXR1c2VzUmVxdWVzdBowLnZp",
-            "YW0uc2VydmljZS5tb3Rpb24udjEuTGlzdFBsYW5TdGF0dXNlc1Jlc3BvbnNl",
-            "Ij2C0+STAjcSNS92aWFtL2FwaS92MS9zZXJ2aWNlL21vdGlvbi97bmFtZX0v",
-            "bGlzdF9wbGFuX3N0YXR1c2VzEo8BCgdHZXRQbGFuEiYudmlhbS5zZXJ2aWNl",
-            "Lm1vdGlvbi52MS5HZXRQbGFuUmVxdWVzdBonLnZpYW0uc2VydmljZS5tb3Rp",
-            "b24udjEuR2V0UGxhblJlc3BvbnNlIjOC0+STAi0SKy92aWFtL2FwaS92MS9z",
-            "ZXJ2aWNlL21vdGlvbi97bmFtZX0vZ2V0X3BsYW4ShwEKCURvQ29tbWFuZBIg",
-            "LnZpYW0uY29tbW9uLnYxLkRvQ29tbWFuZFJlcXVlc3QaIS52aWFtLmNvbW1v",
-            "bi52MS5Eb0NvbW1hbmRSZXNwb25zZSI1gtPkkwIvIi0vdmlhbS9hcGkvdjEv",
-            "c2VydmljZS9tb3Rpb24ve25hbWV9L2RvX2NvbW1hbmRCxwEKGmNvbS52aWFt",
-            "LnNlcnZpY2UubW90aW9uLnYxQgtNb3Rpb25Qcm90b1ABWiFnby52aWFtLmNv",
-            "bS9hcGkvc2VydmljZS9tb3Rpb24vdjGiAgNWU02qAhZWaWFtLlNlcnZpY2Uu",
-            "TW90aW9uLlYxygIWVmlhbVxTZXJ2aWNlXE1vdGlvblxWMeICIlZpYW1cU2Vy",
-            "dmljZVxNb3Rpb25cVjFcR1BCTWV0YWRhdGHqAhlWaWFtOjpTZXJ2aWNlOjpN",
-            "b3Rpb246OlYxYgZwcm90bzM="));
+            "Y3RSBWV4dHJhOgIYASJGCg9HZXRQb3NlUmVzcG9uc2USLwoEcG9zZRgBIAEo",
+            "CzIbLnZpYW0uY29tbW9uLnYxLlBvc2VJbkZyYW1lUgRwb3NlOgIYASLZAQoP",
+            "U3RvcFBsYW5SZXF1ZXN0EhIKBG5hbWUYASABKAlSBG5hbWUSXAoZY29tcG9u",
+            "ZW50X25hbWVfZGVwcmVjYXRlZBgCIAEoCzIcLnZpYW0uY29tbW9uLnYxLlJl",
+            "c291cmNlTmFtZUICGAFSF2NvbXBvbmVudE5hbWVEZXByZWNhdGVkEiUKDmNv",
+            "bXBvbmVudF9uYW1lGAMgASgJUg1jb21wb25lbnROYW1lEi0KBWV4dHJhGGMg",
+            "ASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdFIFZXh0cmEiEgoQU3RvcFBs",
+            "YW5SZXNwb25zZSKIAQoXTGlzdFBsYW5TdGF0dXNlc1JlcXVlc3QSEgoEbmFt",
+            "ZRgBIAEoCVIEbmFtZRIqChFvbmx5X2FjdGl2ZV9wbGFucxgCIAEoCFIPb25s",
+            "eUFjdGl2ZVBsYW5zEi0KBWV4dHJhGGMgASgLMhcuZ29vZ2xlLnByb3RvYnVm",
+            "LlN0cnVjdFIFZXh0cmEieQoYTGlzdFBsYW5TdGF0dXNlc1Jlc3BvbnNlEl0K",
+            "FnBsYW5fc3RhdHVzZXNfd2l0aF9pZHMYASADKAsyKC52aWFtLnNlcnZpY2Uu",
+            "bW90aW9uLnYxLlBsYW5TdGF0dXNXaXRoSURSE3BsYW5TdGF0dXNlc1dpdGhJ",
+            "ZHMitwIKDkdldFBsYW5SZXF1ZXN0EhIKBG5hbWUYASABKAlSBG5hbWUSXAoZ",
+            "Y29tcG9uZW50X25hbWVfZGVwcmVjYXRlZBgCIAEoCzIcLnZpYW0uY29tbW9u",
+            "LnYxLlJlc291cmNlTmFtZUICGAFSF2NvbXBvbmVudE5hbWVEZXByZWNhdGVk",
+            "EiQKDmxhc3RfcGxhbl9vbmx5GAMgASgIUgxsYXN0UGxhbk9ubHkSJgoMZXhl",
+            "Y3V0aW9uX2lkGAQgASgJSABSC2V4ZWN1dGlvbklkiAEBEiUKDmNvbXBvbmVu",
+            "dF9uYW1lGAUgASgJUg1jb21wb25lbnROYW1lEi0KBWV4dHJhGGMgASgLMhcu",
+            "Z29vZ2xlLnByb3RvYnVmLlN0cnVjdFIFZXh0cmFCDwoNX2V4ZWN1dGlvbl9p",
+            "ZCLBAQoPR2V0UGxhblJlc3BvbnNlEl8KGGN1cnJlbnRfcGxhbl93aXRoX3N0",
+            "YXR1cxgBIAEoCzImLnZpYW0uc2VydmljZS5tb3Rpb24udjEuUGxhbldpdGhT",
+            "dGF0dXNSFWN1cnJlbnRQbGFuV2l0aFN0YXR1cxJNCg5yZXBsYW5faGlzdG9y",
+            "eRgCIAMoCzImLnZpYW0uc2VydmljZS5tb3Rpb24udjEuUGxhbldpdGhTdGF0",
+            "dXNSDXJlcGxhbkhpc3RvcnkinAMKC0NvbnN0cmFpbnRzElUKEWxpbmVhcl9j",
+            "b25zdHJhaW50GAEgAygLMigudmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5MaW5l",
+            "YXJDb25zdHJhaW50UhBsaW5lYXJDb25zdHJhaW50EmQKFm9yaWVudGF0aW9u",
+            "X2NvbnN0cmFpbnQYAiADKAsyLS52aWFtLnNlcnZpY2UubW90aW9uLnYxLk9y",
+            "aWVudGF0aW9uQ29uc3RyYWludFIVb3JpZW50YXRpb25Db25zdHJhaW50EmcK",
+            "F2NvbGxpc2lvbl9zcGVjaWZpY2F0aW9uGAMgAygLMi4udmlhbS5zZXJ2aWNl",
+            "Lm1vdGlvbi52MS5Db2xsaXNpb25TcGVjaWZpY2F0aW9uUhZjb2xsaXNpb25T",
+            "cGVjaWZpY2F0aW9uEmcKF3BzZXVkb2xpbmVhcl9jb25zdHJhaW50GAQgAygL",
+            "Mi4udmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5Qc2V1ZG9saW5lYXJDb25zdHJh",
+            "aW50UhZwc2V1ZG9saW5lYXJDb25zdHJhaW50IrsBChBMaW5lYXJDb25zdHJh",
+            "aW50Ei8KEWxpbmVfdG9sZXJhbmNlX21tGAEgASgCSABSD2xpbmVUb2xlcmFu",
+            "Y2VNbYgBARJBChpvcmllbnRhdGlvbl90b2xlcmFuY2VfZGVncxgCIAEoAkgB",
+            "UhhvcmllbnRhdGlvblRvbGVyYW5jZURlZ3OIAQFCFAoSX2xpbmVfdG9sZXJh",
+            "bmNlX21tQh0KG19vcmllbnRhdGlvbl90b2xlcmFuY2VfZGVncyLTAQoWUHNl",
+            "dWRvbGluZWFyQ29uc3RyYWludBI3ChVsaW5lX3RvbGVyYW5jZV9mYWN0b3IY",
+            "ASABKAJIAFITbGluZVRvbGVyYW5jZUZhY3RvcogBARJFChxvcmllbnRhdGlv",
+            "bl90b2xlcmFuY2VfZmFjdG9yGAIgASgCSAFSGm9yaWVudGF0aW9uVG9sZXJh",
+            "bmNlRmFjdG9yiAEBQhgKFl9saW5lX3RvbGVyYW5jZV9mYWN0b3JCHwodX29y",
+            "aWVudGF0aW9uX3RvbGVyYW5jZV9mYWN0b3IisgEKFU9yaWVudGF0aW9uQ29u",
+            "c3RyYWludBJBChpvcmllbnRhdGlvbl90b2xlcmFuY2VfZGVncxgBIAEoAkgA",
+            "UhhvcmllbnRhdGlvblRvbGVyYW5jZURlZ3OIAQESJgoMaWdub3JlX3RoZXRh",
+            "GAIgASgISAFSC2lnbm9yZVRoZXRhiAEBQh0KG19vcmllbnRhdGlvbl90b2xl",
+            "cmFuY2VfZGVnc0IPCg1faWdub3JlX3RoZXRhIsEBChZDb2xsaXNpb25TcGVj",
+            "aWZpY2F0aW9uEl0KBmFsbG93cxgBIAMoCzJFLnZpYW0uc2VydmljZS5tb3Rp",
+            "b24udjEuQ29sbGlzaW9uU3BlY2lmaWNhdGlvbi5BbGxvd2VkRnJhbWVDb2xs",
+            "aXNpb25zUgZhbGxvd3MaSAoWQWxsb3dlZEZyYW1lQ29sbGlzaW9ucxIWCgZm",
+            "cmFtZTEYASABKAlSBmZyYW1lMRIWCgZmcmFtZTIYAiABKAlSBmZyYW1lMiLJ",
+            "AQoOUGxhbldpdGhTdGF0dXMSMAoEcGxhbhgBIAEoCzIcLnZpYW0uc2Vydmlj",
+            "ZS5tb3Rpb24udjEuUGxhblIEcGxhbhI6CgZzdGF0dXMYAiABKAsyIi52aWFt",
+            "LnNlcnZpY2UubW90aW9uLnYxLlBsYW5TdGF0dXNSBnN0YXR1cxJJCg5zdGF0",
+            "dXNfaGlzdG9yeRgDIAMoCzIiLnZpYW0uc2VydmljZS5tb3Rpb24udjEuUGxh",
+            "blN0YXR1c1INc3RhdHVzSGlzdG9yeSKPAgoQUGxhblN0YXR1c1dpdGhJRBIX",
+            "CgdwbGFuX2lkGAEgASgJUgZwbGFuSWQSXAoZY29tcG9uZW50X25hbWVfZGVw",
+            "cmVjYXRlZBgCIAEoCzIcLnZpYW0uY29tbW9uLnYxLlJlc291cmNlTmFtZUIC",
+            "GAFSF2NvbXBvbmVudE5hbWVEZXByZWNhdGVkEiEKDGV4ZWN1dGlvbl9pZBgD",
+            "IAEoCVILZXhlY3V0aW9uSWQSOgoGc3RhdHVzGAQgASgLMiIudmlhbS5zZXJ2",
+            "aWNlLm1vdGlvbi52MS5QbGFuU3RhdHVzUgZzdGF0dXMSJQoOY29tcG9uZW50",
+            "X25hbWUYBSABKAlSDWNvbXBvbmVudE5hbWUipwEKClBsYW5TdGF0dXMSNwoF",
+            "c3RhdGUYASABKA4yIS52aWFtLnNlcnZpY2UubW90aW9uLnYxLlBsYW5TdGF0",
+            "ZVIFc3RhdGUSOAoJdGltZXN0YW1wGAIgASgLMhouZ29vZ2xlLnByb3RvYnVm",
+            "LlRpbWVzdGFtcFIJdGltZXN0YW1wEhsKBnJlYXNvbhgDIAEoCUgAUgZyZWFz",
+            "b26IAQFCCQoHX3JlYXNvbiL2AQoEUGxhbhIOCgJpZBgBIAEoCVICaWQSXAoZ",
+            "Y29tcG9uZW50X25hbWVfZGVwcmVjYXRlZBgCIAEoCzIcLnZpYW0uY29tbW9u",
+            "LnYxLlJlc291cmNlTmFtZUICGAFSF2NvbXBvbmVudE5hbWVEZXByZWNhdGVk",
+            "EiEKDGV4ZWN1dGlvbl9pZBgDIAEoCVILZXhlY3V0aW9uSWQSNgoFc3RlcHMY",
+            "BCADKAsyIC52aWFtLnNlcnZpY2UubW90aW9uLnYxLlBsYW5TdGVwUgVzdGVw",
+            "cxIlCg5jb21wb25lbnRfbmFtZRgFIAEoCVINY29tcG9uZW50TmFtZSKrAQoI",
+            "UGxhblN0ZXASPgoEc3RlcBgBIAMoCzIqLnZpYW0uc2VydmljZS5tb3Rpb24u",
+            "djEuUGxhblN0ZXAuU3RlcEVudHJ5UgRzdGVwGl8KCVN0ZXBFbnRyeRIQCgNr",
+            "ZXkYASABKAlSA2tleRI8CgV2YWx1ZRgCIAEoCzImLnZpYW0uc2VydmljZS5t",
+            "b3Rpb24udjEuQ29tcG9uZW50U3RhdGVSBXZhbHVlOgI4ASI6Cg5Db21wb25l",
+            "bnRTdGF0ZRIoCgRwb3NlGAEgASgLMhQudmlhbS5jb21tb24udjEuUG9zZVIE",
+            "cG9zZSL9AgoRVGVtcFN0cmVhbU9wdGlvbnMSPQoZYXJtX3NpZGVfdGFyZ2V0",
+            "X3J1bndheV9tcxgBIAEoBUgAUhVhcm1TaWRlVGFyZ2V0UnVud2F5TXOIAQES",
+            "OQoXc2VuZF90b19hcm1faW50ZXJ2YWxfbXMYAiABKAVIAVITc2VuZFRvQXJt",
+            "SW50ZXJ2YWxNc4gBARI7ChdkaWFnbm9zdGljc193aW5kb3dfc2VjcxgDIAEo",
+            "BUgCUhVkaWFnbm9zdGljc1dpbmRvd1NlY3OIAQESSgoMbW92ZV9vcHRpb25z",
+            "GAQgASgLMiIudmlhbS5jb21wb25lbnQuYXJtLnYxLk1vdmVPcHRpb25zSANS",
+            "C21vdmVPcHRpb25ziAEBQhwKGl9hcm1fc2lkZV90YXJnZXRfcnVud2F5X21z",
+            "QhoKGF9zZW5kX3RvX2FybV9pbnRlcnZhbF9tc0IaChhfZGlhZ25vc3RpY3Nf",
+            "d2luZG93X3NlY3NCDwoNX21vdmVfb3B0aW9ucyL/AwoiVGVtcFN0cmVhbUFy",
+            "bUpvaW50UG9zaXRpb25zUmVxdWVzdBISCgRuYW1lGAEgASgJUgRuYW1lElUK",
+            "BGluaXQYAiABKAsyPy52aWFtLnNlcnZpY2UubW90aW9uLnYxLlRlbXBTdHJl",
+            "YW1Bcm1Kb2ludFBvc2l0aW9uc1JlcXVlc3QuSW5pdEgAUgRpbml0El4KB3Rh",
+            "cmdldHMYAyABKAsyQi52aWFtLnNlcnZpY2UubW90aW9uLnYxLlRlbXBTdHJl",
+            "YW1Bcm1Kb2ludFBvc2l0aW9uc1JlcXVlc3QuVGFyZ2V0c0gAUgd0YXJnZXRz",
+            "GrIBCgRJbml0EiUKDmNvbXBvbmVudF9uYW1lGAEgASgJUg1jb21wb25lbnRO",
+            "YW1lEkgKB29wdGlvbnMYAiABKAsyKS52aWFtLnNlcnZpY2UubW90aW9uLnYx",
+            "LlRlbXBTdHJlYW1PcHRpb25zSABSB29wdGlvbnOIAQESLQoFZXh0cmEYYyAB",
+            "KAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0UgVleHRyYUIKCghfb3B0aW9u",
+            "cxpOCgdUYXJnZXRzEkMKCXBvc2l0aW9ucxgBIAMoCzIlLnZpYW0uY29tcG9u",
+            "ZW50LmFybS52MS5Kb2ludFBvc2l0aW9uc1IJcG9zaXRpb25zQgkKB21lc3Nh",
+            "Z2UijgEKI1RlbXBTdHJlYW1Bcm1Kb2ludFBvc2l0aW9uc1Jlc3BvbnNlEkUK",
+            "HW1vdGlvbl9zaWRlX2N1cnJlbnRfcnVud2F5X21zGAEgASgFSABSGW1vdGlv",
+            "blNpZGVDdXJyZW50UnVud2F5TXOIAQFCIAoeX21vdGlvbl9zaWRlX2N1cnJl",
+            "bnRfcnVud2F5X21zKowBCglQbGFuU3RhdGUSGgoWUExBTl9TVEFURV9VTlNQ",
+            "RUNJRklFRBAAEhoKFlBMQU5fU1RBVEVfSU5fUFJPR1JFU1MQARIWChJQTEFO",
+            "X1NUQVRFX1NUT1BQRUQQAhIYChRQTEFOX1NUQVRFX1NVQ0NFRURFRBADEhUK",
+            "EVBMQU5fU1RBVEVfRkFJTEVEEAQy8wsKDU1vdGlvblNlcnZpY2USggEKBE1v",
+            "dmUSIy52aWFtLnNlcnZpY2UubW90aW9uLnYxLk1vdmVSZXF1ZXN0GiQudmlh",
+            "bS5zZXJ2aWNlLm1vdGlvbi52MS5Nb3ZlUmVzcG9uc2UiL4LT5JMCKSInL3Zp",
+            "YW0vYXBpL3YxL3NlcnZpY2UvbW90aW9uL3tuYW1lfS9tb3ZlEpgBCglNb3Zl",
+            "T25NYXASKC52aWFtLnNlcnZpY2UubW90aW9uLnYxLk1vdmVPbk1hcFJlcXVl",
+            "c3QaKS52aWFtLnNlcnZpY2UubW90aW9uLnYxLk1vdmVPbk1hcFJlc3BvbnNl",
+            "IjaC0+STAjAiLi92aWFtL2FwaS92MS9zZXJ2aWNlL21vdGlvbi97bmFtZX0v",
+            "bW92ZV9vbl9tYXASoAEKC01vdmVPbkdsb2JlEioudmlhbS5zZXJ2aWNlLm1v",
+            "dGlvbi52MS5Nb3ZlT25HbG9iZVJlcXVlc3QaKy52aWFtLnNlcnZpY2UubW90",
+            "aW9uLnYxLk1vdmVPbkdsb2JlUmVzcG9uc2UiOILT5JMCMiIwL3ZpYW0vYXBp",
+            "L3YxL3NlcnZpY2UvbW90aW9uL3tuYW1lfS9tb3ZlX29uX2dsb2JlEo4BCgdH",
+            "ZXRQb3NlEiYudmlhbS5zZXJ2aWNlLm1vdGlvbi52MS5HZXRQb3NlUmVxdWVz",
+            "dBonLnZpYW0uc2VydmljZS5tb3Rpb24udjEuR2V0UG9zZVJlc3BvbnNlIjKI",
+            "AgGC0+STAikSJy92aWFtL2FwaS92MS9zZXJ2aWNlL21vdGlvbi97bmFtZX0v",
+            "cG9zZRKTAQoIU3RvcFBsYW4SJy52aWFtLnNlcnZpY2UubW90aW9uLnYxLlN0",
+            "b3BQbGFuUmVxdWVzdBooLnZpYW0uc2VydmljZS5tb3Rpb24udjEuU3RvcFBs",
+            "YW5SZXNwb25zZSI0gtPkkwIuGiwvdmlhbS9hcGkvdjEvc2VydmljZS9tb3Rp",
+            "b24ve25hbWV9L3N0b3BfcGxhbhK0AQoQTGlzdFBsYW5TdGF0dXNlcxIvLnZp",
+            "YW0uc2VydmljZS5tb3Rpb24udjEuTGlzdFBsYW5TdGF0dXNlc1JlcXVlc3Qa",
+            "MC52aWFtLnNlcnZpY2UubW90aW9uLnYxLkxpc3RQbGFuU3RhdHVzZXNSZXNw",
+            "b25zZSI9gtPkkwI3EjUvdmlhbS9hcGkvdjEvc2VydmljZS9tb3Rpb24ve25h",
+            "bWV9L2xpc3RfcGxhbl9zdGF0dXNlcxKPAQoHR2V0UGxhbhImLnZpYW0uc2Vy",
+            "dmljZS5tb3Rpb24udjEuR2V0UGxhblJlcXVlc3QaJy52aWFtLnNlcnZpY2Uu",
+            "bW90aW9uLnYxLkdldFBsYW5SZXNwb25zZSIzgtPkkwItEisvdmlhbS9hcGkv",
+            "djEvc2VydmljZS9tb3Rpb24ve25hbWV9L2dldF9wbGFuEpoBChtUZW1wU3Ry",
+            "ZWFtQXJtSm9pbnRQb3NpdGlvbnMSOi52aWFtLnNlcnZpY2UubW90aW9uLnYx",
+            "LlRlbXBTdHJlYW1Bcm1Kb2ludFBvc2l0aW9uc1JlcXVlc3QaOy52aWFtLnNl",
+            "cnZpY2UubW90aW9uLnYxLlRlbXBTdHJlYW1Bcm1Kb2ludFBvc2l0aW9uc1Jl",
+            "c3BvbnNlKAEwARKHAQoJRG9Db21tYW5kEiAudmlhbS5jb21tb24udjEuRG9D",
+            "b21tYW5kUmVxdWVzdBohLnZpYW0uY29tbW9uLnYxLkRvQ29tbWFuZFJlc3Bv",
+            "bnNlIjWC0+STAi8iLS92aWFtL2FwaS92MS9zZXJ2aWNlL21vdGlvbi97bmFt",
+            "ZX0vZG9fY29tbWFuZBKHAQoJR2V0U3RhdHVzEiAudmlhbS5jb21tb24udjEu",
+            "R2V0U3RhdHVzUmVxdWVzdBohLnZpYW0uY29tbW9uLnYxLkdldFN0YXR1c1Jl",
+            "c3BvbnNlIjWC0+STAi8SLS92aWFtL2FwaS92MS9zZXJ2aWNlL21vdGlvbi97",
+            "bmFtZX0vZ2V0X3N0YXR1c0LHAQoaY29tLnZpYW0uc2VydmljZS5tb3Rpb24u",
+            "djFCC01vdGlvblByb3RvUAFaIWdvLnZpYW0uY29tL2FwaS9zZXJ2aWNlL21v",
+            "dGlvbi92MaICA1ZTTaoCFlZpYW0uU2VydmljZS5Nb3Rpb24uVjHKAhZWaWFt",
+            "XFNlcnZpY2VcTW90aW9uXFYx4gIiVmlhbVxTZXJ2aWNlXE1vdGlvblxWMVxH",
+            "UEJNZXRhZGF0YeoCGVZpYW06OlNlcnZpY2U6Ok1vdGlvbjo6VjFiBnByb3Rv",
+            "Mw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Viam.Component.Arm.V1.ArmReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.Service.Motion.V1.PlanState), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.MoveRequest), global::Viam.Service.Motion.V1.MoveRequest.Parser, new[]{ "Name", "Destination", "ComponentNameDeprecated", "WorldState", "Constraints", "ComponentName", "Extra" }, new[]{ "WorldState", "Constraints" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.MoveResponse), global::Viam.Service.Motion.V1.MoveResponse.Parser, new[]{ "Success" }, null, null, null, null),
@@ -229,27 +261,33 @@ namespace Viam.Service.Motion.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.Constraints), global::Viam.Service.Motion.V1.Constraints.Parser, new[]{ "LinearConstraint", "OrientationConstraint", "CollisionSpecification", "PseudolinearConstraint" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.LinearConstraint), global::Viam.Service.Motion.V1.LinearConstraint.Parser, new[]{ "LineToleranceMm", "OrientationToleranceDegs" }, new[]{ "LineToleranceMm", "OrientationToleranceDegs" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.PseudolinearConstraint), global::Viam.Service.Motion.V1.PseudolinearConstraint.Parser, new[]{ "LineToleranceFactor", "OrientationToleranceFactor" }, new[]{ "LineToleranceFactor", "OrientationToleranceFactor" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.OrientationConstraint), global::Viam.Service.Motion.V1.OrientationConstraint.Parser, new[]{ "OrientationToleranceDegs" }, new[]{ "OrientationToleranceDegs" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.OrientationConstraint), global::Viam.Service.Motion.V1.OrientationConstraint.Parser, new[]{ "OrientationToleranceDegs", "IgnoreTheta" }, new[]{ "OrientationToleranceDegs", "IgnoreTheta" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.CollisionSpecification), global::Viam.Service.Motion.V1.CollisionSpecification.Parser, new[]{ "Allows" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.CollisionSpecification.Types.AllowedFrameCollisions), global::Viam.Service.Motion.V1.CollisionSpecification.Types.AllowedFrameCollisions.Parser, new[]{ "Frame1", "Frame2" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.PlanWithStatus), global::Viam.Service.Motion.V1.PlanWithStatus.Parser, new[]{ "Plan", "Status", "StatusHistory" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.PlanStatusWithID), global::Viam.Service.Motion.V1.PlanStatusWithID.Parser, new[]{ "PlanId", "ComponentNameDeprecated", "ExecutionId", "Status", "ComponentName" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.PlanStatus), global::Viam.Service.Motion.V1.PlanStatus.Parser, new[]{ "State", "Timestamp", "Reason" }, new[]{ "Reason" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.Plan), global::Viam.Service.Motion.V1.Plan.Parser, new[]{ "Id", "ComponentNameDeprecated", "ExecutionId", "Steps", "ComponentName" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.PlanStep), global::Viam.Service.Motion.V1.PlanStep.Parser, new[]{ "Step" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.ComponentState), global::Viam.Service.Motion.V1.ComponentState.Parser, new[]{ "Pose" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.ComponentState), global::Viam.Service.Motion.V1.ComponentState.Parser, new[]{ "Pose" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.TempStreamOptions), global::Viam.Service.Motion.V1.TempStreamOptions.Parser, new[]{ "ArmSideTargetRunwayMs", "SendToArmIntervalMs", "DiagnosticsWindowSecs", "MoveOptions" }, new[]{ "ArmSideTargetRunwayMs", "SendToArmIntervalMs", "DiagnosticsWindowSecs", "MoveOptions" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest), global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Parser, new[]{ "Name", "Init", "Targets" }, new[]{ "Message" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init), global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init.Parser, new[]{ "ComponentName", "Options", "Extra" }, new[]{ "Options" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets), global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets.Parser, new[]{ "Positions" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse), global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse.Parser, new[]{ "MotionSideCurrentRunwayMs" }, new[]{ "MotionSideCurrentRunwayMs" }, null, null, null)
           }));
     }
     #endregion
 
   }
   #region Enums
-  /// <summary>
-  /// The states that a plan can be in.
-  /// InProgress if the plan is executing.
-  /// Stopped if the plan was stopped.
-  /// Suceeded if the robot reached its destination successfully.
-  /// Failed if the robot did not reach its destination.
-  /// </summary>
+  /**
+   * <summary>
+   *  The states that a plan can be in.
+   *  InProgress if the plan is executing.
+   *  Stopped if the plan was stopped.
+   *  Suceeded if the robot reached its destination successfully.
+   *  Failed if the robot did not reach its destination.
+   * </summary>
+   */
   public enum PlanState {
     [pbr::OriginalName("PLAN_STATE_UNSPECIFIED")] Unspecified = 0,
     [pbr::OriginalName("PLAN_STATE_IN_PROGRESS")] InProgress = 1,
@@ -261,9 +299,11 @@ namespace Viam.Service.Motion.V1 {
   #endregion
 
   #region Messages
-  /// <summary>
-  /// Moves any component on the robot to a specified destination which can be from the reference frame of any other component on the robot.
-  /// </summary>
+  /**
+   * <summary>
+   *  Moves any component on the robot to a specified destination which can be from the reference frame of any other component on the robot.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class MoveRequest : pb::IMessage<MoveRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -318,9 +358,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the motion service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the motion service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -333,9 +375,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "destination" field.</summary>
     public const int DestinationFieldNumber = 2;
     private global::Viam.Common.V1.PoseInFrame destination_;
-    /// <summary>
-    /// Destination to move to, which can a pose in the reference frame of any frame in the robot's frame system
-    /// </summary>
+    /**
+     * <summary>
+     *  Destination to move to, which can a pose in the reference frame of any frame in the robot's frame system
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.PoseInFrame Destination {
@@ -348,9 +392,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 3;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -364,10 +410,12 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "world_state" field.</summary>
     public const int WorldStateFieldNumber = 4;
     private global::Viam.Common.V1.WorldState worldState_;
-    /// <summary>
-    /// Avoid obstacles by specifying their geometries in the world state
-    /// Augment the frame system of the robot by specifying additional transforms to add to it for the duration of the Move
-    /// </summary>
+    /**
+     * <summary>
+     *  Avoid obstacles by specifying their geometries in the world state
+     *  Augment the frame system of the robot by specifying additional transforms to add to it for the duration of the Move
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.WorldState WorldState {
@@ -380,9 +428,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "constraints" field.</summary>
     public const int ConstraintsFieldNumber = 5;
     private global::Viam.Service.Motion.V1.Constraints constraints_;
-    /// <summary>
-    /// Constrain the way the robot will move
-    /// </summary>
+    /**
+     * <summary>
+     *  Constrain the way the robot will move
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Motion.V1.Constraints Constraints {
@@ -395,9 +445,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 6;
     private string componentName_ = "";
-    /// <summary>
-    /// Component on the robot to move to the specified destination
-    /// </summary>
+    /**
+     * <summary>
+     *  Component on the robot to move to the specified destination
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -410,9 +462,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1006,9 +1060,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the motion service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the motion service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1021,9 +1077,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "destination" field.</summary>
     public const int DestinationFieldNumber = 2;
     private global::Viam.Common.V1.Pose destination_;
-    /// <summary>
-    /// Specify a destination to, which can be any pose with respect to the SLAM map's origin
-    /// </summary>
+    /**
+     * <summary>
+     *  Specify a destination to, which can be any pose with respect to the SLAM map's origin
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Pose Destination {
@@ -1036,9 +1094,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 3;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1052,9 +1112,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "slam_service_name_deprecated" field.</summary>
     public const int SlamServiceNameDeprecatedFieldNumber = 4;
     private global::Viam.Common.V1.ResourceName slamServiceNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use slam_service_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use slam_service_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1068,9 +1130,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "motion_configuration" field.</summary>
     public const int MotionConfigurationFieldNumber = 5;
     private global::Viam.Service.Motion.V1.MotionConfiguration motionConfiguration_;
-    /// <summary>
-    /// Optional set of motion configuration options
-    /// </summary>
+    /**
+     * <summary>
+     *  Optional set of motion configuration options
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Motion.V1.MotionConfiguration MotionConfiguration {
@@ -1085,9 +1149,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Common.V1.Geometry> _repeated_obstacles_codec
         = pb::FieldCodec.ForMessage(50, global::Viam.Common.V1.Geometry.Parser);
     private readonly pbc::RepeatedField<global::Viam.Common.V1.Geometry> obstacles_ = new pbc::RepeatedField<global::Viam.Common.V1.Geometry>();
-    /// <summary>
-    /// Obstacles to be considered for motion planning
-    /// </summary>
+    /**
+     * <summary>
+     *  Obstacles to be considered for motion planning
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Common.V1.Geometry> Obstacles {
@@ -1097,9 +1163,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 7;
     private string componentName_ = "";
-    /// <summary>
-    /// Component on the robot to move to the specified destination
-    /// </summary>
+    /**
+     * <summary>
+     *  Component on the robot to move to the specified destination
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -1112,9 +1180,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "slam_service_name" field.</summary>
     public const int SlamServiceNameFieldNumber = 8;
     private string slamServiceName_ = "";
-    /// <summary>
-    /// Name of the slam service from which the SLAM map is requested
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the slam service from which the SLAM map is requested
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string SlamServiceName {
@@ -1127,9 +1197,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1555,11 +1627,13 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "execution_id" field.</summary>
     public const int ExecutionIdFieldNumber = 1;
     private string executionId_ = "";
-    /// <summary>
-    /// The unique ID which identifies the execution.
-    /// Multiple plans will share the same execution_id if they were
-    /// generated due to replanning.
-    /// </summary>
+    /**
+     * <summary>
+     *  The unique ID which identifies the execution.
+     *  Multiple plans will share the same execution_id if they were
+     *  generated due to replanning.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ExecutionId {
@@ -1710,9 +1784,11 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// Pairs a vision service with a camera, informing the service about which camera it may use
-  /// </summary>
+  /**
+   * <summary>
+   *  Pairs a vision service with a camera, informing the service about which camera it may use
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ObstacleDetector : pb::IMessage<ObstacleDetector>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2099,9 +2175,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.ObstacleDetector> _repeated_obstacleDetectors_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.Service.Motion.V1.ObstacleDetector.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.ObstacleDetector> obstacleDetectors_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.ObstacleDetector>();
-    /// <summary>
-    /// The ObstacleDetectors that will be used for transient obstacle avoidance
-    /// </summary>
+    /**
+     * <summary>
+     *  The ObstacleDetectors that will be used for transient obstacle avoidance
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.ObstacleDetector> ObstacleDetectors {
@@ -2113,9 +2191,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static double PositionPollingFrequencyHzDefaultValue = 0D;
 
     private double positionPollingFrequencyHz_;
-    /// <summary>
-    /// Sets the frequency to poll for the position of the robot
-    /// </summary>
+    /**
+     * <summary>
+     *  Sets the frequency to poll for the position of the robot
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double PositionPollingFrequencyHz {
@@ -2143,9 +2223,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static double ObstaclePollingFrequencyHzDefaultValue = 0D;
 
     private double obstaclePollingFrequencyHz_;
-    /// <summary>
-    /// Sets the frequency to poll the vision service(s) for new obstacles
-    /// </summary>
+    /**
+     * <summary>
+     *  Sets the frequency to poll the vision service(s) for new obstacles
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double ObstaclePollingFrequencyHz {
@@ -2173,9 +2255,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static double PlanDeviationMDefaultValue = 0D;
 
     private double planDeviationM_;
-    /// <summary>
-    /// Sets the distance in meters that a robot is allowed to deviate from the motion plan
-    /// </summary>
+    /**
+     * <summary>
+     *  Sets the distance in meters that a robot is allowed to deviate from the motion plan
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double PlanDeviationM {
@@ -2203,9 +2287,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static double LinearMPerSecDefaultValue = 0D;
 
     private double linearMPerSec_;
-    /// <summary>
-    /// Optional linear velocity to target when moving
-    /// </summary>
+    /**
+     * <summary>
+     *  Optional linear velocity to target when moving
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double LinearMPerSec {
@@ -2233,9 +2319,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static double AngularDegsPerSecDefaultValue = 0D;
 
     private double angularDegsPerSec_;
-    /// <summary>
-    /// Optional angular velocity to target when turning
-    /// </summary>
+    /**
+     * <summary>
+     *  Optional angular velocity to target when turning
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double AngularDegsPerSec {
@@ -2569,9 +2657,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the motion service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the motion service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2584,9 +2674,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "destination" field.</summary>
     public const int DestinationFieldNumber = 2;
     private global::Viam.Common.V1.GeoPoint destination_;
-    /// <summary>
-    /// Destination, encoded as a GeoPoint
-    /// </summary>
+    /**
+     * <summary>
+     *  Destination, encoded as a GeoPoint
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.GeoPoint Destination {
@@ -2601,9 +2693,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static double HeadingDefaultValue = 0D;
 
     private double heading_;
-    /// <summary>
-    /// Optional compass heading to achieve at the destination, in degrees [0-360)
-    /// </summary>
+    /**
+     * <summary>
+     *  Optional compass heading to achieve at the destination, in degrees [0-360)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Heading {
@@ -2629,9 +2723,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 4;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2645,9 +2741,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "movement_sensor_name_deprecated" field.</summary>
     public const int MovementSensorNameDeprecatedFieldNumber = 5;
     private global::Viam.Common.V1.ResourceName movementSensorNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use movement_sensor_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use movement_sensor_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2663,9 +2761,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Common.V1.GeoGeometry> _repeated_obstacles_codec
         = pb::FieldCodec.ForMessage(50, global::Viam.Common.V1.GeoGeometry.Parser);
     private readonly pbc::RepeatedField<global::Viam.Common.V1.GeoGeometry> obstacles_ = new pbc::RepeatedField<global::Viam.Common.V1.GeoGeometry>();
-    /// <summary>
-    /// Obstacles to be considered for motion planning
-    /// </summary>
+    /**
+     * <summary>
+     *  Obstacles to be considered for motion planning
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Common.V1.GeoGeometry> Obstacles {
@@ -2675,9 +2775,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "motion_configuration" field.</summary>
     public const int MotionConfigurationFieldNumber = 7;
     private global::Viam.Service.Motion.V1.MotionConfiguration motionConfiguration_;
-    /// <summary>
-    /// Optional set of motion configuration options
-    /// </summary>
+    /**
+     * <summary>
+     *  Optional set of motion configuration options
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Motion.V1.MotionConfiguration MotionConfiguration {
@@ -2692,9 +2794,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Common.V1.GeoGeometry> _repeated_boundingRegions_codec
         = pb::FieldCodec.ForMessage(66, global::Viam.Common.V1.GeoGeometry.Parser);
     private readonly pbc::RepeatedField<global::Viam.Common.V1.GeoGeometry> boundingRegions_ = new pbc::RepeatedField<global::Viam.Common.V1.GeoGeometry>();
-    /// <summary>
-    /// Set of obstacles which the robot must remain within while navigating
-    /// </summary>
+    /**
+     * <summary>
+     *  Set of obstacles which the robot must remain within while navigating
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Common.V1.GeoGeometry> BoundingRegions {
@@ -2704,9 +2808,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 9;
     private string componentName_ = "";
-    /// <summary>
-    /// Component on the robot to move to the specified destination
-    /// </summary>
+    /**
+     * <summary>
+     *  Component on the robot to move to the specified destination
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -2719,9 +2825,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "movement_sensor_name" field.</summary>
     public const int MovementSensorNameFieldNumber = 10;
     private string movementSensorName_ = "";
-    /// <summary>
-    /// Name of the movement sensor which will be used to check robot location
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the movement sensor which will be used to check robot location
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string MovementSensorName {
@@ -2734,9 +2842,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3200,11 +3310,13 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "execution_id" field.</summary>
     public const int ExecutionIdFieldNumber = 1;
     private string executionId_ = "";
-    /// <summary>
-    /// The unique ID which identifies the execution.
-    /// Multiple plans will share the same execution_id if they were
-    /// generated due to replanning.
-    /// </summary>
+    /**
+     * <summary>
+     *  The unique ID which identifies the execution.
+     *  Multiple plans will share the same execution_id if they were
+     *  generated due to replanning.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ExecutionId {
@@ -3421,9 +3533,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 2;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3437,11 +3551,13 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "destination_frame" field.</summary>
     public const int DestinationFrameFieldNumber = 3;
     private string destinationFrame_ = "";
-    /// <summary>
-    /// the reference frame in which the component's pose
-    /// should be provided, if unset this defaults
-    /// to the "world" reference frame
-    /// </summary>
+    /**
+     * <summary>
+     *  the reference frame in which the component's pose
+     *  should be provided, if unset this defaults
+     *  to the "world" reference frame
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string DestinationFrame {
@@ -3456,10 +3572,12 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Common.V1.Transform> _repeated_supplementalTransforms_codec
         = pb::FieldCodec.ForMessage(34, global::Viam.Common.V1.Transform.Parser);
     private readonly pbc::RepeatedField<global::Viam.Common.V1.Transform> supplementalTransforms_ = new pbc::RepeatedField<global::Viam.Common.V1.Transform>();
-    /// <summary>
-    /// pose information on any additional reference frames that are needed
-    /// to compute the component's pose
-    /// </summary>
+    /**
+     * <summary>
+     *  pose information on any additional reference frames that are needed
+     *  to compute the component's pose
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Common.V1.Transform> SupplementalTransforms {
@@ -3469,9 +3587,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 5;
     private string componentName_ = "";
-    /// <summary>
-    /// the component whose pose is being requested
-    /// </summary>
+    /**
+     * <summary>
+     *  the component whose pose is being requested
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -3484,9 +3604,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4024,9 +4146,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// The name of the motion service
-    /// </summary>
+    /**
+     * <summary>
+     *  The name of the motion service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -4039,9 +4163,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 2;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4055,9 +4181,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 3;
     private string componentName_ = "";
-    /// <summary>
-    /// The component of the currently executing plan to stop
-    /// </summary>
+    /**
+     * <summary>
+     *  The component of the currently executing plan to stop
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -4070,9 +4198,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4524,9 +4654,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// The name of the motion service
-    /// </summary>
+    /**
+     * <summary>
+     *  The name of the motion service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -4539,10 +4671,12 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "only_active_plans" field.</summary>
     public const int OnlyActivePlansFieldNumber = 2;
     private bool onlyActivePlans_;
-    /// <summary>
-    /// If supplied, the response will filter the
-    /// plan results for the supplied state
-    /// </summary>
+    /**
+     * <summary>
+     *  If supplied, the response will filter the
+     *  plan results for the supplied state
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool OnlyActivePlans {
@@ -4555,9 +4689,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4765,9 +4901,11 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// Status of all executed / executing plan statuses with associated IDs within the 24 hour TTL
-  /// </summary>
+  /**
+   * <summary>
+   *  Status of all executed / executing plan statuses with associated IDs within the 24 hour TTL
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListPlanStatusesResponse : pb::IMessage<ListPlanStatusesResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -4818,10 +4956,12 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.PlanStatusWithID> _repeated_planStatusesWithIds_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.Service.Motion.V1.PlanStatusWithID.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStatusWithID> planStatusesWithIds_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStatusWithID>();
-    /// <summary>
-    /// List of last known statuses with the associated IDs of all plans within the TTL
-    /// ordered by timestamp in ascending order
-    /// </summary>
+    /**
+     * <summary>
+     *  List of last known statuses with the associated IDs of all plans within the TTL
+     *  ordered by timestamp in ascending order
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStatusWithID> PlanStatusesWithIds {
@@ -5012,9 +5152,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// The name of the motion service
-    /// </summary>
+    /**
+     * <summary>
+     *  The name of the motion service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -5027,9 +5169,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 2;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5043,10 +5187,12 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "last_plan_only" field.</summary>
     public const int LastPlanOnlyFieldNumber = 3;
     private bool lastPlanOnly_;
-    /// <summary>
-    /// If supplied, the response will only return
-    /// the the last plan for the component / execution
-    /// </summary>
+    /**
+     * <summary>
+     *  If supplied, the response will only return
+     *  the the last plan for the component / execution
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool LastPlanOnly {
@@ -5061,9 +5207,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static string ExecutionIdDefaultValue = "";
 
     private string executionId_;
-    /// <summary>
-    /// If you want to know about the plans of a previous execution
-    /// </summary>
+    /**
+     * <summary>
+     *  If you want to know about the plans of a previous execution
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ExecutionId {
@@ -5088,9 +5236,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 5;
     private string componentName_ = "";
-    /// <summary>
-    /// The name of the component which was requested to be moved.
-    /// </summary>
+    /**
+     * <summary>
+     *  The name of the component which was requested to be moved.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -5103,9 +5253,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -5443,9 +5595,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "current_plan_with_status" field.</summary>
     public const int CurrentPlanWithStatusFieldNumber = 1;
     private global::Viam.Service.Motion.V1.PlanWithStatus currentPlanWithStatus_;
-    /// <summary>
-    /// The current plan and status that matches the request query
-    /// </summary>
+    /**
+     * <summary>
+     *  The current plan and status that matches the request query
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Motion.V1.PlanWithStatus CurrentPlanWithStatus {
@@ -5460,12 +5614,14 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.PlanWithStatus> _repeated_replanHistory_codec
         = pb::FieldCodec.ForMessage(18, global::Viam.Service.Motion.V1.PlanWithStatus.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanWithStatus> replanHistory_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanWithStatus>();
-    /// <summary>
-    /// Returns the history of all previous plans that were
-    /// generated in ascending order.
-    /// This field will be empty if the motion service
-    /// did not need to re-plan.
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns the history of all previous plans that were
+     *  generated in ascending order.
+     *  This field will be empty if the motion service
+     *  did not need to re-plan.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanWithStatus> ReplanHistory {
@@ -5636,9 +5792,11 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// Constraints specifies all enumerated constraints to be passed to Viam's motion planning, along with any optional parameters
-  /// </summary>
+  /**
+   * <summary>
+   *  Constraints specifies all enumerated constraints to be passed to Viam's motion planning, along with any optional parameters
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Constraints : pb::IMessage<Constraints>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -5692,9 +5850,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.LinearConstraint> _repeated_linearConstraint_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.Service.Motion.V1.LinearConstraint.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.LinearConstraint> linearConstraint_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.LinearConstraint>();
-    /// <summary>
-    /// Typed message for a specific constraint
-    /// </summary>
+    /**
+     * <summary>
+     *  Typed message for a specific constraint
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.LinearConstraint> LinearConstraint {
@@ -5728,9 +5888,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.PseudolinearConstraint> _repeated_pseudolinearConstraint_codec
         = pb::FieldCodec.ForMessage(34, global::Viam.Service.Motion.V1.PseudolinearConstraint.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.PseudolinearConstraint> pseudolinearConstraint_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.PseudolinearConstraint>();
-    /// <summary>
-    /// Arc constraint, Time constraint, and others will be added here when they are supported
-    /// </summary>
+    /**
+     * <summary>
+     *  Arc constraint, Time constraint, and others will be added here when they are supported
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.PseudolinearConstraint> PseudolinearConstraint {
@@ -5910,10 +6072,12 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// LinearConstraint specifies that the component being moved should move linearly relative to its goal.
-  /// It does not constrain the motion of components other than the `component_name` specified in motion.Move
-  /// </summary>
+  /**
+   * <summary>
+   *  LinearConstraint specifies that the component being moved should move linearly relative to its goal.
+   *  It does not constrain the motion of components other than the `component_name` specified in motion.Move
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LinearConstraint : pb::IMessage<LinearConstraint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -5967,9 +6131,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static float LineToleranceMmDefaultValue = 0F;
 
     private float lineToleranceMm_;
-    /// <summary>
-    /// Max linear deviation from straight-line between start and goal, in mm.
-    /// </summary>
+    /**
+     * <summary>
+     *  Max linear deviation from straight-line between start and goal, in mm.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public float LineToleranceMm {
@@ -5997,9 +6163,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static float OrientationToleranceDegsDefaultValue = 0F;
 
     private float orientationToleranceDegs_;
-    /// <summary>
-    /// Max allowable orientation deviation, in degrees, while on the shortest path between start / goal states
-    /// </summary>
+    /**
+     * <summary>
+     *  Max allowable orientation deviation, in degrees, while on the shortest path between start / goal states
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public float OrientationToleranceDegs {
@@ -6187,12 +6355,14 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// PseudolinearConstraint specifies that the component being moved should not deviate from the straight-line path to their goal by
-  /// more than a factor proportional to the distance from start to goal.
-  /// For example, if a component is moving 100mm, then a LineToleranceFactor of 1.0 means that the component will remain within a 100mm
-  /// radius of the straight-line start-goal path.
-  /// </summary>
+  /**
+   * <summary>
+   *  PseudolinearConstraint specifies that the component being moved should not deviate from the straight-line path to their goal by
+   *  more than a factor proportional to the distance from start to goal.
+   *  For example, if a component is moving 100mm, then a LineToleranceFactor of 1.0 means that the component will remain within a 100mm
+   *  radius of the straight-line start-goal path.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PseudolinearConstraint : pb::IMessage<PseudolinearConstraint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -6460,10 +6630,12 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// OrientationConstraint specifies that the component being moved will not deviate its orientation beyond some threshold relative
-  /// to the goal. It does not constrain the motion of components other than the `component_name` specified in motion.Move
-  /// </summary>
+  /**
+   * <summary>
+   *  OrientationConstraint specifies that the component being moved will not deviate its orientation beyond some threshold relative
+   *  to the goal. It does not constrain the motion of components other than the `component_name` specified in motion.Move
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class OrientationConstraint : pb::IMessage<OrientationConstraint>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -6502,6 +6674,7 @@ namespace Viam.Service.Motion.V1 {
     public OrientationConstraint(OrientationConstraint other) : this() {
       _hasBits0 = other._hasBits0;
       orientationToleranceDegs_ = other.orientationToleranceDegs_;
+      ignoreTheta_ = other.ignoreTheta_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -6516,9 +6689,11 @@ namespace Viam.Service.Motion.V1 {
     private readonly static float OrientationToleranceDegsDefaultValue = 0F;
 
     private float orientationToleranceDegs_;
-    /// <summary>
-    /// Max allowable orientation deviation, in degrees, while on the shortest path between start / goal states
-    /// </summary>
+    /**
+     * <summary>
+     *  Max allowable orientation deviation, in degrees, while on the shortest path between start / goal states
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public float OrientationToleranceDegs {
@@ -6541,6 +6716,41 @@ namespace Viam.Service.Motion.V1 {
       _hasBits0 &= ~1;
     }
 
+    /// <summary>Field number for the "ignore_theta" field.</summary>
+    public const int IgnoreThetaFieldNumber = 2;
+    private readonly static bool IgnoreThetaDefaultValue = false;
+
+    private bool ignoreTheta_;
+    /**
+     * <summary>
+     *  When true, deviation is measured between orientation vectors alone, disregarding rotation about the
+     *  component's own pointing axis. Set this for payloads that are symmetric about that axis - an open
+     *  container spills when tipped, not when spun - so the tolerance does not pin a rotation that cannot
+     *  matter. Defaults to false, measuring the full orientation.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool IgnoreTheta {
+      get { if ((_hasBits0 & 2) != 0) { return ignoreTheta_; } else { return IgnoreThetaDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        ignoreTheta_ = value;
+      }
+    }
+    /// <summary>Gets whether the "ignore_theta" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasIgnoreTheta {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "ignore_theta" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIgnoreTheta() {
+      _hasBits0 &= ~2;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -6557,6 +6767,7 @@ namespace Viam.Service.Motion.V1 {
         return true;
       }
       if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(OrientationToleranceDegs, other.OrientationToleranceDegs)) return false;
+      if (IgnoreTheta != other.IgnoreTheta) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -6565,6 +6776,7 @@ namespace Viam.Service.Motion.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (HasOrientationToleranceDegs) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(OrientationToleranceDegs);
+      if (HasIgnoreTheta) hash ^= IgnoreTheta.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -6587,6 +6799,10 @@ namespace Viam.Service.Motion.V1 {
         output.WriteRawTag(13);
         output.WriteFloat(OrientationToleranceDegs);
       }
+      if (HasIgnoreTheta) {
+        output.WriteRawTag(16);
+        output.WriteBool(IgnoreTheta);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -6601,6 +6817,10 @@ namespace Viam.Service.Motion.V1 {
         output.WriteRawTag(13);
         output.WriteFloat(OrientationToleranceDegs);
       }
+      if (HasIgnoreTheta) {
+        output.WriteRawTag(16);
+        output.WriteBool(IgnoreTheta);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -6613,6 +6833,9 @@ namespace Viam.Service.Motion.V1 {
       int size = 0;
       if (HasOrientationToleranceDegs) {
         size += 1 + 4;
+      }
+      if (HasIgnoreTheta) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -6628,6 +6851,9 @@ namespace Viam.Service.Motion.V1 {
       }
       if (other.HasOrientationToleranceDegs) {
         OrientationToleranceDegs = other.OrientationToleranceDegs;
+      }
+      if (other.HasIgnoreTheta) {
+        IgnoreTheta = other.IgnoreTheta;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -6650,6 +6876,10 @@ namespace Viam.Service.Motion.V1 {
             break;
           case 13: {
             OrientationToleranceDegs = input.ReadFloat();
+            break;
+          }
+          case 16: {
+            IgnoreTheta = input.ReadBool();
             break;
           }
         }
@@ -6675,6 +6905,10 @@ namespace Viam.Service.Motion.V1 {
             OrientationToleranceDegs = input.ReadFloat();
             break;
           }
+          case 16: {
+            IgnoreTheta = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -6682,9 +6916,11 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// CollisionSpecification is used to selectively apply obstacle avoidance to specific parts of the robot
-  /// </summary>
+  /**
+   * <summary>
+   *  CollisionSpecification is used to selectively apply obstacle avoidance to specific parts of the robot
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class CollisionSpecification : pb::IMessage<CollisionSpecification>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -6735,9 +6971,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.CollisionSpecification.Types.AllowedFrameCollisions> _repeated_allows_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.Service.Motion.V1.CollisionSpecification.Types.AllowedFrameCollisions.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.CollisionSpecification.Types.AllowedFrameCollisions> allows_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.CollisionSpecification.Types.AllowedFrameCollisions>();
-    /// <summary>
-    /// Pairs of frame which should be allowed to collide with one another
-    /// </summary>
+    /**
+     * <summary>
+     *  Pairs of frame which should be allowed to collide with one another
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.CollisionSpecification.Types.AllowedFrameCollisions> Allows {
@@ -7118,10 +7356,12 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// Describes a plan, its current status &amp; all status changes
-  /// that have occured previously on that plan
-  /// </summary>
+  /**
+   * <summary>
+   *  Describes a plan, its current status &amp; all status changes
+   *  that have occured previously on that plan
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PlanWithStatus : pb::IMessage<PlanWithStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -7172,9 +7412,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "plan" field.</summary>
     public const int PlanFieldNumber = 1;
     private global::Viam.Service.Motion.V1.Plan plan_;
-    /// <summary>
-    /// The plan
-    /// </summary>
+    /**
+     * <summary>
+     *  The plan
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Motion.V1.Plan Plan {
@@ -7187,9 +7429,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "status" field.</summary>
     public const int StatusFieldNumber = 2;
     private global::Viam.Service.Motion.V1.PlanStatus status_;
-    /// <summary>
-    /// The current status of the plan
-    /// </summary>
+    /**
+     * <summary>
+     *  The current status of the plan
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Motion.V1.PlanStatus Status {
@@ -7204,9 +7448,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.PlanStatus> _repeated_statusHistory_codec
         = pb::FieldCodec.ForMessage(26, global::Viam.Service.Motion.V1.PlanStatus.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStatus> statusHistory_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStatus>();
-    /// <summary>
-    /// The prior status changes that have happened during plan execution
-    /// </summary>
+    /**
+     * <summary>
+     *  The prior status changes that have happened during plan execution
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStatus> StatusHistory {
@@ -7410,11 +7656,13 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// PlanStatusWithID describes the state of a given plan at a
-  /// point in time plus the plan_id, component_name and execution_id
-  /// the status is associated with
-  /// </summary>
+  /**
+   * <summary>
+   *  PlanStatusWithID describes the state of a given plan at a
+   *  point in time plus the plan_id, component_name and execution_id
+   *  the status is associated with
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PlanStatusWithID : pb::IMessage<PlanStatusWithID>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -7467,9 +7715,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "plan_id" field.</summary>
     public const int PlanIdFieldNumber = 1;
     private string planId_ = "";
-    /// <summary>
-    /// The unique ID of the plan
-    /// </summary>
+    /**
+     * <summary>
+     *  The unique ID of the plan
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string PlanId {
@@ -7482,9 +7732,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 2;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -7498,11 +7750,13 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "execution_id" field.</summary>
     public const int ExecutionIdFieldNumber = 3;
     private string executionId_ = "";
-    /// <summary>
-    /// The unique ID which identifies the plan execution.
-    /// Multiple plans will share the same execution_id if they were
-    /// generated due to replanning.
-    /// </summary>
+    /**
+     * <summary>
+     *  The unique ID which identifies the plan execution.
+     *  Multiple plans will share the same execution_id if they were
+     *  generated due to replanning.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ExecutionId {
@@ -7527,12 +7781,14 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 5;
     private string componentName_ = "";
-    /// <summary>
-    /// The component to be moved.
-    /// Used for tracking &amp; stopping.
-    /// NOTE: A plan may move more components than just the
-    /// component_name.
-    /// </summary>
+    /**
+     * <summary>
+     *  The component to be moved.
+     *  Used for tracking &amp; stopping.
+     *  NOTE: A plan may move more components than just the
+     *  component_name.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -7797,10 +8053,12 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// Plan status describes the state of a given plan at a
-  /// point in time
-  /// </summary>
+  /**
+   * <summary>
+   *  Plan status describes the state of a given plan at a
+   *  point in time
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class PlanStatus : pb::IMessage<PlanStatus>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -7851,9 +8109,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "state" field.</summary>
     public const int StateFieldNumber = 1;
     private global::Viam.Service.Motion.V1.PlanState state_ = global::Viam.Service.Motion.V1.PlanState.Unspecified;
-    /// <summary>
-    /// The state of the plan execution
-    /// </summary>
+    /**
+     * <summary>
+     *  The state of the plan execution
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Motion.V1.PlanState State {
@@ -7866,9 +8126,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "timestamp" field.</summary>
     public const int TimestampFieldNumber = 2;
     private global::Google.Protobuf.WellKnownTypes.Timestamp timestamp_;
-    /// <summary>
-    /// The time the executing plan transtioned to the state
-    /// </summary>
+    /**
+     * <summary>
+     *  The time the executing plan transtioned to the state
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp Timestamp {
@@ -7883,12 +8145,14 @@ namespace Viam.Service.Motion.V1 {
     private readonly static string ReasonDefaultValue = "";
 
     private string reason_;
-    /// <summary>
-    /// The reason for the state change. If motion plan failed
-    /// this will return the error message.
-    /// If motion needed to re-plan, this will return
-    /// the re-plan reason.
-    /// </summary>
+    /**
+     * <summary>
+     *  The reason for the state change. If motion plan failed
+     *  this will return the error message.
+     *  If motion needed to re-plan, this will return
+     *  the re-plan reason.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Reason {
@@ -8108,9 +8372,11 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// A plan describes a motion plan
-  /// </summary>
+  /**
+   * <summary>
+   *  A plan describes a motion plan
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Plan : pb::IMessage<Plan>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -8163,9 +8429,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// The plan's unique ID
-    /// </summary>
+    /**
+     * <summary>
+     *  The plan's unique ID
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -8178,9 +8446,11 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name_deprecated" field.</summary>
     public const int ComponentNameDeprecatedFieldNumber = 2;
     private global::Viam.Common.V1.ResourceName componentNameDeprecated_;
-    /// <summary>
-    /// Deprecated, use component_name field.
-    /// </summary>
+    /**
+     * <summary>
+     *  Deprecated, use component_name field.
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -8194,11 +8464,13 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "execution_id" field.</summary>
     public const int ExecutionIdFieldNumber = 3;
     private string executionId_ = "";
-    /// <summary>
-    /// The unique ID which identifies the execution.
-    /// Multiple plans will share the same execution_id if they were
-    /// generated due to replanning
-    /// </summary>
+    /**
+     * <summary>
+     *  The unique ID which identifies the execution.
+     *  Multiple plans will share the same execution_id if they were
+     *  generated due to replanning
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ExecutionId {
@@ -8213,9 +8485,11 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Motion.V1.PlanStep> _repeated_steps_codec
         = pb::FieldCodec.ForMessage(34, global::Viam.Service.Motion.V1.PlanStep.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStep> steps_ = new pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStep>();
-    /// <summary>
-    /// The steps of a plan is an ordered list of plan steps
-    /// </summary>
+    /**
+     * <summary>
+     *  The steps of a plan is an ordered list of plan steps
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Motion.V1.PlanStep> Steps {
@@ -8225,12 +8499,14 @@ namespace Viam.Service.Motion.V1 {
     /// <summary>Field number for the "component_name" field.</summary>
     public const int ComponentNameFieldNumber = 5;
     private string componentName_ = "";
-    /// <summary>
-    /// The component requested to be moved.
-    /// Used for tracking &amp; stopping.
-    /// NOTE: A plan may move more components than just the
-    /// root component.
-    /// </summary>
+    /**
+     * <summary>
+     *  The component requested to be moved.
+     *  Used for tracking &amp; stopping.
+     *  NOTE: A plan may move more components than just the
+     *  root component.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ComponentName {
@@ -8526,12 +8802,14 @@ namespace Viam.Service.Motion.V1 {
     private static readonly pbc::MapField<string, global::Viam.Service.Motion.V1.ComponentState>.Codec _map_step_codec
         = new pbc::MapField<string, global::Viam.Service.Motion.V1.ComponentState>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Viam.Service.Motion.V1.ComponentState.Parser), 10);
     private readonly pbc::MapField<string, global::Viam.Service.Motion.V1.ComponentState> step_ = new pbc::MapField<string, global::Viam.Service.Motion.V1.ComponentState>();
-    /// <summary>
-    /// A step is the component state each
-    /// component resource should reach while executing
-    /// that step of the plan.
-    /// Keys are the fully qualified component name.
-    /// </summary>
+    /**
+     * <summary>
+     *  A step is the component state each
+     *  component resource should reach while executing
+     *  that step of the plan.
+     *  Keys are the fully qualified component name.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::MapField<string, global::Viam.Service.Motion.V1.ComponentState> Step {
@@ -8669,9 +8947,11 @@ namespace Viam.Service.Motion.V1 {
 
   }
 
-  /// <summary>
-  /// A pose
-  /// </summary>
+  /**
+   * <summary>
+   *  A pose
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ComponentState : pb::IMessage<ComponentState>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -8870,6 +9150,1463 @@ namespace Viam.Service.Motion.V1 {
               Pose = new global::Viam.Common.V1.Pose();
             }
             input.ReadMessage(Pose);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class TempStreamOptions : pb::IMessage<TempStreamOptions>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<TempStreamOptions> _parser = new pb::MessageParser<TempStreamOptions>(() => new TempStreamOptions());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<TempStreamOptions> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.Service.Motion.V1.MotionReflection.Descriptor.MessageTypes[27]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamOptions() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamOptions(TempStreamOptions other) : this() {
+      _hasBits0 = other._hasBits0;
+      armSideTargetRunwayMs_ = other.armSideTargetRunwayMs_;
+      sendToArmIntervalMs_ = other.sendToArmIntervalMs_;
+      diagnosticsWindowSecs_ = other.diagnosticsWindowSecs_;
+      moveOptions_ = other.moveOptions_ != null ? other.moveOptions_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamOptions Clone() {
+      return new TempStreamOptions(this);
+    }
+
+    /// <summary>Field number for the "arm_side_target_runway_ms" field.</summary>
+    public const int ArmSideTargetRunwayMsFieldNumber = 1;
+    private readonly static int ArmSideTargetRunwayMsDefaultValue = 0;
+
+    private int armSideTargetRunwayMs_;
+    /**
+     * <summary>
+     *  How much trajectory the motion service tries to keep buffered on the arm's side.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int ArmSideTargetRunwayMs {
+      get { if ((_hasBits0 & 1) != 0) { return armSideTargetRunwayMs_; } else { return ArmSideTargetRunwayMsDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        armSideTargetRunwayMs_ = value;
+      }
+    }
+    /// <summary>Gets whether the "arm_side_target_runway_ms" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasArmSideTargetRunwayMs {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "arm_side_target_runway_ms" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearArmSideTargetRunwayMs() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "send_to_arm_interval_ms" field.</summary>
+    public const int SendToArmIntervalMsFieldNumber = 2;
+    private readonly static int SendToArmIntervalMsDefaultValue = 0;
+
+    private int sendToArmIntervalMs_;
+    /**
+     * <summary>
+     *  How often the motion service aims to top up the arm's buffered runway.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int SendToArmIntervalMs {
+      get { if ((_hasBits0 & 2) != 0) { return sendToArmIntervalMs_; } else { return SendToArmIntervalMsDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        sendToArmIntervalMs_ = value;
+      }
+    }
+    /// <summary>Gets whether the "send_to_arm_interval_ms" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasSendToArmIntervalMs {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "send_to_arm_interval_ms" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSendToArmIntervalMs() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "diagnostics_window_secs" field.</summary>
+    public const int DiagnosticsWindowSecsFieldNumber = 3;
+    private readonly static int DiagnosticsWindowSecsDefaultValue = 0;
+
+    private int diagnosticsWindowSecs_;
+    /**
+     * <summary>
+     *  Size of the detailed diagnostics window.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int DiagnosticsWindowSecs {
+      get { if ((_hasBits0 & 4) != 0) { return diagnosticsWindowSecs_; } else { return DiagnosticsWindowSecsDefaultValue; } }
+      set {
+        _hasBits0 |= 4;
+        diagnosticsWindowSecs_ = value;
+      }
+    }
+    /// <summary>Gets whether the "diagnostics_window_secs" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasDiagnosticsWindowSecs {
+      get { return (_hasBits0 & 4) != 0; }
+    }
+    /// <summary>Clears the value of the "diagnostics_window_secs" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearDiagnosticsWindowSecs() {
+      _hasBits0 &= ~4;
+    }
+
+    /// <summary>Field number for the "move_options" field.</summary>
+    public const int MoveOptionsFieldNumber = 4;
+    private global::Viam.Component.Arm.V1.MoveOptions moveOptions_;
+    /**
+     * <summary>
+     *  Kinematic limits for the session's trajectory.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.Component.Arm.V1.MoveOptions MoveOptions {
+      get { return moveOptions_; }
+      set {
+        moveOptions_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as TempStreamOptions);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(TempStreamOptions other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ArmSideTargetRunwayMs != other.ArmSideTargetRunwayMs) return false;
+      if (SendToArmIntervalMs != other.SendToArmIntervalMs) return false;
+      if (DiagnosticsWindowSecs != other.DiagnosticsWindowSecs) return false;
+      if (!object.Equals(MoveOptions, other.MoveOptions)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasArmSideTargetRunwayMs) hash ^= ArmSideTargetRunwayMs.GetHashCode();
+      if (HasSendToArmIntervalMs) hash ^= SendToArmIntervalMs.GetHashCode();
+      if (HasDiagnosticsWindowSecs) hash ^= DiagnosticsWindowSecs.GetHashCode();
+      if (moveOptions_ != null) hash ^= MoveOptions.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasArmSideTargetRunwayMs) {
+        output.WriteRawTag(8);
+        output.WriteInt32(ArmSideTargetRunwayMs);
+      }
+      if (HasSendToArmIntervalMs) {
+        output.WriteRawTag(16);
+        output.WriteInt32(SendToArmIntervalMs);
+      }
+      if (HasDiagnosticsWindowSecs) {
+        output.WriteRawTag(24);
+        output.WriteInt32(DiagnosticsWindowSecs);
+      }
+      if (moveOptions_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(MoveOptions);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasArmSideTargetRunwayMs) {
+        output.WriteRawTag(8);
+        output.WriteInt32(ArmSideTargetRunwayMs);
+      }
+      if (HasSendToArmIntervalMs) {
+        output.WriteRawTag(16);
+        output.WriteInt32(SendToArmIntervalMs);
+      }
+      if (HasDiagnosticsWindowSecs) {
+        output.WriteRawTag(24);
+        output.WriteInt32(DiagnosticsWindowSecs);
+      }
+      if (moveOptions_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(MoveOptions);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasArmSideTargetRunwayMs) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(ArmSideTargetRunwayMs);
+      }
+      if (HasSendToArmIntervalMs) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(SendToArmIntervalMs);
+      }
+      if (HasDiagnosticsWindowSecs) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(DiagnosticsWindowSecs);
+      }
+      if (moveOptions_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(MoveOptions);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(TempStreamOptions other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasArmSideTargetRunwayMs) {
+        ArmSideTargetRunwayMs = other.ArmSideTargetRunwayMs;
+      }
+      if (other.HasSendToArmIntervalMs) {
+        SendToArmIntervalMs = other.SendToArmIntervalMs;
+      }
+      if (other.HasDiagnosticsWindowSecs) {
+        DiagnosticsWindowSecs = other.DiagnosticsWindowSecs;
+      }
+      if (other.moveOptions_ != null) {
+        if (moveOptions_ == null) {
+          MoveOptions = new global::Viam.Component.Arm.V1.MoveOptions();
+        }
+        MoveOptions.MergeFrom(other.MoveOptions);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            ArmSideTargetRunwayMs = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            SendToArmIntervalMs = input.ReadInt32();
+            break;
+          }
+          case 24: {
+            DiagnosticsWindowSecs = input.ReadInt32();
+            break;
+          }
+          case 34: {
+            if (moveOptions_ == null) {
+              MoveOptions = new global::Viam.Component.Arm.V1.MoveOptions();
+            }
+            input.ReadMessage(MoveOptions);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            ArmSideTargetRunwayMs = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            SendToArmIntervalMs = input.ReadInt32();
+            break;
+          }
+          case 24: {
+            DiagnosticsWindowSecs = input.ReadInt32();
+            break;
+          }
+          case 34: {
+            if (moveOptions_ == null) {
+              MoveOptions = new global::Viam.Component.Arm.V1.MoveOptions();
+            }
+            input.ReadMessage(MoveOptions);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class TempStreamArmJointPositionsRequest : pb::IMessage<TempStreamArmJointPositionsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<TempStreamArmJointPositionsRequest> _parser = new pb::MessageParser<TempStreamArmJointPositionsRequest>(() => new TempStreamArmJointPositionsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<TempStreamArmJointPositionsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.Service.Motion.V1.MotionReflection.Descriptor.MessageTypes[28]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamArmJointPositionsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamArmJointPositionsRequest(TempStreamArmJointPositionsRequest other) : this() {
+      name_ = other.name_;
+      switch (other.MessageCase) {
+        case MessageOneofCase.Init:
+          Init = other.Init.Clone();
+          break;
+        case MessageOneofCase.Targets:
+          Targets = other.Targets.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamArmJointPositionsRequest Clone() {
+      return new TempStreamArmJointPositionsRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /**
+     * <summary>
+     *  Name of the motion service.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "init" field.</summary>
+    public const int InitFieldNumber = 2;
+    /**
+     * <summary>
+     *  Session initiation. Sent exactly once and must be the first message on the stream.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init Init {
+      get { return messageCase_ == MessageOneofCase.Init ? (global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init) message_ : null; }
+      set {
+        message_ = value;
+        messageCase_ = value == null ? MessageOneofCase.None : MessageOneofCase.Init;
+      }
+    }
+
+    /// <summary>Field number for the "targets" field.</summary>
+    public const int TargetsFieldNumber = 3;
+    /**
+     * <summary>
+     *  A batch of targets to append to the running session. Sent N times after init.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets Targets {
+      get { return messageCase_ == MessageOneofCase.Targets ? (global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets) message_ : null; }
+      set {
+        message_ = value;
+        messageCase_ = value == null ? MessageOneofCase.None : MessageOneofCase.Targets;
+      }
+    }
+
+    private object message_;
+    /// <summary>Enum of possible cases for the "message" oneof.</summary>
+    public enum MessageOneofCase {
+      None = 0,
+      Init = 2,
+      Targets = 3,
+    }
+    private MessageOneofCase messageCase_ = MessageOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MessageOneofCase MessageCase {
+      get { return messageCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMessage() {
+      messageCase_ = MessageOneofCase.None;
+      message_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as TempStreamArmJointPositionsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(TempStreamArmJointPositionsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (!object.Equals(Init, other.Init)) return false;
+      if (!object.Equals(Targets, other.Targets)) return false;
+      if (MessageCase != other.MessageCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (messageCase_ == MessageOneofCase.Init) hash ^= Init.GetHashCode();
+      if (messageCase_ == MessageOneofCase.Targets) hash ^= Targets.GetHashCode();
+      hash ^= (int) messageCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (messageCase_ == MessageOneofCase.Init) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Init);
+      }
+      if (messageCase_ == MessageOneofCase.Targets) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Targets);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (messageCase_ == MessageOneofCase.Init) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Init);
+      }
+      if (messageCase_ == MessageOneofCase.Targets) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Targets);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (messageCase_ == MessageOneofCase.Init) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Init);
+      }
+      if (messageCase_ == MessageOneofCase.Targets) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Targets);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(TempStreamArmJointPositionsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      switch (other.MessageCase) {
+        case MessageOneofCase.Init:
+          if (Init == null) {
+            Init = new global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init();
+          }
+          Init.MergeFrom(other.Init);
+          break;
+        case MessageOneofCase.Targets:
+          if (Targets == null) {
+            Targets = new global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets();
+          }
+          Targets.MergeFrom(other.Targets);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init subBuilder = new global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init();
+            if (messageCase_ == MessageOneofCase.Init) {
+              subBuilder.MergeFrom(Init);
+            }
+            input.ReadMessage(subBuilder);
+            Init = subBuilder;
+            break;
+          }
+          case 26: {
+            global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets subBuilder = new global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets();
+            if (messageCase_ == MessageOneofCase.Targets) {
+              subBuilder.MergeFrom(Targets);
+            }
+            input.ReadMessage(subBuilder);
+            Targets = subBuilder;
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init subBuilder = new global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Init();
+            if (messageCase_ == MessageOneofCase.Init) {
+              subBuilder.MergeFrom(Init);
+            }
+            input.ReadMessage(subBuilder);
+            Init = subBuilder;
+            break;
+          }
+          case 26: {
+            global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets subBuilder = new global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Types.Targets();
+            if (messageCase_ == MessageOneofCase.Targets) {
+              subBuilder.MergeFrom(Targets);
+            }
+            input.ReadMessage(subBuilder);
+            Targets = subBuilder;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the TempStreamArmJointPositionsRequest message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class Init : pb::IMessage<Init>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<Init> _parser = new pb::MessageParser<Init>(() => new Init());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<Init> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Descriptor.NestedTypes[0]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Init() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Init(Init other) : this() {
+          componentName_ = other.componentName_;
+          options_ = other.options_ != null ? other.options_.Clone() : null;
+          extra_ = other.extra_ != null ? other.extra_.Clone() : null;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Init Clone() {
+          return new Init(this);
+        }
+
+        /// <summary>Field number for the "component_name" field.</summary>
+        public const int ComponentNameFieldNumber = 1;
+        private string componentName_ = "";
+        /**
+         * <summary>
+         *  Name of the arm to stream joint positions to.
+         * </summary>
+         */
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string ComponentName {
+          get { return componentName_; }
+          set {
+            componentName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        /// <summary>Field number for the "options" field.</summary>
+        public const int OptionsFieldNumber = 2;
+        private global::Viam.Service.Motion.V1.TempStreamOptions options_;
+        /**
+         * <summary>
+         *  Configuration for this streaming session.
+         * </summary>
+         */
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Viam.Service.Motion.V1.TempStreamOptions Options {
+          get { return options_; }
+          set {
+            options_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "extra" field.</summary>
+        public const int ExtraFieldNumber = 99;
+        private global::Google.Protobuf.WellKnownTypes.Struct extra_;
+        /**
+         * <summary>
+         *  Additional arguments.
+         * </summary>
+         */
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Protobuf.WellKnownTypes.Struct Extra {
+          get { return extra_; }
+          set {
+            extra_ = value;
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as Init);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(Init other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (ComponentName != other.ComponentName) return false;
+          if (!object.Equals(Options, other.Options)) return false;
+          if (!object.Equals(Extra, other.Extra)) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (ComponentName.Length != 0) hash ^= ComponentName.GetHashCode();
+          if (options_ != null) hash ^= Options.GetHashCode();
+          if (extra_ != null) hash ^= Extra.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (ComponentName.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(ComponentName);
+          }
+          if (options_ != null) {
+            output.WriteRawTag(18);
+            output.WriteMessage(Options);
+          }
+          if (extra_ != null) {
+            output.WriteRawTag(154, 6);
+            output.WriteMessage(Extra);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (ComponentName.Length != 0) {
+            output.WriteRawTag(10);
+            output.WriteString(ComponentName);
+          }
+          if (options_ != null) {
+            output.WriteRawTag(18);
+            output.WriteMessage(Options);
+          }
+          if (extra_ != null) {
+            output.WriteRawTag(154, 6);
+            output.WriteMessage(Extra);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (ComponentName.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(ComponentName);
+          }
+          if (options_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(Options);
+          }
+          if (extra_ != null) {
+            size += 2 + pb::CodedOutputStream.ComputeMessageSize(Extra);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(Init other) {
+          if (other == null) {
+            return;
+          }
+          if (other.ComponentName.Length != 0) {
+            ComponentName = other.ComponentName;
+          }
+          if (other.options_ != null) {
+            if (options_ == null) {
+              Options = new global::Viam.Service.Motion.V1.TempStreamOptions();
+            }
+            Options.MergeFrom(other.Options);
+          }
+          if (other.extra_ != null) {
+            if (extra_ == null) {
+              Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
+            }
+            Extra.MergeFrom(other.Extra);
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 10: {
+                ComponentName = input.ReadString();
+                break;
+              }
+              case 18: {
+                if (options_ == null) {
+                  Options = new global::Viam.Service.Motion.V1.TempStreamOptions();
+                }
+                input.ReadMessage(Options);
+                break;
+              }
+              case 794: {
+                if (extra_ == null) {
+                  Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
+                }
+                input.ReadMessage(Extra);
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 10: {
+                ComponentName = input.ReadString();
+                break;
+              }
+              case 18: {
+                if (options_ == null) {
+                  Options = new global::Viam.Service.Motion.V1.TempStreamOptions();
+                }
+                input.ReadMessage(Options);
+                break;
+              }
+              case 794: {
+                if (extra_ == null) {
+                  Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
+                }
+                input.ReadMessage(Extra);
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class Targets : pb::IMessage<Targets>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<Targets> _parser = new pb::MessageParser<Targets>(() => new Targets());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<Targets> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Descriptor.NestedTypes[1]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Targets() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Targets(Targets other) : this() {
+          positions_ = other.positions_.Clone();
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public Targets Clone() {
+          return new Targets(this);
+        }
+
+        /// <summary>Field number for the "positions" field.</summary>
+        public const int PositionsFieldNumber = 1;
+        private static readonly pb::FieldCodec<global::Viam.Component.Arm.V1.JointPositions> _repeated_positions_codec
+            = pb::FieldCodec.ForMessage(10, global::Viam.Component.Arm.V1.JointPositions.Parser);
+        private readonly pbc::RepeatedField<global::Viam.Component.Arm.V1.JointPositions> positions_ = new pbc::RepeatedField<global::Viam.Component.Arm.V1.JointPositions>();
+        /**
+         * <summary>
+         *  Target joint positions to append to the session, in order.
+         * </summary>
+         */
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public pbc::RepeatedField<global::Viam.Component.Arm.V1.JointPositions> Positions {
+          get { return positions_; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as Targets);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(Targets other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if(!positions_.Equals(other.positions_)) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          hash ^= positions_.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          positions_.WriteTo(output, _repeated_positions_codec);
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          positions_.WriteTo(ref output, _repeated_positions_codec);
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          size += positions_.CalculateSize(_repeated_positions_codec);
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(Targets other) {
+          if (other == null) {
+            return;
+          }
+          positions_.Add(other.positions_);
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 10: {
+                positions_.AddEntriesFrom(input, _repeated_positions_codec);
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 10: {
+                positions_.AddEntriesFrom(ref input, _repeated_positions_codec);
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+    }
+    #endregion
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class TempStreamArmJointPositionsResponse : pb::IMessage<TempStreamArmJointPositionsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<TempStreamArmJointPositionsResponse> _parser = new pb::MessageParser<TempStreamArmJointPositionsResponse>(() => new TempStreamArmJointPositionsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<TempStreamArmJointPositionsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.Service.Motion.V1.MotionReflection.Descriptor.MessageTypes[29]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamArmJointPositionsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamArmJointPositionsResponse(TempStreamArmJointPositionsResponse other) : this() {
+      _hasBits0 = other._hasBits0;
+      motionSideCurrentRunwayMs_ = other.motionSideCurrentRunwayMs_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TempStreamArmJointPositionsResponse Clone() {
+      return new TempStreamArmJointPositionsResponse(this);
+    }
+
+    /// <summary>Field number for the "motion_side_current_runway_ms" field.</summary>
+    public const int MotionSideCurrentRunwayMsFieldNumber = 1;
+    private readonly static int MotionSideCurrentRunwayMsDefaultValue = 0;
+
+    private int motionSideCurrentRunwayMs_;
+    /**
+     * <summary>
+     *  motion_side_current_runway_ms is sent once per target, right after the service adds it. It is how much
+     *  motion, in milliseconds, the service has accepted but not yet handed to the arm at that moment.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int MotionSideCurrentRunwayMs {
+      get { if ((_hasBits0 & 1) != 0) { return motionSideCurrentRunwayMs_; } else { return MotionSideCurrentRunwayMsDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        motionSideCurrentRunwayMs_ = value;
+      }
+    }
+    /// <summary>Gets whether the "motion_side_current_runway_ms" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMotionSideCurrentRunwayMs {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "motion_side_current_runway_ms" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMotionSideCurrentRunwayMs() {
+      _hasBits0 &= ~1;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as TempStreamArmJointPositionsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(TempStreamArmJointPositionsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (MotionSideCurrentRunwayMs != other.MotionSideCurrentRunwayMs) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasMotionSideCurrentRunwayMs) hash ^= MotionSideCurrentRunwayMs.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasMotionSideCurrentRunwayMs) {
+        output.WriteRawTag(8);
+        output.WriteInt32(MotionSideCurrentRunwayMs);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasMotionSideCurrentRunwayMs) {
+        output.WriteRawTag(8);
+        output.WriteInt32(MotionSideCurrentRunwayMs);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasMotionSideCurrentRunwayMs) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(MotionSideCurrentRunwayMs);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(TempStreamArmJointPositionsResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasMotionSideCurrentRunwayMs) {
+        MotionSideCurrentRunwayMs = other.MotionSideCurrentRunwayMs;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            MotionSideCurrentRunwayMs = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            MotionSideCurrentRunwayMs = input.ReadInt32();
             break;
           }
         }

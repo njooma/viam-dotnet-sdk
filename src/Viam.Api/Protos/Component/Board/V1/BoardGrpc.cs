@@ -77,6 +77,10 @@ namespace Viam.Component.Board.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandResponse> __Marshaller_viam_common_v1_DoCommandResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusRequest> __Marshaller_viam_common_v1_GetStatusRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusResponse> __Marshaller_viam_common_v1_GetStatusResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Component.Board.V1.ReadAnalogReaderRequest> __Marshaller_viam_component_board_v1_ReadAnalogReaderRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Board.V1.ReadAnalogReaderRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Component.Board.V1.ReadAnalogReaderResponse> __Marshaller_viam_component_board_v1_ReadAnalogReaderResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Component.Board.V1.ReadAnalogReaderResponse.Parser));
@@ -156,6 +160,14 @@ namespace Viam.Component.Board.V1 {
         "DoCommand",
         __Marshaller_viam_common_v1_DoCommandRequest,
         __Marshaller_viam_common_v1_DoCommandResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse> __Method_GetStatus = new grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetStatus",
+        __Marshaller_viam_common_v1_GetStatusRequest,
+        __Marshaller_viam_common_v1_GetStatusResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Component.Board.V1.ReadAnalogReaderRequest, global::Viam.Component.Board.V1.ReadAnalogReaderResponse> __Method_ReadAnalogReader = new grpc::Method<global::Viam.Component.Board.V1.ReadAnalogReaderRequest, global::Viam.Component.Board.V1.ReadAnalogReaderResponse>(
@@ -289,6 +301,18 @@ namespace Viam.Component.Board.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.DoCommandResponse> DoCommand(global::Viam.Common.V1.DoCommandRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -704,6 +728,54 @@ namespace Viam.Component.Board.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_DoCommand, null, options, request);
       }
       /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatus(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatusAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetStatus, null, options, request);
+      }
+      /// <summary>
       /// ReadAnalogReader reads off the current value of an analog reader of a board of the underlying robot.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -988,6 +1060,7 @@ namespace Viam.Component.Board.V1 {
           .AddMethod(__Method_PWMFrequency, serviceImpl.PWMFrequency)
           .AddMethod(__Method_SetPWMFrequency, serviceImpl.SetPWMFrequency)
           .AddMethod(__Method_DoCommand, serviceImpl.DoCommand)
+          .AddMethod(__Method_GetStatus, serviceImpl.GetStatus)
           .AddMethod(__Method_ReadAnalogReader, serviceImpl.ReadAnalogReader)
           .AddMethod(__Method_WriteAnalog, serviceImpl.WriteAnalog)
           .AddMethod(__Method_GetDigitalInterruptValue, serviceImpl.GetDigitalInterruptValue)
@@ -1010,6 +1083,7 @@ namespace Viam.Component.Board.V1 {
       serviceBinder.AddMethod(__Method_PWMFrequency, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Board.V1.PWMFrequencyRequest, global::Viam.Component.Board.V1.PWMFrequencyResponse>(serviceImpl.PWMFrequency));
       serviceBinder.AddMethod(__Method_SetPWMFrequency, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Board.V1.SetPWMFrequencyRequest, global::Viam.Component.Board.V1.SetPWMFrequencyResponse>(serviceImpl.SetPWMFrequency));
       serviceBinder.AddMethod(__Method_DoCommand, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(serviceImpl.DoCommand));
+      serviceBinder.AddMethod(__Method_GetStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(serviceImpl.GetStatus));
       serviceBinder.AddMethod(__Method_ReadAnalogReader, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Board.V1.ReadAnalogReaderRequest, global::Viam.Component.Board.V1.ReadAnalogReaderResponse>(serviceImpl.ReadAnalogReader));
       serviceBinder.AddMethod(__Method_WriteAnalog, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Board.V1.WriteAnalogRequest, global::Viam.Component.Board.V1.WriteAnalogResponse>(serviceImpl.WriteAnalog));
       serviceBinder.AddMethod(__Method_GetDigitalInterruptValue, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Component.Board.V1.GetDigitalInterruptValueRequest, global::Viam.Component.Board.V1.GetDigitalInterruptValueResponse>(serviceImpl.GetDigitalInterruptValue));

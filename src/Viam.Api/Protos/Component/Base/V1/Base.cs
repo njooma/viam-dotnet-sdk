@@ -54,7 +54,7 @@ namespace Viam.Component.Base.V1 {
             "cnMYASABKAFSC3dpZHRoTWV0ZXJzEjIKFXR1cm5pbmdfcmFkaXVzX21ldGVy",
             "cxgCIAEoAVITdHVybmluZ1JhZGl1c01ldGVycxI8Chp3aGVlbF9jaXJjdW1m",
             "ZXJlbmNlX21ldGVycxgDIAEoAVIYd2hlZWxDaXJjdW1mZXJlbmNlTWV0ZXJz",
-            "MuEKCgtCYXNlU2VydmljZRKnAQoMTW92ZVN0cmFpZ2h0EisudmlhbS5jb21w",
+            "MusLCgtCYXNlU2VydmljZRKnAQoMTW92ZVN0cmFpZ2h0EisudmlhbS5jb21w",
             "b25lbnQuYmFzZS52MS5Nb3ZlU3RyYWlnaHRSZXF1ZXN0GiwudmlhbS5jb21w",
             "b25lbnQuYmFzZS52MS5Nb3ZlU3RyYWlnaHRSZXNwb25zZSI8oJIpAYLT5JMC",
             "MiIwL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9iYXNlL3tuYW1lfS9tb3ZlX3N0",
@@ -77,19 +77,22 @@ namespace Viam.Component.Base.V1 {
             "bmVudC9iYXNlL3tuYW1lfS9pc19tb3ZpbmcShwEKCURvQ29tbWFuZBIgLnZp",
             "YW0uY29tbW9uLnYxLkRvQ29tbWFuZFJlcXVlc3QaIS52aWFtLmNvbW1vbi52",
             "MS5Eb0NvbW1hbmRSZXNwb25zZSI1gtPkkwIvIi0vdmlhbS9hcGkvdjEvY29t",
-            "cG9uZW50L2Jhc2Uve25hbWV9L2RvX2NvbW1hbmQSkwEKDUdldEdlb21ldHJp",
-            "ZXMSJC52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVxdWVzdBolLnZp",
-            "YW0uY29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXNwb25zZSI1gtPkkwIvEi0v",
-            "dmlhbS9hcGkvdjEvY29tcG9uZW50L2Jhc2Uve25hbWV9L2dlb21ldHJpZXMS",
-            "owEKDUdldFByb3BlcnRpZXMSLC52aWFtLmNvbXBvbmVudC5iYXNlLnYxLkdl",
-            "dFByb3BlcnRpZXNSZXF1ZXN0Gi0udmlhbS5jb21wb25lbnQuYmFzZS52MS5H",
-            "ZXRQcm9wZXJ0aWVzUmVzcG9uc2UiNYLT5JMCLxItL3ZpYW0vYXBpL3YxL2Nv",
-            "bXBvbmVudC9iYXNlL3tuYW1lfS9wcm9wZXJ0aWVzQsUBChpjb20udmlhbS5j",
-            "b21wb25lbnQuYmFzZS52MUIJQmFzZVByb3RvUAFaIWdvLnZpYW0uY29tL2Fw",
-            "aS9jb21wb25lbnQvYmFzZS92MaICA1ZDQqoCFlZpYW0uQ29tcG9uZW50LkJh",
-            "c2UuVjHKAhZWaWFtXENvbXBvbmVudFxCYXNlXFYx4gIiVmlhbVxDb21wb25l",
-            "bnRcQmFzZVxWMVxHUEJNZXRhZGF0YeoCGVZpYW06OkNvbXBvbmVudDo6QmFz",
-            "ZTo6VjFiBnByb3RvMw=="));
+            "cG9uZW50L2Jhc2Uve25hbWV9L2RvX2NvbW1hbmQShwEKCUdldFN0YXR1cxIg",
+            "LnZpYW0uY29tbW9uLnYxLkdldFN0YXR1c1JlcXVlc3QaIS52aWFtLmNvbW1v",
+            "bi52MS5HZXRTdGF0dXNSZXNwb25zZSI1gtPkkwIvEi0vdmlhbS9hcGkvdjEv",
+            "Y29tcG9uZW50L2Jhc2Uve25hbWV9L2dldF9zdGF0dXMSkwEKDUdldEdlb21l",
+            "dHJpZXMSJC52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVxdWVzdBol",
+            "LnZpYW0uY29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXNwb25zZSI1gtPkkwIv",
+            "Ei0vdmlhbS9hcGkvdjEvY29tcG9uZW50L2Jhc2Uve25hbWV9L2dlb21ldHJp",
+            "ZXMSowEKDUdldFByb3BlcnRpZXMSLC52aWFtLmNvbXBvbmVudC5iYXNlLnYx",
+            "LkdldFByb3BlcnRpZXNSZXF1ZXN0Gi0udmlhbS5jb21wb25lbnQuYmFzZS52",
+            "MS5HZXRQcm9wZXJ0aWVzUmVzcG9uc2UiNYLT5JMCLxItL3ZpYW0vYXBpL3Yx",
+            "L2NvbXBvbmVudC9iYXNlL3tuYW1lfS9wcm9wZXJ0aWVzQsUBChpjb20udmlh",
+            "bS5jb21wb25lbnQuYmFzZS52MUIJQmFzZVByb3RvUAFaIWdvLnZpYW0uY29t",
+            "L2FwaS9jb21wb25lbnQvYmFzZS92MaICA1ZDQqoCFlZpYW0uQ29tcG9uZW50",
+            "LkJhc2UuVjHKAhZWaWFtXENvbXBvbmVudFxCYXNlXFYx4gIiVmlhbVxDb21w",
+            "b25lbnRcQmFzZVxWMVxHUEJNZXRhZGF0YeoCGVZpYW06OkNvbXBvbmVudDo6",
+            "QmFzZTo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -164,9 +167,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a base
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a base
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -179,9 +184,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "distance_mm" field.</summary>
     public const int DistanceMmFieldNumber = 2;
     private long distanceMm_;
-    /// <summary>
-    /// Desired travel distance in millimeters
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired travel distance in millimeters
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long DistanceMm {
@@ -194,9 +201,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "mm_per_sec" field.</summary>
     public const int MmPerSecFieldNumber = 3;
     private double mmPerSec_;
-    /// <summary>
-    /// Desired travel velocity in millimeters/second
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired travel velocity in millimeters/second
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double MmPerSec {
@@ -209,9 +218,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -655,9 +666,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a base
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a base
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -670,9 +683,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "angle_deg" field.</summary>
     public const int AngleDegFieldNumber = 2;
     private double angleDeg_;
-    /// <summary>
-    /// Desired angle
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired angle
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double AngleDeg {
@@ -685,9 +700,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "degs_per_sec" field.</summary>
     public const int DegsPerSecFieldNumber = 3;
     private double degsPerSec_;
-    /// <summary>
-    /// Desired angular velocity
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired angular velocity
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double DegsPerSec {
@@ -700,9 +717,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1144,9 +1163,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a base
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a base
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1159,9 +1180,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1557,9 +1580,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a base
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a base
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1572,9 +1597,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "linear" field.</summary>
     public const int LinearFieldNumber = 2;
     private global::Viam.Common.V1.Vector3 linear_;
-    /// <summary>
-    /// Desired linear power percentage as -1 -> 1
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired linear power percentage as -1 -> 1
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Vector3 Linear {
@@ -1587,9 +1614,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "angular" field.</summary>
     public const int AngularFieldNumber = 3;
     private global::Viam.Common.V1.Vector3 angular_;
-    /// <summary>
-    /// Desired angular power percentage % as -1 -> 1
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired angular power percentage % as -1 -> 1
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Vector3 Angular {
@@ -1602,9 +1631,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2066,9 +2097,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a base
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a base
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2081,9 +2114,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "linear" field.</summary>
     public const int LinearFieldNumber = 2;
     private global::Viam.Common.V1.Vector3 linear_;
-    /// <summary>
-    /// Desired linear velocity in mm per second
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired linear velocity in mm per second
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Vector3 Linear {
@@ -2096,9 +2131,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "angular" field.</summary>
     public const int AngularFieldNumber = 3;
     private global::Viam.Common.V1.Vector3 angular_;
-    /// <summary>
-    /// Desired angular velocity in degrees per second
-    /// </summary>
+    /**
+     * <summary>
+     *  Desired angular velocity in degrees per second
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Vector3 Angular {
@@ -2111,9 +2148,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2969,9 +3008,11 @@ namespace Viam.Component.Base.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the base
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the base
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {

@@ -65,52 +65,71 @@ namespace Viam.Service.Vision.V1 {
             "aWNhdGlvbnMYASADKAsyJi52aWFtLnNlcnZpY2UudmlzaW9uLnYxLkNsYXNz",
             "aWZpY2F0aW9uUg9jbGFzc2lmaWNhdGlvbnMiTwoOQ2xhc3NpZmljYXRpb24S",
             "HQoKY2xhc3NfbmFtZRgBIAEoCVIJY2xhc3NOYW1lEh4KCmNvbmZpZGVuY2UY",
-            "AiABKAFSCmNvbmZpZGVuY2UingEKG0dldE9iamVjdFBvaW50Q2xvdWRzUmVx",
+            "AiABKAFSCmNvbmZpZGVuY2UifAoWR2V0RGV0ZWN0aW9uczNEUmVxdWVzdBIS",
+            "CgRuYW1lGAEgASgJUgRuYW1lEh8KC2NhbWVyYV9uYW1lGAIgASgJUgpjYW1l",
+            "cmFOYW1lEi0KBWV4dHJhGGMgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVj",
+            "dFIFZXh0cmEiYwoXR2V0RGV0ZWN0aW9uczNEUmVzcG9uc2USSAoNZGV0ZWN0",
+            "aW9uc18zZBgBIAMoCzIjLnZpYW0uc2VydmljZS52aXNpb24udjEuRGV0ZWN0",
+            "aW9uM0RSDGRldGVjdGlvbnMzZCLPAQoLRGV0ZWN0aW9uM0QSOQoKdHJhbnNm",
+            "b3JtcxgBIAMoCzIZLnZpYW0uY29tbW9uLnYxLlRyYW5zZm9ybVIKdHJhbnNm",
+            "b3JtcxJQCg9jbGFzc2lmaWNhdGlvbnMYAiADKAsyJi52aWFtLnNlcnZpY2Uu",
+            "dmlzaW9uLnYxLkNsYXNzaWZpY2F0aW9uUg9jbGFzc2lmaWNhdGlvbnMSMwoI",
+            "bWV0YWRhdGEYYyABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0UghtZXRh",
+            "ZGF0YSKeAQobR2V0T2JqZWN0UG9pbnRDbG91ZHNSZXF1ZXN0EhIKBG5hbWUY",
+            "ASABKAlSBG5hbWUSHwoLY2FtZXJhX25hbWUYAiABKAlSCmNhbWVyYU5hbWUS",
+            "GwoJbWltZV90eXBlGAMgASgJUghtaW1lVHlwZRItCgVleHRyYRhjIAEoCzIX",
+            "Lmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhIncKHEdldE9iamVjdFBv",
+            "aW50Q2xvdWRzUmVzcG9uc2USGwoJbWltZV90eXBlGAEgASgJUghtaW1lVHlw",
+            "ZRI6CgdvYmplY3RzGAIgAygLMiAudmlhbS5jb21tb24udjEuUG9pbnRDbG91",
+            "ZE9iamVjdFIHb2JqZWN0cyJZChRHZXRQcm9wZXJ0aWVzUmVxdWVzdBISCgRu",
+            "YW1lGAEgASgJUgRuYW1lEi0KBWV4dHJhGGMgASgLMhcuZ29vZ2xlLnByb3Rv",
+            "YnVmLlN0cnVjdFIFZXh0cmEi9wIKG0NhcHR1cmVBbGxGcm9tQ2FtZXJhUmVx",
             "dWVzdBISCgRuYW1lGAEgASgJUgRuYW1lEh8KC2NhbWVyYV9uYW1lGAIgASgJ",
-            "UgpjYW1lcmFOYW1lEhsKCW1pbWVfdHlwZRgDIAEoCVIIbWltZVR5cGUSLQoF",
-            "ZXh0cmEYYyABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0UgVleHRyYSJ3",
-            "ChxHZXRPYmplY3RQb2ludENsb3Vkc1Jlc3BvbnNlEhsKCW1pbWVfdHlwZRgB",
-            "IAEoCVIIbWltZVR5cGUSOgoHb2JqZWN0cxgCIAMoCzIgLnZpYW0uY29tbW9u",
-            "LnYxLlBvaW50Q2xvdWRPYmplY3RSB29iamVjdHMiWQoUR2V0UHJvcGVydGll",
-            "c1JlcXVlc3QSEgoEbmFtZRgBIAEoCVIEbmFtZRItCgVleHRyYRhjIAEoCzIX",
-            "Lmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhIsUCChtDYXB0dXJlQWxs",
-            "RnJvbUNhbWVyYVJlcXVlc3QSEgoEbmFtZRgBIAEoCVIEbmFtZRIfCgtjYW1l",
-            "cmFfbmFtZRgCIAEoCVIKY2FtZXJhTmFtZRIhCgxyZXR1cm5faW1hZ2UYAyAB",
-            "KAhSC3JldHVybkltYWdlEjUKFnJldHVybl9jbGFzc2lmaWNhdGlvbnMYBCAB",
-            "KAhSFXJldHVybkNsYXNzaWZpY2F0aW9ucxIrChFyZXR1cm5fZGV0ZWN0aW9u",
-            "cxgFIAEoCFIQcmV0dXJuRGV0ZWN0aW9ucxI7ChpyZXR1cm5fb2JqZWN0X3Bv",
-            "aW50X2Nsb3VkcxgGIAEoCFIXcmV0dXJuT2JqZWN0UG9pbnRDbG91ZHMSLQoF",
-            "ZXh0cmEYYyABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0UgVleHRyYSLV",
-            "AgocQ2FwdHVyZUFsbEZyb21DYW1lcmFSZXNwb25zZRI1CgVpbWFnZRgBIAEo",
-            "CzIfLnZpYW0uY29tcG9uZW50LmNhbWVyYS52MS5JbWFnZVIFaW1hZ2USQQoK",
-            "ZGV0ZWN0aW9ucxgCIAMoCzIhLnZpYW0uc2VydmljZS52aXNpb24udjEuRGV0",
-            "ZWN0aW9uUgpkZXRlY3Rpb25zElAKD2NsYXNzaWZpY2F0aW9ucxgDIAMoCzIm",
-            "LnZpYW0uc2VydmljZS52aXNpb24udjEuQ2xhc3NpZmljYXRpb25SD2NsYXNz",
-            "aWZpY2F0aW9ucxI6CgdvYmplY3RzGAQgAygLMiAudmlhbS5jb21tb24udjEu",
-            "UG9pbnRDbG91ZE9iamVjdFIHb2JqZWN0cxItCgVleHRyYRhjIAEoCzIXLmdv",
-            "b2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4dHJhIsoBChVHZXRQcm9wZXJ0aWVz",
-            "UmVzcG9uc2USOwoZY2xhc3NpZmljYXRpb25zX3N1cHBvcnRlZBgBIAEoCFIY",
-            "Y2xhc3NpZmljYXRpb25zU3VwcG9ydGVkEjEKFGRldGVjdGlvbnNfc3VwcG9y",
-            "dGVkGAIgASgIUhNkZXRlY3Rpb25zU3VwcG9ydGVkEkEKHW9iamVjdF9wb2lu",
-            "dF9jbG91ZHNfc3VwcG9ydGVkGAMgASgIUhpvYmplY3RQb2ludENsb3Vkc1N1",
-            "cHBvcnRlZDLNCwoNVmlzaW9uU2VydmljZRLIAQoXR2V0RGV0ZWN0aW9uc0Zy",
-            "b21DYW1lcmESNi52aWFtLnNlcnZpY2UudmlzaW9uLnYxLkdldERldGVjdGlv",
-            "bnNGcm9tQ2FtZXJhUmVxdWVzdBo3LnZpYW0uc2VydmljZS52aXNpb24udjEu",
-            "R2V0RGV0ZWN0aW9uc0Zyb21DYW1lcmFSZXNwb25zZSI8gtPkkwI2IjQvdmlh",
-            "bS9hcGkvdjEvc2VydmljZS92aXNpb24ve25hbWV9L2NhbWVyYV9kZXRlY3Rp",
-            "b25zEqMBCg1HZXREZXRlY3Rpb25zEiwudmlhbS5zZXJ2aWNlLnZpc2lvbi52",
-            "MS5HZXREZXRlY3Rpb25zUmVxdWVzdBotLnZpYW0uc2VydmljZS52aXNpb24u",
-            "djEuR2V0RGV0ZWN0aW9uc1Jlc3BvbnNlIjWC0+STAi8iLS92aWFtL2FwaS92",
-            "MS9zZXJ2aWNlL3Zpc2lvbi97bmFtZX0vZGV0ZWN0aW9ucxLcAQocR2V0Q2xh",
-            "c3NpZmljYXRpb25zRnJvbUNhbWVyYRI7LnZpYW0uc2VydmljZS52aXNpb24u",
-            "djEuR2V0Q2xhc3NpZmljYXRpb25zRnJvbUNhbWVyYVJlcXVlc3QaPC52aWFt",
-            "LnNlcnZpY2UudmlzaW9uLnYxLkdldENsYXNzaWZpY2F0aW9uc0Zyb21DYW1l",
-            "cmFSZXNwb25zZSJBgtPkkwI7IjkvdmlhbS9hcGkvdjEvc2VydmljZS92aXNp",
-            "b24ve25hbWV9L2NhbWVyYV9jbGFzc2lmaWNhdGlvbnMStwEKEkdldENsYXNz",
-            "aWZpY2F0aW9ucxIxLnZpYW0uc2VydmljZS52aXNpb24udjEuR2V0Q2xhc3Np",
-            "ZmljYXRpb25zUmVxdWVzdBoyLnZpYW0uc2VydmljZS52aXNpb24udjEuR2V0",
-            "Q2xhc3NpZmljYXRpb25zUmVzcG9uc2UiOoLT5JMCNCIyL3ZpYW0vYXBpL3Yx",
-            "L3NlcnZpY2UvdmlzaW9uL3tuYW1lfS9jbGFzc2lmaWNhdGlvbnMSwQEKFEdl",
+            "UgpjYW1lcmFOYW1lEiEKDHJldHVybl9pbWFnZRgDIAEoCFILcmV0dXJuSW1h",
+            "Z2USNQoWcmV0dXJuX2NsYXNzaWZpY2F0aW9ucxgEIAEoCFIVcmV0dXJuQ2xh",
+            "c3NpZmljYXRpb25zEisKEXJldHVybl9kZXRlY3Rpb25zGAUgASgIUhByZXR1",
+            "cm5EZXRlY3Rpb25zEjsKGnJldHVybl9vYmplY3RfcG9pbnRfY2xvdWRzGAYg",
+            "ASgIUhdyZXR1cm5PYmplY3RQb2ludENsb3VkcxIwChRyZXR1cm5fZGV0ZWN0",
+            "aW9uc18zZBgHIAEoCFIScmV0dXJuRGV0ZWN0aW9uczNkEi0KBWV4dHJhGGMg",
+            "ASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdFIFZXh0cmEinwMKHENhcHR1",
+            "cmVBbGxGcm9tQ2FtZXJhUmVzcG9uc2USNQoFaW1hZ2UYASABKAsyHy52aWFt",
+            "LmNvbXBvbmVudC5jYW1lcmEudjEuSW1hZ2VSBWltYWdlEkEKCmRldGVjdGlv",
+            "bnMYAiADKAsyIS52aWFtLnNlcnZpY2UudmlzaW9uLnYxLkRldGVjdGlvblIK",
+            "ZGV0ZWN0aW9ucxJQCg9jbGFzc2lmaWNhdGlvbnMYAyADKAsyJi52aWFtLnNl",
+            "cnZpY2UudmlzaW9uLnYxLkNsYXNzaWZpY2F0aW9uUg9jbGFzc2lmaWNhdGlv",
+            "bnMSOgoHb2JqZWN0cxgEIAMoCzIgLnZpYW0uY29tbW9uLnYxLlBvaW50Q2xv",
+            "dWRPYmplY3RSB29iamVjdHMSSAoNZGV0ZWN0aW9uc18zZBgFIAMoCzIjLnZp",
+            "YW0uc2VydmljZS52aXNpb24udjEuRGV0ZWN0aW9uM0RSDGRldGVjdGlvbnMz",
+            "ZBItCgVleHRyYRhjIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3RSBWV4",
+            "dHJhIsECChVHZXRQcm9wZXJ0aWVzUmVzcG9uc2USOwoZY2xhc3NpZmljYXRp",
+            "b25zX3N1cHBvcnRlZBgBIAEoCFIYY2xhc3NpZmljYXRpb25zU3VwcG9ydGVk",
+            "EjEKFGRldGVjdGlvbnNfc3VwcG9ydGVkGAIgASgIUhNkZXRlY3Rpb25zU3Vw",
+            "cG9ydGVkEkEKHW9iamVjdF9wb2ludF9jbG91ZHNfc3VwcG9ydGVkGAMgASgI",
+            "UhpvYmplY3RQb2ludENsb3Vkc1N1cHBvcnRlZBIqCg5kZWZhdWx0X2NhbWVy",
+            "YRgEIAEoCUgAUg1kZWZhdWx0Q2FtZXJhiAEBEjYKF2RldGVjdGlvbnNfM2Rf",
+            "c3VwcG9ydGVkGAUgASgIUhVkZXRlY3Rpb25zM2RTdXBwb3J0ZWRCEQoPX2Rl",
+            "ZmF1bHRfY2FtZXJhMoYOCg1WaXNpb25TZXJ2aWNlEsgBChdHZXREZXRlY3Rp",
+            "b25zRnJvbUNhbWVyYRI2LnZpYW0uc2VydmljZS52aXNpb24udjEuR2V0RGV0",
+            "ZWN0aW9uc0Zyb21DYW1lcmFSZXF1ZXN0GjcudmlhbS5zZXJ2aWNlLnZpc2lv",
+            "bi52MS5HZXREZXRlY3Rpb25zRnJvbUNhbWVyYVJlc3BvbnNlIjyC0+STAjYi",
+            "NC92aWFtL2FwaS92MS9zZXJ2aWNlL3Zpc2lvbi97bmFtZX0vY2FtZXJhX2Rl",
+            "dGVjdGlvbnMSowEKDUdldERldGVjdGlvbnMSLC52aWFtLnNlcnZpY2Uudmlz",
+            "aW9uLnYxLkdldERldGVjdGlvbnNSZXF1ZXN0Gi0udmlhbS5zZXJ2aWNlLnZp",
+            "c2lvbi52MS5HZXREZXRlY3Rpb25zUmVzcG9uc2UiNYLT5JMCLyItL3ZpYW0v",
+            "YXBpL3YxL3NlcnZpY2UvdmlzaW9uL3tuYW1lfS9kZXRlY3Rpb25zEtwBChxH",
+            "ZXRDbGFzc2lmaWNhdGlvbnNGcm9tQ2FtZXJhEjsudmlhbS5zZXJ2aWNlLnZp",
+            "c2lvbi52MS5HZXRDbGFzc2lmaWNhdGlvbnNGcm9tQ2FtZXJhUmVxdWVzdBo8",
+            "LnZpYW0uc2VydmljZS52aXNpb24udjEuR2V0Q2xhc3NpZmljYXRpb25zRnJv",
+            "bUNhbWVyYVJlc3BvbnNlIkGC0+STAjsiOS92aWFtL2FwaS92MS9zZXJ2aWNl",
+            "L3Zpc2lvbi97bmFtZX0vY2FtZXJhX2NsYXNzaWZpY2F0aW9ucxK3AQoSR2V0",
+            "Q2xhc3NpZmljYXRpb25zEjEudmlhbS5zZXJ2aWNlLnZpc2lvbi52MS5HZXRD",
+            "bGFzc2lmaWNhdGlvbnNSZXF1ZXN0GjIudmlhbS5zZXJ2aWNlLnZpc2lvbi52",
+            "MS5HZXRDbGFzc2lmaWNhdGlvbnNSZXNwb25zZSI6gtPkkwI0IjIvdmlhbS9h",
+            "cGkvdjEvc2VydmljZS92aXNpb24ve25hbWV9L2NsYXNzaWZpY2F0aW9ucxKs",
+            "AQoPR2V0RGV0ZWN0aW9uczNEEi4udmlhbS5zZXJ2aWNlLnZpc2lvbi52MS5H",
+            "ZXREZXRlY3Rpb25zM0RSZXF1ZXN0Gi8udmlhbS5zZXJ2aWNlLnZpc2lvbi52",
+            "MS5HZXREZXRlY3Rpb25zM0RSZXNwb25zZSI4gtPkkwIyIjAvdmlhbS9hcGkv",
+            "djEvc2VydmljZS92aXNpb24ve25hbWV9L2RldGVjdGlvbnNfM2QSwQEKFEdl",
             "dE9iamVjdFBvaW50Q2xvdWRzEjMudmlhbS5zZXJ2aWNlLnZpc2lvbi52MS5H",
             "ZXRPYmplY3RQb2ludENsb3Vkc1JlcXVlc3QaNC52aWFtLnNlcnZpY2Uudmlz",
             "aW9uLnYxLkdldE9iamVjdFBvaW50Q2xvdWRzUmVzcG9uc2UiPoLT5JMCOCI2",
@@ -126,11 +145,14 @@ namespace Viam.Service.Vision.V1 {
             "dXJlX2FsbBKHAQoJRG9Db21tYW5kEiAudmlhbS5jb21tb24udjEuRG9Db21t",
             "YW5kUmVxdWVzdBohLnZpYW0uY29tbW9uLnYxLkRvQ29tbWFuZFJlc3BvbnNl",
             "IjWC0+STAi8iLS92aWFtL2FwaS92MS9zZXJ2aWNlL3Zpc2lvbi97bmFtZX0v",
-            "ZG9fY29tbWFuZELHAQoaY29tLnZpYW0uc2VydmljZS52aXNpb24udjFCC1Zp",
-            "c2lvblByb3RvUAFaIWdvLnZpYW0uY29tL2FwaS9zZXJ2aWNlL3Zpc2lvbi92",
-            "MaICA1ZTVqoCFlZpYW0uU2VydmljZS5WaXNpb24uVjHKAhZWaWFtXFNlcnZp",
-            "Y2VcVmlzaW9uXFYx4gIiVmlhbVxTZXJ2aWNlXFZpc2lvblxWMVxHUEJNZXRh",
-            "ZGF0YeoCGVZpYW06OlNlcnZpY2U6OlZpc2lvbjo6VjFiBnByb3RvMw=="));
+            "ZG9fY29tbWFuZBKHAQoJR2V0U3RhdHVzEiAudmlhbS5jb21tb24udjEuR2V0",
+            "U3RhdHVzUmVxdWVzdBohLnZpYW0uY29tbW9uLnYxLkdldFN0YXR1c1Jlc3Bv",
+            "bnNlIjWC0+STAi8SLS92aWFtL2FwaS92MS9zZXJ2aWNlL3Zpc2lvbi97bmFt",
+            "ZX0vZ2V0X3N0YXR1c0LHAQoaY29tLnZpYW0uc2VydmljZS52aXNpb24udjFC",
+            "C1Zpc2lvblByb3RvUAFaIWdvLnZpYW0uY29tL2FwaS9zZXJ2aWNlL3Zpc2lv",
+            "bi92MaICA1ZTVqoCFlZpYW0uU2VydmljZS5WaXNpb24uVjHKAhZWaWFtXFNl",
+            "cnZpY2VcVmlzaW9uXFYx4gIiVmlhbVxTZXJ2aWNlXFZpc2lvblxWMVxHUEJN",
+            "ZXRhZGF0YeoCGVZpYW06OlNlcnZpY2U6OlZpc2lvbjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Viam.Component.Camera.V1.CameraReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -144,12 +166,15 @@ namespace Viam.Service.Vision.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetClassificationsFromCameraRequest), global::Viam.Service.Vision.V1.GetClassificationsFromCameraRequest.Parser, new[]{ "Name", "CameraName", "N", "Extra" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetClassificationsFromCameraResponse), global::Viam.Service.Vision.V1.GetClassificationsFromCameraResponse.Parser, new[]{ "Classifications" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.Classification), global::Viam.Service.Vision.V1.Classification.Parser, new[]{ "ClassName", "Confidence" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetDetections3DRequest), global::Viam.Service.Vision.V1.GetDetections3DRequest.Parser, new[]{ "Name", "CameraName", "Extra" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetDetections3DResponse), global::Viam.Service.Vision.V1.GetDetections3DResponse.Parser, new[]{ "Detections3D" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.Detection3D), global::Viam.Service.Vision.V1.Detection3D.Parser, new[]{ "Transforms", "Classifications", "Metadata" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetObjectPointCloudsRequest), global::Viam.Service.Vision.V1.GetObjectPointCloudsRequest.Parser, new[]{ "Name", "CameraName", "MimeType", "Extra" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetObjectPointCloudsResponse), global::Viam.Service.Vision.V1.GetObjectPointCloudsResponse.Parser, new[]{ "MimeType", "Objects" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetPropertiesRequest), global::Viam.Service.Vision.V1.GetPropertiesRequest.Parser, new[]{ "Name", "Extra" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.CaptureAllFromCameraRequest), global::Viam.Service.Vision.V1.CaptureAllFromCameraRequest.Parser, new[]{ "Name", "CameraName", "ReturnImage", "ReturnClassifications", "ReturnDetections", "ReturnObjectPointClouds", "Extra" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.CaptureAllFromCameraResponse), global::Viam.Service.Vision.V1.CaptureAllFromCameraResponse.Parser, new[]{ "Image", "Detections", "Classifications", "Objects", "Extra" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetPropertiesResponse), global::Viam.Service.Vision.V1.GetPropertiesResponse.Parser, new[]{ "ClassificationsSupported", "DetectionsSupported", "ObjectPointCloudsSupported" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.CaptureAllFromCameraRequest), global::Viam.Service.Vision.V1.CaptureAllFromCameraRequest.Parser, new[]{ "Name", "CameraName", "ReturnImage", "ReturnClassifications", "ReturnDetections", "ReturnObjectPointClouds", "ReturnDetections3D", "Extra" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.CaptureAllFromCameraResponse), global::Viam.Service.Vision.V1.CaptureAllFromCameraResponse.Parser, new[]{ "Image", "Detections", "Classifications", "Objects", "Detections3D", "Extra" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.Service.Vision.V1.GetPropertiesResponse), global::Viam.Service.Vision.V1.GetPropertiesResponse.Parser, new[]{ "ClassificationsSupported", "DetectionsSupported", "ObjectPointCloudsSupported", "DefaultCamera", "Detections3DSupported" }, new[]{ "DefaultCamera" }, null, null, null)
           }));
     }
     #endregion
@@ -209,9 +234,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -224,9 +251,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "image" field.</summary>
     public const int ImageFieldNumber = 2;
     private pb::ByteString image_ = pb::ByteString.Empty;
-    /// <summary>
-    /// the image, encoded as bytes
-    /// </summary>
+    /**
+     * <summary>
+     *  the image, encoded as bytes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString Image {
@@ -239,9 +268,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "width" field.</summary>
     public const int WidthFieldNumber = 3;
     private long width_;
-    /// <summary>
-    /// the width of the image
-    /// </summary>
+    /**
+     * <summary>
+     *  the width of the image
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long Width {
@@ -254,9 +285,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "height" field.</summary>
     public const int HeightFieldNumber = 4;
     private long height_;
-    /// <summary>
-    /// the height of the image
-    /// </summary>
+    /**
+     * <summary>
+     *  the height of the image
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long Height {
@@ -269,9 +302,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "mime_type" field.</summary>
     public const int MimeTypeFieldNumber = 5;
     private string mimeType_ = "";
-    /// <summary>
-    /// the actual MIME type of image
-    /// </summary>
+    /**
+     * <summary>
+     *  the actual MIME type of image
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string MimeType {
@@ -284,9 +319,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -616,9 +653,11 @@ namespace Viam.Service.Vision.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Vision.V1.Detection> _repeated_detections_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.Service.Vision.V1.Detection.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection> detections_ = new pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection>();
-    /// <summary>
-    /// the bounding boxes and labels
-    /// </summary>
+    /**
+     * <summary>
+     *  the bounding boxes and labels
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection> Detections {
@@ -806,9 +845,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -821,9 +862,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "camera_name" field.</summary>
     public const int CameraNameFieldNumber = 2;
     private string cameraName_ = "";
-    /// <summary>
-    /// name of camera source to use as input
-    /// </summary>
+    /**
+     * <summary>
+     *  name of camera source to use as input
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string CameraName {
@@ -1093,9 +1136,11 @@ namespace Viam.Service.Vision.V1 {
     private static readonly pb::FieldCodec<global::Viam.Service.Vision.V1.Detection> _repeated_detections_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.Service.Vision.V1.Detection.Parser);
     private readonly pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection> detections_ = new pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection>();
-    /// <summary>
-    /// the bounding boxes and labels
-    /// </summary>
+    /**
+     * <summary>
+     *  the bounding boxes and labels
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection> Detections {
@@ -1294,9 +1339,11 @@ namespace Viam.Service.Vision.V1 {
     private readonly static long XMinDefaultValue = 0L;
 
     private long xMin_;
-    /// <summary>
-    /// the four corners of the box
-    /// </summary>
+    /**
+     * <summary>
+     *  the four corners of the box
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public long XMin {
@@ -1403,9 +1450,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "confidence" field.</summary>
     public const int ConfidenceFieldNumber = 5;
     private double confidence_;
-    /// <summary>
-    /// the confidence of the detection
-    /// </summary>
+    /**
+     * <summary>
+     *  the confidence of the detection
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Confidence {
@@ -1418,9 +1467,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "class_name" field.</summary>
     public const int ClassNameFieldNumber = 6;
     private string className_ = "";
-    /// <summary>
-    /// label associated with the detected object
-    /// </summary>
+    /**
+     * <summary>
+     *  label associated with the detected object
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ClassName {
@@ -1435,9 +1486,12 @@ namespace Viam.Service.Vision.V1 {
     private readonly static double XMinNormalizedDefaultValue = 0D;
 
     private double xMinNormalized_;
-    /// <summary>
-    /// the four corners of the box, in proportion to the respective image dimension
-    /// </summary>
+    /**
+     * <summary>
+     *  the four corners of the box, in proportion to the respective image
+     *  dimension
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double XMinNormalized {
@@ -1952,9 +2006,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1967,9 +2023,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "image" field.</summary>
     public const int ImageFieldNumber = 2;
     private pb::ByteString image_ = pb::ByteString.Empty;
-    /// <summary>
-    /// the image encoded as bytes
-    /// </summary>
+    /**
+     * <summary>
+     *  the image encoded as bytes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString Image {
@@ -1982,9 +2040,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "width" field.</summary>
     public const int WidthFieldNumber = 3;
     private int width_;
-    /// <summary>
-    /// the width of the image
-    /// </summary>
+    /**
+     * <summary>
+     *  the width of the image
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int Width {
@@ -1997,9 +2057,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "height" field.</summary>
     public const int HeightFieldNumber = 4;
     private int height_;
-    /// <summary>
-    /// the height of the image
-    /// </summary>
+    /**
+     * <summary>
+     *  the height of the image
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int Height {
@@ -2012,9 +2074,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "mime_type" field.</summary>
     public const int MimeTypeFieldNumber = 5;
     private string mimeType_ = "";
-    /// <summary>
-    /// the actual MIME type of image
-    /// </summary>
+    /**
+     * <summary>
+     *  the actual MIME type of image
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string MimeType {
@@ -2027,9 +2091,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "n" field.</summary>
     public const int NFieldNumber = 6;
     private int n_;
-    /// <summary>
-    /// the number of classifications desired
-    /// </summary>
+    /**
+     * <summary>
+     *  the number of classifications desired
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int N {
@@ -2042,9 +2108,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2586,9 +2654,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2601,9 +2671,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "camera_name" field.</summary>
     public const int CameraNameFieldNumber = 2;
     private string cameraName_ = "";
-    /// <summary>
-    /// the image encoded as bytes
-    /// </summary>
+    /**
+     * <summary>
+     *  the image encoded as bytes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string CameraName {
@@ -2616,9 +2688,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "n" field.</summary>
     public const int NFieldNumber = 3;
     private int n_;
-    /// <summary>
-    /// the number of classifications desired
-    /// </summary>
+    /**
+     * <summary>
+     *  the number of classifications desired
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int N {
@@ -2631,9 +2705,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3052,9 +3128,11 @@ namespace Viam.Service.Vision.V1 {
 
   }
 
-  /// <summary>
-  /// the general form of the output from a classifier
-  /// </summary>
+  /**
+   * <summary>
+   *  the general form of the output from a classifier
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Classification : pb::IMessage<Classification>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3104,9 +3182,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "class_name" field.</summary>
     public const int ClassNameFieldNumber = 1;
     private string className_ = "";
-    /// <summary>
-    /// the class name
-    /// </summary>
+    /**
+     * <summary>
+     *  the class name
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ClassName {
@@ -3119,9 +3199,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "confidence" field.</summary>
     public const int ConfidenceFieldNumber = 2;
     private double confidence_;
-    /// <summary>
-    /// the confidence score of the classification
-    /// </summary>
+    /**
+     * <summary>
+     *  the confidence score of the classification
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Confidence {
@@ -3297,6 +3379,776 @@ namespace Viam.Service.Vision.V1 {
   }
 
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetDetections3DRequest : pb::IMessage<GetDetections3DRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetDetections3DRequest> _parser = new pb::MessageParser<GetDetections3DRequest>(() => new GetDetections3DRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetDetections3DRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[10]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetDetections3DRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetDetections3DRequest(GetDetections3DRequest other) : this() {
+      name_ = other.name_;
+      cameraName_ = other.cameraName_;
+      extra_ = other.extra_ != null ? other.extra_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetDetections3DRequest Clone() {
+      return new GetDetections3DRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /**
+     * <summary>
+     *  name of the vision service
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "camera_name" field.</summary>
+    public const int CameraNameFieldNumber = 2;
+    private string cameraName_ = "";
+    /**
+     * <summary>
+     *  name of the camera to observe
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string CameraName {
+      get { return cameraName_; }
+      set {
+        cameraName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "extra" field.</summary>
+    public const int ExtraFieldNumber = 99;
+    private global::Google.Protobuf.WellKnownTypes.Struct extra_;
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Struct Extra {
+      get { return extra_; }
+      set {
+        extra_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetDetections3DRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetDetections3DRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (CameraName != other.CameraName) return false;
+      if (!object.Equals(Extra, other.Extra)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (CameraName.Length != 0) hash ^= CameraName.GetHashCode();
+      if (extra_ != null) hash ^= Extra.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (CameraName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(CameraName);
+      }
+      if (extra_ != null) {
+        output.WriteRawTag(154, 6);
+        output.WriteMessage(Extra);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (CameraName.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(CameraName);
+      }
+      if (extra_ != null) {
+        output.WriteRawTag(154, 6);
+        output.WriteMessage(Extra);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (CameraName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(CameraName);
+      }
+      if (extra_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Extra);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetDetections3DRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.CameraName.Length != 0) {
+        CameraName = other.CameraName;
+      }
+      if (other.extra_ != null) {
+        if (extra_ == null) {
+          Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
+        }
+        Extra.MergeFrom(other.Extra);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            CameraName = input.ReadString();
+            break;
+          }
+          case 794: {
+            if (extra_ == null) {
+              Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
+            }
+            input.ReadMessage(Extra);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            CameraName = input.ReadString();
+            break;
+          }
+          case 794: {
+            if (extra_ == null) {
+              Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
+            }
+            input.ReadMessage(Extra);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetDetections3DResponse : pb::IMessage<GetDetections3DResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetDetections3DResponse> _parser = new pb::MessageParser<GetDetections3DResponse>(() => new GetDetections3DResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetDetections3DResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[11]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetDetections3DResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetDetections3DResponse(GetDetections3DResponse other) : this() {
+      detections3D_ = other.detections3D_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetDetections3DResponse Clone() {
+      return new GetDetections3DResponse(this);
+    }
+
+    /// <summary>Field number for the "detections_3d" field.</summary>
+    public const int Detections3DFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Viam.Service.Vision.V1.Detection3D> _repeated_detections3D_codec
+        = pb::FieldCodec.ForMessage(10, global::Viam.Service.Vision.V1.Detection3D.Parser);
+    private readonly pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection3D> detections3D_ = new pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection3D>();
+    /**
+     * <summary>
+     *  one entry per perceived object
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection3D> Detections3D {
+      get { return detections3D_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetDetections3DResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetDetections3DResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!detections3D_.Equals(other.detections3D_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= detections3D_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      detections3D_.WriteTo(output, _repeated_detections3D_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      detections3D_.WriteTo(ref output, _repeated_detections3D_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += detections3D_.CalculateSize(_repeated_detections3D_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetDetections3DResponse other) {
+      if (other == null) {
+        return;
+      }
+      detections3D_.Add(other.detections3D_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            detections3D_.AddEntriesFrom(input, _repeated_detections3D_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            detections3D_.AddEntriesFrom(ref input, _repeated_detections3D_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  Detection3D is one perceived object, described as a tree of transforms.
+   *  transforms[0] is the root, parented to a frame the robot already knows (e.g.
+   *  the camera). Each later transform's parent is the root or an earlier entry.
+   *  Each physical_object is expressed relative to its own transform's origin.
+   * </summary>
+   */
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class Detection3D : pb::IMessage<Detection3D>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<Detection3D> _parser = new pb::MessageParser<Detection3D>(() => new Detection3D());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<Detection3D> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[12]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Detection3D() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Detection3D(Detection3D other) : this() {
+      transforms_ = other.transforms_.Clone();
+      classifications_ = other.classifications_.Clone();
+      metadata_ = other.metadata_ != null ? other.metadata_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Detection3D Clone() {
+      return new Detection3D(this);
+    }
+
+    /// <summary>Field number for the "transforms" field.</summary>
+    public const int TransformsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Viam.Common.V1.Transform> _repeated_transforms_codec
+        = pb::FieldCodec.ForMessage(10, global::Viam.Common.V1.Transform.Parser);
+    private readonly pbc::RepeatedField<global::Viam.Common.V1.Transform> transforms_ = new pbc::RepeatedField<global::Viam.Common.V1.Transform>();
+    /**
+     * <summary>
+     *  frame tree of this object, root first
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Viam.Common.V1.Transform> Transforms {
+      get { return transforms_; }
+    }
+
+    /// <summary>Field number for the "classifications" field.</summary>
+    public const int ClassificationsFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::Viam.Service.Vision.V1.Classification> _repeated_classifications_codec
+        = pb::FieldCodec.ForMessage(18, global::Viam.Service.Vision.V1.Classification.Parser);
+    private readonly pbc::RepeatedField<global::Viam.Service.Vision.V1.Classification> classifications_ = new pbc::RepeatedField<global::Viam.Service.Vision.V1.Classification>();
+    /**
+     * <summary>
+     *  class hypotheses for the object
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Viam.Service.Vision.V1.Classification> Classifications {
+      get { return classifications_; }
+    }
+
+    /// <summary>Field number for the "metadata" field.</summary>
+    public const int MetadataFieldNumber = 99;
+    private global::Google.Protobuf.WellKnownTypes.Struct metadata_;
+    /**
+     * <summary>
+     *  implementation-specific data, e.g. source camera or model name
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Struct Metadata {
+      get { return metadata_; }
+      set {
+        metadata_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as Detection3D);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(Detection3D other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!transforms_.Equals(other.transforms_)) return false;
+      if(!classifications_.Equals(other.classifications_)) return false;
+      if (!object.Equals(Metadata, other.Metadata)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= transforms_.GetHashCode();
+      hash ^= classifications_.GetHashCode();
+      if (metadata_ != null) hash ^= Metadata.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      transforms_.WriteTo(output, _repeated_transforms_codec);
+      classifications_.WriteTo(output, _repeated_classifications_codec);
+      if (metadata_ != null) {
+        output.WriteRawTag(154, 6);
+        output.WriteMessage(Metadata);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      transforms_.WriteTo(ref output, _repeated_transforms_codec);
+      classifications_.WriteTo(ref output, _repeated_classifications_codec);
+      if (metadata_ != null) {
+        output.WriteRawTag(154, 6);
+        output.WriteMessage(Metadata);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += transforms_.CalculateSize(_repeated_transforms_codec);
+      size += classifications_.CalculateSize(_repeated_classifications_codec);
+      if (metadata_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Metadata);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(Detection3D other) {
+      if (other == null) {
+        return;
+      }
+      transforms_.Add(other.transforms_);
+      classifications_.Add(other.classifications_);
+      if (other.metadata_ != null) {
+        if (metadata_ == null) {
+          Metadata = new global::Google.Protobuf.WellKnownTypes.Struct();
+        }
+        Metadata.MergeFrom(other.Metadata);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            transforms_.AddEntriesFrom(input, _repeated_transforms_codec);
+            break;
+          }
+          case 18: {
+            classifications_.AddEntriesFrom(input, _repeated_classifications_codec);
+            break;
+          }
+          case 794: {
+            if (metadata_ == null) {
+              Metadata = new global::Google.Protobuf.WellKnownTypes.Struct();
+            }
+            input.ReadMessage(Metadata);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            transforms_.AddEntriesFrom(ref input, _repeated_transforms_codec);
+            break;
+          }
+          case 18: {
+            classifications_.AddEntriesFrom(ref input, _repeated_classifications_codec);
+            break;
+          }
+          case 794: {
+            if (metadata_ == null) {
+              Metadata = new global::Google.Protobuf.WellKnownTypes.Struct();
+            }
+            input.ReadMessage(Metadata);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetObjectPointCloudsRequest : pb::IMessage<GetObjectPointCloudsRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3311,7 +4163,7 @@ namespace Viam.Service.Vision.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3359,9 +4211,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "camera_name" field.</summary>
     public const int CameraNameFieldNumber = 2;
     private string cameraName_ = "";
-    /// <summary>
-    /// Name of a camera
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a camera
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string CameraName {
@@ -3374,9 +4228,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "mime_type" field.</summary>
     public const int MimeTypeFieldNumber = 3;
     private string mimeType_ = "";
-    /// <summary>
-    /// Requested MIME type of response
-    /// </summary>
+    /**
+     * <summary>
+     *  Requested MIME type of response
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string MimeType {
@@ -3389,9 +4245,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3638,7 +4496,7 @@ namespace Viam.Service.Vision.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3672,9 +4530,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "mime_type" field.</summary>
     public const int MimeTypeFieldNumber = 1;
     private string mimeType_ = "";
-    /// <summary>
-    /// Actual MIME type of response
-    /// </summary>
+    /**
+     * <summary>
+     *  Actual MIME type of response
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string MimeType {
@@ -3689,9 +4549,11 @@ namespace Viam.Service.Vision.V1 {
     private static readonly pb::FieldCodec<global::Viam.Common.V1.PointCloudObject> _repeated_objects_codec
         = pb::FieldCodec.ForMessage(18, global::Viam.Common.V1.PointCloudObject.Parser);
     private readonly pbc::RepeatedField<global::Viam.Common.V1.PointCloudObject> objects_ = new pbc::RepeatedField<global::Viam.Common.V1.PointCloudObject>();
-    /// <summary>
-    /// List of objects in the scene
-    /// </summary>
+    /**
+     * <summary>
+     *  List of objects in the scene
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.Common.V1.PointCloudObject> Objects {
@@ -3868,7 +4730,7 @@ namespace Viam.Service.Vision.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3902,9 +4764,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -3917,9 +4781,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4118,7 +4984,7 @@ namespace Viam.Service.Vision.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4144,6 +5010,7 @@ namespace Viam.Service.Vision.V1 {
       returnClassifications_ = other.returnClassifications_;
       returnDetections_ = other.returnDetections_;
       returnObjectPointClouds_ = other.returnObjectPointClouds_;
+      returnDetections3D_ = other.returnDetections3D_;
       extra_ = other.extra_ != null ? other.extra_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -4157,9 +5024,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -4172,9 +5041,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "camera_name" field.</summary>
     public const int CameraNameFieldNumber = 2;
     private string cameraName_ = "";
-    /// <summary>
-    /// name of camera source to use as input
-    /// </summary>
+    /**
+     * <summary>
+     *  name of camera source to use as input
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string CameraName {
@@ -4187,9 +5058,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "return_image" field.</summary>
     public const int ReturnImageFieldNumber = 3;
     private bool returnImage_;
-    /// <summary>
-    /// whether or not including the image in the response
-    /// </summary>
+    /**
+     * <summary>
+     *  whether or not including the image in the response
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ReturnImage {
@@ -4202,9 +5075,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "return_classifications" field.</summary>
     public const int ReturnClassificationsFieldNumber = 4;
     private bool returnClassifications_;
-    /// <summary>
-    /// whether or not including classifications in the response
-    /// </summary>
+    /**
+     * <summary>
+     *  whether or not including classifications in the response
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ReturnClassifications {
@@ -4217,9 +5092,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "return_detections" field.</summary>
     public const int ReturnDetectionsFieldNumber = 5;
     private bool returnDetections_;
-    /// <summary>
-    /// whether or not including detections in the response
-    /// </summary>
+    /**
+     * <summary>
+     *  whether or not including detections in the response
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ReturnDetections {
@@ -4232,15 +5109,34 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "return_object_point_clouds" field.</summary>
     public const int ReturnObjectPointCloudsFieldNumber = 6;
     private bool returnObjectPointClouds_;
-    /// <summary>
-    /// whether or not including pcd in the response
-    /// </summary>
+    /**
+     * <summary>
+     *  whether or not including pcd in the response
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ReturnObjectPointClouds {
       get { return returnObjectPointClouds_; }
       set {
         returnObjectPointClouds_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "return_detections_3d" field.</summary>
+    public const int ReturnDetections3DFieldNumber = 7;
+    private bool returnDetections3D_;
+    /**
+     * <summary>
+     *  whether or not including 3D detections in the response
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool ReturnDetections3D {
+      get { return returnDetections3D_; }
+      set {
+        returnDetections3D_ = value;
       }
     }
 
@@ -4277,6 +5173,7 @@ namespace Viam.Service.Vision.V1 {
       if (ReturnClassifications != other.ReturnClassifications) return false;
       if (ReturnDetections != other.ReturnDetections) return false;
       if (ReturnObjectPointClouds != other.ReturnObjectPointClouds) return false;
+      if (ReturnDetections3D != other.ReturnDetections3D) return false;
       if (!object.Equals(Extra, other.Extra)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -4291,6 +5188,7 @@ namespace Viam.Service.Vision.V1 {
       if (ReturnClassifications != false) hash ^= ReturnClassifications.GetHashCode();
       if (ReturnDetections != false) hash ^= ReturnDetections.GetHashCode();
       if (ReturnObjectPointClouds != false) hash ^= ReturnObjectPointClouds.GetHashCode();
+      if (ReturnDetections3D != false) hash ^= ReturnDetections3D.GetHashCode();
       if (extra_ != null) hash ^= Extra.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -4334,6 +5232,10 @@ namespace Viam.Service.Vision.V1 {
         output.WriteRawTag(48);
         output.WriteBool(ReturnObjectPointClouds);
       }
+      if (ReturnDetections3D != false) {
+        output.WriteRawTag(56);
+        output.WriteBool(ReturnDetections3D);
+      }
       if (extra_ != null) {
         output.WriteRawTag(154, 6);
         output.WriteMessage(Extra);
@@ -4372,6 +5274,10 @@ namespace Viam.Service.Vision.V1 {
         output.WriteRawTag(48);
         output.WriteBool(ReturnObjectPointClouds);
       }
+      if (ReturnDetections3D != false) {
+        output.WriteRawTag(56);
+        output.WriteBool(ReturnDetections3D);
+      }
       if (extra_ != null) {
         output.WriteRawTag(154, 6);
         output.WriteMessage(Extra);
@@ -4402,6 +5308,9 @@ namespace Viam.Service.Vision.V1 {
         size += 1 + 1;
       }
       if (ReturnObjectPointClouds != false) {
+        size += 1 + 1;
+      }
+      if (ReturnDetections3D != false) {
         size += 1 + 1;
       }
       if (extra_ != null) {
@@ -4436,6 +5345,9 @@ namespace Viam.Service.Vision.V1 {
       }
       if (other.ReturnObjectPointClouds != false) {
         ReturnObjectPointClouds = other.ReturnObjectPointClouds;
+      }
+      if (other.ReturnDetections3D != false) {
+        ReturnDetections3D = other.ReturnDetections3D;
       }
       if (other.extra_ != null) {
         if (extra_ == null) {
@@ -4484,6 +5396,10 @@ namespace Viam.Service.Vision.V1 {
           }
           case 48: {
             ReturnObjectPointClouds = input.ReadBool();
+            break;
+          }
+          case 56: {
+            ReturnDetections3D = input.ReadBool();
             break;
           }
           case 794: {
@@ -4536,6 +5452,10 @@ namespace Viam.Service.Vision.V1 {
             ReturnObjectPointClouds = input.ReadBool();
             break;
           }
+          case 56: {
+            ReturnDetections3D = input.ReadBool();
+            break;
+          }
           case 794: {
             if (extra_ == null) {
               Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
@@ -4565,7 +5485,7 @@ namespace Viam.Service.Vision.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4589,6 +5509,7 @@ namespace Viam.Service.Vision.V1 {
       detections_ = other.detections_.Clone();
       classifications_ = other.classifications_.Clone();
       objects_ = other.objects_.Clone();
+      detections3D_ = other.detections3D_.Clone();
       extra_ = other.extra_ != null ? other.extra_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -4644,6 +5565,17 @@ namespace Viam.Service.Vision.V1 {
       get { return objects_; }
     }
 
+    /// <summary>Field number for the "detections_3d" field.</summary>
+    public const int Detections3DFieldNumber = 5;
+    private static readonly pb::FieldCodec<global::Viam.Service.Vision.V1.Detection3D> _repeated_detections3D_codec
+        = pb::FieldCodec.ForMessage(42, global::Viam.Service.Vision.V1.Detection3D.Parser);
+    private readonly pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection3D> detections3D_ = new pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection3D>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Viam.Service.Vision.V1.Detection3D> Detections3D {
+      get { return detections3D_; }
+    }
+
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
@@ -4675,6 +5607,7 @@ namespace Viam.Service.Vision.V1 {
       if(!detections_.Equals(other.detections_)) return false;
       if(!classifications_.Equals(other.classifications_)) return false;
       if(!objects_.Equals(other.objects_)) return false;
+      if(!detections3D_.Equals(other.detections3D_)) return false;
       if (!object.Equals(Extra, other.Extra)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -4687,6 +5620,7 @@ namespace Viam.Service.Vision.V1 {
       hash ^= detections_.GetHashCode();
       hash ^= classifications_.GetHashCode();
       hash ^= objects_.GetHashCode();
+      hash ^= detections3D_.GetHashCode();
       if (extra_ != null) hash ^= Extra.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -4713,6 +5647,7 @@ namespace Viam.Service.Vision.V1 {
       detections_.WriteTo(output, _repeated_detections_codec);
       classifications_.WriteTo(output, _repeated_classifications_codec);
       objects_.WriteTo(output, _repeated_objects_codec);
+      detections3D_.WriteTo(output, _repeated_detections3D_codec);
       if (extra_ != null) {
         output.WriteRawTag(154, 6);
         output.WriteMessage(Extra);
@@ -4734,6 +5669,7 @@ namespace Viam.Service.Vision.V1 {
       detections_.WriteTo(ref output, _repeated_detections_codec);
       classifications_.WriteTo(ref output, _repeated_classifications_codec);
       objects_.WriteTo(ref output, _repeated_objects_codec);
+      detections3D_.WriteTo(ref output, _repeated_detections3D_codec);
       if (extra_ != null) {
         output.WriteRawTag(154, 6);
         output.WriteMessage(Extra);
@@ -4754,6 +5690,7 @@ namespace Viam.Service.Vision.V1 {
       size += detections_.CalculateSize(_repeated_detections_codec);
       size += classifications_.CalculateSize(_repeated_classifications_codec);
       size += objects_.CalculateSize(_repeated_objects_codec);
+      size += detections3D_.CalculateSize(_repeated_detections3D_codec);
       if (extra_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(Extra);
       }
@@ -4778,6 +5715,7 @@ namespace Viam.Service.Vision.V1 {
       detections_.Add(other.detections_);
       classifications_.Add(other.classifications_);
       objects_.Add(other.objects_);
+      detections3D_.Add(other.detections3D_);
       if (other.extra_ != null) {
         if (extra_ == null) {
           Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
@@ -4820,6 +5758,10 @@ namespace Viam.Service.Vision.V1 {
           }
           case 34: {
             objects_.AddEntriesFrom(input, _repeated_objects_codec);
+            break;
+          }
+          case 42: {
+            detections3D_.AddEntriesFrom(input, _repeated_detections3D_codec);
             break;
           }
           case 794: {
@@ -4867,6 +5809,10 @@ namespace Viam.Service.Vision.V1 {
             objects_.AddEntriesFrom(ref input, _repeated_objects_codec);
             break;
           }
+          case 42: {
+            detections3D_.AddEntriesFrom(ref input, _repeated_detections3D_codec);
+            break;
+          }
           case 794: {
             if (extra_ == null) {
               Extra = new global::Google.Protobuf.WellKnownTypes.Struct();
@@ -4896,7 +5842,7 @@ namespace Viam.Service.Vision.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Viam.Service.Vision.V1.VisionReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4919,6 +5865,8 @@ namespace Viam.Service.Vision.V1 {
       classificationsSupported_ = other.classificationsSupported_;
       detectionsSupported_ = other.detectionsSupported_;
       objectPointCloudsSupported_ = other.objectPointCloudsSupported_;
+      defaultCamera_ = other.defaultCamera_;
+      detections3DSupported_ = other.detections3DSupported_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4931,9 +5879,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "classifications_supported" field.</summary>
     public const int ClassificationsSupportedFieldNumber = 1;
     private bool classificationsSupported_;
-    /// <summary>
-    /// whether or not classifactions are supported by the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  whether or not classifactions are supported by the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ClassificationsSupported {
@@ -4946,9 +5896,11 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "detections_supported" field.</summary>
     public const int DetectionsSupportedFieldNumber = 2;
     private bool detectionsSupported_;
-    /// <summary>
-    /// whether or not detections are supported by the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  whether or not detections are supported by the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool DetectionsSupported {
@@ -4961,15 +5913,65 @@ namespace Viam.Service.Vision.V1 {
     /// <summary>Field number for the "object_point_clouds_supported" field.</summary>
     public const int ObjectPointCloudsSupportedFieldNumber = 3;
     private bool objectPointCloudsSupported_;
-    /// <summary>
-    /// whether or not 3d segmentation is supported by the vision service
-    /// </summary>
+    /**
+     * <summary>
+     *  whether or not 3d segmentation is supported by the vision service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ObjectPointCloudsSupported {
       get { return objectPointCloudsSupported_; }
       set {
         objectPointCloudsSupported_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "default_camera" field.</summary>
+    public const int DefaultCameraFieldNumber = 4;
+    private readonly static string DefaultCameraDefaultValue = "";
+
+    private string defaultCamera_;
+    /**
+     * <summary>
+     *  the default camera used for *FromCamera and GetObjectPointClouds calls
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DefaultCamera {
+      get { return defaultCamera_ ?? DefaultCameraDefaultValue; }
+      set {
+        defaultCamera_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "default_camera" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasDefaultCamera {
+      get { return defaultCamera_ != null; }
+    }
+    /// <summary>Clears the value of the "default_camera" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearDefaultCamera() {
+      defaultCamera_ = null;
+    }
+
+    /// <summary>Field number for the "detections_3d_supported" field.</summary>
+    public const int Detections3DSupportedFieldNumber = 5;
+    private bool detections3DSupported_;
+    /**
+     * <summary>
+     *  whether or not GetDetections3D is supported by the vision service
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Detections3DSupported {
+      get { return detections3DSupported_; }
+      set {
+        detections3DSupported_ = value;
       }
     }
 
@@ -4991,6 +5993,8 @@ namespace Viam.Service.Vision.V1 {
       if (ClassificationsSupported != other.ClassificationsSupported) return false;
       if (DetectionsSupported != other.DetectionsSupported) return false;
       if (ObjectPointCloudsSupported != other.ObjectPointCloudsSupported) return false;
+      if (DefaultCamera != other.DefaultCamera) return false;
+      if (Detections3DSupported != other.Detections3DSupported) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -5001,6 +6005,8 @@ namespace Viam.Service.Vision.V1 {
       if (ClassificationsSupported != false) hash ^= ClassificationsSupported.GetHashCode();
       if (DetectionsSupported != false) hash ^= DetectionsSupported.GetHashCode();
       if (ObjectPointCloudsSupported != false) hash ^= ObjectPointCloudsSupported.GetHashCode();
+      if (HasDefaultCamera) hash ^= DefaultCamera.GetHashCode();
+      if (Detections3DSupported != false) hash ^= Detections3DSupported.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -5031,6 +6037,14 @@ namespace Viam.Service.Vision.V1 {
         output.WriteRawTag(24);
         output.WriteBool(ObjectPointCloudsSupported);
       }
+      if (HasDefaultCamera) {
+        output.WriteRawTag(34);
+        output.WriteString(DefaultCamera);
+      }
+      if (Detections3DSupported != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(Detections3DSupported);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -5053,6 +6067,14 @@ namespace Viam.Service.Vision.V1 {
         output.WriteRawTag(24);
         output.WriteBool(ObjectPointCloudsSupported);
       }
+      if (HasDefaultCamera) {
+        output.WriteRawTag(34);
+        output.WriteString(DefaultCamera);
+      }
+      if (Detections3DSupported != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(Detections3DSupported);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -5070,6 +6092,12 @@ namespace Viam.Service.Vision.V1 {
         size += 1 + 1;
       }
       if (ObjectPointCloudsSupported != false) {
+        size += 1 + 1;
+      }
+      if (HasDefaultCamera) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DefaultCamera);
+      }
+      if (Detections3DSupported != false) {
         size += 1 + 1;
       }
       if (_unknownFields != null) {
@@ -5092,6 +6120,12 @@ namespace Viam.Service.Vision.V1 {
       }
       if (other.ObjectPointCloudsSupported != false) {
         ObjectPointCloudsSupported = other.ObjectPointCloudsSupported;
+      }
+      if (other.HasDefaultCamera) {
+        DefaultCamera = other.DefaultCamera;
+      }
+      if (other.Detections3DSupported != false) {
+        Detections3DSupported = other.Detections3DSupported;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -5124,6 +6158,14 @@ namespace Viam.Service.Vision.V1 {
             ObjectPointCloudsSupported = input.ReadBool();
             break;
           }
+          case 34: {
+            DefaultCamera = input.ReadString();
+            break;
+          }
+          case 40: {
+            Detections3DSupported = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -5153,6 +6195,14 @@ namespace Viam.Service.Vision.V1 {
           }
           case 24: {
             ObjectPointCloudsSupported = input.ReadBool();
+            break;
+          }
+          case 34: {
+            DefaultCamera = input.ReadString();
+            break;
+          }
+          case 40: {
+            Detections3DSupported = input.ReadBool();
             break;
           }
         }

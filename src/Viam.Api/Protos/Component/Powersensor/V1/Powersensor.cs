@@ -37,7 +37,7 @@ namespace Viam.Component.Powersensor.V1 {
             "CgVpc19hYxgCIAEoCFIEaXNBYyJUCg9HZXRQb3dlclJlcXVlc3QSEgoEbmFt",
             "ZRgBIAEoCVIEbmFtZRItCgVleHRyYRhjIAEoCzIXLmdvb2dsZS5wcm90b2J1",
             "Zi5TdHJ1Y3RSBWV4dHJhIigKEEdldFBvd2VyUmVzcG9uc2USFAoFd2F0dHMY",
-            "ASABKAFSBXdhdHRzMsQGChJQb3dlclNlbnNvclNlcnZpY2USrQEKCkdldFZv",
+            "ASABKAFSBXdhdHRzMtYHChJQb3dlclNlbnNvclNlcnZpY2USrQEKCkdldFZv",
             "bHRhZ2USMC52aWFtLmNvbXBvbmVudC5wb3dlcnNlbnNvci52MS5HZXRWb2x0",
             "YWdlUmVxdWVzdBoxLnZpYW0uY29tcG9uZW50LnBvd2Vyc2Vuc29yLnYxLkdl",
             "dFZvbHRhZ2VSZXNwb25zZSI6gtPkkwI0EjIvdmlhbS9hcGkvdjEvY29tcG9u",
@@ -55,13 +55,16 @@ namespace Viam.Component.Powersensor.V1 {
             "dC9wb3dlcl9zZW5zb3Ive25hbWV9L3JlYWRpbmdzEo8BCglEb0NvbW1hbmQS",
             "IC52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRSZXF1ZXN0GiEudmlhbS5jb21t",
             "b24udjEuRG9Db21tYW5kUmVzcG9uc2UiPYLT5JMCNyI1L3ZpYW0vYXBpL3Yx",
-            "L2NvbXBvbmVudC9wb3dlcl9zZW5zb3Ive25hbWV9L2RvX2NvbW1hbmRC9gEK",
-            "IWNvbS52aWFtLmNvbXBvbmVudC5wb3dlcnNlbnNvci52MUIQUG93ZXJzZW5z",
-            "b3JQcm90b1ABWihnby52aWFtLmNvbS9hcGkvY29tcG9uZW50L3Bvd2Vyc2Vu",
-            "c29yL3YxogIDVkNQqgIdVmlhbS5Db21wb25lbnQuUG93ZXJzZW5zb3IuVjHK",
-            "Ah1WaWFtXENvbXBvbmVudFxQb3dlcnNlbnNvclxWMeICKVZpYW1cQ29tcG9u",
-            "ZW50XFBvd2Vyc2Vuc29yXFYxXEdQQk1ldGFkYXRh6gIgVmlhbTo6Q29tcG9u",
-            "ZW50OjpQb3dlcnNlbnNvcjo6VjFiBnByb3RvMw=="));
+            "L2NvbXBvbmVudC9wb3dlcl9zZW5zb3Ive25hbWV9L2RvX2NvbW1hbmQSjwEK",
+            "CUdldFN0YXR1cxIgLnZpYW0uY29tbW9uLnYxLkdldFN0YXR1c1JlcXVlc3Qa",
+            "IS52aWFtLmNvbW1vbi52MS5HZXRTdGF0dXNSZXNwb25zZSI9gtPkkwI3EjUv",
+            "dmlhbS9hcGkvdjEvY29tcG9uZW50L3Bvd2VyX3NlbnNvci97bmFtZX0vZ2V0",
+            "X3N0YXR1c0L2AQohY29tLnZpYW0uY29tcG9uZW50LnBvd2Vyc2Vuc29yLnYx",
+            "QhBQb3dlcnNlbnNvclByb3RvUAFaKGdvLnZpYW0uY29tL2FwaS9jb21wb25l",
+            "bnQvcG93ZXJzZW5zb3IvdjGiAgNWQ1CqAh1WaWFtLkNvbXBvbmVudC5Qb3dl",
+            "cnNlbnNvci5WMcoCHVZpYW1cQ29tcG9uZW50XFBvd2Vyc2Vuc29yXFYx4gIp",
+            "VmlhbVxDb21wb25lbnRcUG93ZXJzZW5zb3JcVjFcR1BCTWV0YWRhdGHqAiBW",
+            "aWFtOjpDb21wb25lbnQ6OlBvd2Vyc2Vuc29yOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -126,9 +129,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a power sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a power sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -141,9 +146,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -376,9 +383,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "volts" field.</summary>
     public const int VoltsFieldNumber = 1;
     private double volts_;
-    /// <summary>
-    /// Voltage in volts
-    /// </summary>
+    /**
+     * <summary>
+     *  Voltage in volts
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Volts {
@@ -391,9 +400,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "is_ac" field.</summary>
     public const int IsAcFieldNumber = 2;
     private bool isAc_;
-    /// <summary>
-    /// Bool describing whether the voltage is DC or AC
-    /// </summary>
+    /**
+     * <summary>
+     *  Bool describing whether the voltage is DC or AC
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool IsAc {
@@ -617,9 +628,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a power sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a power sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -632,9 +645,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -867,9 +882,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "amperes" field.</summary>
     public const int AmperesFieldNumber = 1;
     private double amperes_;
-    /// <summary>
-    /// Current in amperes
-    /// </summary>
+    /**
+     * <summary>
+     *  Current in amperes
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Amperes {
@@ -882,9 +899,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "is_ac" field.</summary>
     public const int IsAcFieldNumber = 2;
     private bool isAc_;
-    /// <summary>
-    /// Bool descibing whether the current is DC or AC
-    /// </summary>
+    /**
+     * <summary>
+     *  Bool descibing whether the current is DC or AC
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool IsAc {
@@ -1108,9 +1127,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a power sensor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a power sensor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1123,9 +1144,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1357,9 +1380,11 @@ namespace Viam.Component.Powersensor.V1 {
     /// <summary>Field number for the "watts" field.</summary>
     public const int WattsFieldNumber = 1;
     private double watts_;
-    /// <summary>
-    /// Power in watts
-    /// </summary>
+    /**
+     * <summary>
+     *  Power in watts
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Watts {

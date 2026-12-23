@@ -26,13 +26,16 @@ namespace Viam.App.Agent.V1 {
           string.Concat(
             "ChhhcHAvYWdlbnQvdjEvYWdlbnQucHJvdG8SEXZpYW0uYXBwLmFnZW50LnYx",
             "Gh5nb29nbGUvcHJvdG9idWYvZHVyYXRpb24ucHJvdG8aHGdvb2dsZS9wcm90",
-            "b2J1Zi9zdHJ1Y3QucHJvdG8i5AIKGERldmljZUFnZW50Q29uZmlnUmVxdWVz",
+            "b2J1Zi9zdHJ1Y3QucHJvdG8i6wMKGERldmljZUFnZW50Q29uZmlnUmVxdWVz",
             "dBIOCgJpZBgBIAEoCVICaWQSOAoJaG9zdF9pbmZvGAIgASgLMhsudmlhbS5h",
             "cHAuYWdlbnQudjEuSG9zdEluZm9SCGhvc3RJbmZvEnUKEnN1YnN5c3RlbV92",
             "ZXJzaW9ucxgDIAMoCzJCLnZpYW0uYXBwLmFnZW50LnYxLkRldmljZUFnZW50",
             "Q29uZmlnUmVxdWVzdC5TdWJzeXN0ZW1WZXJzaW9uc0VudHJ5QgIYAVIRc3Vi",
             "c3lzdGVtVmVyc2lvbnMSQQoMdmVyc2lvbl9pbmZvGAQgASgLMh4udmlhbS5h",
-            "cHAuYWdlbnQudjEuVmVyc2lvbkluZm9SC3ZlcnNpb25JbmZvGkQKFlN1YnN5",
+            "cHAuYWdlbnQudjEuVmVyc2lvbkluZm9SC3ZlcnNpb25JbmZvEjwKDGFnZW50",
+            "X3VwdGltZRgFIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvblILYWdl",
+            "bnRVcHRpbWUSRwoSdmlhbV9zZXJ2ZXJfdXB0aW1lGAYgASgLMhkuZ29vZ2xl",
+            "LnByb3RvYnVmLkR1cmF0aW9uUhB2aWFtU2VydmVyVXB0aW1lGkQKFlN1YnN5",
             "c3RlbVZlcnNpb25zRW50cnkSEAoDa2V5GAEgASgJUgNrZXkSFAoFdmFsdWUY",
             "AiABKAlSBXZhbHVlOgI4ASKMBgoZRGV2aWNlQWdlbnRDb25maWdSZXNwb25z",
             "ZRJzChFzdWJzeXN0ZW1fY29uZmlncxgBIAMoCzJCLnZpYW0uYXBwLmFnZW50",
@@ -81,7 +84,7 @@ namespace Viam.App.Agent.V1 {
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.App.Agent.V1.PackageFormat), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Agent.V1.DeviceAgentConfigRequest), global::Viam.App.Agent.V1.DeviceAgentConfigRequest.Parser, new[]{ "Id", "HostInfo", "SubsystemVersions", "VersionInfo" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Agent.V1.DeviceAgentConfigRequest), global::Viam.App.Agent.V1.DeviceAgentConfigRequest.Parser, new[]{ "Id", "HostInfo", "SubsystemVersions", "VersionInfo", "AgentUptime", "ViamServerUptime" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Agent.V1.DeviceAgentConfigResponse), global::Viam.App.Agent.V1.DeviceAgentConfigResponse.Parser, new[]{ "SubsystemConfigs", "CheckInterval", "AgentUpdateInfo", "ViamServerUpdateInfo", "AdvancedSettings", "NetworkConfiguration", "AdditionalNetworks", "SystemConfiguration" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Agent.V1.DeviceSubsystemConfig), global::Viam.App.Agent.V1.DeviceSubsystemConfig.Parser, new[]{ "UpdateInfo", "Disable", "ForceRestart", "Attributes" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Agent.V1.VersionInfo), global::Viam.App.Agent.V1.VersionInfo.Parser, new[]{ "AgentRunning", "AgentInstalled", "ViamServerRunning", "ViamServerInstalled" }, null, null, null, null),
@@ -94,34 +97,46 @@ namespace Viam.App.Agent.V1 {
   }
   #region Enums
   public enum PackageFormat {
-    /// <summary>
-    /// unknown/unset (autodetection may be attempted)
-    /// </summary>
+    /**
+     * <summary>
+     *  unknown/unset (autodetection may be attempted)
+     * </summary>
+     */
     [pbr::OriginalName("PACKAGE_FORMAT_UNSPECIFIED")] Unspecified = 0,
-    /// <summary>
-    /// do nothing
-    /// </summary>
+    /**
+     * <summary>
+     *  do nothing
+     * </summary>
+     */
     [pbr::OriginalName("PACKAGE_FORMAT_RAW")] Raw = 1,
-    /// <summary>
-    /// decompress .xz file
-    /// </summary>
+    /**
+     * <summary>
+     *  decompress .xz file
+     * </summary>
+     */
     [pbr::OriginalName("PACKAGE_FORMAT_XZ")] Xz = 2,
-    /// <summary>
-    /// set executable permissions
-    /// </summary>
+    /**
+     * <summary>
+     *  set executable permissions
+     * </summary>
+     */
     [pbr::OriginalName("PACKAGE_FORMAT_EXECUTABLE")] Executable = 3,
-    /// <summary>
-    /// decompress and set executable
-    /// </summary>
+    /**
+     * <summary>
+     *  decompress and set executable
+     * </summary>
+     */
     [pbr::OriginalName("PACKAGE_FORMAT_XZ_EXECUTABLE")] XzExecutable = 4,
   }
 
   #endregion
 
   #region Messages
-  /// <summary>
-  /// Device side
-  /// </summary>
+  /**
+   * <summary>
+   *  Device side
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DeviceAgentConfigRequest : pb::IMessage<DeviceAgentConfigRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -161,6 +176,8 @@ namespace Viam.App.Agent.V1 {
       hostInfo_ = other.hostInfo_ != null ? other.hostInfo_.Clone() : null;
       subsystemVersions_ = other.subsystemVersions_.Clone();
       versionInfo_ = other.versionInfo_ != null ? other.versionInfo_.Clone() : null;
+      agentUptime_ = other.agentUptime_ != null ? other.agentUptime_.Clone() : null;
+      viamServerUptime_ = other.viamServerUptime_ != null ? other.viamServerUptime_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -173,9 +190,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "id" field.</summary>
     public const int IdFieldNumber = 1;
     private string id_ = "";
-    /// <summary>
-    /// robot partID
-    /// </summary>
+    /**
+     * <summary>
+     *  robot partID
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Id {
@@ -188,9 +207,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "host_info" field.</summary>
     public const int HostInfoFieldNumber = 2;
     private global::Viam.App.Agent.V1.HostInfo hostInfo_;
-    /// <summary>
-    /// info about the host system
-    /// </summary>
+    /**
+     * <summary>
+     *  info about the host system
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Agent.V1.HostInfo HostInfo {
@@ -205,10 +226,12 @@ namespace Viam.App.Agent.V1 {
     private static readonly pbc::MapField<string, string>.Codec _map_subsystemVersions_codec
         = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 26);
     private readonly pbc::MapField<string, string> subsystemVersions_ = new pbc::MapField<string, string>();
-    /// <summary>
-    /// current subsystems and versions
-    /// DEPRECATED in favor of version_info
-    /// </summary>
+    /**
+     * <summary>
+     *  current subsystems and versions
+     *  DEPRECATED in favor of version_info
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -219,15 +242,51 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "version_info" field.</summary>
     public const int VersionInfoFieldNumber = 4;
     private global::Viam.App.Agent.V1.VersionInfo versionInfo_;
-    /// <summary>
-    /// Currently installed versions for agent and viam-server
-    /// </summary>
+    /**
+     * <summary>
+     *  Currently installed versions for agent and viam-server
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Agent.V1.VersionInfo VersionInfo {
       get { return versionInfo_; }
       set {
         versionInfo_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "agent_uptime" field.</summary>
+    public const int AgentUptimeFieldNumber = 5;
+    private global::Google.Protobuf.WellKnownTypes.Duration agentUptime_;
+    /**
+     * <summary>
+     *  how long viam-agent has been running since its most recent start
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration AgentUptime {
+      get { return agentUptime_; }
+      set {
+        agentUptime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "viam_server_uptime" field.</summary>
+    public const int ViamServerUptimeFieldNumber = 6;
+    private global::Google.Protobuf.WellKnownTypes.Duration viamServerUptime_;
+    /**
+     * <summary>
+     *  how long viam-server has been running since its most recent start (omitted if not running)
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration ViamServerUptime {
+      get { return viamServerUptime_; }
+      set {
+        viamServerUptime_ = value;
       }
     }
 
@@ -250,6 +309,8 @@ namespace Viam.App.Agent.V1 {
       if (!object.Equals(HostInfo, other.HostInfo)) return false;
       if (!SubsystemVersions.Equals(other.SubsystemVersions)) return false;
       if (!object.Equals(VersionInfo, other.VersionInfo)) return false;
+      if (!object.Equals(AgentUptime, other.AgentUptime)) return false;
+      if (!object.Equals(ViamServerUptime, other.ViamServerUptime)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -261,6 +322,8 @@ namespace Viam.App.Agent.V1 {
       if (hostInfo_ != null) hash ^= HostInfo.GetHashCode();
       hash ^= SubsystemVersions.GetHashCode();
       if (versionInfo_ != null) hash ^= VersionInfo.GetHashCode();
+      if (agentUptime_ != null) hash ^= AgentUptime.GetHashCode();
+      if (viamServerUptime_ != null) hash ^= ViamServerUptime.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -292,6 +355,14 @@ namespace Viam.App.Agent.V1 {
         output.WriteRawTag(34);
         output.WriteMessage(VersionInfo);
       }
+      if (agentUptime_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(AgentUptime);
+      }
+      if (viamServerUptime_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ViamServerUptime);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -315,6 +386,14 @@ namespace Viam.App.Agent.V1 {
         output.WriteRawTag(34);
         output.WriteMessage(VersionInfo);
       }
+      if (agentUptime_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(AgentUptime);
+      }
+      if (viamServerUptime_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(ViamServerUptime);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -334,6 +413,12 @@ namespace Viam.App.Agent.V1 {
       size += subsystemVersions_.CalculateSize(_map_subsystemVersions_codec);
       if (versionInfo_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(VersionInfo);
+      }
+      if (agentUptime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(AgentUptime);
+      }
+      if (viamServerUptime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ViamServerUptime);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -362,6 +447,18 @@ namespace Viam.App.Agent.V1 {
           VersionInfo = new global::Viam.App.Agent.V1.VersionInfo();
         }
         VersionInfo.MergeFrom(other.VersionInfo);
+      }
+      if (other.agentUptime_ != null) {
+        if (agentUptime_ == null) {
+          AgentUptime = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        AgentUptime.MergeFrom(other.AgentUptime);
+      }
+      if (other.viamServerUptime_ != null) {
+        if (viamServerUptime_ == null) {
+          ViamServerUptime = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        ViamServerUptime.MergeFrom(other.ViamServerUptime);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -404,6 +501,20 @@ namespace Viam.App.Agent.V1 {
             input.ReadMessage(VersionInfo);
             break;
           }
+          case 42: {
+            if (agentUptime_ == null) {
+              AgentUptime = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(AgentUptime);
+            break;
+          }
+          case 50: {
+            if (viamServerUptime_ == null) {
+              ViamServerUptime = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(ViamServerUptime);
+            break;
+          }
         }
       }
     #endif
@@ -443,6 +554,20 @@ namespace Viam.App.Agent.V1 {
               VersionInfo = new global::Viam.App.Agent.V1.VersionInfo();
             }
             input.ReadMessage(VersionInfo);
+            break;
+          }
+          case 42: {
+            if (agentUptime_ == null) {
+              AgentUptime = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(AgentUptime);
+            break;
+          }
+          case 50: {
+            if (viamServerUptime_ == null) {
+              ViamServerUptime = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(ViamServerUptime);
             break;
           }
         }
@@ -509,11 +634,13 @@ namespace Viam.App.Agent.V1 {
     private static readonly pbc::MapField<string, global::Viam.App.Agent.V1.DeviceSubsystemConfig>.Codec _map_subsystemConfigs_codec
         = new pbc::MapField<string, global::Viam.App.Agent.V1.DeviceSubsystemConfig>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Viam.App.Agent.V1.DeviceSubsystemConfig.Parser), 10);
     private readonly pbc::MapField<string, global::Viam.App.Agent.V1.DeviceSubsystemConfig> subsystemConfigs_ = new pbc::MapField<string, global::Viam.App.Agent.V1.DeviceSubsystemConfig>();
-    /// <summary>
-    /// subsystems to be installed/configured/updated
-    /// note: previously installed subsystems will be removed from the system if removed from this list
-    /// DEPRECATED in favor of indidivual update_info and settings fields
-    /// </summary>
+    /**
+     * <summary>
+     *  subsystems to be installed/configured/updated
+     *  note: previously installed subsystems will be removed from the system if removed from this list
+     *  DEPRECATED in favor of indidivual update_info and settings fields
+     * </summary>
+     */
     [global::System.ObsoleteAttribute]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -524,9 +651,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "check_interval" field.</summary>
     public const int CheckIntervalFieldNumber = 2;
     private global::Google.Protobuf.WellKnownTypes.Duration checkInterval_;
-    /// <summary>
-    /// how often this request should be repeated
-    /// </summary>
+    /**
+     * <summary>
+     *  how often this request should be repeated
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Duration CheckInterval {
@@ -539,9 +668,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "agent_update_info" field.</summary>
     public const int AgentUpdateInfoFieldNumber = 3;
     private global::Viam.App.Agent.V1.UpdateInfo agentUpdateInfo_;
-    /// <summary>
-    /// update info for agent and viam-server, parsed/processed in App
-    /// </summary>
+    /**
+     * <summary>
+     *  update info for agent and viam-server, parsed/processed in App
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Agent.V1.UpdateInfo AgentUpdateInfo {
@@ -566,9 +697,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "advanced_settings" field.</summary>
     public const int AdvancedSettingsFieldNumber = 5;
     private global::Google.Protobuf.WellKnownTypes.Struct advancedSettings_;
-    /// <summary>
-    /// various settings that are passed directly to device Agent
-    /// </summary>
+    /**
+     * <summary>
+     *  various settings that are passed directly to device Agent
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct AdvancedSettings {
@@ -976,9 +1109,11 @@ namespace Viam.App.Agent.V1 {
 
   }
 
-  /// <summary>
-  /// DEPRECATED as of January 2025
-  /// </summary>
+  /**
+   * <summary>
+   *  DEPRECATED as of January 2025
+   * </summary>
+   */
   [global::System.ObsoleteAttribute]
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class DeviceSubsystemConfig : pb::IMessage<DeviceSubsystemConfig>
@@ -1031,9 +1166,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "update_info" field.</summary>
     public const int UpdateInfoFieldNumber = 1;
     private global::Viam.App.Agent.V1.UpdateInfo updateInfo_;
-    /// <summary>
-    /// data needed to download/validate the subsystem
-    /// </summary>
+    /**
+     * <summary>
+     *  data needed to download/validate the subsystem
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Agent.V1.UpdateInfo UpdateInfo {
@@ -1046,9 +1183,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "disable" field.</summary>
     public const int DisableFieldNumber = 2;
     private bool disable_;
-    /// <summary>
-    /// if this subsystem is disabled and should not be started by the agent
-    /// </summary>
+    /**
+     * <summary>
+     *  if this subsystem is disabled and should not be started by the agent
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool Disable {
@@ -1061,9 +1200,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "force_restart" field.</summary>
     public const int ForceRestartFieldNumber = 3;
     private bool forceRestart_;
-    /// <summary>
-    /// force_restart will restart the subsystem, even if no updates are available
-    /// </summary>
+    /**
+     * <summary>
+     *  force_restart will restart the subsystem, even if no updates are available
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool ForceRestart {
@@ -1076,9 +1217,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "attributes" field.</summary>
     public const int AttributesFieldNumber = 4;
     private global::Google.Protobuf.WellKnownTypes.Struct attributes_;
-    /// <summary>
-    ///arbitrary config sections
-    /// </summary>
+    /**
+     * <summary>
+     * arbitrary config sections
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Attributes {
@@ -1370,9 +1513,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "agent_running" field.</summary>
     public const int AgentRunningFieldNumber = 1;
     private string agentRunning_ = "";
-    /// <summary>
-    /// the version of agent currently running and making the request
-    /// </summary>
+    /**
+     * <summary>
+     *  the version of agent currently running and making the request
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string AgentRunning {
@@ -1385,9 +1530,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "agent_installed" field.</summary>
     public const int AgentInstalledFieldNumber = 2;
     private string agentInstalled_ = "";
-    /// <summary>
-    /// the version of agent installed (will run after restart if different)
-    /// </summary>
+    /**
+     * <summary>
+     *  the version of agent installed (will run after restart if different)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string AgentInstalled {
@@ -1400,9 +1547,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "viam_server_running" field.</summary>
     public const int ViamServerRunningFieldNumber = 3;
     private string viamServerRunning_ = "";
-    /// <summary>
-    /// the version of viam-server currently running
-    /// </summary>
+    /**
+     * <summary>
+     *  the version of viam-server currently running
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ViamServerRunning {
@@ -1415,9 +1564,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "viam_server_installed" field.</summary>
     public const int ViamServerInstalledFieldNumber = 4;
     private string viamServerInstalled_ = "";
-    /// <summary>
-    /// the version of viam-server installed (will run after restart if different)
-    /// </summary>
+    /**
+     * <summary>
+     *  the version of viam-server installed (will run after restart if different)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ViamServerInstalled {
@@ -1690,9 +1841,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "platform" field.</summary>
     public const int PlatformFieldNumber = 1;
     private string platform_ = "";
-    /// <summary>
-    /// platform is the docker styled combination of kernel and architecture. Ex: linux/amd64, darwin/arm64
-    /// </summary>
+    /**
+     * <summary>
+     *  platform is the docker styled combination of kernel and architecture. Ex: linux/amd64, darwin/arm64
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Platform {
@@ -1705,9 +1858,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "distro" field.</summary>
     public const int DistroFieldNumber = 2;
     private string distro_ = "";
-    /// <summary>
-    /// ID and VERSION_ID fields from /etc/os-release, colon seperated. Ex: ubuntu:22.04, debian:11
-    /// </summary>
+    /**
+     * <summary>
+     *  ID and VERSION_ID fields from /etc/os-release, colon seperated. Ex: ubuntu:22.04, debian:11
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Distro {
@@ -1722,10 +1877,12 @@ namespace Viam.App.Agent.V1 {
     private static readonly pb::FieldCodec<string> _repeated_tags_codec
         = pb::FieldCodec.ForString(26);
     private readonly pbc::RepeatedField<string> tags_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// additional tags for specific hardware or software that's present and may affect software selection
-    /// ex: "jetson", "rpi4", "systemd", etc.
-    /// </summary>
+    /**
+     * <summary>
+     *  additional tags for specific hardware or software that's present and may affect software selection
+     *  ex: "jetson", "rpi4", "systemd", etc.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> Tags {
@@ -1963,9 +2120,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "filename" field.</summary>
     public const int FilenameFieldNumber = 1;
     private string filename_ = "";
-    /// <summary>
-    /// unpacked filename as it is expected on disk (regardless of url)
-    /// </summary>
+    /**
+     * <summary>
+     *  unpacked filename as it is expected on disk (regardless of url)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Filename {
@@ -1978,9 +2137,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "url" field.</summary>
     public const int UrlFieldNumber = 2;
     private string url_ = "";
-    /// <summary>
-    /// url to download from
-    /// </summary>
+    /**
+     * <summary>
+     *  url to download from
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Url {
@@ -1993,9 +2154,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "version" field.</summary>
     public const int VersionFieldNumber = 3;
     private string version_ = "";
-    /// <summary>
-    /// version expected at the url
-    /// </summary>
+    /**
+     * <summary>
+     *  version expected at the url
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Version {
@@ -2008,9 +2171,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "sha256" field.</summary>
     public const int Sha256FieldNumber = 4;
     private pb::ByteString sha256_ = pb::ByteString.Empty;
-    /// <summary>
-    /// sha256 sum of file as downloaded
-    /// </summary>
+    /**
+     * <summary>
+     *  sha256 sum of file as downloaded
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString Sha256 {
@@ -2023,9 +2188,11 @@ namespace Viam.App.Agent.V1 {
     /// <summary>Field number for the "format" field.</summary>
     public const int FormatFieldNumber = 5;
     private global::Viam.App.Agent.V1.PackageFormat format_ = global::Viam.App.Agent.V1.PackageFormat.Unspecified;
-    /// <summary>
-    /// determines if decompression or executable permissions are needed
-    /// </summary>
+    /**
+     * <summary>
+     *  determines if decompression or executable permissions are needed
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Agent.V1.PackageFormat Format {

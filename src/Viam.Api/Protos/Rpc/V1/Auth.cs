@@ -106,9 +106,11 @@ namespace Proto.Rpc.V1 {
     /// <summary>Field number for the "type" field.</summary>
     public const int TypeFieldNumber = 1;
     private string type_ = "";
-    /// <summary>
-    /// type is the type of credentials being used.
-    /// </summary>
+    /**
+     * <summary>
+     *  type is the type of credentials being used.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Type {
@@ -121,9 +123,11 @@ namespace Proto.Rpc.V1 {
     /// <summary>Field number for the "payload" field.</summary>
     public const int PayloadFieldNumber = 2;
     private string payload_ = "";
-    /// <summary>
-    /// payload is an opaque string used that are of the given type above.
-    /// </summary>
+    /**
+     * <summary>
+     *  payload is an opaque string used that are of the given type above.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Payload {
@@ -298,9 +302,11 @@ namespace Proto.Rpc.V1 {
 
   }
 
-  /// <summary>
-  /// An AuthenticateRequest contains the credentials used to authenticate.
-  /// </summary>
+  /**
+   * <summary>
+   *  An AuthenticateRequest contains the credentials used to authenticate.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AuthenticateRequest : pb::IMessage<AuthenticateRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -545,9 +551,11 @@ namespace Proto.Rpc.V1 {
 
   }
 
-  /// <summary>
-  /// An AuthenticateResponse is returned after successful authentication.
-  /// </summary>
+  /**
+   * <summary>
+   *  An AuthenticateResponse is returned after successful authentication.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AuthenticateResponse : pb::IMessage<AuthenticateResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -596,10 +604,12 @@ namespace Proto.Rpc.V1 {
     /// <summary>Field number for the "access_token" field.</summary>
     public const int AccessTokenFieldNumber = 1;
     private string accessToken_ = "";
-    /// <summary>
-    /// access_token is a JWT where only the expiration should be deemed
-    /// important.
-    /// </summary>
+    /**
+     * <summary>
+     *  access_token is a JWT where only the expiration should be deemed
+     *  important.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string AccessToken {
@@ -750,9 +760,11 @@ namespace Proto.Rpc.V1 {
 
   }
 
-  /// <summary>
-  /// An AuthenticateToRequest contains the entity to authenticate to.
-  /// </summary>
+  /**
+   * <summary>
+   *  An AuthenticateToRequest contains the entity to authenticate to.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AuthenticateToRequest : pb::IMessage<AuthenticateToRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -951,9 +963,11 @@ namespace Proto.Rpc.V1 {
 
   }
 
-  /// <summary>
-  /// An AuthenticateResponse is returned after successful authentication.
-  /// </summary>
+  /**
+   * <summary>
+   *  An AuthenticateResponse is returned after successful authentication.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AuthenticateToResponse : pb::IMessage<AuthenticateToResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1002,10 +1016,12 @@ namespace Proto.Rpc.V1 {
     /// <summary>Field number for the "access_token" field.</summary>
     public const int AccessTokenFieldNumber = 1;
     private string accessToken_ = "";
-    /// <summary>
-    /// access_token is a JWT where only the expiration should be deemed
-    /// important.
-    /// </summary>
+    /**
+     * <summary>
+     *  access_token is a JWT where only the expiration should be deemed
+     *  important.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string AccessToken {

@@ -65,6 +65,10 @@ namespace Viam.Service.Vision.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Vision.V1.GetClassificationsResponse> __Marshaller_viam_service_vision_v1_GetClassificationsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Vision.V1.GetClassificationsResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Vision.V1.GetDetections3DRequest> __Marshaller_viam_service_vision_v1_GetDetections3DRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Vision.V1.GetDetections3DRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Vision.V1.GetDetections3DResponse> __Marshaller_viam_service_vision_v1_GetDetections3DResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Vision.V1.GetDetections3DResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Vision.V1.GetObjectPointCloudsRequest> __Marshaller_viam_service_vision_v1_GetObjectPointCloudsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Vision.V1.GetObjectPointCloudsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Vision.V1.GetObjectPointCloudsResponse> __Marshaller_viam_service_vision_v1_GetObjectPointCloudsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Vision.V1.GetObjectPointCloudsResponse.Parser));
@@ -80,6 +84,10 @@ namespace Viam.Service.Vision.V1 {
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandRequest> __Marshaller_viam_common_v1_DoCommandRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandResponse> __Marshaller_viam_common_v1_DoCommandResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusRequest> __Marshaller_viam_common_v1_GetStatusRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusResponse> __Marshaller_viam_common_v1_GetStatusResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Service.Vision.V1.GetDetectionsFromCameraRequest, global::Viam.Service.Vision.V1.GetDetectionsFromCameraResponse> __Method_GetDetectionsFromCamera = new grpc::Method<global::Viam.Service.Vision.V1.GetDetectionsFromCameraRequest, global::Viam.Service.Vision.V1.GetDetectionsFromCameraResponse>(
@@ -114,6 +122,14 @@ namespace Viam.Service.Vision.V1 {
         __Marshaller_viam_service_vision_v1_GetClassificationsResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Vision.V1.GetDetections3DRequest, global::Viam.Service.Vision.V1.GetDetections3DResponse> __Method_GetDetections3D = new grpc::Method<global::Viam.Service.Vision.V1.GetDetections3DRequest, global::Viam.Service.Vision.V1.GetDetections3DResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetDetections3D",
+        __Marshaller_viam_service_vision_v1_GetDetections3DRequest,
+        __Marshaller_viam_service_vision_v1_GetDetections3DResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Service.Vision.V1.GetObjectPointCloudsRequest, global::Viam.Service.Vision.V1.GetObjectPointCloudsResponse> __Method_GetObjectPointClouds = new grpc::Method<global::Viam.Service.Vision.V1.GetObjectPointCloudsRequest, global::Viam.Service.Vision.V1.GetObjectPointCloudsResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -145,6 +161,14 @@ namespace Viam.Service.Vision.V1 {
         __Marshaller_viam_common_v1_DoCommandRequest,
         __Marshaller_viam_common_v1_DoCommandResponse);
 
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse> __Method_GetStatus = new grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetStatus",
+        __Marshaller_viam_common_v1_GetStatusRequest,
+        __Marshaller_viam_common_v1_GetStatusResponse);
+
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
     {
@@ -156,7 +180,8 @@ namespace Viam.Service.Vision.V1 {
     public abstract partial class VisionServiceBase
     {
       /// <summary>
-      /// GetDetectionsFromCamera will return a list of detections in the next image given a camera and a detector
+      /// GetDetectionsFromCamera will return a list of detections in the next image
+      /// given a camera and a detector
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -168,7 +193,8 @@ namespace Viam.Service.Vision.V1 {
       }
 
       /// <summary>
-      /// GetDetections will return a list of detections in the next image given the image bytes and a detector
+      /// GetDetections will return a list of detections in the next image given the
+      /// image bytes and a detector
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -180,7 +206,8 @@ namespace Viam.Service.Vision.V1 {
       }
 
       /// <summary>
-      /// GetClassificationsFromCamera will return a list of classifications in the next image given a camera and a classifier
+      /// GetClassificationsFromCamera will return a list of classifications in the
+      /// next image given a camera and a classifier
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -192,7 +219,8 @@ namespace Viam.Service.Vision.V1 {
       }
 
       /// <summary>
-      /// GetClassifications will return a list of classifications in the next image given the image bytes and a classifier
+      /// GetClassifications will return a list of classifications in the next image
+      /// given the image bytes and a classifier
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -204,9 +232,25 @@ namespace Viam.Service.Vision.V1 {
       }
 
       /// <summary>
-      /// GetObjectPointClouds returns all the found objects in a pointcloud from a camera of the underlying robot,
-      /// as well as the 3-vector center of each of the found objects.
-      /// A specific MIME type can be requested but may not necessarily be the same one returned.
+      /// GetDetections3D returns the objects the service perceives through a camera.
+      /// Each detection is a tree of named transforms carrying the object's shapes,
+      /// plus class hypotheses. The transforms can be passed unchanged into a frame
+      /// system or a motion WorldState.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Service.Vision.V1.GetDetections3DResponse> GetDetections3D(global::Viam.Service.Vision.V1.GetDetections3DRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetObjectPointClouds returns all the found objects in a pointcloud from a
+      /// camera of the underlying robot, as well as the 3-vector center of each of
+      /// the found objects. A specific MIME type can be requested but may not
+      /// necessarily be the same one returned.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -218,7 +262,8 @@ namespace Viam.Service.Vision.V1 {
       }
 
       /// <summary>
-      /// GetProperties will return the properties as booleans given the name of the vision service
+      /// GetProperties will return the properties as booleans given the name of the
+      /// vision service
       /// </summary>
       /// <param name="request">The request received from the client.</param>
       /// <param name="context">The context of the server-side call handler being invoked.</param>
@@ -243,6 +288,18 @@ namespace Viam.Service.Vision.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.DoCommandResponse> DoCommand(global::Viam.Common.V1.DoCommandRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -277,7 +334,8 @@ namespace Viam.Service.Vision.V1 {
       }
 
       /// <summary>
-      /// GetDetectionsFromCamera will return a list of detections in the next image given a camera and a detector
+      /// GetDetectionsFromCamera will return a list of detections in the next image
+      /// given a camera and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -290,7 +348,8 @@ namespace Viam.Service.Vision.V1 {
         return GetDetectionsFromCamera(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetDetectionsFromCamera will return a list of detections in the next image given a camera and a detector
+      /// GetDetectionsFromCamera will return a list of detections in the next image
+      /// given a camera and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -301,7 +360,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetDetectionsFromCamera, null, options, request);
       }
       /// <summary>
-      /// GetDetectionsFromCamera will return a list of detections in the next image given a camera and a detector
+      /// GetDetectionsFromCamera will return a list of detections in the next image
+      /// given a camera and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -314,7 +374,8 @@ namespace Viam.Service.Vision.V1 {
         return GetDetectionsFromCameraAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetDetectionsFromCamera will return a list of detections in the next image given a camera and a detector
+      /// GetDetectionsFromCamera will return a list of detections in the next image
+      /// given a camera and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -325,7 +386,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetDetectionsFromCamera, null, options, request);
       }
       /// <summary>
-      /// GetDetections will return a list of detections in the next image given the image bytes and a detector
+      /// GetDetections will return a list of detections in the next image given the
+      /// image bytes and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -338,7 +400,8 @@ namespace Viam.Service.Vision.V1 {
         return GetDetections(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetDetections will return a list of detections in the next image given the image bytes and a detector
+      /// GetDetections will return a list of detections in the next image given the
+      /// image bytes and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -349,7 +412,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetDetections, null, options, request);
       }
       /// <summary>
-      /// GetDetections will return a list of detections in the next image given the image bytes and a detector
+      /// GetDetections will return a list of detections in the next image given the
+      /// image bytes and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -362,7 +426,8 @@ namespace Viam.Service.Vision.V1 {
         return GetDetectionsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetDetections will return a list of detections in the next image given the image bytes and a detector
+      /// GetDetections will return a list of detections in the next image given the
+      /// image bytes and a detector
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -373,7 +438,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetDetections, null, options, request);
       }
       /// <summary>
-      /// GetClassificationsFromCamera will return a list of classifications in the next image given a camera and a classifier
+      /// GetClassificationsFromCamera will return a list of classifications in the
+      /// next image given a camera and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -386,7 +452,8 @@ namespace Viam.Service.Vision.V1 {
         return GetClassificationsFromCamera(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetClassificationsFromCamera will return a list of classifications in the next image given a camera and a classifier
+      /// GetClassificationsFromCamera will return a list of classifications in the
+      /// next image given a camera and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -397,7 +464,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetClassificationsFromCamera, null, options, request);
       }
       /// <summary>
-      /// GetClassificationsFromCamera will return a list of classifications in the next image given a camera and a classifier
+      /// GetClassificationsFromCamera will return a list of classifications in the
+      /// next image given a camera and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -410,7 +478,8 @@ namespace Viam.Service.Vision.V1 {
         return GetClassificationsFromCameraAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetClassificationsFromCamera will return a list of classifications in the next image given a camera and a classifier
+      /// GetClassificationsFromCamera will return a list of classifications in the
+      /// next image given a camera and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -421,7 +490,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetClassificationsFromCamera, null, options, request);
       }
       /// <summary>
-      /// GetClassifications will return a list of classifications in the next image given the image bytes and a classifier
+      /// GetClassifications will return a list of classifications in the next image
+      /// given the image bytes and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -434,7 +504,8 @@ namespace Viam.Service.Vision.V1 {
         return GetClassifications(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetClassifications will return a list of classifications in the next image given the image bytes and a classifier
+      /// GetClassifications will return a list of classifications in the next image
+      /// given the image bytes and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -445,7 +516,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetClassifications, null, options, request);
       }
       /// <summary>
-      /// GetClassifications will return a list of classifications in the next image given the image bytes and a classifier
+      /// GetClassifications will return a list of classifications in the next image
+      /// given the image bytes and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -458,7 +530,8 @@ namespace Viam.Service.Vision.V1 {
         return GetClassificationsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetClassifications will return a list of classifications in the next image given the image bytes and a classifier
+      /// GetClassifications will return a list of classifications in the next image
+      /// given the image bytes and a classifier
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -469,9 +542,70 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetClassifications, null, options, request);
       }
       /// <summary>
-      /// GetObjectPointClouds returns all the found objects in a pointcloud from a camera of the underlying robot,
-      /// as well as the 3-vector center of each of the found objects.
-      /// A specific MIME type can be requested but may not necessarily be the same one returned.
+      /// GetDetections3D returns the objects the service perceives through a camera.
+      /// Each detection is a tree of named transforms carrying the object's shapes,
+      /// plus class hypotheses. The transforms can be passed unchanged into a frame
+      /// system or a motion WorldState.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Vision.V1.GetDetections3DResponse GetDetections3D(global::Viam.Service.Vision.V1.GetDetections3DRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetDetections3D(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetDetections3D returns the objects the service perceives through a camera.
+      /// Each detection is a tree of named transforms carrying the object's shapes,
+      /// plus class hypotheses. The transforms can be passed unchanged into a frame
+      /// system or a motion WorldState.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Service.Vision.V1.GetDetections3DResponse GetDetections3D(global::Viam.Service.Vision.V1.GetDetections3DRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetDetections3D, null, options, request);
+      }
+      /// <summary>
+      /// GetDetections3D returns the objects the service perceives through a camera.
+      /// Each detection is a tree of named transforms carrying the object's shapes,
+      /// plus class hypotheses. The transforms can be passed unchanged into a frame
+      /// system or a motion WorldState.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Vision.V1.GetDetections3DResponse> GetDetections3DAsync(global::Viam.Service.Vision.V1.GetDetections3DRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetDetections3DAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetDetections3D returns the objects the service perceives through a camera.
+      /// Each detection is a tree of named transforms carrying the object's shapes,
+      /// plus class hypotheses. The transforms can be passed unchanged into a frame
+      /// system or a motion WorldState.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Service.Vision.V1.GetDetections3DResponse> GetDetections3DAsync(global::Viam.Service.Vision.V1.GetDetections3DRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetDetections3D, null, options, request);
+      }
+      /// <summary>
+      /// GetObjectPointClouds returns all the found objects in a pointcloud from a
+      /// camera of the underlying robot, as well as the 3-vector center of each of
+      /// the found objects. A specific MIME type can be requested but may not
+      /// necessarily be the same one returned.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -484,9 +618,10 @@ namespace Viam.Service.Vision.V1 {
         return GetObjectPointClouds(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetObjectPointClouds returns all the found objects in a pointcloud from a camera of the underlying robot,
-      /// as well as the 3-vector center of each of the found objects.
-      /// A specific MIME type can be requested but may not necessarily be the same one returned.
+      /// GetObjectPointClouds returns all the found objects in a pointcloud from a
+      /// camera of the underlying robot, as well as the 3-vector center of each of
+      /// the found objects. A specific MIME type can be requested but may not
+      /// necessarily be the same one returned.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -497,9 +632,10 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetObjectPointClouds, null, options, request);
       }
       /// <summary>
-      /// GetObjectPointClouds returns all the found objects in a pointcloud from a camera of the underlying robot,
-      /// as well as the 3-vector center of each of the found objects.
-      /// A specific MIME type can be requested but may not necessarily be the same one returned.
+      /// GetObjectPointClouds returns all the found objects in a pointcloud from a
+      /// camera of the underlying robot, as well as the 3-vector center of each of
+      /// the found objects. A specific MIME type can be requested but may not
+      /// necessarily be the same one returned.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -512,9 +648,10 @@ namespace Viam.Service.Vision.V1 {
         return GetObjectPointCloudsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetObjectPointClouds returns all the found objects in a pointcloud from a camera of the underlying robot,
-      /// as well as the 3-vector center of each of the found objects.
-      /// A specific MIME type can be requested but may not necessarily be the same one returned.
+      /// GetObjectPointClouds returns all the found objects in a pointcloud from a
+      /// camera of the underlying robot, as well as the 3-vector center of each of
+      /// the found objects. A specific MIME type can be requested but may not
+      /// necessarily be the same one returned.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -525,7 +662,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetObjectPointClouds, null, options, request);
       }
       /// <summary>
-      /// GetProperties will return the properties as booleans given the name of the vision service
+      /// GetProperties will return the properties as booleans given the name of the
+      /// vision service
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -538,7 +676,8 @@ namespace Viam.Service.Vision.V1 {
         return GetProperties(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetProperties will return the properties as booleans given the name of the vision service
+      /// GetProperties will return the properties as booleans given the name of the
+      /// vision service
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -549,7 +688,8 @@ namespace Viam.Service.Vision.V1 {
         return CallInvoker.BlockingUnaryCall(__Method_GetProperties, null, options, request);
       }
       /// <summary>
-      /// GetProperties will return the properties as booleans given the name of the vision service
+      /// GetProperties will return the properties as booleans given the name of the
+      /// vision service
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
@@ -562,7 +702,8 @@ namespace Viam.Service.Vision.V1 {
         return GetPropertiesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
       }
       /// <summary>
-      /// GetProperties will return the properties as booleans given the name of the vision service
+      /// GetProperties will return the properties as booleans given the name of the
+      /// vision service
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
       /// <param name="options">The options for the call.</param>
@@ -640,6 +781,54 @@ namespace Viam.Service.Vision.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_DoCommand, null, options, request);
       }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatus(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatusAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetStatus, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override VisionServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -658,10 +847,12 @@ namespace Viam.Service.Vision.V1 {
           .AddMethod(__Method_GetDetections, serviceImpl.GetDetections)
           .AddMethod(__Method_GetClassificationsFromCamera, serviceImpl.GetClassificationsFromCamera)
           .AddMethod(__Method_GetClassifications, serviceImpl.GetClassifications)
+          .AddMethod(__Method_GetDetections3D, serviceImpl.GetDetections3D)
           .AddMethod(__Method_GetObjectPointClouds, serviceImpl.GetObjectPointClouds)
           .AddMethod(__Method_GetProperties, serviceImpl.GetProperties)
           .AddMethod(__Method_CaptureAllFromCamera, serviceImpl.CaptureAllFromCamera)
-          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand).Build();
+          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand)
+          .AddMethod(__Method_GetStatus, serviceImpl.GetStatus).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -675,10 +866,12 @@ namespace Viam.Service.Vision.V1 {
       serviceBinder.AddMethod(__Method_GetDetections, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Vision.V1.GetDetectionsRequest, global::Viam.Service.Vision.V1.GetDetectionsResponse>(serviceImpl.GetDetections));
       serviceBinder.AddMethod(__Method_GetClassificationsFromCamera, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Vision.V1.GetClassificationsFromCameraRequest, global::Viam.Service.Vision.V1.GetClassificationsFromCameraResponse>(serviceImpl.GetClassificationsFromCamera));
       serviceBinder.AddMethod(__Method_GetClassifications, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Vision.V1.GetClassificationsRequest, global::Viam.Service.Vision.V1.GetClassificationsResponse>(serviceImpl.GetClassifications));
+      serviceBinder.AddMethod(__Method_GetDetections3D, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Vision.V1.GetDetections3DRequest, global::Viam.Service.Vision.V1.GetDetections3DResponse>(serviceImpl.GetDetections3D));
       serviceBinder.AddMethod(__Method_GetObjectPointClouds, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Vision.V1.GetObjectPointCloudsRequest, global::Viam.Service.Vision.V1.GetObjectPointCloudsResponse>(serviceImpl.GetObjectPointClouds));
       serviceBinder.AddMethod(__Method_GetProperties, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Vision.V1.GetPropertiesRequest, global::Viam.Service.Vision.V1.GetPropertiesResponse>(serviceImpl.GetProperties));
       serviceBinder.AddMethod(__Method_CaptureAllFromCamera, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Vision.V1.CaptureAllFromCameraRequest, global::Viam.Service.Vision.V1.CaptureAllFromCameraResponse>(serviceImpl.CaptureAllFromCamera));
       serviceBinder.AddMethod(__Method_DoCommand, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(serviceImpl.DoCommand));
+      serviceBinder.AddMethod(__Method_GetStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(serviceImpl.GetStatus));
     }
 
   }

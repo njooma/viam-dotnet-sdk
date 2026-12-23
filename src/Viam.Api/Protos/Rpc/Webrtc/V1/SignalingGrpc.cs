@@ -65,6 +65,10 @@ namespace Proto.Rpc.Webrtc.V1 {
     static readonly grpc::Marshaller<global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigRequest> __Marshaller_proto_rpc_webrtc_v1_OptionalWebRTCConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse> __Marshaller_proto_rpc_webrtc_v1_OptionalWebRTCConfigResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest> __Marshaller_proto_rpc_webrtc_v1_ReportConnectionMetadataRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse> __Marshaller_proto_rpc_webrtc_v1_ReportConnectionMetadataResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Proto.Rpc.Webrtc.V1.CallRequest, global::Proto.Rpc.Webrtc.V1.CallResponse> __Method_Call = new grpc::Method<global::Proto.Rpc.Webrtc.V1.CallRequest, global::Proto.Rpc.Webrtc.V1.CallResponse>(
@@ -97,6 +101,14 @@ namespace Proto.Rpc.Webrtc.V1 {
         "OptionalWebRTCConfig",
         __Marshaller_proto_rpc_webrtc_v1_OptionalWebRTCConfigRequest,
         __Marshaller_proto_rpc_webrtc_v1_OptionalWebRTCConfigResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest, global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse> __Method_ReportConnectionMetadata = new grpc::Method<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest, global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ReportConnectionMetadata",
+        __Marshaller_proto_rpc_webrtc_v1_ReportConnectionMetadataRequest,
+        __Marshaller_proto_rpc_webrtc_v1_ReportConnectionMetadataResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -168,6 +180,19 @@ namespace Proto.Rpc.Webrtc.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse> OptionalWebRTCConfig(global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ReportConnectionMetadata reports metadata about a WebRTC connection attempt.
+      /// The host must be in the rpc-host metadata field.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse> ReportConnectionMetadata(global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -381,6 +406,58 @@ namespace Proto.Rpc.Webrtc.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_OptionalWebRTCConfig, null, options, request);
       }
+      /// <summary>
+      /// ReportConnectionMetadata reports metadata about a WebRTC connection attempt.
+      /// The host must be in the rpc-host metadata field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse ReportConnectionMetadata(global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReportConnectionMetadata(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReportConnectionMetadata reports metadata about a WebRTC connection attempt.
+      /// The host must be in the rpc-host metadata field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse ReportConnectionMetadata(global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ReportConnectionMetadata, null, options, request);
+      }
+      /// <summary>
+      /// ReportConnectionMetadata reports metadata about a WebRTC connection attempt.
+      /// The host must be in the rpc-host metadata field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse> ReportConnectionMetadataAsync(global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ReportConnectionMetadataAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ReportConnectionMetadata reports metadata about a WebRTC connection attempt.
+      /// The host must be in the rpc-host metadata field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse> ReportConnectionMetadataAsync(global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ReportConnectionMetadata, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override SignalingServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -398,7 +475,8 @@ namespace Proto.Rpc.Webrtc.V1 {
           .AddMethod(__Method_Call, serviceImpl.Call)
           .AddMethod(__Method_CallUpdate, serviceImpl.CallUpdate)
           .AddMethod(__Method_Answer, serviceImpl.Answer)
-          .AddMethod(__Method_OptionalWebRTCConfig, serviceImpl.OptionalWebRTCConfig).Build();
+          .AddMethod(__Method_OptionalWebRTCConfig, serviceImpl.OptionalWebRTCConfig)
+          .AddMethod(__Method_ReportConnectionMetadata, serviceImpl.ReportConnectionMetadata).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -412,6 +490,7 @@ namespace Proto.Rpc.Webrtc.V1 {
       serviceBinder.AddMethod(__Method_CallUpdate, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Proto.Rpc.Webrtc.V1.CallUpdateRequest, global::Proto.Rpc.Webrtc.V1.CallUpdateResponse>(serviceImpl.CallUpdate));
       serviceBinder.AddMethod(__Method_Answer, serviceImpl == null ? null : new grpc::DuplexStreamingServerMethod<global::Proto.Rpc.Webrtc.V1.AnswerResponse, global::Proto.Rpc.Webrtc.V1.AnswerRequest>(serviceImpl.Answer));
       serviceBinder.AddMethod(__Method_OptionalWebRTCConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigRequest, global::Proto.Rpc.Webrtc.V1.OptionalWebRTCConfigResponse>(serviceImpl.OptionalWebRTCConfig));
+      serviceBinder.AddMethod(__Method_ReportConnectionMetadata, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataRequest, global::Proto.Rpc.Webrtc.V1.ReportConnectionMetadataResponse>(serviceImpl.ReportConnectionMetadata));
     }
 
   }

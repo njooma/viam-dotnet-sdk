@@ -39,7 +39,7 @@ namespace Viam.Component.Servo.V1 {
             "ASABKA1SC3Bvc2l0aW9uRGVnEhsKCWlzX21vdmluZxgCIAEoCFIIaXNNb3Zp",
             "bmciJQoPSXNNb3ZpbmdSZXF1ZXN0EhIKBG5hbWUYASABKAlSBG5hbWUiLwoQ",
             "SXNNb3ZpbmdSZXNwb25zZRIbCglpc19tb3ZpbmcYASABKAhSCGlzTW92aW5n",
-            "Mv4GCgxTZXJ2b1NlcnZpY2USiQEKBE1vdmUSJC52aWFtLmNvbXBvbmVudC5z",
+            "MokICgxTZXJ2b1NlcnZpY2USiQEKBE1vdmUSJC52aWFtLmNvbXBvbmVudC5z",
             "ZXJ2by52MS5Nb3ZlUmVxdWVzdBolLnZpYW0uY29tcG9uZW50LnNlcnZvLnYx",
             "Lk1vdmVSZXNwb25zZSI0oJIpAYLT5JMCKhooL3ZpYW0vYXBpL3YxL2NvbXBv",
             "bmVudC9zZXJ2by97bmFtZX0vbW92ZRKeAQoLR2V0UG9zaXRpb24SKy52aWFt",
@@ -55,15 +55,18 @@ namespace Viam.Component.Servo.V1 {
             "c2Vydm8ve25hbWV9L2lzX21vdmluZxKIAQoJRG9Db21tYW5kEiAudmlhbS5j",
             "b21tb24udjEuRG9Db21tYW5kUmVxdWVzdBohLnZpYW0uY29tbW9uLnYxLkRv",
             "Q29tbWFuZFJlc3BvbnNlIjaC0+STAjAiLi92aWFtL2FwaS92MS9jb21wb25l",
-            "bnQvc2Vydm8ve25hbWV9L2RvX2NvbW1hbmQSlAEKDUdldEdlb21ldHJpZXMS",
-            "JC52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVxdWVzdBolLnZpYW0u",
-            "Y29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXNwb25zZSI2gtPkkwIwEi4vdmlh",
-            "bS9hcGkvdjEvY29tcG9uZW50L3NlcnZvL3tuYW1lfS9nZW9tZXRyaWVzQswB",
-            "Chtjb20udmlhbS5jb21wb25lbnQuc2Vydm8udjFCClNlcnZvUHJvdG9QAVoi",
-            "Z28udmlhbS5jb20vYXBpL2NvbXBvbmVudC9zZXJ2by92MaICA1ZDU6oCF1Zp",
-            "YW0uQ29tcG9uZW50LlNlcnZvLlYxygIXVmlhbVxDb21wb25lbnRcU2Vydm9c",
-            "VjHiAiNWaWFtXENvbXBvbmVudFxTZXJ2b1xWMVxHUEJNZXRhZGF0YeoCGlZp",
-            "YW06OkNvbXBvbmVudDo6U2Vydm86OlYxYgZwcm90bzM="));
+            "bnQvc2Vydm8ve25hbWV9L2RvX2NvbW1hbmQSiAEKCUdldFN0YXR1cxIgLnZp",
+            "YW0uY29tbW9uLnYxLkdldFN0YXR1c1JlcXVlc3QaIS52aWFtLmNvbW1vbi52",
+            "MS5HZXRTdGF0dXNSZXNwb25zZSI2gtPkkwIwEi4vdmlhbS9hcGkvdjEvY29t",
+            "cG9uZW50L3NlcnZvL3tuYW1lfS9nZXRfc3RhdHVzEpQBCg1HZXRHZW9tZXRy",
+            "aWVzEiQudmlhbS5jb21tb24udjEuR2V0R2VvbWV0cmllc1JlcXVlc3QaJS52",
+            "aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVzcG9uc2UiNoLT5JMCMBIu",
+            "L3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9zZXJ2by97bmFtZX0vZ2VvbWV0cmll",
+            "c0LMAQobY29tLnZpYW0uY29tcG9uZW50LnNlcnZvLnYxQgpTZXJ2b1Byb3Rv",
+            "UAFaImdvLnZpYW0uY29tL2FwaS9jb21wb25lbnQvc2Vydm8vdjGiAgNWQ1Oq",
+            "AhdWaWFtLkNvbXBvbmVudC5TZXJ2by5WMcoCF1ZpYW1cQ29tcG9uZW50XFNl",
+            "cnZvXFYx4gIjVmlhbVxDb21wb25lbnRcU2Vydm9cVjFcR1BCTWV0YWRhdGHq",
+            "AhpWaWFtOjpDb21wb25lbnQ6OlNlcnZvOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -132,9 +135,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// the name of the servo, as registered
-    /// </summary>
+    /**
+     * <summary>
+     *  the name of the servo, as registered
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -147,9 +152,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "angle_deg" field.</summary>
     public const int AngleDegFieldNumber = 2;
     private uint angleDeg_;
-    /// <summary>
-    /// the degrees by which to rotate the servo.
-    /// </summary>
+    /**
+     * <summary>
+     *  the degrees by which to rotate the servo.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint AngleDeg {
@@ -162,9 +169,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -582,9 +591,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// the name of the servo, as registered
-    /// </summary>
+    /**
+     * <summary>
+     *  the name of the servo, as registered
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -597,9 +608,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -831,9 +844,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "position_deg" field.</summary>
     public const int PositionDegFieldNumber = 1;
     private uint positionDeg_;
-    /// <summary>
-    /// the degrees from neutral by which the servo is currently rotated.
-    /// </summary>
+    /**
+     * <summary>
+     *  the degrees from neutral by which the servo is currently rotated.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint PositionDeg {
@@ -1033,9 +1048,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a servo
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a servo
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1048,9 +1065,11 @@ namespace Viam.Component.Servo.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {

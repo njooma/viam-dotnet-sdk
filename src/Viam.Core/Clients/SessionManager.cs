@@ -236,7 +236,8 @@ namespace Viam.Core.Clients
             FileDescriptor[] files =
             [
                 Component.Arm.V1.ArmReflection.Descriptor,
-                Component.Audioinput.V1.AudioinputReflection.Descriptor,
+                Component.Audioin.V1.AudioinReflection.Descriptor,
+                Component.Audioout.V1.AudiooutReflection.Descriptor,
                 Component.Base.V1.BaseReflection.Descriptor,
                 Component.Board.V1.BoardReflection.Descriptor,
                 Component.Button.V1.ButtonReflection.Descriptor,
@@ -262,6 +263,7 @@ namespace Viam.Core.Clients
                 Service.Sensors.V1.SensorsReflection.Descriptor,
                 Service.Shell.V1.ShellReflection.Descriptor,
                 Service.Slam.V1.SlamReflection.Descriptor,
+                Service.Video.V1.VideoReflection.Descriptor,
                 Service.Vision.V1.VisionReflection.Descriptor,
                 Service.Worldstatestore.V1.WorldStateStoreReflection.Descriptor,
                 RobotReflection.Descriptor,

@@ -48,9 +48,11 @@ namespace Opentelemetry.Proto.Resource.V1 {
 
   }
   #region Messages
-  /// <summary>
-  /// Resource information.
-  /// </summary>
+  /**
+   * <summary>
+   *  Resource information.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Resource : pb::IMessage<Resource>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -103,12 +105,14 @@ namespace Opentelemetry.Proto.Resource.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.KeyValue> _repeated_attributes_codec
         = pb::FieldCodec.ForMessage(10, global::Opentelemetry.Proto.Common.V1.KeyValue.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> attributes_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue>();
-    /// <summary>
-    /// Set of attributes that describe the resource.
-    /// Attribute keys MUST be unique (it is not allowed to have more than one
-    /// attribute with the same key).
-    /// The behavior of software that receives duplicated keys can be unpredictable.
-    /// </summary>
+    /**
+     * <summary>
+     *  Set of attributes that describe the resource.
+     *  Attribute keys MUST be unique (it is not allowed to have more than one
+     *  attribute with the same key).
+     *  The behavior of software that receives duplicated keys can be unpredictable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> Attributes {
@@ -118,10 +122,12 @@ namespace Opentelemetry.Proto.Resource.V1 {
     /// <summary>Field number for the "dropped_attributes_count" field.</summary>
     public const int DroppedAttributesCountFieldNumber = 2;
     private uint droppedAttributesCount_;
-    /// <summary>
-    /// The number of dropped attributes. If the value is 0, then
-    /// no attributes were dropped.
-    /// </summary>
+    /**
+     * <summary>
+     *  The number of dropped attributes. If the value is 0, then
+     *  no attributes were dropped.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint DroppedAttributesCount {
@@ -136,13 +142,15 @@ namespace Opentelemetry.Proto.Resource.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.EntityRef> _repeated_entityRefs_codec
         = pb::FieldCodec.ForMessage(26, global::Opentelemetry.Proto.Common.V1.EntityRef.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.EntityRef> entityRefs_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.EntityRef>();
-    /// <summary>
-    /// Set of entities that participate in this Resource.
-    ///
-    /// Note: keys in the references MUST exist in attributes of this message.
-    ///
-    /// Status: [Development]
-    /// </summary>
+    /**
+     * <summary>
+     *  Set of entities that participate in this Resource.
+     * 
+     *  Note: keys in the references MUST exist in attributes of this message.
+     * 
+     *  Status: [Development]
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.EntityRef> EntityRefs {

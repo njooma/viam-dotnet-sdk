@@ -59,7 +59,7 @@ namespace Viam.Component.Motor.V1 {
             "X3Bvd2VyZWQYASABKAhSCWlzUG93ZXJlZBIaCghwb3NpdGlvbhgDIAEoAVII",
             "cG9zaXRpb24SGwoJaXNfbW92aW5nGAQgASgIUghpc01vdmluZyIlCg9Jc01v",
             "dmluZ1JlcXVlc3QSEgoEbmFtZRgBIAEoCVIEbmFtZSIvChBJc01vdmluZ1Jl",
-            "c3BvbnNlEhsKCWlzX21vdmluZxgBIAEoCFIIaXNNb3Zpbmcyrg4KDE1vdG9y",
+            "c3BvbnNlEhsKCWlzX21vdmluZxgBIAEoCFIIaXNNb3ZpbmcyuQ8KDE1vdG9y",
             "U2VydmljZRKWAQoIU2V0UG93ZXISKC52aWFtLmNvbXBvbmVudC5tb3Rvci52",
             "MS5TZXRQb3dlclJlcXVlc3QaKS52aWFtLmNvbXBvbmVudC5tb3Rvci52MS5T",
             "ZXRQb3dlclJlc3BvbnNlIjWgkikBgtPkkwIrGikvdmlhbS9hcGkvdjEvY29t",
@@ -97,15 +97,18 @@ namespace Viam.Component.Motor.V1 {
             "fS9pc19tb3ZpbmcSiAEKCURvQ29tbWFuZBIgLnZpYW0uY29tbW9uLnYxLkRv",
             "Q29tbWFuZFJlcXVlc3QaIS52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRSZXNw",
             "b25zZSI2gtPkkwIwIi4vdmlhbS9hcGkvdjEvY29tcG9uZW50L21vdG9yL3tu",
-            "YW1lfS9kb19jb21tYW5kEpQBCg1HZXRHZW9tZXRyaWVzEiQudmlhbS5jb21t",
-            "b24udjEuR2V0R2VvbWV0cmllc1JlcXVlc3QaJS52aWFtLmNvbW1vbi52MS5H",
-            "ZXRHZW9tZXRyaWVzUmVzcG9uc2UiNoLT5JMCMBIuL3ZpYW0vYXBpL3YxL2Nv",
-            "bXBvbmVudC9tb3Rvci97bmFtZX0vZ2VvbWV0cmllc0LMAQobY29tLnZpYW0u",
-            "Y29tcG9uZW50Lm1vdG9yLnYxQgpNb3RvclByb3RvUAFaImdvLnZpYW0uY29t",
-            "L2FwaS9jb21wb25lbnQvbW90b3IvdjGiAgNWQ02qAhdWaWFtLkNvbXBvbmVu",
-            "dC5Nb3Rvci5WMcoCF1ZpYW1cQ29tcG9uZW50XE1vdG9yXFYx4gIjVmlhbVxD",
-            "b21wb25lbnRcTW90b3JcVjFcR1BCTWV0YWRhdGHqAhpWaWFtOjpDb21wb25l",
-            "bnQ6Ok1vdG9yOjpWMWIGcHJvdG8z"));
+            "YW1lfS9kb19jb21tYW5kEogBCglHZXRTdGF0dXMSIC52aWFtLmNvbW1vbi52",
+            "MS5HZXRTdGF0dXNSZXF1ZXN0GiEudmlhbS5jb21tb24udjEuR2V0U3RhdHVz",
+            "UmVzcG9uc2UiNoLT5JMCMBIuL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9tb3Rv",
+            "ci97bmFtZX0vZ2V0X3N0YXR1cxKUAQoNR2V0R2VvbWV0cmllcxIkLnZpYW0u",
+            "Y29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXF1ZXN0GiUudmlhbS5jb21tb24u",
+            "djEuR2V0R2VvbWV0cmllc1Jlc3BvbnNlIjaC0+STAjASLi92aWFtL2FwaS92",
+            "MS9jb21wb25lbnQvbW90b3Ive25hbWV9L2dlb21ldHJpZXNCzAEKG2NvbS52",
+            "aWFtLmNvbXBvbmVudC5tb3Rvci52MUIKTW90b3JQcm90b1ABWiJnby52aWFt",
+            "LmNvbS9hcGkvY29tcG9uZW50L21vdG9yL3YxogIDVkNNqgIXVmlhbS5Db21w",
+            "b25lbnQuTW90b3IuVjHKAhdWaWFtXENvbXBvbmVudFxNb3RvclxWMeICI1Zp",
+            "YW1cQ29tcG9uZW50XE1vdG9yXFYxXEdQQk1ldGFkYXRh6gIaVmlhbTo6Q29t",
+            "cG9uZW50OjpNb3Rvcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -186,9 +189,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -201,9 +206,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "power_pct" field.</summary>
     public const int PowerPctFieldNumber = 2;
     private double powerPct_;
-    /// <summary>
-    /// Percentage of motor's power, between -1 and 1
-    /// </summary>
+    /**
+     * <summary>
+     *  Percentage of motor's power, between -1 and 1
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double PowerPct {
@@ -216,9 +223,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -638,9 +647,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -653,9 +664,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "rpm" field.</summary>
     public const int RpmFieldNumber = 2;
     private double rpm_;
-    /// <summary>
-    /// Speed of motor travel in rotations per minute
-    /// </summary>
+    /**
+     * <summary>
+     *  Speed of motor travel in rotations per minute
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Rpm {
@@ -668,9 +681,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "revolutions" field.</summary>
     public const int RevolutionsFieldNumber = 3;
     private double revolutions_;
-    /// <summary>
-    /// Number of revolutions relative to motor's start position
-    /// </summary>
+    /**
+     * <summary>
+     *  Number of revolutions relative to motor's start position
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Revolutions {
@@ -683,9 +698,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1129,9 +1146,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1144,9 +1163,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "rpm" field.</summary>
     public const int RpmFieldNumber = 2;
     private double rpm_;
-    /// <summary>
-    /// Speed of motor travel in rotations per minute
-    /// </summary>
+    /**
+     * <summary>
+     *  Speed of motor travel in rotations per minute
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Rpm {
@@ -1159,9 +1180,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "position_revolutions" field.</summary>
     public const int PositionRevolutionsFieldNumber = 3;
     private double positionRevolutions_;
-    /// <summary>
-    /// Number of revolutions relative to motor's home home/zero
-    /// </summary>
+    /**
+     * <summary>
+     *  Number of revolutions relative to motor's home home/zero
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double PositionRevolutions {
@@ -1174,9 +1197,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1619,9 +1644,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1634,9 +1661,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "rpm" field.</summary>
     public const int RpmFieldNumber = 2;
     private double rpm_;
-    /// <summary>
-    /// Speed of motor travel in rotations per minute
-    /// </summary>
+    /**
+     * <summary>
+     *  Speed of motor travel in rotations per minute
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Rpm {
@@ -1649,9 +1678,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2070,9 +2101,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2085,9 +2118,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "offset" field.</summary>
     public const int OffsetFieldNumber = 2;
     private double offset_;
-    /// <summary>
-    /// Motor position
-    /// </summary>
+    /**
+     * <summary>
+     *  Motor position
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Offset {
@@ -2100,9 +2135,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2520,9 +2557,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2535,9 +2574,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2769,9 +2810,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "position" field.</summary>
     public const int PositionFieldNumber = 1;
     private double position_;
-    /// <summary>
-    /// Current position of the motor relative to its home
-    /// </summary>
+    /**
+     * <summary>
+     *  Current position of the motor relative to its home
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Position {
@@ -2971,9 +3014,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2986,9 +3031,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3382,9 +3429,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -3397,9 +3446,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3632,9 +3683,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "is_on" field.</summary>
     public const int IsOnFieldNumber = 1;
     private bool isOn_;
-    /// <summary>
-    /// Returns true if the motor is on
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns true if the motor is on
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool IsOn {
@@ -3647,11 +3700,13 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "power_pct" field.</summary>
     public const int PowerPctFieldNumber = 2;
     private double powerPct_;
-    /// <summary>
-    /// Returns power percent (from 0 to 1, or from -1 to 1 for motors that support negative power),
-    /// based on the last command sent to motor. If the last command was a stop command, this value
-    /// will be 0.
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns power percent (from 0 to 1, or from -1 to 1 for motors that support negative power),
+     *  based on the last command sent to motor. If the last command was a stop command, this value
+     *  will be 0.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double PowerPct {
@@ -3875,9 +3930,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of a motor
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of a motor
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -3890,9 +3947,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4124,9 +4183,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "position_reporting" field.</summary>
     public const int PositionReportingFieldNumber = 1;
     private bool positionReporting_;
-    /// <summary>
-    /// Returns true if the motor supports reporting its position
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns true if the motor supports reporting its position
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool PositionReporting {
@@ -4327,9 +4388,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "is_powered" field.</summary>
     public const int IsPoweredFieldNumber = 1;
     private bool isPowered_;
-    /// <summary>
-    /// Returns true if the motor is powered
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns true if the motor is powered
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool IsPowered {
@@ -4342,9 +4405,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "position" field.</summary>
     public const int PositionFieldNumber = 3;
     private double position_;
-    /// <summary>
-    /// Returns current position of the motor relative to its home
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns current position of the motor relative to its home
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double Position {
@@ -4357,9 +4422,11 @@ namespace Viam.Component.Motor.V1 {
     /// <summary>Field number for the "is_moving" field.</summary>
     public const int IsMovingFieldNumber = 4;
     private bool isMoving_;
-    /// <summary>
-    /// Returns true if the motor is moving
-    /// </summary>
+    /**
+     * <summary>
+     *  Returns true if the motor is moving
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool IsMoving {

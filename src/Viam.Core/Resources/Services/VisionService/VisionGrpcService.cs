@@ -8,6 +8,8 @@ using Viam.Core.Logging;
 using Viam.Core.Resources.Components;
 using Viam.Core.Utils;
 using Viam.Service.Vision.V1;
+using GetPropertiesRequest = Viam.Service.Vision.V1.GetPropertiesRequest;
+using GetPropertiesResponse = Viam.Service.Vision.V1.GetPropertiesResponse;
 
 namespace Viam.Core.Resources.Services.VisionService
 {

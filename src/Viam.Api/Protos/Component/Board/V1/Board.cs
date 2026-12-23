@@ -82,7 +82,7 @@ namespace Viam.Component.Board.V1 {
             "BWV4dHJhGGMgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdFIFZXh0cmFC",
             "CwoJX2R1cmF0aW9uIhYKFFNldFBvd2VyTW9kZVJlc3BvbnNlKlsKCVBvd2Vy",
             "TW9kZRIaChZQT1dFUl9NT0RFX1VOU1BFQ0lGSUVEEAASFQoRUE9XRVJfTU9E",
-            "RV9OT1JNQUwQARIbChdQT1dFUl9NT0RFX09GRkxJTkVfREVFUBACMvAQCgxC",
+            "RV9OT1JNQUwQARIbChdQT1dFUl9NT0RFX09GRkxJTkVfREVFUBACMvsRCgxC",
             "b2FyZFNlcnZpY2USjgEKB1NldEdQSU8SJy52aWFtLmNvbXBvbmVudC5ib2Fy",
             "ZC52MS5TZXRHUElPUmVxdWVzdBooLnZpYW0uY29tcG9uZW50LmJvYXJkLnYx",
             "LlNldEdQSU9SZXNwb25zZSIwgtPkkwIqGigvdmlhbS9hcGkvdjEvY29tcG9u",
@@ -106,36 +106,39 @@ namespace Viam.Component.Board.V1 {
             "ZX0vcHdtX2ZyZXESiAEKCURvQ29tbWFuZBIgLnZpYW0uY29tbW9uLnYxLkRv",
             "Q29tbWFuZFJlcXVlc3QaIS52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRSZXNw",
             "b25zZSI2gtPkkwIwIi4vdmlhbS9hcGkvdjEvY29tcG9uZW50L2JvYXJkL3tu",
-            "YW1lfS9kb19jb21tYW5kEtIBChBSZWFkQW5hbG9nUmVhZGVyEjAudmlhbS5j",
-            "b21wb25lbnQuYm9hcmQudjEuUmVhZEFuYWxvZ1JlYWRlclJlcXVlc3QaMS52",
-            "aWFtLmNvbXBvbmVudC5ib2FyZC52MS5SZWFkQW5hbG9nUmVhZGVyUmVzcG9u",
-            "c2UiWYLT5JMCUxJRL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9ib2FyZC97Ym9h",
-            "cmRfbmFtZX0vYW5hbG9nX3JlYWRlci97YW5hbG9nX3JlYWRlcl9uYW1lfS9y",
-            "ZWFkEqIBCgtXcml0ZUFuYWxvZxIrLnZpYW0uY29tcG9uZW50LmJvYXJkLnYx",
-            "LldyaXRlQW5hbG9nUmVxdWVzdBosLnZpYW0uY29tcG9uZW50LmJvYXJkLnYx",
-            "LldyaXRlQW5hbG9nUmVzcG9uc2UiOILT5JMCMhowL3ZpYW0vYXBpL3YxL2Nv",
-            "bXBvbmVudC9ib2FyZC97bmFtZX0vYW5hbG9nX3dyaXRlEvMBChhHZXREaWdp",
-            "dGFsSW50ZXJydXB0VmFsdWUSOC52aWFtLmNvbXBvbmVudC5ib2FyZC52MS5H",
-            "ZXREaWdpdGFsSW50ZXJydXB0VmFsdWVSZXF1ZXN0GjkudmlhbS5jb21wb25l",
-            "bnQuYm9hcmQudjEuR2V0RGlnaXRhbEludGVycnVwdFZhbHVlUmVzcG9uc2Ui",
-            "YoLT5JMCXBJaL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9ib2FyZC97Ym9hcmRf",
-            "bmFtZX0vZGlnaXRhbF9pbnRlcnJ1cHQve2RpZ2l0YWxfaW50ZXJydXB0X25h",
-            "bWV9L3ZhbHVlEqMBCgtTdHJlYW1UaWNrcxIrLnZpYW0uY29tcG9uZW50LmJv",
-            "YXJkLnYxLlN0cmVhbVRpY2tzUmVxdWVzdBosLnZpYW0uY29tcG9uZW50LmJv",
-            "YXJkLnYxLlN0cmVhbVRpY2tzUmVzcG9uc2UiN4LT5JMCMRIvL3ZpYW0vYXBp",
-            "L3YxL2NvbXBvbmVudC9ib2FyZC97bmFtZX0vdGlja19zdHJlYW0wARKjAQoM",
-            "U2V0UG93ZXJNb2RlEiwudmlhbS5jb21wb25lbnQuYm9hcmQudjEuU2V0UG93",
-            "ZXJNb2RlUmVxdWVzdBotLnZpYW0uY29tcG9uZW50LmJvYXJkLnYxLlNldFBv",
-            "d2VyTW9kZVJlc3BvbnNlIjaC0+STAjAaLi92aWFtL2FwaS92MS9jb21wb25l",
-            "bnQvYm9hcmQve25hbWV9L3Bvd2VyX21vZGUSlAEKDUdldEdlb21ldHJpZXMS",
-            "JC52aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVxdWVzdBolLnZpYW0u",
-            "Y29tbW9uLnYxLkdldEdlb21ldHJpZXNSZXNwb25zZSI2gtPkkwIwEi4vdmlh",
-            "bS9hcGkvdjEvY29tcG9uZW50L2JvYXJkL3tuYW1lfS9nZW9tZXRyaWVzQswB",
-            "Chtjb20udmlhbS5jb21wb25lbnQuYm9hcmQudjFCCkJvYXJkUHJvdG9QAVoi",
-            "Z28udmlhbS5jb20vYXBpL2NvbXBvbmVudC9ib2FyZC92MaICA1ZDQqoCF1Zp",
-            "YW0uQ29tcG9uZW50LkJvYXJkLlYxygIXVmlhbVxDb21wb25lbnRcQm9hcmRc",
-            "VjHiAiNWaWFtXENvbXBvbmVudFxCb2FyZFxWMVxHUEJNZXRhZGF0YeoCGlZp",
-            "YW06OkNvbXBvbmVudDo6Qm9hcmQ6OlYxYgZwcm90bzM="));
+            "YW1lfS9kb19jb21tYW5kEogBCglHZXRTdGF0dXMSIC52aWFtLmNvbW1vbi52",
+            "MS5HZXRTdGF0dXNSZXF1ZXN0GiEudmlhbS5jb21tb24udjEuR2V0U3RhdHVz",
+            "UmVzcG9uc2UiNoLT5JMCMBIuL3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9ib2Fy",
+            "ZC97bmFtZX0vZ2V0X3N0YXR1cxLSAQoQUmVhZEFuYWxvZ1JlYWRlchIwLnZp",
+            "YW0uY29tcG9uZW50LmJvYXJkLnYxLlJlYWRBbmFsb2dSZWFkZXJSZXF1ZXN0",
+            "GjEudmlhbS5jb21wb25lbnQuYm9hcmQudjEuUmVhZEFuYWxvZ1JlYWRlclJl",
+            "c3BvbnNlIlmC0+STAlMSUS92aWFtL2FwaS92MS9jb21wb25lbnQvYm9hcmQv",
+            "e2JvYXJkX25hbWV9L2FuYWxvZ19yZWFkZXIve2FuYWxvZ19yZWFkZXJfbmFt",
+            "ZX0vcmVhZBKiAQoLV3JpdGVBbmFsb2cSKy52aWFtLmNvbXBvbmVudC5ib2Fy",
+            "ZC52MS5Xcml0ZUFuYWxvZ1JlcXVlc3QaLC52aWFtLmNvbXBvbmVudC5ib2Fy",
+            "ZC52MS5Xcml0ZUFuYWxvZ1Jlc3BvbnNlIjiC0+STAjIaMC92aWFtL2FwaS92",
+            "MS9jb21wb25lbnQvYm9hcmQve25hbWV9L2FuYWxvZ193cml0ZRLzAQoYR2V0",
+            "RGlnaXRhbEludGVycnVwdFZhbHVlEjgudmlhbS5jb21wb25lbnQuYm9hcmQu",
+            "djEuR2V0RGlnaXRhbEludGVycnVwdFZhbHVlUmVxdWVzdBo5LnZpYW0uY29t",
+            "cG9uZW50LmJvYXJkLnYxLkdldERpZ2l0YWxJbnRlcnJ1cHRWYWx1ZVJlc3Bv",
+            "bnNlImKC0+STAlwSWi92aWFtL2FwaS92MS9jb21wb25lbnQvYm9hcmQve2Jv",
+            "YXJkX25hbWV9L2RpZ2l0YWxfaW50ZXJydXB0L3tkaWdpdGFsX2ludGVycnVw",
+            "dF9uYW1lfS92YWx1ZRKjAQoLU3RyZWFtVGlja3MSKy52aWFtLmNvbXBvbmVu",
+            "dC5ib2FyZC52MS5TdHJlYW1UaWNrc1JlcXVlc3QaLC52aWFtLmNvbXBvbmVu",
+            "dC5ib2FyZC52MS5TdHJlYW1UaWNrc1Jlc3BvbnNlIjeC0+STAjESLy92aWFt",
+            "L2FwaS92MS9jb21wb25lbnQvYm9hcmQve25hbWV9L3RpY2tfc3RyZWFtMAES",
+            "owEKDFNldFBvd2VyTW9kZRIsLnZpYW0uY29tcG9uZW50LmJvYXJkLnYxLlNl",
+            "dFBvd2VyTW9kZVJlcXVlc3QaLS52aWFtLmNvbXBvbmVudC5ib2FyZC52MS5T",
+            "ZXRQb3dlck1vZGVSZXNwb25zZSI2gtPkkwIwGi4vdmlhbS9hcGkvdjEvY29t",
+            "cG9uZW50L2JvYXJkL3tuYW1lfS9wb3dlcl9tb2RlEpQBCg1HZXRHZW9tZXRy",
+            "aWVzEiQudmlhbS5jb21tb24udjEuR2V0R2VvbWV0cmllc1JlcXVlc3QaJS52",
+            "aWFtLmNvbW1vbi52MS5HZXRHZW9tZXRyaWVzUmVzcG9uc2UiNoLT5JMCMBIu",
+            "L3ZpYW0vYXBpL3YxL2NvbXBvbmVudC9ib2FyZC97bmFtZX0vZ2VvbWV0cmll",
+            "c0LMAQobY29tLnZpYW0uY29tcG9uZW50LmJvYXJkLnYxQgpCb2FyZFByb3Rv",
+            "UAFaImdvLnZpYW0uY29tL2FwaS9jb21wb25lbnQvYm9hcmQvdjGiAgNWQ0Kq",
+            "AhdWaWFtLkNvbXBvbmVudC5Cb2FyZC5WMcoCF1ZpYW1cQ29tcG9uZW50XEJv",
+            "YXJkXFYx4gIjVmlhbVxDb21wb25lbnRcQm9hcmRcVjFcR1BCTWV0YWRhdGHq",
+            "AhpWaWFtOjpDb21wb25lbnQ6OkJvYXJkOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.Component.Board.V1.PowerMode), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -477,9 +480,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -946,9 +951,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1428,9 +1435,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1686,9 +1695,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "duty_cycle_pct" field.</summary>
     public const int DutyCyclePctFieldNumber = 1;
     private double dutyCyclePct_;
-    /// <summary>
-    /// 0-1
-    /// </summary>
+    /**
+     * <summary>
+     *  0-1
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double DutyCyclePct {
@@ -1914,9 +1925,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "duty_cycle_pct" field.</summary>
     public const int DutyCyclePctFieldNumber = 3;
     private double dutyCyclePct_;
-    /// <summary>
-    /// 0-1
-    /// </summary>
+    /**
+     * <summary>
+     *  0-1
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public double DutyCyclePct {
@@ -1929,9 +1942,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2398,9 +2413,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2893,9 +2910,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3362,9 +3381,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -3968,9 +3989,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4437,9 +4460,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -4895,9 +4920,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Board name
-    /// </summary>
+    /**
+     * <summary>
+     *  Board name
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -4912,9 +4939,11 @@ namespace Viam.Component.Board.V1 {
     private static readonly pb::FieldCodec<string> _repeated_pinNames_codec
         = pb::FieldCodec.ForString(18);
     private readonly pbc::RepeatedField<string> pinNames_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// Name of digital interrupts to recieve ticks from
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of digital interrupts to recieve ticks from
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> PinNames {
@@ -4924,9 +4953,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -5174,9 +5205,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "pin_name" field.</summary>
     public const int PinNameFieldNumber = 1;
     private string pinName_ = "";
-    /// <summary>
-    /// name of interrupt
-    /// </summary>
+    /**
+     * <summary>
+     *  name of interrupt
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string PinName {
@@ -5189,9 +5222,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "time" field.</summary>
     public const int TimeFieldNumber = 2;
     private ulong time_;
-    /// <summary>
-    /// Time in nanoseconds of a tick
-    /// </summary>
+    /**
+     * <summary>
+     *  Time in nanoseconds of a tick
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public ulong Time {
@@ -5204,9 +5239,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "high" field.</summary>
     public const int HighFieldNumber = 3;
     private bool high_;
-    /// <summary>
-    /// Value high or low of the tick
-    /// </summary>
+    /**
+     * <summary>
+     *  Value high or low of the tick
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool High {
@@ -5456,9 +5493,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name of board
-    /// </summary>
+    /**
+     * <summary>
+     *  name of board
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -5471,9 +5510,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "power_mode" field.</summary>
     public const int PowerModeFieldNumber = 2;
     private global::Viam.Component.Board.V1.PowerMode powerMode_ = global::Viam.Component.Board.V1.PowerMode.Unspecified;
-    /// <summary>
-    /// Requested power mode
-    /// </summary>
+    /**
+     * <summary>
+     *  Requested power mode
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Component.Board.V1.PowerMode PowerMode {
@@ -5486,9 +5527,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "duration" field.</summary>
     public const int DurationFieldNumber = 3;
     private global::Google.Protobuf.WellKnownTypes.Duration duration_;
-    /// <summary>
-    /// Requested duration to stay in `power_mode`
-    /// </summary>
+    /**
+     * <summary>
+     *  Requested duration to stay in `power_mode`
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Duration Duration {
@@ -5501,9 +5544,11 @@ namespace Viam.Component.Board.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {

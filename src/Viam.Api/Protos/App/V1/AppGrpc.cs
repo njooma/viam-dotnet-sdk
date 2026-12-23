@@ -185,6 +185,10 @@ namespace Viam.App.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.ListOAuthAppsResponse> __Marshaller_viam_app_v1_ListOAuthAppsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ListOAuthAppsResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.CreateOAuthAppUserRequest> __Marshaller_viam_app_v1_CreateOAuthAppUserRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateOAuthAppUserRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.CreateOAuthAppUserResponse> __Marshaller_viam_app_v1_CreateOAuthAppUserResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateOAuthAppUserResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.CreateLocationRequest> __Marshaller_viam_app_v1_CreateLocationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateLocationRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.CreateLocationResponse> __Marshaller_viam_app_v1_CreateLocationResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateLocationResponse.Parser));
@@ -277,6 +281,10 @@ namespace Viam.App.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.UpdateRobotPartResponse> __Marshaller_viam_app_v1_UpdateRobotPartResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UpdateRobotPartResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.SetConfigPropertyRequest> __Marshaller_viam_app_v1_SetConfigPropertyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.SetConfigPropertyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.SetConfigPropertyResponse> __Marshaller_viam_app_v1_SetConfigPropertyResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.SetConfigPropertyResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.NewRobotPartRequest> __Marshaller_viam_app_v1_NewRobotPartRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.NewRobotPartRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.NewRobotPartResponse> __Marshaller_viam_app_v1_NewRobotPartResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.NewRobotPartResponse.Parser));
@@ -336,6 +344,18 @@ namespace Viam.App.V1 {
     static readonly grpc::Marshaller<global::Viam.App.V1.DeleteRobotRequest> __Marshaller_viam_app_v1_DeleteRobotRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeleteRobotRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.DeleteRobotResponse> __Marshaller_viam_app_v1_DeleteRobotResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeleteRobotResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.AddFavoriteMachineRequest> __Marshaller_viam_app_v1_AddFavoriteMachineRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.AddFavoriteMachineRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.AddFavoriteMachineResponse> __Marshaller_viam_app_v1_AddFavoriteMachineResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.AddFavoriteMachineResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.RemoveFavoriteMachineRequest> __Marshaller_viam_app_v1_RemoveFavoriteMachineRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.RemoveFavoriteMachineRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.RemoveFavoriteMachineResponse> __Marshaller_viam_app_v1_RemoveFavoriteMachineResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.RemoveFavoriteMachineResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.ListFavoriteMachinesRequest> __Marshaller_viam_app_v1_ListFavoriteMachinesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ListFavoriteMachinesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.ListFavoriteMachinesResponse> __Marshaller_viam_app_v1_ListFavoriteMachinesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ListFavoriteMachinesResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.ListFragmentsRequest> __Marshaller_viam_app_v1_ListFragmentsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ListFragmentsRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -433,6 +453,14 @@ namespace Viam.App.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.TransferRegistryItemResponse> __Marshaller_viam_app_v1_TransferRegistryItemResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.TransferRegistryItemResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeprecateRegistryItemRequest> __Marshaller_viam_app_v1_DeprecateRegistryItemRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeprecateRegistryItemRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeprecateRegistryItemResponse> __Marshaller_viam_app_v1_DeprecateRegistryItemResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeprecateRegistryItemResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UndeprecateRegistryItemRequest> __Marshaller_viam_app_v1_UndeprecateRegistryItemRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UndeprecateRegistryItemRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UndeprecateRegistryItemResponse> __Marshaller_viam_app_v1_UndeprecateRegistryItemResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UndeprecateRegistryItemResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.CreateModuleRequest> __Marshaller_viam_app_v1_CreateModuleRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateModuleRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.CreateModuleResponse> __Marshaller_viam_app_v1_CreateModuleResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateModuleResponse.Parser));
@@ -452,6 +480,14 @@ namespace Viam.App.V1 {
     static readonly grpc::Marshaller<global::Viam.App.V1.ListModulesRequest> __Marshaller_viam_app_v1_ListModulesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ListModulesRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.ListModulesResponse> __Marshaller_viam_app_v1_ListModulesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.ListModulesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeprecateRegistryItemVersionRequest> __Marshaller_viam_app_v1_DeprecateRegistryItemVersionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeprecateRegistryItemVersionRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeprecateRegistryItemVersionResponse> __Marshaller_viam_app_v1_DeprecateRegistryItemVersionResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeprecateRegistryItemVersionResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UndeprecateRegistryItemVersionRequest> __Marshaller_viam_app_v1_UndeprecateRegistryItemVersionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UndeprecateRegistryItemVersionRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UndeprecateRegistryItemVersionResponse> __Marshaller_viam_app_v1_UndeprecateRegistryItemVersionResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UndeprecateRegistryItemVersionResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.CreateKeyRequest> __Marshaller_viam_app_v1_CreateKeyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.CreateKeyRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -484,6 +520,30 @@ namespace Viam.App.V1 {
     static readonly grpc::Marshaller<global::Viam.App.V1.GetAppBrandingRequest> __Marshaller_viam_app_v1_GetAppBrandingRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetAppBrandingRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.V1.GetAppBrandingResponse> __Marshaller_viam_app_v1_GetAppBrandingResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetAppBrandingResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UploadDevicePushTokenRequest> __Marshaller_viam_app_v1_UploadDevicePushTokenRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UploadDevicePushTokenRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.UploadDevicePushTokenResponse> __Marshaller_viam_app_v1_UploadDevicePushTokenResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.UploadDevicePushTokenResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeleteDevicePushTokenRequest> __Marshaller_viam_app_v1_DeleteDevicePushTokenRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeleteDevicePushTokenRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeleteDevicePushTokenResponse> __Marshaller_viam_app_v1_DeleteDevicePushTokenResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeleteDevicePushTokenResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.GetDevicePushTokensRequest> __Marshaller_viam_app_v1_GetDevicePushTokensRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetDevicePushTokensRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.GetDevicePushTokensResponse> __Marshaller_viam_app_v1_GetDevicePushTokensResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetDevicePushTokensResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.SetFirebaseConfigRequest> __Marshaller_viam_app_v1_SetFirebaseConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.SetFirebaseConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.SetFirebaseConfigResponse> __Marshaller_viam_app_v1_SetFirebaseConfigResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.SetFirebaseConfigResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.GetFirebaseConfigRequest> __Marshaller_viam_app_v1_GetFirebaseConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetFirebaseConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.GetFirebaseConfigResponse> __Marshaller_viam_app_v1_GetFirebaseConfigResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.GetFirebaseConfigResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeleteFirebaseConfigRequest> __Marshaller_viam_app_v1_DeleteFirebaseConfigRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeleteFirebaseConfigRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.V1.DeleteFirebaseConfigResponse> __Marshaller_viam_app_v1_DeleteFirebaseConfigResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.V1.DeleteFirebaseConfigResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.V1.GetUserIDByEmailRequest, global::Viam.App.V1.GetUserIDByEmailResponse> __Method_GetUserIDByEmail = new grpc::Method<global::Viam.App.V1.GetUserIDByEmailRequest, global::Viam.App.V1.GetUserIDByEmailResponse>(
@@ -758,6 +818,14 @@ namespace Viam.App.V1 {
         __Marshaller_viam_app_v1_ListOAuthAppsResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.CreateOAuthAppUserRequest, global::Viam.App.V1.CreateOAuthAppUserResponse> __Method_CreateOAuthAppUser = new grpc::Method<global::Viam.App.V1.CreateOAuthAppUserRequest, global::Viam.App.V1.CreateOAuthAppUserResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateOAuthAppUser",
+        __Marshaller_viam_app_v1_CreateOAuthAppUserRequest,
+        __Marshaller_viam_app_v1_CreateOAuthAppUserResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.V1.CreateLocationRequest, global::Viam.App.V1.CreateLocationResponse> __Method_CreateLocation = new grpc::Method<global::Viam.App.V1.CreateLocationRequest, global::Viam.App.V1.CreateLocationResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -942,6 +1010,14 @@ namespace Viam.App.V1 {
         __Marshaller_viam_app_v1_UpdateRobotPartResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.SetConfigPropertyRequest, global::Viam.App.V1.SetConfigPropertyResponse> __Method_SetConfigProperty = new grpc::Method<global::Viam.App.V1.SetConfigPropertyRequest, global::Viam.App.V1.SetConfigPropertyResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SetConfigProperty",
+        __Marshaller_viam_app_v1_SetConfigPropertyRequest,
+        __Marshaller_viam_app_v1_SetConfigPropertyResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.V1.NewRobotPartRequest, global::Viam.App.V1.NewRobotPartResponse> __Method_NewRobotPart = new grpc::Method<global::Viam.App.V1.NewRobotPartRequest, global::Viam.App.V1.NewRobotPartResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -1060,6 +1136,30 @@ namespace Viam.App.V1 {
         "DeleteRobot",
         __Marshaller_viam_app_v1_DeleteRobotRequest,
         __Marshaller_viam_app_v1_DeleteRobotResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.AddFavoriteMachineRequest, global::Viam.App.V1.AddFavoriteMachineResponse> __Method_AddFavoriteMachine = new grpc::Method<global::Viam.App.V1.AddFavoriteMachineRequest, global::Viam.App.V1.AddFavoriteMachineResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AddFavoriteMachine",
+        __Marshaller_viam_app_v1_AddFavoriteMachineRequest,
+        __Marshaller_viam_app_v1_AddFavoriteMachineResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.RemoveFavoriteMachineRequest, global::Viam.App.V1.RemoveFavoriteMachineResponse> __Method_RemoveFavoriteMachine = new grpc::Method<global::Viam.App.V1.RemoveFavoriteMachineRequest, global::Viam.App.V1.RemoveFavoriteMachineResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "RemoveFavoriteMachine",
+        __Marshaller_viam_app_v1_RemoveFavoriteMachineRequest,
+        __Marshaller_viam_app_v1_RemoveFavoriteMachineResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.ListFavoriteMachinesRequest, global::Viam.App.V1.ListFavoriteMachinesResponse> __Method_ListFavoriteMachines = new grpc::Method<global::Viam.App.V1.ListFavoriteMachinesRequest, global::Viam.App.V1.ListFavoriteMachinesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListFavoriteMachines",
+        __Marshaller_viam_app_v1_ListFavoriteMachinesRequest,
+        __Marshaller_viam_app_v1_ListFavoriteMachinesResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.V1.ListFragmentsRequest, global::Viam.App.V1.ListFragmentsResponse> __Method_ListFragments = new grpc::Method<global::Viam.App.V1.ListFragmentsRequest, global::Viam.App.V1.ListFragmentsResponse>(
@@ -1254,6 +1354,22 @@ namespace Viam.App.V1 {
         __Marshaller_viam_app_v1_TransferRegistryItemResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.DeprecateRegistryItemRequest, global::Viam.App.V1.DeprecateRegistryItemResponse> __Method_DeprecateRegistryItem = new grpc::Method<global::Viam.App.V1.DeprecateRegistryItemRequest, global::Viam.App.V1.DeprecateRegistryItemResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeprecateRegistryItem",
+        __Marshaller_viam_app_v1_DeprecateRegistryItemRequest,
+        __Marshaller_viam_app_v1_DeprecateRegistryItemResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.UndeprecateRegistryItemRequest, global::Viam.App.V1.UndeprecateRegistryItemResponse> __Method_UndeprecateRegistryItem = new grpc::Method<global::Viam.App.V1.UndeprecateRegistryItemRequest, global::Viam.App.V1.UndeprecateRegistryItemResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UndeprecateRegistryItem",
+        __Marshaller_viam_app_v1_UndeprecateRegistryItemRequest,
+        __Marshaller_viam_app_v1_UndeprecateRegistryItemResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.V1.CreateModuleRequest, global::Viam.App.V1.CreateModuleResponse> __Method_CreateModule = new grpc::Method<global::Viam.App.V1.CreateModuleRequest, global::Viam.App.V1.CreateModuleResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -1292,6 +1408,22 @@ namespace Viam.App.V1 {
         "ListModules",
         __Marshaller_viam_app_v1_ListModulesRequest,
         __Marshaller_viam_app_v1_ListModulesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.DeprecateRegistryItemVersionRequest, global::Viam.App.V1.DeprecateRegistryItemVersionResponse> __Method_DeprecateRegistryItemVersion = new grpc::Method<global::Viam.App.V1.DeprecateRegistryItemVersionRequest, global::Viam.App.V1.DeprecateRegistryItemVersionResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeprecateRegistryItemVersion",
+        __Marshaller_viam_app_v1_DeprecateRegistryItemVersionRequest,
+        __Marshaller_viam_app_v1_DeprecateRegistryItemVersionResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.UndeprecateRegistryItemVersionRequest, global::Viam.App.V1.UndeprecateRegistryItemVersionResponse> __Method_UndeprecateRegistryItemVersion = new grpc::Method<global::Viam.App.V1.UndeprecateRegistryItemVersionRequest, global::Viam.App.V1.UndeprecateRegistryItemVersionResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UndeprecateRegistryItemVersion",
+        __Marshaller_viam_app_v1_UndeprecateRegistryItemVersionRequest,
+        __Marshaller_viam_app_v1_UndeprecateRegistryItemVersionResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.V1.CreateKeyRequest, global::Viam.App.V1.CreateKeyResponse> __Method_CreateKey = new grpc::Method<global::Viam.App.V1.CreateKeyRequest, global::Viam.App.V1.CreateKeyResponse>(
@@ -1356,6 +1488,54 @@ namespace Viam.App.V1 {
         "GetAppBranding",
         __Marshaller_viam_app_v1_GetAppBrandingRequest,
         __Marshaller_viam_app_v1_GetAppBrandingResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.UploadDevicePushTokenRequest, global::Viam.App.V1.UploadDevicePushTokenResponse> __Method_UploadDevicePushToken = new grpc::Method<global::Viam.App.V1.UploadDevicePushTokenRequest, global::Viam.App.V1.UploadDevicePushTokenResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UploadDevicePushToken",
+        __Marshaller_viam_app_v1_UploadDevicePushTokenRequest,
+        __Marshaller_viam_app_v1_UploadDevicePushTokenResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.DeleteDevicePushTokenRequest, global::Viam.App.V1.DeleteDevicePushTokenResponse> __Method_DeleteDevicePushToken = new grpc::Method<global::Viam.App.V1.DeleteDevicePushTokenRequest, global::Viam.App.V1.DeleteDevicePushTokenResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteDevicePushToken",
+        __Marshaller_viam_app_v1_DeleteDevicePushTokenRequest,
+        __Marshaller_viam_app_v1_DeleteDevicePushTokenResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.GetDevicePushTokensRequest, global::Viam.App.V1.GetDevicePushTokensResponse> __Method_GetDevicePushTokens = new grpc::Method<global::Viam.App.V1.GetDevicePushTokensRequest, global::Viam.App.V1.GetDevicePushTokensResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetDevicePushTokens",
+        __Marshaller_viam_app_v1_GetDevicePushTokensRequest,
+        __Marshaller_viam_app_v1_GetDevicePushTokensResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.SetFirebaseConfigRequest, global::Viam.App.V1.SetFirebaseConfigResponse> __Method_SetFirebaseConfig = new grpc::Method<global::Viam.App.V1.SetFirebaseConfigRequest, global::Viam.App.V1.SetFirebaseConfigResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "SetFirebaseConfig",
+        __Marshaller_viam_app_v1_SetFirebaseConfigRequest,
+        __Marshaller_viam_app_v1_SetFirebaseConfigResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.GetFirebaseConfigRequest, global::Viam.App.V1.GetFirebaseConfigResponse> __Method_GetFirebaseConfig = new grpc::Method<global::Viam.App.V1.GetFirebaseConfigRequest, global::Viam.App.V1.GetFirebaseConfigResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetFirebaseConfig",
+        __Marshaller_viam_app_v1_GetFirebaseConfigRequest,
+        __Marshaller_viam_app_v1_GetFirebaseConfigResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.V1.DeleteFirebaseConfigRequest, global::Viam.App.V1.DeleteFirebaseConfigResponse> __Method_DeleteFirebaseConfig = new grpc::Method<global::Viam.App.V1.DeleteFirebaseConfigRequest, global::Viam.App.V1.DeleteFirebaseConfigResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteFirebaseConfig",
+        __Marshaller_viam_app_v1_DeleteFirebaseConfigRequest,
+        __Marshaller_viam_app_v1_DeleteFirebaseConfigResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -1685,6 +1865,12 @@ namespace Viam.App.V1 {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
 
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.CreateOAuthAppUserResponse> CreateOAuthAppUser(global::Viam.App.V1.CreateOAuthAppUserRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
       /// <summary>
       /// Create a location
       /// </summary>
@@ -1945,6 +2131,18 @@ namespace Viam.App.V1 {
       }
 
       /// <summary>
+      /// Set config properties on a robot part
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.SetConfigPropertyResponse> SetConfigProperty(global::Viam.App.V1.SetConfigPropertyRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
       /// Create a new robot part
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -2125,6 +2323,42 @@ namespace Viam.App.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.DeleteRobotResponse> DeleteRobot(global::Viam.App.V1.DeleteRobotRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// AddFavoriteMachine adds a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.AddFavoriteMachineResponse> AddFavoriteMachine(global::Viam.App.V1.AddFavoriteMachineRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// RemoveFavoriteMachine removes a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.RemoveFavoriteMachineResponse> RemoveFavoriteMachine(global::Viam.App.V1.RemoveFavoriteMachineRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// ListFavoriteMachines lists all favorited machines for the user
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.ListFavoriteMachinesResponse> ListFavoriteMachines(global::Viam.App.V1.ListFavoriteMachinesRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -2376,6 +2610,18 @@ namespace Viam.App.V1 {
       }
 
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.DeprecateRegistryItemResponse> DeprecateRegistryItem(global::Viam.App.V1.DeprecateRegistryItemRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.UndeprecateRegistryItemResponse> UndeprecateRegistryItem(global::Viam.App.V1.UndeprecateRegistryItemRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.CreateModuleResponse> CreateModule(global::Viam.App.V1.CreateModuleRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
@@ -2401,6 +2647,18 @@ namespace Viam.App.V1 {
 
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.ListModulesResponse> ListModules(global::Viam.App.V1.ListModulesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.DeprecateRegistryItemVersionResponse> DeprecateRegistryItemVersion(global::Viam.App.V1.DeprecateRegistryItemVersionRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.UndeprecateRegistryItemVersionResponse> UndeprecateRegistryItemVersion(global::Viam.App.V1.UndeprecateRegistryItemVersionRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -2449,6 +2707,79 @@ namespace Viam.App.V1 {
 
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.GetAppBrandingResponse> GetAppBranding(global::Viam.App.V1.GetAppBrandingRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Upload a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.UploadDevicePushTokenResponse> UploadDevicePushToken(global::Viam.App.V1.UploadDevicePushTokenRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Delete a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.DeleteDevicePushTokenResponse> DeleteDevicePushToken(global::Viam.App.V1.DeleteDevicePushTokenRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets all device push tokens for the user for the given app ID.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.GetDevicePushTokensResponse> GetDevicePushTokens(global::Viam.App.V1.GetDevicePushTokensRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Set the Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.SetFirebaseConfigResponse> SetFirebaseConfig(global::Viam.App.V1.SetFirebaseConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Read the app ID for an organization.
+      /// This returns only the app_id configured for the org, not the Firebase config JSON.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.GetFirebaseConfigResponse> GetFirebaseConfig(global::Viam.App.V1.GetFirebaseConfigRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.V1.DeleteFirebaseConfigResponse> DeleteFirebaseConfig(global::Viam.App.V1.DeleteFirebaseConfigRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -3694,6 +4025,26 @@ namespace Viam.App.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_ListOAuthApps, null, options, request);
       }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.CreateOAuthAppUserResponse CreateOAuthAppUser(global::Viam.App.V1.CreateOAuthAppUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateOAuthAppUser(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.CreateOAuthAppUserResponse CreateOAuthAppUser(global::Viam.App.V1.CreateOAuthAppUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateOAuthAppUser, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.CreateOAuthAppUserResponse> CreateOAuthAppUserAsync(global::Viam.App.V1.CreateOAuthAppUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateOAuthAppUserAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.CreateOAuthAppUserResponse> CreateOAuthAppUserAsync(global::Viam.App.V1.CreateOAuthAppUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateOAuthAppUser, null, options, request);
+      }
       /// <summary>
       /// Create a location
       /// </summary>
@@ -4709,6 +5060,54 @@ namespace Viam.App.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_UpdateRobotPart, null, options, request);
       }
       /// <summary>
+      /// Set config properties on a robot part
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.SetConfigPropertyResponse SetConfigProperty(global::Viam.App.V1.SetConfigPropertyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SetConfigProperty(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Set config properties on a robot part
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.SetConfigPropertyResponse SetConfigProperty(global::Viam.App.V1.SetConfigPropertyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SetConfigProperty, null, options, request);
+      }
+      /// <summary>
+      /// Set config properties on a robot part
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.SetConfigPropertyResponse> SetConfigPropertyAsync(global::Viam.App.V1.SetConfigPropertyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SetConfigPropertyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Set config properties on a robot part
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.SetConfigPropertyResponse> SetConfigPropertyAsync(global::Viam.App.V1.SetConfigPropertyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SetConfigProperty, null, options, request);
+      }
+      /// <summary>
       /// Create a new robot part
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -5447,6 +5846,150 @@ namespace Viam.App.V1 {
       public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeleteRobotResponse> DeleteRobotAsync(global::Viam.App.V1.DeleteRobotRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_DeleteRobot, null, options, request);
+      }
+      /// <summary>
+      /// AddFavoriteMachine adds a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.AddFavoriteMachineResponse AddFavoriteMachine(global::Viam.App.V1.AddFavoriteMachineRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddFavoriteMachine(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddFavoriteMachine adds a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.AddFavoriteMachineResponse AddFavoriteMachine(global::Viam.App.V1.AddFavoriteMachineRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AddFavoriteMachine, null, options, request);
+      }
+      /// <summary>
+      /// AddFavoriteMachine adds a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.AddFavoriteMachineResponse> AddFavoriteMachineAsync(global::Viam.App.V1.AddFavoriteMachineRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddFavoriteMachineAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// AddFavoriteMachine adds a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.AddFavoriteMachineResponse> AddFavoriteMachineAsync(global::Viam.App.V1.AddFavoriteMachineRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AddFavoriteMachine, null, options, request);
+      }
+      /// <summary>
+      /// RemoveFavoriteMachine removes a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.RemoveFavoriteMachineResponse RemoveFavoriteMachine(global::Viam.App.V1.RemoveFavoriteMachineRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RemoveFavoriteMachine(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// RemoveFavoriteMachine removes a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.RemoveFavoriteMachineResponse RemoveFavoriteMachine(global::Viam.App.V1.RemoveFavoriteMachineRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_RemoveFavoriteMachine, null, options, request);
+      }
+      /// <summary>
+      /// RemoveFavoriteMachine removes a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.RemoveFavoriteMachineResponse> RemoveFavoriteMachineAsync(global::Viam.App.V1.RemoveFavoriteMachineRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RemoveFavoriteMachineAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// RemoveFavoriteMachine removes a favorite machine for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.RemoveFavoriteMachineResponse> RemoveFavoriteMachineAsync(global::Viam.App.V1.RemoveFavoriteMachineRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_RemoveFavoriteMachine, null, options, request);
+      }
+      /// <summary>
+      /// ListFavoriteMachines lists all favorited machines for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.ListFavoriteMachinesResponse ListFavoriteMachines(global::Viam.App.V1.ListFavoriteMachinesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListFavoriteMachines(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListFavoriteMachines lists all favorited machines for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.ListFavoriteMachinesResponse ListFavoriteMachines(global::Viam.App.V1.ListFavoriteMachinesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListFavoriteMachines, null, options, request);
+      }
+      /// <summary>
+      /// ListFavoriteMachines lists all favorited machines for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.ListFavoriteMachinesResponse> ListFavoriteMachinesAsync(global::Viam.App.V1.ListFavoriteMachinesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListFavoriteMachinesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// ListFavoriteMachines lists all favorited machines for the user
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.ListFavoriteMachinesResponse> ListFavoriteMachinesAsync(global::Viam.App.V1.ListFavoriteMachinesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListFavoriteMachines, null, options, request);
       }
       /// <summary>
       /// Gets a list of fragments
@@ -6405,6 +6948,46 @@ namespace Viam.App.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_TransferRegistryItem, null, options, request);
       }
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeprecateRegistryItemResponse DeprecateRegistryItem(global::Viam.App.V1.DeprecateRegistryItemRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeprecateRegistryItem(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeprecateRegistryItemResponse DeprecateRegistryItem(global::Viam.App.V1.DeprecateRegistryItemRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeprecateRegistryItem, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeprecateRegistryItemResponse> DeprecateRegistryItemAsync(global::Viam.App.V1.DeprecateRegistryItemRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeprecateRegistryItemAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeprecateRegistryItemResponse> DeprecateRegistryItemAsync(global::Viam.App.V1.DeprecateRegistryItemRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeprecateRegistryItem, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UndeprecateRegistryItemResponse UndeprecateRegistryItem(global::Viam.App.V1.UndeprecateRegistryItemRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UndeprecateRegistryItem(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UndeprecateRegistryItemResponse UndeprecateRegistryItem(global::Viam.App.V1.UndeprecateRegistryItemRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UndeprecateRegistryItem, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UndeprecateRegistryItemResponse> UndeprecateRegistryItemAsync(global::Viam.App.V1.UndeprecateRegistryItemRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UndeprecateRegistryItemAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UndeprecateRegistryItemResponse> UndeprecateRegistryItemAsync(global::Viam.App.V1.UndeprecateRegistryItemRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UndeprecateRegistryItem, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::Viam.App.V1.CreateModuleResponse CreateModule(global::Viam.App.V1.CreateModuleRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
       {
         return CreateModule(request, new grpc::CallOptions(headers, deadline, cancellationToken));
@@ -6493,6 +7076,46 @@ namespace Viam.App.V1 {
       public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.ListModulesResponse> ListModulesAsync(global::Viam.App.V1.ListModulesRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_ListModules, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeprecateRegistryItemVersionResponse DeprecateRegistryItemVersion(global::Viam.App.V1.DeprecateRegistryItemVersionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeprecateRegistryItemVersion(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeprecateRegistryItemVersionResponse DeprecateRegistryItemVersion(global::Viam.App.V1.DeprecateRegistryItemVersionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeprecateRegistryItemVersion, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeprecateRegistryItemVersionResponse> DeprecateRegistryItemVersionAsync(global::Viam.App.V1.DeprecateRegistryItemVersionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeprecateRegistryItemVersionAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeprecateRegistryItemVersionResponse> DeprecateRegistryItemVersionAsync(global::Viam.App.V1.DeprecateRegistryItemVersionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeprecateRegistryItemVersion, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UndeprecateRegistryItemVersionResponse UndeprecateRegistryItemVersion(global::Viam.App.V1.UndeprecateRegistryItemVersionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UndeprecateRegistryItemVersion(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UndeprecateRegistryItemVersionResponse UndeprecateRegistryItemVersion(global::Viam.App.V1.UndeprecateRegistryItemVersionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UndeprecateRegistryItemVersion, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UndeprecateRegistryItemVersionResponse> UndeprecateRegistryItemVersionAsync(global::Viam.App.V1.UndeprecateRegistryItemVersionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UndeprecateRegistryItemVersionAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UndeprecateRegistryItemVersionResponse> UndeprecateRegistryItemVersionAsync(global::Viam.App.V1.UndeprecateRegistryItemVersionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UndeprecateRegistryItemVersion, null, options, request);
       }
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::Viam.App.V1.CreateKeyResponse CreateKey(global::Viam.App.V1.CreateKeyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
@@ -6654,6 +7277,298 @@ namespace Viam.App.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_GetAppBranding, null, options, request);
       }
+      /// <summary>
+      /// Upload a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UploadDevicePushTokenResponse UploadDevicePushToken(global::Viam.App.V1.UploadDevicePushTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UploadDevicePushToken(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Upload a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.UploadDevicePushTokenResponse UploadDevicePushToken(global::Viam.App.V1.UploadDevicePushTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UploadDevicePushToken, null, options, request);
+      }
+      /// <summary>
+      /// Upload a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UploadDevicePushTokenResponse> UploadDevicePushTokenAsync(global::Viam.App.V1.UploadDevicePushTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UploadDevicePushTokenAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Upload a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.UploadDevicePushTokenResponse> UploadDevicePushTokenAsync(global::Viam.App.V1.UploadDevicePushTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UploadDevicePushToken, null, options, request);
+      }
+      /// <summary>
+      /// Delete a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeleteDevicePushTokenResponse DeleteDevicePushToken(global::Viam.App.V1.DeleteDevicePushTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteDevicePushToken(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Delete a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeleteDevicePushTokenResponse DeleteDevicePushToken(global::Viam.App.V1.DeleteDevicePushTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteDevicePushToken, null, options, request);
+      }
+      /// <summary>
+      /// Delete a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeleteDevicePushTokenResponse> DeleteDevicePushTokenAsync(global::Viam.App.V1.DeleteDevicePushTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteDevicePushTokenAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Delete a device push token for the user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeleteDevicePushTokenResponse> DeleteDevicePushTokenAsync(global::Viam.App.V1.DeleteDevicePushTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteDevicePushToken, null, options, request);
+      }
+      /// <summary>
+      /// Gets all device push tokens for the user for the given app ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.GetDevicePushTokensResponse GetDevicePushTokens(global::Viam.App.V1.GetDevicePushTokensRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetDevicePushTokens(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets all device push tokens for the user for the given app ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.GetDevicePushTokensResponse GetDevicePushTokens(global::Viam.App.V1.GetDevicePushTokensRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetDevicePushTokens, null, options, request);
+      }
+      /// <summary>
+      /// Gets all device push tokens for the user for the given app ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.GetDevicePushTokensResponse> GetDevicePushTokensAsync(global::Viam.App.V1.GetDevicePushTokensRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetDevicePushTokensAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets all device push tokens for the user for the given app ID.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.GetDevicePushTokensResponse> GetDevicePushTokensAsync(global::Viam.App.V1.GetDevicePushTokensRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetDevicePushTokens, null, options, request);
+      }
+      /// <summary>
+      /// Set the Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.SetFirebaseConfigResponse SetFirebaseConfig(global::Viam.App.V1.SetFirebaseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SetFirebaseConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Set the Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.SetFirebaseConfigResponse SetFirebaseConfig(global::Viam.App.V1.SetFirebaseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_SetFirebaseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Set the Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.SetFirebaseConfigResponse> SetFirebaseConfigAsync(global::Viam.App.V1.SetFirebaseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return SetFirebaseConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Set the Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.SetFirebaseConfigResponse> SetFirebaseConfigAsync(global::Viam.App.V1.SetFirebaseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_SetFirebaseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Read the app ID for an organization.
+      /// This returns only the app_id configured for the org, not the Firebase config JSON.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.GetFirebaseConfigResponse GetFirebaseConfig(global::Viam.App.V1.GetFirebaseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetFirebaseConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Read the app ID for an organization.
+      /// This returns only the app_id configured for the org, not the Firebase config JSON.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.GetFirebaseConfigResponse GetFirebaseConfig(global::Viam.App.V1.GetFirebaseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetFirebaseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Read the app ID for an organization.
+      /// This returns only the app_id configured for the org, not the Firebase config JSON.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.GetFirebaseConfigResponse> GetFirebaseConfigAsync(global::Viam.App.V1.GetFirebaseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetFirebaseConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Read the app ID for an organization.
+      /// This returns only the app_id configured for the org, not the Firebase config JSON.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.GetFirebaseConfigResponse> GetFirebaseConfigAsync(global::Viam.App.V1.GetFirebaseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetFirebaseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeleteFirebaseConfigResponse DeleteFirebaseConfig(global::Viam.App.V1.DeleteFirebaseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteFirebaseConfig(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.V1.DeleteFirebaseConfigResponse DeleteFirebaseConfig(global::Viam.App.V1.DeleteFirebaseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteFirebaseConfig, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeleteFirebaseConfigResponse> DeleteFirebaseConfigAsync(global::Viam.App.V1.DeleteFirebaseConfigRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteFirebaseConfigAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a Firebase config JSON for a specific app id.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.V1.DeleteFirebaseConfigResponse> DeleteFirebaseConfigAsync(global::Viam.App.V1.DeleteFirebaseConfigRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteFirebaseConfig, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override AppServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -6702,6 +7617,7 @@ namespace Viam.App.V1 {
           .AddMethod(__Method_UpdateOAuthApp, serviceImpl.UpdateOAuthApp)
           .AddMethod(__Method_DeleteOAuthApp, serviceImpl.DeleteOAuthApp)
           .AddMethod(__Method_ListOAuthApps, serviceImpl.ListOAuthApps)
+          .AddMethod(__Method_CreateOAuthAppUser, serviceImpl.CreateOAuthAppUser)
           .AddMethod(__Method_CreateLocation, serviceImpl.CreateLocation)
           .AddMethod(__Method_GetLocation, serviceImpl.GetLocation)
           .AddMethod(__Method_UpdateLocation, serviceImpl.UpdateLocation)
@@ -6725,6 +7641,7 @@ namespace Viam.App.V1 {
           .AddMethod(__Method_TailRobotPartLogs, serviceImpl.TailRobotPartLogs)
           .AddMethod(__Method_GetRobotPartHistory, serviceImpl.GetRobotPartHistory)
           .AddMethod(__Method_UpdateRobotPart, serviceImpl.UpdateRobotPart)
+          .AddMethod(__Method_SetConfigProperty, serviceImpl.SetConfigProperty)
           .AddMethod(__Method_NewRobotPart, serviceImpl.NewRobotPart)
           .AddMethod(__Method_DeleteRobotPart, serviceImpl.DeleteRobotPart)
           .AddMethod(__Method_GetRobotPartMetadata, serviceImpl.GetRobotPartMetadata)
@@ -6740,6 +7657,9 @@ namespace Viam.App.V1 {
           .AddMethod(__Method_NewRobot, serviceImpl.NewRobot)
           .AddMethod(__Method_UpdateRobot, serviceImpl.UpdateRobot)
           .AddMethod(__Method_DeleteRobot, serviceImpl.DeleteRobot)
+          .AddMethod(__Method_AddFavoriteMachine, serviceImpl.AddFavoriteMachine)
+          .AddMethod(__Method_RemoveFavoriteMachine, serviceImpl.RemoveFavoriteMachine)
+          .AddMethod(__Method_ListFavoriteMachines, serviceImpl.ListFavoriteMachines)
           .AddMethod(__Method_ListFragments, serviceImpl.ListFragments)
           .AddMethod(__Method_GetFragment, serviceImpl.GetFragment)
           .AddMethod(__Method_CreateFragment, serviceImpl.CreateFragment)
@@ -6764,11 +7684,15 @@ namespace Viam.App.V1 {
           .AddMethod(__Method_DeleteRegistryItem, serviceImpl.DeleteRegistryItem)
           .AddMethod(__Method_RenameRegistryItem, serviceImpl.RenameRegistryItem)
           .AddMethod(__Method_TransferRegistryItem, serviceImpl.TransferRegistryItem)
+          .AddMethod(__Method_DeprecateRegistryItem, serviceImpl.DeprecateRegistryItem)
+          .AddMethod(__Method_UndeprecateRegistryItem, serviceImpl.UndeprecateRegistryItem)
           .AddMethod(__Method_CreateModule, serviceImpl.CreateModule)
           .AddMethod(__Method_UpdateModule, serviceImpl.UpdateModule)
           .AddMethod(__Method_UploadModuleFile, serviceImpl.UploadModuleFile)
           .AddMethod(__Method_GetModule, serviceImpl.GetModule)
           .AddMethod(__Method_ListModules, serviceImpl.ListModules)
+          .AddMethod(__Method_DeprecateRegistryItemVersion, serviceImpl.DeprecateRegistryItemVersion)
+          .AddMethod(__Method_UndeprecateRegistryItemVersion, serviceImpl.UndeprecateRegistryItemVersion)
           .AddMethod(__Method_CreateKey, serviceImpl.CreateKey)
           .AddMethod(__Method_DeleteKey, serviceImpl.DeleteKey)
           .AddMethod(__Method_ListKeys, serviceImpl.ListKeys)
@@ -6776,7 +7700,13 @@ namespace Viam.App.V1 {
           .AddMethod(__Method_RotateKey, serviceImpl.RotateKey)
           .AddMethod(__Method_CreateKeyFromExistingKeyAuthorizations, serviceImpl.CreateKeyFromExistingKeyAuthorizations)
           .AddMethod(__Method_GetAppContent, serviceImpl.GetAppContent)
-          .AddMethod(__Method_GetAppBranding, serviceImpl.GetAppBranding).Build();
+          .AddMethod(__Method_GetAppBranding, serviceImpl.GetAppBranding)
+          .AddMethod(__Method_UploadDevicePushToken, serviceImpl.UploadDevicePushToken)
+          .AddMethod(__Method_DeleteDevicePushToken, serviceImpl.DeleteDevicePushToken)
+          .AddMethod(__Method_GetDevicePushTokens, serviceImpl.GetDevicePushTokens)
+          .AddMethod(__Method_SetFirebaseConfig, serviceImpl.SetFirebaseConfig)
+          .AddMethod(__Method_GetFirebaseConfig, serviceImpl.GetFirebaseConfig)
+          .AddMethod(__Method_DeleteFirebaseConfig, serviceImpl.DeleteFirebaseConfig).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -6820,6 +7750,7 @@ namespace Viam.App.V1 {
       serviceBinder.AddMethod(__Method_UpdateOAuthApp, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UpdateOAuthAppRequest, global::Viam.App.V1.UpdateOAuthAppResponse>(serviceImpl.UpdateOAuthApp));
       serviceBinder.AddMethod(__Method_DeleteOAuthApp, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeleteOAuthAppRequest, global::Viam.App.V1.DeleteOAuthAppResponse>(serviceImpl.DeleteOAuthApp));
       serviceBinder.AddMethod(__Method_ListOAuthApps, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.ListOAuthAppsRequest, global::Viam.App.V1.ListOAuthAppsResponse>(serviceImpl.ListOAuthApps));
+      serviceBinder.AddMethod(__Method_CreateOAuthAppUser, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.CreateOAuthAppUserRequest, global::Viam.App.V1.CreateOAuthAppUserResponse>(serviceImpl.CreateOAuthAppUser));
       serviceBinder.AddMethod(__Method_CreateLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.CreateLocationRequest, global::Viam.App.V1.CreateLocationResponse>(serviceImpl.CreateLocation));
       serviceBinder.AddMethod(__Method_GetLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetLocationRequest, global::Viam.App.V1.GetLocationResponse>(serviceImpl.GetLocation));
       serviceBinder.AddMethod(__Method_UpdateLocation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UpdateLocationRequest, global::Viam.App.V1.UpdateLocationResponse>(serviceImpl.UpdateLocation));
@@ -6843,6 +7774,7 @@ namespace Viam.App.V1 {
       serviceBinder.AddMethod(__Method_TailRobotPartLogs, serviceImpl == null ? null : new grpc::ServerStreamingServerMethod<global::Viam.App.V1.TailRobotPartLogsRequest, global::Viam.App.V1.TailRobotPartLogsResponse>(serviceImpl.TailRobotPartLogs));
       serviceBinder.AddMethod(__Method_GetRobotPartHistory, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetRobotPartHistoryRequest, global::Viam.App.V1.GetRobotPartHistoryResponse>(serviceImpl.GetRobotPartHistory));
       serviceBinder.AddMethod(__Method_UpdateRobotPart, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UpdateRobotPartRequest, global::Viam.App.V1.UpdateRobotPartResponse>(serviceImpl.UpdateRobotPart));
+      serviceBinder.AddMethod(__Method_SetConfigProperty, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.SetConfigPropertyRequest, global::Viam.App.V1.SetConfigPropertyResponse>(serviceImpl.SetConfigProperty));
       serviceBinder.AddMethod(__Method_NewRobotPart, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.NewRobotPartRequest, global::Viam.App.V1.NewRobotPartResponse>(serviceImpl.NewRobotPart));
       serviceBinder.AddMethod(__Method_DeleteRobotPart, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeleteRobotPartRequest, global::Viam.App.V1.DeleteRobotPartResponse>(serviceImpl.DeleteRobotPart));
       serviceBinder.AddMethod(__Method_GetRobotPartMetadata, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetRobotPartMetadataRequest, global::Viam.App.V1.GetRobotPartMetadataResponse>(serviceImpl.GetRobotPartMetadata));
@@ -6858,6 +7790,9 @@ namespace Viam.App.V1 {
       serviceBinder.AddMethod(__Method_NewRobot, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.NewRobotRequest, global::Viam.App.V1.NewRobotResponse>(serviceImpl.NewRobot));
       serviceBinder.AddMethod(__Method_UpdateRobot, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UpdateRobotRequest, global::Viam.App.V1.UpdateRobotResponse>(serviceImpl.UpdateRobot));
       serviceBinder.AddMethod(__Method_DeleteRobot, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeleteRobotRequest, global::Viam.App.V1.DeleteRobotResponse>(serviceImpl.DeleteRobot));
+      serviceBinder.AddMethod(__Method_AddFavoriteMachine, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.AddFavoriteMachineRequest, global::Viam.App.V1.AddFavoriteMachineResponse>(serviceImpl.AddFavoriteMachine));
+      serviceBinder.AddMethod(__Method_RemoveFavoriteMachine, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.RemoveFavoriteMachineRequest, global::Viam.App.V1.RemoveFavoriteMachineResponse>(serviceImpl.RemoveFavoriteMachine));
+      serviceBinder.AddMethod(__Method_ListFavoriteMachines, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.ListFavoriteMachinesRequest, global::Viam.App.V1.ListFavoriteMachinesResponse>(serviceImpl.ListFavoriteMachines));
       serviceBinder.AddMethod(__Method_ListFragments, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.ListFragmentsRequest, global::Viam.App.V1.ListFragmentsResponse>(serviceImpl.ListFragments));
       serviceBinder.AddMethod(__Method_GetFragment, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetFragmentRequest, global::Viam.App.V1.GetFragmentResponse>(serviceImpl.GetFragment));
       serviceBinder.AddMethod(__Method_CreateFragment, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.CreateFragmentRequest, global::Viam.App.V1.CreateFragmentResponse>(serviceImpl.CreateFragment));
@@ -6882,11 +7817,15 @@ namespace Viam.App.V1 {
       serviceBinder.AddMethod(__Method_DeleteRegistryItem, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeleteRegistryItemRequest, global::Viam.App.V1.DeleteRegistryItemResponse>(serviceImpl.DeleteRegistryItem));
       serviceBinder.AddMethod(__Method_RenameRegistryItem, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.RenameRegistryItemRequest, global::Viam.App.V1.RenameRegistryItemResponse>(serviceImpl.RenameRegistryItem));
       serviceBinder.AddMethod(__Method_TransferRegistryItem, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.TransferRegistryItemRequest, global::Viam.App.V1.TransferRegistryItemResponse>(serviceImpl.TransferRegistryItem));
+      serviceBinder.AddMethod(__Method_DeprecateRegistryItem, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeprecateRegistryItemRequest, global::Viam.App.V1.DeprecateRegistryItemResponse>(serviceImpl.DeprecateRegistryItem));
+      serviceBinder.AddMethod(__Method_UndeprecateRegistryItem, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UndeprecateRegistryItemRequest, global::Viam.App.V1.UndeprecateRegistryItemResponse>(serviceImpl.UndeprecateRegistryItem));
       serviceBinder.AddMethod(__Method_CreateModule, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.CreateModuleRequest, global::Viam.App.V1.CreateModuleResponse>(serviceImpl.CreateModule));
       serviceBinder.AddMethod(__Method_UpdateModule, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UpdateModuleRequest, global::Viam.App.V1.UpdateModuleResponse>(serviceImpl.UpdateModule));
       serviceBinder.AddMethod(__Method_UploadModuleFile, serviceImpl == null ? null : new grpc::ClientStreamingServerMethod<global::Viam.App.V1.UploadModuleFileRequest, global::Viam.App.V1.UploadModuleFileResponse>(serviceImpl.UploadModuleFile));
       serviceBinder.AddMethod(__Method_GetModule, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetModuleRequest, global::Viam.App.V1.GetModuleResponse>(serviceImpl.GetModule));
       serviceBinder.AddMethod(__Method_ListModules, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.ListModulesRequest, global::Viam.App.V1.ListModulesResponse>(serviceImpl.ListModules));
+      serviceBinder.AddMethod(__Method_DeprecateRegistryItemVersion, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeprecateRegistryItemVersionRequest, global::Viam.App.V1.DeprecateRegistryItemVersionResponse>(serviceImpl.DeprecateRegistryItemVersion));
+      serviceBinder.AddMethod(__Method_UndeprecateRegistryItemVersion, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UndeprecateRegistryItemVersionRequest, global::Viam.App.V1.UndeprecateRegistryItemVersionResponse>(serviceImpl.UndeprecateRegistryItemVersion));
       serviceBinder.AddMethod(__Method_CreateKey, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.CreateKeyRequest, global::Viam.App.V1.CreateKeyResponse>(serviceImpl.CreateKey));
       serviceBinder.AddMethod(__Method_DeleteKey, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeleteKeyRequest, global::Viam.App.V1.DeleteKeyResponse>(serviceImpl.DeleteKey));
       serviceBinder.AddMethod(__Method_ListKeys, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.ListKeysRequest, global::Viam.App.V1.ListKeysResponse>(serviceImpl.ListKeys));
@@ -6895,6 +7834,12 @@ namespace Viam.App.V1 {
       serviceBinder.AddMethod(__Method_CreateKeyFromExistingKeyAuthorizations, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.CreateKeyFromExistingKeyAuthorizationsRequest, global::Viam.App.V1.CreateKeyFromExistingKeyAuthorizationsResponse>(serviceImpl.CreateKeyFromExistingKeyAuthorizations));
       serviceBinder.AddMethod(__Method_GetAppContent, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetAppContentRequest, global::Viam.App.V1.GetAppContentResponse>(serviceImpl.GetAppContent));
       serviceBinder.AddMethod(__Method_GetAppBranding, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetAppBrandingRequest, global::Viam.App.V1.GetAppBrandingResponse>(serviceImpl.GetAppBranding));
+      serviceBinder.AddMethod(__Method_UploadDevicePushToken, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.UploadDevicePushTokenRequest, global::Viam.App.V1.UploadDevicePushTokenResponse>(serviceImpl.UploadDevicePushToken));
+      serviceBinder.AddMethod(__Method_DeleteDevicePushToken, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeleteDevicePushTokenRequest, global::Viam.App.V1.DeleteDevicePushTokenResponse>(serviceImpl.DeleteDevicePushToken));
+      serviceBinder.AddMethod(__Method_GetDevicePushTokens, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetDevicePushTokensRequest, global::Viam.App.V1.GetDevicePushTokensResponse>(serviceImpl.GetDevicePushTokens));
+      serviceBinder.AddMethod(__Method_SetFirebaseConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.SetFirebaseConfigRequest, global::Viam.App.V1.SetFirebaseConfigResponse>(serviceImpl.SetFirebaseConfig));
+      serviceBinder.AddMethod(__Method_GetFirebaseConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.GetFirebaseConfigRequest, global::Viam.App.V1.GetFirebaseConfigResponse>(serviceImpl.GetFirebaseConfig));
+      serviceBinder.AddMethod(__Method_DeleteFirebaseConfig, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.V1.DeleteFirebaseConfigRequest, global::Viam.App.V1.DeleteFirebaseConfigResponse>(serviceImpl.DeleteFirebaseConfig));
     }
 
   }

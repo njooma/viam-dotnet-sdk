@@ -97,37 +97,45 @@ namespace Opentelemetry.Proto.Trace.V1 {
 
   }
   #region Enums
-  /// <summary>
-  /// SpanFlags represents constants used to interpret the
-  /// Span.flags field, which is protobuf 'fixed32' type and is to
-  /// be used as bit-fields. Each non-zero value defined in this enum is
-  /// a bit-mask.  To extract the bit-field, for example, use an
-  /// expression like:
-  ///
-  ///   (span.flags &amp; SPAN_FLAGS_TRACE_FLAGS_MASK)
-  ///
-  /// See https://www.w3.org/TR/trace-context-2/#trace-flags for the flag definitions.
-  ///
-  /// Note that Span flags were introduced in version 1.1 of the
-  /// OpenTelemetry protocol.  Older Span producers do not set this
-  /// field, consequently consumers should not rely on the absence of a
-  /// particular flag bit to indicate the presence of a particular feature.
-  /// </summary>
+  /**
+   * <summary>
+   *  SpanFlags represents constants used to interpret the
+   *  Span.flags field, which is protobuf 'fixed32' type and is to
+   *  be used as bit-fields. Each non-zero value defined in this enum is
+   *  a bit-mask.  To extract the bit-field, for example, use an
+   *  expression like:
+   * 
+   *    (span.flags &amp; SPAN_FLAGS_TRACE_FLAGS_MASK)
+   * 
+   *  See https://www.w3.org/TR/trace-context-2/#trace-flags for the flag definitions.
+   * 
+   *  Note that Span flags were introduced in version 1.1 of the
+   *  OpenTelemetry protocol.  Older Span producers do not set this
+   *  field, consequently consumers should not rely on the absence of a
+   *  particular flag bit to indicate the presence of a particular feature.
+   * </summary>
+   */
   public enum SpanFlags {
-    /// <summary>
-    /// The zero value for the enum. Should not be used for comparisons.
-    /// Instead use bitwise "and" with the appropriate mask as shown above.
-    /// </summary>
+    /**
+     * <summary>
+     *  The zero value for the enum. Should not be used for comparisons.
+     *  Instead use bitwise "and" with the appropriate mask as shown above.
+     * </summary>
+     */
     [pbr::OriginalName("SPAN_FLAGS_DO_NOT_USE")] DoNotUse = 0,
-    /// <summary>
-    /// Bits 0-7 are used for trace flags.
-    /// </summary>
+    /**
+     * <summary>
+     *  Bits 0-7 are used for trace flags.
+     * </summary>
+     */
     [pbr::OriginalName("SPAN_FLAGS_TRACE_FLAGS_MASK")] TraceFlagsMask = 255,
-    /// <summary>
-    /// Bits 8 and 9 are used to indicate that the parent span or link span is remote.
-    /// Bit 8 (`HAS_IS_REMOTE`) indicates whether the value is known.
-    /// Bit 9 (`IS_REMOTE`) indicates whether the span or link is remote.
-    /// </summary>
+    /**
+     * <summary>
+     *  Bits 8 and 9 are used to indicate that the parent span or link span is remote.
+     *  Bit 8 (`HAS_IS_REMOTE`) indicates whether the value is known.
+     *  Bit 9 (`IS_REMOTE`) indicates whether the span or link is remote.
+     * </summary>
+     */
     [pbr::OriginalName("SPAN_FLAGS_CONTEXT_HAS_IS_REMOTE_MASK")] ContextHasIsRemoteMask = 256,
     [pbr::OriginalName("SPAN_FLAGS_CONTEXT_IS_REMOTE_MASK")] ContextIsRemoteMask = 512,
   }
@@ -135,18 +143,20 @@ namespace Opentelemetry.Proto.Trace.V1 {
   #endregion
 
   #region Messages
-  /// <summary>
-  /// TracesData represents the traces data that can be stored in a persistent storage,
-  /// OR can be embedded by other protocols that transfer OTLP traces data but do
-  /// not implement the OTLP protocol.
-  ///
-  /// The main difference between this message and collector protocol is that
-  /// in this message there will not be any "control" or "metadata" specific to
-  /// OTLP protocol.
-  ///
-  /// When new fields are added into this message, the OTLP request MUST be updated
-  /// as well.
-  /// </summary>
+  /**
+   * <summary>
+   *  TracesData represents the traces data that can be stored in a persistent storage,
+   *  OR can be embedded by other protocols that transfer OTLP traces data but do
+   *  not implement the OTLP protocol.
+   * 
+   *  The main difference between this message and collector protocol is that
+   *  in this message there will not be any "control" or "metadata" specific to
+   *  OTLP protocol.
+   * 
+   *  When new fields are added into this message, the OTLP request MUST be updated
+   *  as well.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TracesData : pb::IMessage<TracesData>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -197,13 +207,15 @@ namespace Opentelemetry.Proto.Trace.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Trace.V1.ResourceSpans> _repeated_resourceSpans_codec
         = pb::FieldCodec.ForMessage(10, global::Opentelemetry.Proto.Trace.V1.ResourceSpans.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.ResourceSpans> resourceSpans_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.ResourceSpans>();
-    /// <summary>
-    /// An array of ResourceSpans.
-    /// For data coming from a single resource this array will typically contain
-    /// one element. Intermediary nodes that receive data from multiple origins
-    /// typically batch the data before forwarding further and in that case this
-    /// array will contain multiple elements.
-    /// </summary>
+    /**
+     * <summary>
+     *  An array of ResourceSpans.
+     *  For data coming from a single resource this array will typically contain
+     *  one element. Intermediary nodes that receive data from multiple origins
+     *  typically batch the data before forwarding further and in that case this
+     *  array will contain multiple elements.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.ResourceSpans> ResourceSpans {
@@ -341,9 +353,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
 
   }
 
-  /// <summary>
-  /// A collection of ScopeSpans from a Resource.
-  /// </summary>
+  /**
+   * <summary>
+   *  A collection of ScopeSpans from a Resource.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ResourceSpans : pb::IMessage<ResourceSpans>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -394,10 +408,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "resource" field.</summary>
     public const int ResourceFieldNumber = 1;
     private global::Opentelemetry.Proto.Resource.V1.Resource resource_;
-    /// <summary>
-    /// The resource for the spans in this message.
-    /// If this field is not set then no resource info is known.
-    /// </summary>
+    /**
+     * <summary>
+     *  The resource for the spans in this message.
+     *  If this field is not set then no resource info is known.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Opentelemetry.Proto.Resource.V1.Resource Resource {
@@ -412,9 +428,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Trace.V1.ScopeSpans> _repeated_scopeSpans_codec
         = pb::FieldCodec.ForMessage(18, global::Opentelemetry.Proto.Trace.V1.ScopeSpans.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.ScopeSpans> scopeSpans_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.ScopeSpans>();
-    /// <summary>
-    /// A list of ScopeSpans that originate from a resource.
-    /// </summary>
+    /**
+     * <summary>
+     *  A list of ScopeSpans that originate from a resource.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.ScopeSpans> ScopeSpans {
@@ -424,14 +442,16 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "schema_url" field.</summary>
     public const int SchemaUrlFieldNumber = 3;
     private string schemaUrl_ = "";
-    /// <summary>
-    /// The Schema URL, if known. This is the identifier of the Schema that the resource data
-    /// is recorded in. Notably, the last part of the URL path is the version number of the
-    /// schema: http[s]://server[:port]/path/&lt;version>. To learn more about Schema URL see
-    /// https://opentelemetry.io/docs/specs/otel/schemas/#schema-url
-    /// This schema_url applies to the data in the "resource" field. It does not apply
-    /// to the data in the "scope_spans" field which have their own schema_url field.
-    /// </summary>
+    /**
+     * <summary>
+     *  The Schema URL, if known. This is the identifier of the Schema that the resource data
+     *  is recorded in. Notably, the last part of the URL path is the version number of the
+     *  schema: http[s]://server[:port]/path/&lt;version>. To learn more about Schema URL see
+     *  https://opentelemetry.io/docs/specs/otel/schemas/#schema-url
+     *  This schema_url applies to the data in the "resource" field. It does not apply
+     *  to the data in the "scope_spans" field which have their own schema_url field.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string SchemaUrl {
@@ -629,9 +649,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
 
   }
 
-  /// <summary>
-  /// A collection of Spans produced by an InstrumentationScope.
-  /// </summary>
+  /**
+   * <summary>
+   *  A collection of Spans produced by an InstrumentationScope.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ScopeSpans : pb::IMessage<ScopeSpans>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -682,11 +704,13 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "scope" field.</summary>
     public const int ScopeFieldNumber = 1;
     private global::Opentelemetry.Proto.Common.V1.InstrumentationScope scope_;
-    /// <summary>
-    /// The instrumentation scope information for the spans in this message.
-    /// Semantically when InstrumentationScope isn't set, it is equivalent with
-    /// an empty instrumentation scope name (unknown).
-    /// </summary>
+    /**
+     * <summary>
+     *  The instrumentation scope information for the spans in this message.
+     *  Semantically when InstrumentationScope isn't set, it is equivalent with
+     *  an empty instrumentation scope name (unknown).
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Opentelemetry.Proto.Common.V1.InstrumentationScope Scope {
@@ -701,9 +725,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Trace.V1.Span> _repeated_spans_codec
         = pb::FieldCodec.ForMessage(18, global::Opentelemetry.Proto.Trace.V1.Span.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span> spans_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span>();
-    /// <summary>
-    /// A list of Spans that originate from an instrumentation scope.
-    /// </summary>
+    /**
+     * <summary>
+     *  A list of Spans that originate from an instrumentation scope.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span> Spans {
@@ -713,14 +739,16 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "schema_url" field.</summary>
     public const int SchemaUrlFieldNumber = 3;
     private string schemaUrl_ = "";
-    /// <summary>
-    /// The Schema URL, if known. This is the identifier of the Schema that the span data
-    /// is recorded in. Notably, the last part of the URL path is the version number of the
-    /// schema: http[s]://server[:port]/path/&lt;version>. To learn more about Schema URL see
-    /// https://opentelemetry.io/docs/specs/otel/schemas/#schema-url
-    /// This schema_url applies to the data in the "scope" field and all spans and span
-    /// events in the "spans" field.
-    /// </summary>
+    /**
+     * <summary>
+     *  The Schema URL, if known. This is the identifier of the Schema that the span data
+     *  is recorded in. Notably, the last part of the URL path is the version number of the
+     *  schema: http[s]://server[:port]/path/&lt;version>. To learn more about Schema URL see
+     *  https://opentelemetry.io/docs/specs/otel/schemas/#schema-url
+     *  This schema_url applies to the data in the "scope" field and all spans and span
+     *  events in the "spans" field.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string SchemaUrl {
@@ -918,11 +946,13 @@ namespace Opentelemetry.Proto.Trace.V1 {
 
   }
 
-  /// <summary>
-  /// A Span represents a single operation performed by a single component of the system.
-  ///
-  /// The next available field id is 17.
-  /// </summary>
+  /**
+   * <summary>
+   *  A Span represents a single operation performed by a single component of the system.
+   * 
+   *  The next available field id is 17.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Span : pb::IMessage<Span>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -986,14 +1016,16 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "trace_id" field.</summary>
     public const int TraceIdFieldNumber = 1;
     private pb::ByteString traceId_ = pb::ByteString.Empty;
-    /// <summary>
-    /// A unique identifier for a trace. All spans from the same trace share
-    /// the same `trace_id`. The ID is a 16-byte array. An ID with all zeroes OR
-    /// of length other than 16 bytes is considered invalid (empty string in OTLP/JSON
-    /// is zero-length and thus is also invalid).
-    ///
-    /// This field is required.
-    /// </summary>
+    /**
+     * <summary>
+     *  A unique identifier for a trace. All spans from the same trace share
+     *  the same `trace_id`. The ID is a 16-byte array. An ID with all zeroes OR
+     *  of length other than 16 bytes is considered invalid (empty string in OTLP/JSON
+     *  is zero-length and thus is also invalid).
+     * 
+     *  This field is required.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString TraceId {
@@ -1006,14 +1038,16 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "span_id" field.</summary>
     public const int SpanIdFieldNumber = 2;
     private pb::ByteString spanId_ = pb::ByteString.Empty;
-    /// <summary>
-    /// A unique identifier for a span within a trace, assigned when the span
-    /// is created. The ID is an 8-byte array. An ID with all zeroes OR of length
-    /// other than 8 bytes is considered invalid (empty string in OTLP/JSON
-    /// is zero-length and thus is also invalid).
-    ///
-    /// This field is required.
-    /// </summary>
+    /**
+     * <summary>
+     *  A unique identifier for a span within a trace, assigned when the span
+     *  is created. The ID is an 8-byte array. An ID with all zeroes OR of length
+     *  other than 8 bytes is considered invalid (empty string in OTLP/JSON
+     *  is zero-length and thus is also invalid).
+     * 
+     *  This field is required.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString SpanId {
@@ -1026,11 +1060,13 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "trace_state" field.</summary>
     public const int TraceStateFieldNumber = 3;
     private string traceState_ = "";
-    /// <summary>
-    /// trace_state conveys information about request position in multiple distributed tracing graphs.
-    /// It is a trace_state in w3c-trace-context format: https://www.w3.org/TR/trace-context/#tracestate-header
-    /// See also https://github.com/w3c/distributed-tracing for more details about this field.
-    /// </summary>
+    /**
+     * <summary>
+     *  trace_state conveys information about request position in multiple distributed tracing graphs.
+     *  It is a trace_state in w3c-trace-context format: https://www.w3.org/TR/trace-context/#tracestate-header
+     *  See also https://github.com/w3c/distributed-tracing for more details about this field.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string TraceState {
@@ -1043,10 +1079,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "parent_span_id" field.</summary>
     public const int ParentSpanIdFieldNumber = 4;
     private pb::ByteString parentSpanId_ = pb::ByteString.Empty;
-    /// <summary>
-    /// The `span_id` of this span's parent span. If this is a root span, then this
-    /// field must be empty. The ID is an 8-byte array.
-    /// </summary>
+    /**
+     * <summary>
+     *  The `span_id` of this span's parent span. If this is a root span, then this
+     *  field must be empty. The ID is an 8-byte array.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pb::ByteString ParentSpanId {
@@ -1059,29 +1097,31 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "flags" field.</summary>
     public const int FlagsFieldNumber = 16;
     private uint flags_;
-    /// <summary>
-    /// Flags, a bit field.
-    ///
-    /// Bits 0-7 (8 least significant bits) are the trace flags as defined in W3C Trace
-    /// Context specification. To read the 8-bit W3C trace flag, use
-    /// `flags &amp; SPAN_FLAGS_TRACE_FLAGS_MASK`.
-    ///
-    /// See https://www.w3.org/TR/trace-context-2/#trace-flags for the flag definitions.
-    ///
-    /// Bits 8 and 9 represent the 3 states of whether a span's parent
-    /// is remote. The states are (unknown, is not remote, is remote).
-    /// To read whether the value is known, use `(flags &amp; SPAN_FLAGS_CONTEXT_HAS_IS_REMOTE_MASK) != 0`.
-    /// To read whether the span is remote, use `(flags &amp; SPAN_FLAGS_CONTEXT_IS_REMOTE_MASK) != 0`.
-    ///
-    /// When creating span messages, if the message is logically forwarded from another source
-    /// with an equivalent flags fields (i.e., usually another OTLP span message), the field SHOULD
-    /// be copied as-is. If creating from a source that does not have an equivalent flags field
-    /// (such as a runtime representation of an OpenTelemetry span), the high 22 bits MUST
-    /// be set to zero.
-    /// Readers MUST NOT assume that bits 10-31 (22 most significant bits) will be zero.
-    ///
-    /// [Optional].
-    /// </summary>
+    /**
+     * <summary>
+     *  Flags, a bit field.
+     * 
+     *  Bits 0-7 (8 least significant bits) are the trace flags as defined in W3C Trace
+     *  Context specification. To read the 8-bit W3C trace flag, use
+     *  `flags &amp; SPAN_FLAGS_TRACE_FLAGS_MASK`.
+     * 
+     *  See https://www.w3.org/TR/trace-context-2/#trace-flags for the flag definitions.
+     * 
+     *  Bits 8 and 9 represent the 3 states of whether a span's parent
+     *  is remote. The states are (unknown, is not remote, is remote).
+     *  To read whether the value is known, use `(flags &amp; SPAN_FLAGS_CONTEXT_HAS_IS_REMOTE_MASK) != 0`.
+     *  To read whether the span is remote, use `(flags &amp; SPAN_FLAGS_CONTEXT_IS_REMOTE_MASK) != 0`.
+     * 
+     *  When creating span messages, if the message is logically forwarded from another source
+     *  with an equivalent flags fields (i.e., usually another OTLP span message), the field SHOULD
+     *  be copied as-is. If creating from a source that does not have an equivalent flags field
+     *  (such as a runtime representation of an OpenTelemetry span), the high 22 bits MUST
+     *  be set to zero.
+     *  Readers MUST NOT assume that bits 10-31 (22 most significant bits) will be zero.
+     * 
+     *  [Optional].
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint Flags {
@@ -1094,19 +1134,21 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 5;
     private string name_ = "";
-    /// <summary>
-    /// A description of the span's operation.
-    ///
-    /// For example, the name can be a qualified method name or a file name
-    /// and a line number where the operation is called. A best practice is to use
-    /// the same display name at the same call point in an application.
-    /// This makes it easier to correlate spans in different traces.
-    ///
-    /// This field is semantically required to be set to non-empty string.
-    /// Empty value is equivalent to an unknown span name.
-    ///
-    /// This field is required.
-    /// </summary>
+    /**
+     * <summary>
+     *  A description of the span's operation.
+     * 
+     *  For example, the name can be a qualified method name or a file name
+     *  and a line number where the operation is called. A best practice is to use
+     *  the same display name at the same call point in an application.
+     *  This makes it easier to correlate spans in different traces.
+     * 
+     *  This field is semantically required to be set to non-empty string.
+     *  Empty value is equivalent to an unknown span name.
+     * 
+     *  This field is required.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1119,11 +1161,13 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "kind" field.</summary>
     public const int KindFieldNumber = 6;
     private global::Opentelemetry.Proto.Trace.V1.Span.Types.SpanKind kind_ = global::Opentelemetry.Proto.Trace.V1.Span.Types.SpanKind.Unspecified;
-    /// <summary>
-    /// Distinguishes between spans generated in a particular context. For example,
-    /// two spans with the same name may be distinguished using `CLIENT` (caller)
-    /// and `SERVER` (callee) to identify queueing latency associated with the span.
-    /// </summary>
+    /**
+     * <summary>
+     *  Distinguishes between spans generated in a particular context. For example,
+     *  two spans with the same name may be distinguished using `CLIENT` (caller)
+     *  and `SERVER` (callee) to identify queueing latency associated with the span.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Opentelemetry.Proto.Trace.V1.Span.Types.SpanKind Kind {
@@ -1136,14 +1180,16 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "start_time_unix_nano" field.</summary>
     public const int StartTimeUnixNanoFieldNumber = 7;
     private ulong startTimeUnixNano_;
-    /// <summary>
-    /// The start time of the span. On the client side, this is the time
-    /// kept by the local machine where the span execution starts. On the server side, this
-    /// is the time when the server's application handler starts running.
-    /// Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
-    ///
-    /// This field is semantically required and it is expected that end_time >= start_time.
-    /// </summary>
+    /**
+     * <summary>
+     *  The start time of the span. On the client side, this is the time
+     *  kept by the local machine where the span execution starts. On the server side, this
+     *  is the time when the server's application handler starts running.
+     *  Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
+     * 
+     *  This field is semantically required and it is expected that end_time >= start_time.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public ulong StartTimeUnixNano {
@@ -1156,14 +1202,16 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "end_time_unix_nano" field.</summary>
     public const int EndTimeUnixNanoFieldNumber = 8;
     private ulong endTimeUnixNano_;
-    /// <summary>
-    /// The end time of the span. On the client side, this is the time
-    /// kept by the local machine where the span execution ends. On the server side, this
-    /// is the time when the server application handler stops running.
-    /// Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
-    ///
-    /// This field is semantically required and it is expected that end_time >= start_time.
-    /// </summary>
+    /**
+     * <summary>
+     *  The end time of the span. On the client side, this is the time
+     *  kept by the local machine where the span execution ends. On the server side, this
+     *  is the time when the server application handler stops running.
+     *  Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
+     * 
+     *  This field is semantically required and it is expected that end_time >= start_time.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public ulong EndTimeUnixNano {
@@ -1178,19 +1226,21 @@ namespace Opentelemetry.Proto.Trace.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.KeyValue> _repeated_attributes_codec
         = pb::FieldCodec.ForMessage(74, global::Opentelemetry.Proto.Common.V1.KeyValue.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> attributes_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue>();
-    /// <summary>
-    /// A collection of key/value pairs. Note, global attributes
-    /// like server name can be set using the resource API. Examples of attributes:
-    ///
-    ///     "/http/user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/71.0.3578.98 Safari/537.36"
-    ///     "/http/server_latency": 300
-    ///     "example.com/myattribute": true
-    ///     "example.com/score": 10.239
-    ///
-    /// Attribute keys MUST be unique (it is not allowed to have more than one
-    /// attribute with the same key).
-    /// The behavior of software that receives duplicated keys can be unpredictable.
-    /// </summary>
+    /**
+     * <summary>
+     *  A collection of key/value pairs. Note, global attributes
+     *  like server name can be set using the resource API. Examples of attributes:
+     * 
+     *      "/http/user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/71.0.3578.98 Safari/537.36"
+     *      "/http/server_latency": 300
+     *      "example.com/myattribute": true
+     *      "example.com/score": 10.239
+     * 
+     *  Attribute keys MUST be unique (it is not allowed to have more than one
+     *  attribute with the same key).
+     *  The behavior of software that receives duplicated keys can be unpredictable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> Attributes {
@@ -1200,11 +1250,13 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "dropped_attributes_count" field.</summary>
     public const int DroppedAttributesCountFieldNumber = 10;
     private uint droppedAttributesCount_;
-    /// <summary>
-    /// The number of attributes that were discarded. Attributes
-    /// can be discarded because their keys are too long or because there are too many
-    /// attributes. If this value is 0, then no attributes were dropped.
-    /// </summary>
+    /**
+     * <summary>
+     *  The number of attributes that were discarded. Attributes
+     *  can be discarded because their keys are too long or because there are too many
+     *  attributes. If this value is 0, then no attributes were dropped.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint DroppedAttributesCount {
@@ -1219,9 +1271,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Trace.V1.Span.Types.Event> _repeated_events_codec
         = pb::FieldCodec.ForMessage(90, global::Opentelemetry.Proto.Trace.V1.Span.Types.Event.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span.Types.Event> events_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span.Types.Event>();
-    /// <summary>
-    /// A collection of Event items.
-    /// </summary>
+    /**
+     * <summary>
+     *  A collection of Event items.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span.Types.Event> Events {
@@ -1231,10 +1285,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "dropped_events_count" field.</summary>
     public const int DroppedEventsCountFieldNumber = 12;
     private uint droppedEventsCount_;
-    /// <summary>
-    /// The number of dropped events. If the value is 0, then no
-    /// events were dropped.
-    /// </summary>
+    /**
+     * <summary>
+     *  The number of dropped events. If the value is 0, then no
+     *  events were dropped.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint DroppedEventsCount {
@@ -1249,10 +1305,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Trace.V1.Span.Types.Link> _repeated_links_codec
         = pb::FieldCodec.ForMessage(106, global::Opentelemetry.Proto.Trace.V1.Span.Types.Link.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span.Types.Link> links_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span.Types.Link>();
-    /// <summary>
-    /// A collection of Links, which are references from this span to a span
-    /// in the same or different trace.
-    /// </summary>
+    /**
+     * <summary>
+     *  A collection of Links, which are references from this span to a span
+     *  in the same or different trace.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Trace.V1.Span.Types.Link> Links {
@@ -1262,10 +1320,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "dropped_links_count" field.</summary>
     public const int DroppedLinksCountFieldNumber = 14;
     private uint droppedLinksCount_;
-    /// <summary>
-    /// The number of dropped links after the maximum size was
-    /// enforced. If this value is 0, then no links were dropped.
-    /// </summary>
+    /**
+     * <summary>
+     *  The number of dropped links after the maximum size was
+     *  enforced. If this value is 0, then no links were dropped.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint DroppedLinksCount {
@@ -1278,10 +1338,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "status" field.</summary>
     public const int StatusFieldNumber = 15;
     private global::Opentelemetry.Proto.Trace.V1.Status status_;
-    /// <summary>
-    /// An optional final status for this span. Semantically when Status isn't set, it means
-    /// span's status code is unset, i.e. assume STATUS_CODE_UNSET (code = 0).
-    /// </summary>
+    /**
+     * <summary>
+     *  An optional final status for this span. Semantically when Status isn't set, it means
+     *  span's status code is unset, i.e. assume STATUS_CODE_UNSET (code = 0).
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Opentelemetry.Proto.Trace.V1.Status Status {
@@ -1774,49 +1836,65 @@ namespace Opentelemetry.Proto.Trace.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
-      /// <summary>
-      /// SpanKind is the type of span. Can be used to specify additional relationships between spans
-      /// in addition to a parent/child relationship.
-      /// </summary>
+      /**
+       * <summary>
+       *  SpanKind is the type of span. Can be used to specify additional relationships between spans
+       *  in addition to a parent/child relationship.
+       * </summary>
+       */
       public enum SpanKind {
-        /// <summary>
-        /// Unspecified. Do NOT use as default.
-        /// Implementations MAY assume SpanKind to be INTERNAL when receiving UNSPECIFIED.
-        /// </summary>
+        /**
+         * <summary>
+         *  Unspecified. Do NOT use as default.
+         *  Implementations MAY assume SpanKind to be INTERNAL when receiving UNSPECIFIED.
+         * </summary>
+         */
         [pbr::OriginalName("SPAN_KIND_UNSPECIFIED")] Unspecified = 0,
-        /// <summary>
-        /// Indicates that the span represents an internal operation within an application,
-        /// as opposed to an operation happening at the boundaries. Default value.
-        /// </summary>
+        /**
+         * <summary>
+         *  Indicates that the span represents an internal operation within an application,
+         *  as opposed to an operation happening at the boundaries. Default value.
+         * </summary>
+         */
         [pbr::OriginalName("SPAN_KIND_INTERNAL")] Internal = 1,
-        /// <summary>
-        /// Indicates that the span covers server-side handling of an RPC or other
-        /// remote network request.
-        /// </summary>
+        /**
+         * <summary>
+         *  Indicates that the span covers server-side handling of an RPC or other
+         *  remote network request.
+         * </summary>
+         */
         [pbr::OriginalName("SPAN_KIND_SERVER")] Server = 2,
-        /// <summary>
-        /// Indicates that the span describes a request to some remote service.
-        /// </summary>
+        /**
+         * <summary>
+         *  Indicates that the span describes a request to some remote service.
+         * </summary>
+         */
         [pbr::OriginalName("SPAN_KIND_CLIENT")] Client = 3,
-        /// <summary>
-        /// Indicates that the span describes a producer sending a message to a broker.
-        /// Unlike CLIENT and SERVER, there is often no direct critical path latency relationship
-        /// between producer and consumer spans. A PRODUCER span ends when the message was accepted
-        /// by the broker while the logical processing of the message might span a much longer time.
-        /// </summary>
+        /**
+         * <summary>
+         *  Indicates that the span describes a producer sending a message to a broker.
+         *  Unlike CLIENT and SERVER, there is often no direct critical path latency relationship
+         *  between producer and consumer spans. A PRODUCER span ends when the message was accepted
+         *  by the broker while the logical processing of the message might span a much longer time.
+         * </summary>
+         */
         [pbr::OriginalName("SPAN_KIND_PRODUCER")] Producer = 4,
-        /// <summary>
-        /// Indicates that the span describes consumer receiving a message from a broker.
-        /// Like the PRODUCER kind, there is often no direct critical path latency relationship
-        /// between producer and consumer spans.
-        /// </summary>
+        /**
+         * <summary>
+         *  Indicates that the span describes consumer receiving a message from a broker.
+         *  Like the PRODUCER kind, there is often no direct critical path latency relationship
+         *  between producer and consumer spans.
+         * </summary>
+         */
         [pbr::OriginalName("SPAN_KIND_CONSUMER")] Consumer = 5,
       }
 
-      /// <summary>
-      /// Event is a time-stamped annotation of the span, consisting of user-supplied
-      /// text description and key-value pairs.
-      /// </summary>
+      /**
+       * <summary>
+       *  Event is a time-stamped annotation of the span, consisting of user-supplied
+       *  text description and key-value pairs.
+       * </summary>
+       */
       [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
       public sealed partial class Event : pb::IMessage<Event>
       #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1868,9 +1946,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "time_unix_nano" field.</summary>
         public const int TimeUnixNanoFieldNumber = 1;
         private ulong timeUnixNano_;
-        /// <summary>
-        /// The time the event occurred.
-        /// </summary>
+        /**
+         * <summary>
+         *  The time the event occurred.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public ulong TimeUnixNano {
@@ -1883,10 +1963,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "name" field.</summary>
         public const int NameFieldNumber = 2;
         private string name_ = "";
-        /// <summary>
-        /// The name of the event.
-        /// This field is semantically required to be set to non-empty string.
-        /// </summary>
+        /**
+         * <summary>
+         *  The name of the event.
+         *  This field is semantically required to be set to non-empty string.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public string Name {
@@ -1901,12 +1983,14 @@ namespace Opentelemetry.Proto.Trace.V1 {
         private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.KeyValue> _repeated_attributes_codec
             = pb::FieldCodec.ForMessage(26, global::Opentelemetry.Proto.Common.V1.KeyValue.Parser);
         private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> attributes_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue>();
-        /// <summary>
-        /// A collection of attribute key/value pairs on the event.
-        /// Attribute keys MUST be unique (it is not allowed to have more than one
-        /// attribute with the same key).
-        /// The behavior of software that receives duplicated keys can be unpredictable.
-        /// </summary>
+        /**
+         * <summary>
+         *  A collection of attribute key/value pairs on the event.
+         *  Attribute keys MUST be unique (it is not allowed to have more than one
+         *  attribute with the same key).
+         *  The behavior of software that receives duplicated keys can be unpredictable.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> Attributes {
@@ -1916,10 +2000,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "dropped_attributes_count" field.</summary>
         public const int DroppedAttributesCountFieldNumber = 4;
         private uint droppedAttributesCount_;
-        /// <summary>
-        /// The number of dropped attributes. If the value is 0,
-        /// then no attributes were dropped.
-        /// </summary>
+        /**
+         * <summary>
+         *  The number of dropped attributes. If the value is 0,
+         *  then no attributes were dropped.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public uint DroppedAttributesCount {
@@ -2132,12 +2218,14 @@ namespace Opentelemetry.Proto.Trace.V1 {
 
       }
 
-      /// <summary>
-      /// A pointer from the current span to another span in the same trace or in a
-      /// different trace. For example, this can be used in batching operations,
-      /// where a single batch handler processes multiple requests from different
-      /// traces or when the handler receives a request from a different project.
-      /// </summary>
+      /**
+       * <summary>
+       *  A pointer from the current span to another span in the same trace or in a
+       *  different trace. For example, this can be used in batching operations,
+       *  where a single batch handler processes multiple requests from different
+       *  traces or when the handler receives a request from a different project.
+       * </summary>
+       */
       [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
       public sealed partial class Link : pb::IMessage<Link>
       #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2191,10 +2279,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "trace_id" field.</summary>
         public const int TraceIdFieldNumber = 1;
         private pb::ByteString traceId_ = pb::ByteString.Empty;
-        /// <summary>
-        /// A unique identifier of a trace that this linked span is part of. The ID is a
-        /// 16-byte array.
-        /// </summary>
+        /**
+         * <summary>
+         *  A unique identifier of a trace that this linked span is part of. The ID is a
+         *  16-byte array.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pb::ByteString TraceId {
@@ -2207,9 +2297,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "span_id" field.</summary>
         public const int SpanIdFieldNumber = 2;
         private pb::ByteString spanId_ = pb::ByteString.Empty;
-        /// <summary>
-        /// A unique identifier for the linked span. The ID is an 8-byte array.
-        /// </summary>
+        /**
+         * <summary>
+         *  A unique identifier for the linked span. The ID is an 8-byte array.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pb::ByteString SpanId {
@@ -2222,9 +2314,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "trace_state" field.</summary>
         public const int TraceStateFieldNumber = 3;
         private string traceState_ = "";
-        /// <summary>
-        /// The trace_state associated with the link.
-        /// </summary>
+        /**
+         * <summary>
+         *  The trace_state associated with the link.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public string TraceState {
@@ -2239,12 +2333,14 @@ namespace Opentelemetry.Proto.Trace.V1 {
         private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.KeyValue> _repeated_attributes_codec
             = pb::FieldCodec.ForMessage(34, global::Opentelemetry.Proto.Common.V1.KeyValue.Parser);
         private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> attributes_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue>();
-        /// <summary>
-        /// A collection of attribute key/value pairs on the link.
-        /// Attribute keys MUST be unique (it is not allowed to have more than one
-        /// attribute with the same key).
-        /// The behavior of software that receives duplicated keys can be unpredictable.
-        /// </summary>
+        /**
+         * <summary>
+         *  A collection of attribute key/value pairs on the link.
+         *  Attribute keys MUST be unique (it is not allowed to have more than one
+         *  attribute with the same key).
+         *  The behavior of software that receives duplicated keys can be unpredictable.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> Attributes {
@@ -2254,10 +2350,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "dropped_attributes_count" field.</summary>
         public const int DroppedAttributesCountFieldNumber = 5;
         private uint droppedAttributesCount_;
-        /// <summary>
-        /// The number of dropped attributes. If the value is 0,
-        /// then no attributes were dropped.
-        /// </summary>
+        /**
+         * <summary>
+         *  The number of dropped attributes. If the value is 0,
+         *  then no attributes were dropped.
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public uint DroppedAttributesCount {
@@ -2270,25 +2368,27 @@ namespace Opentelemetry.Proto.Trace.V1 {
         /// <summary>Field number for the "flags" field.</summary>
         public const int FlagsFieldNumber = 6;
         private uint flags_;
-        /// <summary>
-        /// Flags, a bit field.
-        ///
-        /// Bits 0-7 (8 least significant bits) are the trace flags as defined in W3C Trace
-        /// Context specification. To read the 8-bit W3C trace flag, use
-        /// `flags &amp; SPAN_FLAGS_TRACE_FLAGS_MASK`.
-        ///
-        /// See https://www.w3.org/TR/trace-context-2/#trace-flags for the flag definitions.
-        ///
-        /// Bits 8 and 9 represent the 3 states of whether the link is remote.
-        /// The states are (unknown, is not remote, is remote).
-        /// To read whether the value is known, use `(flags &amp; SPAN_FLAGS_CONTEXT_HAS_IS_REMOTE_MASK) != 0`.
-        /// To read whether the link is remote, use `(flags &amp; SPAN_FLAGS_CONTEXT_IS_REMOTE_MASK) != 0`.
-        ///
-        /// Readers MUST NOT assume that bits 10-31 (22 most significant bits) will be zero.
-        /// When creating new spans, bits 10-31 (most-significant 22-bits) MUST be zero.
-        ///
-        /// [Optional].
-        /// </summary>
+        /**
+         * <summary>
+         *  Flags, a bit field.
+         * 
+         *  Bits 0-7 (8 least significant bits) are the trace flags as defined in W3C Trace
+         *  Context specification. To read the 8-bit W3C trace flag, use
+         *  `flags &amp; SPAN_FLAGS_TRACE_FLAGS_MASK`.
+         * 
+         *  See https://www.w3.org/TR/trace-context-2/#trace-flags for the flag definitions.
+         * 
+         *  Bits 8 and 9 represent the 3 states of whether the link is remote.
+         *  The states are (unknown, is not remote, is remote).
+         *  To read whether the value is known, use `(flags &amp; SPAN_FLAGS_CONTEXT_HAS_IS_REMOTE_MASK) != 0`.
+         *  To read whether the link is remote, use `(flags &amp; SPAN_FLAGS_CONTEXT_IS_REMOTE_MASK) != 0`.
+         * 
+         *  Readers MUST NOT assume that bits 10-31 (22 most significant bits) will be zero.
+         *  When creating new spans, bits 10-31 (most-significant 22-bits) MUST be zero.
+         * 
+         *  [Optional].
+         * </summary>
+         */
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public uint Flags {
@@ -2554,10 +2654,12 @@ namespace Opentelemetry.Proto.Trace.V1 {
 
   }
 
-  /// <summary>
-  /// The Status type defines a logical error model that is suitable for different
-  /// programming environments, including REST APIs and RPC APIs.
-  /// </summary>
+  /**
+   * <summary>
+   *  The Status type defines a logical error model that is suitable for different
+   *  programming environments, including REST APIs and RPC APIs.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class Status : pb::IMessage<Status>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -2607,9 +2709,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "message" field.</summary>
     public const int MessageFieldNumber = 2;
     private string message_ = "";
-    /// <summary>
-    /// A developer-facing human readable error message.
-    /// </summary>
+    /**
+     * <summary>
+     *  A developer-facing human readable error message.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Message {
@@ -2622,9 +2726,11 @@ namespace Opentelemetry.Proto.Trace.V1 {
     /// <summary>Field number for the "code" field.</summary>
     public const int CodeFieldNumber = 3;
     private global::Opentelemetry.Proto.Trace.V1.Status.Types.StatusCode code_ = global::Opentelemetry.Proto.Trace.V1.Status.Types.StatusCode.Unset;
-    /// <summary>
-    /// The status code.
-    /// </summary>
+    /**
+     * <summary>
+     *  The status code.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Opentelemetry.Proto.Trace.V1.Status.Types.StatusCode Code {
@@ -2802,23 +2908,31 @@ namespace Opentelemetry.Proto.Trace.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
-      /// <summary>
-      /// For the semantics of status codes see
-      /// https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/trace/api.md#set-status
-      /// </summary>
+      /**
+       * <summary>
+       *  For the semantics of status codes see
+       *  https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/trace/api.md#set-status
+       * </summary>
+       */
       public enum StatusCode {
-        /// <summary>
-        /// The default status.
-        /// </summary>
+        /**
+         * <summary>
+         *  The default status.
+         * </summary>
+         */
         [pbr::OriginalName("STATUS_CODE_UNSET")] Unset = 0,
-        /// <summary>
-        /// The Span has been validated by an Application developer or Operator to
-        /// have completed successfully.
-        /// </summary>
+        /**
+         * <summary>
+         *  The Span has been validated by an Application developer or Operator to
+         *  have completed successfully.
+         * </summary>
+         */
         [pbr::OriginalName("STATUS_CODE_OK")] Ok = 1,
-        /// <summary>
-        /// The Span contains an error.
-        /// </summary>
+        /**
+         * <summary>
+         *  The Span contains an error.
+         * </summary>
+         */
         [pbr::OriginalName("STATUS_CODE_ERROR")] Error = 2,
       }
 

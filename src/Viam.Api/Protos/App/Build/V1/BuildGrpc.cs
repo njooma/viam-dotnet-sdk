@@ -88,6 +88,18 @@ namespace Viam.App.Build.V1 {
     static readonly grpc::Marshaller<global::Viam.App.Build.V1.UnlinkOrgRequest> __Marshaller_viam_app_build_v1_UnlinkOrgRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.UnlinkOrgRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.App.Build.V1.UnlinkOrgResponse> __Marshaller_viam_app_build_v1_UnlinkOrgResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.UnlinkOrgResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Build.V1.StartReloadBuildRequest> __Marshaller_viam_app_build_v1_StartReloadBuildRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.StartReloadBuildRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Build.V1.StartReloadBuildResponse> __Marshaller_viam_app_build_v1_StartReloadBuildResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.StartReloadBuildResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Build.V1.StartSourceUploadBuildRequest> __Marshaller_viam_app_build_v1_StartSourceUploadBuildRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.StartSourceUploadBuildRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Build.V1.StartSourceUploadBuildResponse> __Marshaller_viam_app_build_v1_StartSourceUploadBuildResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.StartSourceUploadBuildResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Build.V1.StartPackageBuildRequest> __Marshaller_viam_app_build_v1_StartPackageBuildRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.StartPackageBuildRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.App.Build.V1.StartPackageBuildResponse> __Marshaller_viam_app_build_v1_StartPackageBuildResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.App.Build.V1.StartPackageBuildResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.App.Build.V1.StartBuildRequest, global::Viam.App.Build.V1.StartBuildResponse> __Method_StartBuild = new grpc::Method<global::Viam.App.Build.V1.StartBuildRequest, global::Viam.App.Build.V1.StartBuildResponse>(
@@ -168,6 +180,30 @@ namespace Viam.App.Build.V1 {
         "UnlinkOrg",
         __Marshaller_viam_app_build_v1_UnlinkOrgRequest,
         __Marshaller_viam_app_build_v1_UnlinkOrgResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Build.V1.StartReloadBuildRequest, global::Viam.App.Build.V1.StartReloadBuildResponse> __Method_StartReloadBuild = new grpc::Method<global::Viam.App.Build.V1.StartReloadBuildRequest, global::Viam.App.Build.V1.StartReloadBuildResponse>(
+        grpc::MethodType.ClientStreaming,
+        __ServiceName,
+        "StartReloadBuild",
+        __Marshaller_viam_app_build_v1_StartReloadBuildRequest,
+        __Marshaller_viam_app_build_v1_StartReloadBuildResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Build.V1.StartSourceUploadBuildRequest, global::Viam.App.Build.V1.StartSourceUploadBuildResponse> __Method_StartSourceUploadBuild = new grpc::Method<global::Viam.App.Build.V1.StartSourceUploadBuildRequest, global::Viam.App.Build.V1.StartSourceUploadBuildResponse>(
+        grpc::MethodType.ClientStreaming,
+        __ServiceName,
+        "StartSourceUploadBuild",
+        __Marshaller_viam_app_build_v1_StartSourceUploadBuildRequest,
+        __Marshaller_viam_app_build_v1_StartSourceUploadBuildResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.App.Build.V1.StartPackageBuildRequest, global::Viam.App.Build.V1.StartPackageBuildResponse> __Method_StartPackageBuild = new grpc::Method<global::Viam.App.Build.V1.StartPackageBuildRequest, global::Viam.App.Build.V1.StartPackageBuildResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "StartPackageBuild",
+        __Marshaller_viam_app_build_v1_StartPackageBuildRequest,
+        __Marshaller_viam_app_build_v1_StartPackageBuildResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -296,6 +332,42 @@ namespace Viam.App.Build.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.App.Build.V1.UnlinkOrgResponse> UnlinkOrg(global::Viam.App.Build.V1.UnlinkOrgRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// upload the local dev environment and build a module for hot reloading
+      /// </summary>
+      /// <param name="requestStream">Used for reading requests from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Build.V1.StartReloadBuildResponse> StartReloadBuild(grpc::IAsyncStreamReader<global::Viam.App.Build.V1.StartReloadBuildRequest> requestStream, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// upload the local dev environment and build a module to publish to the registry
+      /// </summary>
+      /// <param name="requestStream">Used for reading requests from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Build.V1.StartSourceUploadBuildResponse> StartSourceUploadBuild(grpc::IAsyncStreamReader<global::Viam.App.Build.V1.StartSourceUploadBuildRequest> requestStream, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Start a build where the source code is hosted by Viam
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.App.Build.V1.StartPackageBuildResponse> StartPackageBuild(global::Viam.App.Build.V1.StartPackageBuildRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -785,6 +857,98 @@ namespace Viam.App.Build.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_UnlinkOrg, null, options, request);
       }
+      /// <summary>
+      /// upload the local dev environment and build a module for hot reloading
+      /// </summary>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncClientStreamingCall<global::Viam.App.Build.V1.StartReloadBuildRequest, global::Viam.App.Build.V1.StartReloadBuildResponse> StartReloadBuild(grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return StartReloadBuild(new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// upload the local dev environment and build a module for hot reloading
+      /// </summary>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncClientStreamingCall<global::Viam.App.Build.V1.StartReloadBuildRequest, global::Viam.App.Build.V1.StartReloadBuildResponse> StartReloadBuild(grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncClientStreamingCall(__Method_StartReloadBuild, null, options);
+      }
+      /// <summary>
+      /// upload the local dev environment and build a module to publish to the registry
+      /// </summary>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncClientStreamingCall<global::Viam.App.Build.V1.StartSourceUploadBuildRequest, global::Viam.App.Build.V1.StartSourceUploadBuildResponse> StartSourceUploadBuild(grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return StartSourceUploadBuild(new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// upload the local dev environment and build a module to publish to the registry
+      /// </summary>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncClientStreamingCall<global::Viam.App.Build.V1.StartSourceUploadBuildRequest, global::Viam.App.Build.V1.StartSourceUploadBuildResponse> StartSourceUploadBuild(grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncClientStreamingCall(__Method_StartSourceUploadBuild, null, options);
+      }
+      /// <summary>
+      /// Start a build where the source code is hosted by Viam
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Build.V1.StartPackageBuildResponse StartPackageBuild(global::Viam.App.Build.V1.StartPackageBuildRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return StartPackageBuild(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Start a build where the source code is hosted by Viam
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.App.Build.V1.StartPackageBuildResponse StartPackageBuild(global::Viam.App.Build.V1.StartPackageBuildRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_StartPackageBuild, null, options, request);
+      }
+      /// <summary>
+      /// Start a build where the source code is hosted by Viam
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Build.V1.StartPackageBuildResponse> StartPackageBuildAsync(global::Viam.App.Build.V1.StartPackageBuildRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return StartPackageBuildAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Start a build where the source code is hosted by Viam
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.App.Build.V1.StartPackageBuildResponse> StartPackageBuildAsync(global::Viam.App.Build.V1.StartPackageBuildRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_StartPackageBuild, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override BuildServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -808,7 +972,10 @@ namespace Viam.App.Build.V1 {
           .AddMethod(__Method_ListAppLinks, serviceImpl.ListAppLinks)
           .AddMethod(__Method_RemoveAppLink, serviceImpl.RemoveAppLink)
           .AddMethod(__Method_LinkOrg, serviceImpl.LinkOrg)
-          .AddMethod(__Method_UnlinkOrg, serviceImpl.UnlinkOrg).Build();
+          .AddMethod(__Method_UnlinkOrg, serviceImpl.UnlinkOrg)
+          .AddMethod(__Method_StartReloadBuild, serviceImpl.StartReloadBuild)
+          .AddMethod(__Method_StartSourceUploadBuild, serviceImpl.StartSourceUploadBuild)
+          .AddMethod(__Method_StartPackageBuild, serviceImpl.StartPackageBuild).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -828,6 +995,9 @@ namespace Viam.App.Build.V1 {
       serviceBinder.AddMethod(__Method_RemoveAppLink, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Build.V1.RemoveAppLinkRequest, global::Viam.App.Build.V1.RemoveAppLinkResponse>(serviceImpl.RemoveAppLink));
       serviceBinder.AddMethod(__Method_LinkOrg, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Build.V1.LinkOrgRequest, global::Viam.App.Build.V1.LinkOrgResponse>(serviceImpl.LinkOrg));
       serviceBinder.AddMethod(__Method_UnlinkOrg, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Build.V1.UnlinkOrgRequest, global::Viam.App.Build.V1.UnlinkOrgResponse>(serviceImpl.UnlinkOrg));
+      serviceBinder.AddMethod(__Method_StartReloadBuild, serviceImpl == null ? null : new grpc::ClientStreamingServerMethod<global::Viam.App.Build.V1.StartReloadBuildRequest, global::Viam.App.Build.V1.StartReloadBuildResponse>(serviceImpl.StartReloadBuild));
+      serviceBinder.AddMethod(__Method_StartSourceUploadBuild, serviceImpl == null ? null : new grpc::ClientStreamingServerMethod<global::Viam.App.Build.V1.StartSourceUploadBuildRequest, global::Viam.App.Build.V1.StartSourceUploadBuildResponse>(serviceImpl.StartSourceUploadBuild));
+      serviceBinder.AddMethod(__Method_StartPackageBuild, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.App.Build.V1.StartPackageBuildRequest, global::Viam.App.Build.V1.StartPackageBuildResponse>(serviceImpl.StartPackageBuild));
     }
 
   }

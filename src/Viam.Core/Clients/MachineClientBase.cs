@@ -21,6 +21,7 @@ using Viam.Core.Logging;
 using Viam.Core.Resources;
 using Viam.Core.Utils;
 using Viam.Robot.V1;
+using GetStatusRequest = Viam.Robot.V1.GetStatusRequest;
 
 namespace Viam.Core.Clients
 {
@@ -674,10 +675,7 @@ namespace Viam.Core.Clients
                 var metadata = new CloudMetadata(result.PrimaryOrgId,
                     result.LocationId,
                     result.MachineId,
-                    result.MachinePartId,
-#pragma warning disable CS0612 // Type or member is obsolete
-                    result.RobotPartId);
-#pragma warning restore CS0612 // Type or member is obsolete
+                    result.MachinePartId);
 
                 Logger.LogMethodInvocationSuccess(results: metadata);
                 return metadata;

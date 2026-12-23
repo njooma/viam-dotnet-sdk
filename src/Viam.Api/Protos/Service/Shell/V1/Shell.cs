@@ -67,7 +67,7 @@ namespace Viam.Service.Shell.V1 {
             "ZRImCiJDT1BZX0ZJTEVTX1NPVVJDRV9UWVBFX1VOU1BFQ0lGSUVEEAASJgoi",
             "Q09QWV9GSUxFU19TT1VSQ0VfVFlQRV9TSU5HTEVfRklMRRABEisKJ0NPUFlf",
             "RklMRVNfU09VUkNFX1RZUEVfU0lOR0xFX0RJUkVDVE9SWRACEikKJUNPUFlf",
-            "RklMRVNfU09VUkNFX1RZUEVfTVVMVElQTEVfRklMRVMQAzL0AwoMU2hlbGxT",
+            "RklMRVNfU09VUkNFX1RZUEVfTVVMVElQTEVfRklMRVMQAzL9BAoMU2hlbGxT",
             "ZXJ2aWNlElYKBVNoZWxsEiMudmlhbS5zZXJ2aWNlLnNoZWxsLnYxLlNoZWxs",
             "UmVxdWVzdBokLnZpYW0uc2VydmljZS5zaGVsbC52MS5TaGVsbFJlc3BvbnNl",
             "KAEwARJ9ChJDb3B5RmlsZXNUb01hY2hpbmUSMC52aWFtLnNlcnZpY2Uuc2hl",
@@ -78,12 +78,15 @@ namespace Viam.Service.Shell.V1 {
             "aGVsbC52MS5Db3B5RmlsZXNGcm9tTWFjaGluZVJlc3BvbnNlKAEwARKGAQoJ",
             "RG9Db21tYW5kEiAudmlhbS5jb21tb24udjEuRG9Db21tYW5kUmVxdWVzdBoh",
             "LnZpYW0uY29tbW9uLnYxLkRvQ29tbWFuZFJlc3BvbnNlIjSC0+STAi4iLC92",
-            "aWFtL2FwaS92MS9zZXJ2aWNlL3NoZWxsL3tuYW1lfS9kb19jb21tYW5kQsAB",
-            "Chljb20udmlhbS5zZXJ2aWNlLnNoZWxsLnYxQgpTaGVsbFByb3RvUAFaIGdv",
-            "LnZpYW0uY29tL2FwaS9zZXJ2aWNlL3NoZWxsL3YxogIDVlNTqgIVVmlhbS5T",
-            "ZXJ2aWNlLlNoZWxsLlYxygIVVmlhbVxTZXJ2aWNlXFNoZWxsXFYx4gIhVmlh",
-            "bVxTZXJ2aWNlXFNoZWxsXFYxXEdQQk1ldGFkYXRh6gIYVmlhbTo6U2Vydmlj",
-            "ZTo6U2hlbGw6OlYxYgZwcm90bzM="));
+            "aWFtL2FwaS92MS9zZXJ2aWNlL3NoZWxsL3tuYW1lfS9kb19jb21tYW5kEoYB",
+            "CglHZXRTdGF0dXMSIC52aWFtLmNvbW1vbi52MS5HZXRTdGF0dXNSZXF1ZXN0",
+            "GiEudmlhbS5jb21tb24udjEuR2V0U3RhdHVzUmVzcG9uc2UiNILT5JMCLhIs",
+            "L3ZpYW0vYXBpL3YxL3NlcnZpY2Uvc2hlbGwve25hbWV9L2dldF9zdGF0dXNC",
+            "wAEKGWNvbS52aWFtLnNlcnZpY2Uuc2hlbGwudjFCClNoZWxsUHJvdG9QAVog",
+            "Z28udmlhbS5jb20vYXBpL3NlcnZpY2Uvc2hlbGwvdjGiAgNWU1OqAhVWaWFt",
+            "LlNlcnZpY2UuU2hlbGwuVjHKAhVWaWFtXFNlcnZpY2VcU2hlbGxcVjHiAiFW",
+            "aWFtXFNlcnZpY2VcU2hlbGxcVjFcR1BCTWV0YWRhdGHqAhhWaWFtOjpTZXJ2",
+            "aWNlOjpTaGVsbDo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.Service.Shell.V1.CopyFilesSourceType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -103,13 +106,15 @@ namespace Viam.Service.Shell.V1 {
 
   }
   #region Enums
-  /// <summary>
-  /// CopyFilesSourceType indicates what will be copied. It's important
-  /// to disambiguate the single directory case from the multiple files
-  /// case in order to indicate that the user's intent is to copy a directory
-  /// into a single location which may result in a new top-level directory versus
-  /// the cause of multiples files that always go into the existing target destination.
-  /// </summary>
+  /**
+   * <summary>
+   *  CopyFilesSourceType indicates what will be copied. It's important
+   *  to disambiguate the single directory case from the multiple files
+   *  case in order to indicate that the user's intent is to copy a directory
+   *  into a single location which may result in a new top-level directory versus
+   *  the cause of multiples files that always go into the existing target destination.
+   * </summary>
+   */
   public enum CopyFilesSourceType {
     [pbr::OriginalName("COPY_FILES_SOURCE_TYPE_UNSPECIFIED")] Unspecified = 0,
     [pbr::OriginalName("COPY_FILES_SOURCE_TYPE_SINGLE_FILE")] SingleFile = 1,
@@ -194,9 +199,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -676,17 +683,19 @@ namespace Viam.Service.Shell.V1 {
 
   }
 
-  /// <summary>
-  /// FileData contains partial (sometimes complete) information about a File.
-  /// When transmitting FileData with CopyFilesToMachine and CopyFilesFromMachine,
-  /// it MUST initially contain its name, size, and is_dir. Depending on whether
-  /// preservation is in use, the mod_time and mode fields may be initially set
-  /// as well. On all transmissions, data and eof must be set. Because files are
-  /// sent one-by-one, it is currently permitted to exclude the initially set fields.
-  /// If this ever changes, a new scheme should be used for identifying files (like a number)
-  /// in order to reduce data transmission while allowing out-of-order transfers.
-  /// eof must be true and its own message once no more data is to be sent for this file.
-  /// </summary>
+  /**
+   * <summary>
+   *  FileData contains partial (sometimes complete) information about a File.
+   *  When transmitting FileData with CopyFilesToMachine and CopyFilesFromMachine,
+   *  it MUST initially contain its name, size, and is_dir. Depending on whether
+   *  preservation is in use, the mod_time and mode fields may be initially set
+   *  as well. On all transmissions, data and eof must be set. Because files are
+   *  sent one-by-one, it is currently permitted to exclude the initially set fields.
+   *  If this ever changes, a new scheme should be used for identifying files (like a number)
+   *  in order to reduce data transmission while allowing out-of-order transfers.
+   *  eof must be true and its own message once no more data is to be sent for this file.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class FileData : pb::IMessage<FileData>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -803,9 +812,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "mod_time" field.</summary>
     public const int ModTimeFieldNumber = 6;
     private global::Google.Protobuf.WellKnownTypes.Timestamp modTime_;
-    /// <summary>
-    /// Note(erd): maybe support access time in the future if needed
-    /// </summary>
+    /**
+     * <summary>
+     *  Note(erd): maybe support access time in the future if needed
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp ModTime {
@@ -1188,9 +1199,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name is the service name.
-    /// </summary>
+    /**
+     * <summary>
+     *  name is the service name.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1203,9 +1216,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "source_type" field.</summary>
     public const int SourceTypeFieldNumber = 2;
     private global::Viam.Service.Shell.V1.CopyFilesSourceType sourceType_ = global::Viam.Service.Shell.V1.CopyFilesSourceType.Unspecified;
-    /// <summary>
-    /// source_type is the type of files that will be transmitted in this request stream.
-    /// </summary>
+    /**
+     * <summary>
+     *  source_type is the type of files that will be transmitted in this request stream.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Shell.V1.CopyFilesSourceType SourceType {
@@ -1218,10 +1233,12 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "destination" field.</summary>
     public const int DestinationFieldNumber = 3;
     private string destination_ = "";
-    /// <summary>
-    /// destination is where the files should be placed. The receiver can choose to
-    /// reasonably modify this destination based on its implementation semantics.
-    /// </summary>
+    /**
+     * <summary>
+     *  destination is where the files should be placed. The receiver can choose to
+     *  reasonably modify this destination based on its implementation semantics.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Destination {
@@ -1234,10 +1251,12 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "preserve" field.</summary>
     public const int PreserveFieldNumber = 4;
     private bool preserve_;
-    /// <summary>
-    /// preserve indicates the the receiver should use the metadata in the file to reflect
-    /// the same state in its filesystem as applicable.
-    /// </summary>
+    /**
+     * <summary>
+     *  preserve indicates the the receiver should use the metadata in the file to reflect
+     *  the same state in its filesystem as applicable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool Preserve {
@@ -1250,9 +1269,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1563,9 +1584,11 @@ namespace Viam.Service.Shell.V1 {
 
     /// <summary>Field number for the "metadata" field.</summary>
     public const int MetadataFieldNumber = 1;
-    /// <summary>
-    /// metadata is sent first and only once.
-    /// </summary>
+    /**
+     * <summary>
+     *  metadata is sent first and only once.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Shell.V1.CopyFilesToMachineRequestMetadata Metadata {
@@ -1578,10 +1601,12 @@ namespace Viam.Service.Shell.V1 {
 
     /// <summary>Field number for the "file_data" field.</summary>
     public const int FileDataFieldNumber = 2;
-    /// <summary>
-    /// file_data is sent only after metadata. All data MUST be sent
-    /// in order per-file.
-    /// </summary>
+    /**
+     * <summary>
+     *  file_data is sent only after metadata. All data MUST be sent
+     *  in order per-file.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Shell.V1.FileData FileData {
@@ -1857,10 +1882,12 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "ack_last_file" field.</summary>
     public const int AckLastFileFieldNumber = 1;
     private bool ackLastFile_;
-    /// <summary>
-    /// value does not matter here but responses must be sent after every
-    /// file has been received.
-    /// </summary>
+    /**
+     * <summary>
+     *  value does not matter here but responses must be sent after every
+     *  file has been received.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool AckLastFile {
@@ -2063,9 +2090,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// name is the service name.
-    /// </summary>
+    /**
+     * <summary>
+     *  name is the service name.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -2080,9 +2109,11 @@ namespace Viam.Service.Shell.V1 {
     private static readonly pb::FieldCodec<string> _repeated_paths_codec
         = pb::FieldCodec.ForString(18);
     private readonly pbc::RepeatedField<string> paths_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// paths are the paths to copy from and send back over the wire.
-    /// </summary>
+    /**
+     * <summary>
+     *  paths are the paths to copy from and send back over the wire.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> Paths {
@@ -2092,10 +2123,12 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "allow_recursion" field.</summary>
     public const int AllowRecursionFieldNumber = 3;
     private bool allowRecursion_;
-    /// <summary>
-    /// allow_recursion indicates if directories should be recursed into. If
-    /// a directory is encountered and this is false, an error MUST occur.
-    /// </summary>
+    /**
+     * <summary>
+     *  allow_recursion indicates if directories should be recursed into. If
+     *  a directory is encountered and this is false, an error MUST occur.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool AllowRecursion {
@@ -2108,10 +2141,12 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "preserve" field.</summary>
     public const int PreserveFieldNumber = 4;
     private bool preserve_;
-    /// <summary>
-    /// preserve indicates the the receiver should provide the metadata in the file
-    /// to reflect the same state in the sender's filesystem as applicable.
-    /// </summary>
+    /**
+     * <summary>
+     *  preserve indicates the the receiver should provide the metadata in the file
+     *  to reflect the same state in the sender's filesystem as applicable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool Preserve {
@@ -2124,9 +2159,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -2427,9 +2464,11 @@ namespace Viam.Service.Shell.V1 {
 
     /// <summary>Field number for the "metadata" field.</summary>
     public const int MetadataFieldNumber = 1;
-    /// <summary>
-    /// metadata is sent first and only once.
-    /// </summary>
+    /**
+     * <summary>
+     *  metadata is sent first and only once.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Shell.V1.CopyFilesFromMachineRequestMetadata Metadata {
@@ -2442,10 +2481,12 @@ namespace Viam.Service.Shell.V1 {
 
     /// <summary>Field number for the "ack_last_file" field.</summary>
     public const int AckLastFileFieldNumber = 2;
-    /// <summary>
-    /// ack_last_file is sent only after metadata and after each file has been received.
-    /// The value does not matter.
-    /// </summary>
+    /**
+     * <summary>
+     *  ack_last_file is sent only after metadata and after each file has been received.
+     *  The value does not matter.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool AckLastFile {
@@ -2722,9 +2763,11 @@ namespace Viam.Service.Shell.V1 {
     /// <summary>Field number for the "source_type" field.</summary>
     public const int SourceTypeFieldNumber = 1;
     private global::Viam.Service.Shell.V1.CopyFilesSourceType sourceType_ = global::Viam.Service.Shell.V1.CopyFilesSourceType.Unspecified;
-    /// <summary>
-    /// source_type is the type of files that will be transmitted in this response stream.
-    /// </summary>
+    /**
+     * <summary>
+     *  source_type is the type of files that will be transmitted in this response stream.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Shell.V1.CopyFilesSourceType SourceType {
@@ -2930,9 +2973,11 @@ namespace Viam.Service.Shell.V1 {
 
     /// <summary>Field number for the "metadata" field.</summary>
     public const int MetadataFieldNumber = 1;
-    /// <summary>
-    /// metadata is sent first and only once.
-    /// </summary>
+    /**
+     * <summary>
+     *  metadata is sent first and only once.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Shell.V1.CopyFilesFromMachineResponseMetadata Metadata {
@@ -2945,10 +2990,12 @@ namespace Viam.Service.Shell.V1 {
 
     /// <summary>Field number for the "file_data" field.</summary>
     public const int FileDataFieldNumber = 2;
-    /// <summary>
-    /// file_data is sent only after metadata. All data MUST be sent
-    /// in order per-file.
-    /// </summary>
+    /**
+     * <summary>
+     *  file_data is sent only after metadata. All data MUST be sent
+     *  in order per-file.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Service.Shell.V1.FileData FileData {

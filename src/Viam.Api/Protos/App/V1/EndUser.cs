@@ -25,54 +25,55 @@ namespace Viam.App.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "ChVhcHAvdjEvZW5kX3VzZXIucHJvdG8SC3ZpYW0uYXBwLnYxIhgKFklzTGVn",
-            "YWxBY2NlcHRlZFJlcXVlc3QiQAoXSXNMZWdhbEFjY2VwdGVkUmVzcG9uc2US",
-            "JQoOYWNjZXB0ZWRfbGVnYWwYASABKAhSDWFjY2VwdGVkTGVnYWwiFAoSQWNj",
-            "ZXB0TGVnYWxSZXF1ZXN0IhUKE0FjY2VwdExlZ2FsUmVzcG9uc2UiywEKHlJl",
-            "Z2lzdGVyQXV0aEFwcGxpY2F0aW9uUmVxdWVzdBIpChBhcHBsaWNhdGlvbl9u",
-            "YW1lGAEgASgJUg9hcHBsaWNhdGlvbk5hbWUSFQoGb3JnX2lkGAIgASgJUgVv",
-            "cmdJZBIfCgtvcmlnaW5fdXJpcxgDIAMoCVIKb3JpZ2luVXJpcxIjCg1yZWRp",
-            "cmVjdF91cmlzGAQgAygJUgxyZWRpcmVjdFVyaXMSHQoKbG9nb3V0X3VyaRgF",
-            "IAEoCVIJbG9nb3V0VXJpOgIYASKcAQofUmVnaXN0ZXJBdXRoQXBwbGljYXRp",
-            "b25SZXNwb25zZRIlCg5hcHBsaWNhdGlvbl9pZBgBIAEoCVINYXBwbGljYXRp",
-            "b25JZBIpChBhcHBsaWNhdGlvbl9uYW1lGAIgASgJUg9hcHBsaWNhdGlvbk5h",
-            "bWUSIwoNY2xpZW50X3NlY3JldBgDIAEoCVIMY2xpZW50U2VjcmV0OgIYASLw",
-            "AQocVXBkYXRlQXV0aEFwcGxpY2F0aW9uUmVxdWVzdBIVCgZvcmdfaWQYASAB",
-            "KAlSBW9yZ0lkEiUKDmFwcGxpY2F0aW9uX2lkGAIgASgJUg1hcHBsaWNhdGlv",
-            "bklkEikKEGFwcGxpY2F0aW9uX25hbWUYAyABKAlSD2FwcGxpY2F0aW9uTmFt",
-            "ZRIfCgtvcmlnaW5fdXJpcxgEIAMoCVIKb3JpZ2luVXJpcxIjCg1yZWRpcmVj",
-            "dF91cmlzGAUgAygJUgxyZWRpcmVjdFVyaXMSHQoKbG9nb3V0X3VyaRgGIAEo",
-            "CVIJbG9nb3V0VXJpOgIYASJ1Ch1VcGRhdGVBdXRoQXBwbGljYXRpb25SZXNw",
-            "b25zZRIlCg5hcHBsaWNhdGlvbl9pZBgBIAEoCVINYXBwbGljYXRpb25JZBIp",
-            "ChBhcHBsaWNhdGlvbl9uYW1lGAIgASgJUg9hcHBsaWNhdGlvbk5hbWU6AhgB",
-            "Il0KGUdldEF1dGhBcHBsaWNhdGlvblJlcXVlc3QSFQoGb3JnX2lkGAEgASgJ",
-            "UgVvcmdJZBIlCg5hcHBsaWNhdGlvbl9pZBgCIAEoCVINYXBwbGljYXRpb25J",
-            "ZDoCGAEi/AEKGkdldEF1dGhBcHBsaWNhdGlvblJlc3BvbnNlEiUKDmFwcGxp",
-            "Y2F0aW9uX2lkGAEgASgJUg1hcHBsaWNhdGlvbklkEikKEGFwcGxpY2F0aW9u",
-            "X25hbWUYAiABKAlSD2FwcGxpY2F0aW9uTmFtZRIjCg1jbGllbnRfc2VjcmV0",
-            "GAMgASgJUgxjbGllbnRTZWNyZXQSHwoLb3JpZ2luX3VyaXMYBCADKAlSCm9y",
-            "aWdpblVyaXMSIwoNcmVkaXJlY3RfdXJpcxgFIAMoCVIMcmVkaXJlY3RVcmlz",
-            "Eh0KCmxvZ291dF91cmkYBiABKAlSCWxvZ291dFVyaToCGAEynAQKDkVuZFVz",
-            "ZXJTZXJ2aWNlElwKD0lzTGVnYWxBY2NlcHRlZBIjLnZpYW0uYXBwLnYxLklz",
-            "TGVnYWxBY2NlcHRlZFJlcXVlc3QaJC52aWFtLmFwcC52MS5Jc0xlZ2FsQWNj",
-            "ZXB0ZWRSZXNwb25zZRJQCgtBY2NlcHRMZWdhbBIfLnZpYW0uYXBwLnYxLkFj",
-            "Y2VwdExlZ2FsUmVxdWVzdBogLnZpYW0uYXBwLnYxLkFjY2VwdExlZ2FsUmVz",
-            "cG9uc2USeQoXUmVnaXN0ZXJBdXRoQXBwbGljYXRpb24SKy52aWFtLmFwcC52",
-            "MS5SZWdpc3RlckF1dGhBcHBsaWNhdGlvblJlcXVlc3QaLC52aWFtLmFwcC52",
-            "MS5SZWdpc3RlckF1dGhBcHBsaWNhdGlvblJlc3BvbnNlIgOIAgEScwoVVXBk",
-            "YXRlQXV0aEFwcGxpY2F0aW9uEikudmlhbS5hcHAudjEuVXBkYXRlQXV0aEFw",
-            "cGxpY2F0aW9uUmVxdWVzdBoqLnZpYW0uYXBwLnYxLlVwZGF0ZUF1dGhBcHBs",
-            "aWNhdGlvblJlc3BvbnNlIgOIAgESagoSR2V0QXV0aEFwcGxpY2F0aW9uEiYu",
-            "dmlhbS5hcHAudjEuR2V0QXV0aEFwcGxpY2F0aW9uUmVxdWVzdBonLnZpYW0u",
-            "YXBwLnYxLkdldEF1dGhBcHBsaWNhdGlvblJlc3BvbnNlIgOIAgFChQEKD2Nv",
-            "bS52aWFtLmFwcC52MUIMRW5kVXNlclByb3RvUAFaFmdvLnZpYW0uY29tL2Fw",
-            "aS9hcHAvdjGiAgNWQViqAgtWaWFtLkFwcC5WMcoCC1ZpYW1cQXBwXFYx4gIX",
-            "VmlhbVxBcHBcVjFcR1BCTWV0YWRhdGHqAg1WaWFtOjpBcHA6OlYxYgZwcm90",
-            "bzM="));
+            "YWxBY2NlcHRlZFJlcXVlc3QicAoXSXNMZWdhbEFjY2VwdGVkUmVzcG9uc2US",
+            "JQoOYWNjZXB0ZWRfbGVnYWwYASABKAhSDWFjY2VwdGVkTGVnYWwSLgoTZXZl",
+            "cl9hY2NlcHRlZF9sZWdhbBgCIAEoCFIRZXZlckFjY2VwdGVkTGVnYWwiFAoS",
+            "QWNjZXB0TGVnYWxSZXF1ZXN0IhUKE0FjY2VwdExlZ2FsUmVzcG9uc2UiywEK",
+            "HlJlZ2lzdGVyQXV0aEFwcGxpY2F0aW9uUmVxdWVzdBIpChBhcHBsaWNhdGlv",
+            "bl9uYW1lGAEgASgJUg9hcHBsaWNhdGlvbk5hbWUSFQoGb3JnX2lkGAIgASgJ",
+            "UgVvcmdJZBIfCgtvcmlnaW5fdXJpcxgDIAMoCVIKb3JpZ2luVXJpcxIjCg1y",
+            "ZWRpcmVjdF91cmlzGAQgAygJUgxyZWRpcmVjdFVyaXMSHQoKbG9nb3V0X3Vy",
+            "aRgFIAEoCVIJbG9nb3V0VXJpOgIYASKcAQofUmVnaXN0ZXJBdXRoQXBwbGlj",
+            "YXRpb25SZXNwb25zZRIlCg5hcHBsaWNhdGlvbl9pZBgBIAEoCVINYXBwbGlj",
+            "YXRpb25JZBIpChBhcHBsaWNhdGlvbl9uYW1lGAIgASgJUg9hcHBsaWNhdGlv",
+            "bk5hbWUSIwoNY2xpZW50X3NlY3JldBgDIAEoCVIMY2xpZW50U2VjcmV0OgIY",
+            "ASLwAQocVXBkYXRlQXV0aEFwcGxpY2F0aW9uUmVxdWVzdBIVCgZvcmdfaWQY",
+            "ASABKAlSBW9yZ0lkEiUKDmFwcGxpY2F0aW9uX2lkGAIgASgJUg1hcHBsaWNh",
+            "dGlvbklkEikKEGFwcGxpY2F0aW9uX25hbWUYAyABKAlSD2FwcGxpY2F0aW9u",
+            "TmFtZRIfCgtvcmlnaW5fdXJpcxgEIAMoCVIKb3JpZ2luVXJpcxIjCg1yZWRp",
+            "cmVjdF91cmlzGAUgAygJUgxyZWRpcmVjdFVyaXMSHQoKbG9nb3V0X3VyaRgG",
+            "IAEoCVIJbG9nb3V0VXJpOgIYASJ1Ch1VcGRhdGVBdXRoQXBwbGljYXRpb25S",
+            "ZXNwb25zZRIlCg5hcHBsaWNhdGlvbl9pZBgBIAEoCVINYXBwbGljYXRpb25J",
+            "ZBIpChBhcHBsaWNhdGlvbl9uYW1lGAIgASgJUg9hcHBsaWNhdGlvbk5hbWU6",
+            "AhgBIl0KGUdldEF1dGhBcHBsaWNhdGlvblJlcXVlc3QSFQoGb3JnX2lkGAEg",
+            "ASgJUgVvcmdJZBIlCg5hcHBsaWNhdGlvbl9pZBgCIAEoCVINYXBwbGljYXRp",
+            "b25JZDoCGAEi/AEKGkdldEF1dGhBcHBsaWNhdGlvblJlc3BvbnNlEiUKDmFw",
+            "cGxpY2F0aW9uX2lkGAEgASgJUg1hcHBsaWNhdGlvbklkEikKEGFwcGxpY2F0",
+            "aW9uX25hbWUYAiABKAlSD2FwcGxpY2F0aW9uTmFtZRIjCg1jbGllbnRfc2Vj",
+            "cmV0GAMgASgJUgxjbGllbnRTZWNyZXQSHwoLb3JpZ2luX3VyaXMYBCADKAlS",
+            "Cm9yaWdpblVyaXMSIwoNcmVkaXJlY3RfdXJpcxgFIAMoCVIMcmVkaXJlY3RV",
+            "cmlzEh0KCmxvZ291dF91cmkYBiABKAlSCWxvZ291dFVyaToCGAEynAQKDkVu",
+            "ZFVzZXJTZXJ2aWNlElwKD0lzTGVnYWxBY2NlcHRlZBIjLnZpYW0uYXBwLnYx",
+            "LklzTGVnYWxBY2NlcHRlZFJlcXVlc3QaJC52aWFtLmFwcC52MS5Jc0xlZ2Fs",
+            "QWNjZXB0ZWRSZXNwb25zZRJQCgtBY2NlcHRMZWdhbBIfLnZpYW0uYXBwLnYx",
+            "LkFjY2VwdExlZ2FsUmVxdWVzdBogLnZpYW0uYXBwLnYxLkFjY2VwdExlZ2Fs",
+            "UmVzcG9uc2USeQoXUmVnaXN0ZXJBdXRoQXBwbGljYXRpb24SKy52aWFtLmFw",
+            "cC52MS5SZWdpc3RlckF1dGhBcHBsaWNhdGlvblJlcXVlc3QaLC52aWFtLmFw",
+            "cC52MS5SZWdpc3RlckF1dGhBcHBsaWNhdGlvblJlc3BvbnNlIgOIAgEScwoV",
+            "VXBkYXRlQXV0aEFwcGxpY2F0aW9uEikudmlhbS5hcHAudjEuVXBkYXRlQXV0",
+            "aEFwcGxpY2F0aW9uUmVxdWVzdBoqLnZpYW0uYXBwLnYxLlVwZGF0ZUF1dGhB",
+            "cHBsaWNhdGlvblJlc3BvbnNlIgOIAgESagoSR2V0QXV0aEFwcGxpY2F0aW9u",
+            "EiYudmlhbS5hcHAudjEuR2V0QXV0aEFwcGxpY2F0aW9uUmVxdWVzdBonLnZp",
+            "YW0uYXBwLnYxLkdldEF1dGhBcHBsaWNhdGlvblJlc3BvbnNlIgOIAgFChQEK",
+            "D2NvbS52aWFtLmFwcC52MUIMRW5kVXNlclByb3RvUAFaFmdvLnZpYW0uY29t",
+            "L2FwaS9hcHAvdjGiAgNWQViqAgtWaWFtLkFwcC5WMcoCC1ZpYW1cQXBwXFYx",
+            "4gIXVmlhbVxBcHBcVjFcR1BCTWV0YWRhdGHqAg1WaWFtOjpBcHA6OlYxYgZw",
+            "cm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.V1.IsLegalAcceptedRequest), global::Viam.App.V1.IsLegalAcceptedRequest.Parser, null, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.V1.IsLegalAcceptedResponse), global::Viam.App.V1.IsLegalAcceptedResponse.Parser, new[]{ "AcceptedLegal" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.V1.IsLegalAcceptedResponse), global::Viam.App.V1.IsLegalAcceptedResponse.Parser, new[]{ "AcceptedLegal", "EverAcceptedLegal" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.V1.AcceptLegalRequest), global::Viam.App.V1.AcceptLegalRequest.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.V1.AcceptLegalResponse), global::Viam.App.V1.AcceptLegalResponse.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.V1.RegisterAuthApplicationRequest), global::Viam.App.V1.RegisterAuthApplicationRequest.Parser, new[]{ "ApplicationName", "OrgId", "OriginUris", "RedirectUris", "LogoutUri" }, null, null, null, null),
@@ -284,6 +285,7 @@ namespace Viam.App.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public IsLegalAcceptedResponse(IsLegalAcceptedResponse other) : this() {
       acceptedLegal_ = other.acceptedLegal_;
+      everAcceptedLegal_ = other.everAcceptedLegal_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -296,15 +298,34 @@ namespace Viam.App.V1 {
     /// <summary>Field number for the "accepted_legal" field.</summary>
     public const int AcceptedLegalFieldNumber = 1;
     private bool acceptedLegal_;
-    /// <summary>
-    /// If false, the user should not be able to use the application.
-    /// </summary>
+    /**
+     * <summary>
+     *  If false, the user should not be able to use the application.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool AcceptedLegal {
       get { return acceptedLegal_; }
       set {
         acceptedLegal_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "ever_accepted_legal" field.</summary>
+    public const int EverAcceptedLegalFieldNumber = 2;
+    private bool everAcceptedLegal_;
+    /**
+     * <summary>
+     *  Whether the user has ever accepted any version of the legal terms.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool EverAcceptedLegal {
+      get { return everAcceptedLegal_; }
+      set {
+        everAcceptedLegal_ = value;
       }
     }
 
@@ -324,6 +345,7 @@ namespace Viam.App.V1 {
         return true;
       }
       if (AcceptedLegal != other.AcceptedLegal) return false;
+      if (EverAcceptedLegal != other.EverAcceptedLegal) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -332,6 +354,7 @@ namespace Viam.App.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (AcceptedLegal != false) hash ^= AcceptedLegal.GetHashCode();
+      if (EverAcceptedLegal != false) hash ^= EverAcceptedLegal.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -354,6 +377,10 @@ namespace Viam.App.V1 {
         output.WriteRawTag(8);
         output.WriteBool(AcceptedLegal);
       }
+      if (EverAcceptedLegal != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(EverAcceptedLegal);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -368,6 +395,10 @@ namespace Viam.App.V1 {
         output.WriteRawTag(8);
         output.WriteBool(AcceptedLegal);
       }
+      if (EverAcceptedLegal != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(EverAcceptedLegal);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -379,6 +410,9 @@ namespace Viam.App.V1 {
     public int CalculateSize() {
       int size = 0;
       if (AcceptedLegal != false) {
+        size += 1 + 1;
+      }
+      if (EverAcceptedLegal != false) {
         size += 1 + 1;
       }
       if (_unknownFields != null) {
@@ -395,6 +429,9 @@ namespace Viam.App.V1 {
       }
       if (other.AcceptedLegal != false) {
         AcceptedLegal = other.AcceptedLegal;
+      }
+      if (other.EverAcceptedLegal != false) {
+        EverAcceptedLegal = other.EverAcceptedLegal;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -419,6 +456,10 @@ namespace Viam.App.V1 {
             AcceptedLegal = input.ReadBool();
             break;
           }
+          case 16: {
+            EverAcceptedLegal = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -440,6 +481,10 @@ namespace Viam.App.V1 {
             break;
           case 8: {
             AcceptedLegal = input.ReadBool();
+            break;
+          }
+          case 16: {
+            EverAcceptedLegal = input.ReadBool();
             break;
           }
         }

@@ -25,87 +25,140 @@ namespace Viam.App.Build.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "ChhhcHAvYnVpbGQvdjEvYnVpbGQucHJvdG8SEXZpYW0uYXBwLmJ1aWxkLnYx",
-            "Gh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvIvgBChFTdGFydEJ1",
-            "aWxkUmVxdWVzdBISCgRyZXBvGAEgASgJUgRyZXBvEhUKA3JlZhgCIAEoCUgA",
-            "UgNyZWaIAQESHAoJcGxhdGZvcm1zGAMgAygJUglwbGF0Zm9ybXMSGwoJbW9k",
-            "dWxlX2lkGAQgASgJUghtb2R1bGVJZBIlCg5tb2R1bGVfdmVyc2lvbhgFIAEo",
-            "CVINbW9kdWxlVmVyc2lvbhIZCgV0b2tlbhgGIAEoCUgBUgV0b2tlbogBARId",
-            "Cgd3b3JrZGlyGAcgASgJSAJSB3dvcmtkaXKIAQFCBgoEX3JlZkIICgZfdG9r",
-            "ZW5CCgoIX3dvcmtkaXIiLwoSU3RhcnRCdWlsZFJlc3BvbnNlEhkKCGJ1aWxk",
-            "X2lkGAEgASgJUgdidWlsZElkIkcKDkdldExvZ3NSZXF1ZXN0EhkKCGJ1aWxk",
-            "X2lkGAEgASgJUgdidWlsZElkEhoKCHBsYXRmb3JtGAIgASgJUghwbGF0Zm9y",
-            "bSJECg9HZXRMb2dzUmVzcG9uc2USHQoKYnVpbGRfc3RlcBgBIAEoCVIJYnVp",
-            "bGRTdGVwEhIKBGRhdGEYAiABKAlSBGRhdGEilAIKB0pvYkluZm8SGQoIYnVp",
-            "bGRfaWQYASABKAlSB2J1aWxkSWQSGgoIcGxhdGZvcm0YAiABKAlSCHBsYXRm",
-            "b3JtEhgKB3ZlcnNpb24YAyABKAlSB3ZlcnNpb24SNAoGc3RhdHVzGAQgASgO",
-            "MhwudmlhbS5hcHAuYnVpbGQudjEuSm9iU3RhdHVzUgZzdGF0dXMSOQoKc3Rh",
-            "cnRfdGltZRgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBSCXN0",
-            "YXJ0VGltZRI6CghlbmRfdGltZRgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5U",
-            "aW1lc3RhbXBIAFIHZW5kVGltZYgBAUILCglfZW5kX3RpbWUinAEKD0xpc3RK",
-            "b2JzUmVxdWVzdBIbCgltb2R1bGVfaWQYASABKAlSCG1vZHVsZUlkEisKD21h",
-            "eF9qb2JzX2xlbmd0aBgCIAEoBUgAUg1tYXhKb2JzTGVuZ3RoiAEBEh4KCGJ1",
-            "aWxkX2lkGAMgASgJSAFSB2J1aWxkSWSIAQFCEgoQX21heF9qb2JzX2xlbmd0",
-            "aEILCglfYnVpbGRfaWQiQgoQTGlzdEpvYnNSZXNwb25zZRIuCgRqb2JzGAEg",
-            "AygLMhoudmlhbS5hcHAuYnVpbGQudjEuSm9iSW5mb1IEam9icyLPAQoIUmVw",
-            "b0xpbmsSKQoRb2F1dGhfYXBwX2xpbmtfaWQYASABKAlSDm9hdXRoQXBwTGlu",
-            "a0lkEhUKBm9yZ19pZBgCIAEoCVIFb3JnSWQSIQoJbmFtZXNwYWNlGAMgASgJ",
-            "SABSCW5hbWVzcGFjZYgBARIfCgttb2R1bGVfbmFtZRgEIAEoCVIKbW9kdWxl",
-            "TmFtZRISCgRyZXBvGAUgASgJUgRyZXBvEhsKCXZpYW1fdXNlchgGIAEoCVII",
-            "dmlhbVVzZXJCDAoKX25hbWVzcGFjZSJCCg9MaW5rUmVwb1JlcXVlc3QSLwoE",
-            "bGluaxgBIAEoCzIbLnZpYW0uYXBwLmJ1aWxkLnYxLlJlcG9MaW5rUgRsaW5r",
-            "IjQKEExpbmtSZXBvUmVzcG9uc2USIAoMcmVwb19saW5rX2lkGAEgASgJUgpy",
-            "ZXBvTGlua0lkIjUKEVVubGlua1JlcG9SZXF1ZXN0EiAKDHJlcG9fbGlua19p",
-            "ZBgBIAEoCVIKcmVwb0xpbmtJZCIUChJVbmxpbmtSZXBvUmVzcG9uc2UiFgoU",
-            "TGlzdFJlcG9MaW5rc1JlcXVlc3QiSgoVTGlzdFJlcG9MaW5rc1Jlc3BvbnNl",
-            "EjEKBWxpbmtzGAEgAygLMhsudmlhbS5hcHAuYnVpbGQudjEuUmVwb0xpbmtS",
-            "BWxpbmtzIhUKE0xpc3RBcHBMaW5rc1JlcXVlc3QilwEKB0FwcExpbmsSKQoR",
-            "b2F1dGhfYXBwX2xpbmtfaWQYASABKAlSDm9hdXRoQXBwTGlua0lkEhsKCXZp",
-            "YW1fdXNlchgCIAEoCVIIdmlhbVVzZXISIwoNZXh0ZXJuYWxfdXNlchgDIAEo",
-            "CVIMZXh0ZXJuYWxVc2VyEh8KDG9yZ19pZF9vcl9ucxgEIAMoCVIJb3JnSWRP",
-            "ck5zIkgKFExpc3RBcHBMaW5rc1Jlc3BvbnNlEjAKBWxpbmtzGAEgAygLMhou",
-            "dmlhbS5hcHAuYnVpbGQudjEuQXBwTGlua1IFbGlua3MiQQoUUmVtb3ZlQXBw",
-            "TGlua1JlcXVlc3QSKQoRb2F1dGhfYXBwX2xpbmtfaWQYASABKAlSDm9hdXRo",
-            "QXBwTGlua0lkIhcKFVJlbW92ZUFwcExpbmtSZXNwb25zZSJSCg5MaW5rT3Jn",
-            "UmVxdWVzdBIpChFvYXV0aF9hcHBfbGlua19pZBgBIAEoCVIOb2F1dGhBcHBM",
-            "aW5rSWQSFQoGb3JnX2lkGAIgASgJUgVvcmdJZCIRCg9MaW5rT3JnUmVzcG9u",
-            "c2UiVAoQVW5saW5rT3JnUmVxdWVzdBIpChFvYXV0aF9hcHBfbGlua19pZBgB",
-            "IAEoCVIOb2F1dGhBcHBMaW5rSWQSFQoGb3JnX2lkGAIgASgJUgVvcmdJZCIT",
-            "ChFVbmxpbmtPcmdSZXNwb25zZSpvCglKb2JTdGF0dXMSGgoWSk9CX1NUQVRV",
-            "U19VTlNQRUNJRklFRBAAEhoKFkpPQl9TVEFUVVNfSU5fUFJPR1JFU1MQARIV",
-            "ChFKT0JfU1RBVFVTX0ZBSUxFRBACEhMKD0pPQl9TVEFUVVNfRE9ORRADMpUH",
-            "CgxCdWlsZFNlcnZpY2USWQoKU3RhcnRCdWlsZBIkLnZpYW0uYXBwLmJ1aWxk",
-            "LnYxLlN0YXJ0QnVpbGRSZXF1ZXN0GiUudmlhbS5hcHAuYnVpbGQudjEuU3Rh",
-            "cnRCdWlsZFJlc3BvbnNlElIKB0dldExvZ3MSIS52aWFtLmFwcC5idWlsZC52",
-            "MS5HZXRMb2dzUmVxdWVzdBoiLnZpYW0uYXBwLmJ1aWxkLnYxLkdldExvZ3NS",
-            "ZXNwb25zZTABElMKCExpc3RKb2JzEiIudmlhbS5hcHAuYnVpbGQudjEuTGlz",
-            "dEpvYnNSZXF1ZXN0GiMudmlhbS5hcHAuYnVpbGQudjEuTGlzdEpvYnNSZXNw",
-            "b25zZRJTCghMaW5rUmVwbxIiLnZpYW0uYXBwLmJ1aWxkLnYxLkxpbmtSZXBv",
-            "UmVxdWVzdBojLnZpYW0uYXBwLmJ1aWxkLnYxLkxpbmtSZXBvUmVzcG9uc2US",
-            "WQoKVW5saW5rUmVwbxIkLnZpYW0uYXBwLmJ1aWxkLnYxLlVubGlua1JlcG9S",
-            "ZXF1ZXN0GiUudmlhbS5hcHAuYnVpbGQudjEuVW5saW5rUmVwb1Jlc3BvbnNl",
-            "EmIKDUxpc3RSZXBvTGlua3MSJy52aWFtLmFwcC5idWlsZC52MS5MaXN0UmVw",
-            "b0xpbmtzUmVxdWVzdBooLnZpYW0uYXBwLmJ1aWxkLnYxLkxpc3RSZXBvTGlu",
-            "a3NSZXNwb25zZRJfCgxMaXN0QXBwTGlua3MSJi52aWFtLmFwcC5idWlsZC52",
-            "MS5MaXN0QXBwTGlua3NSZXF1ZXN0GicudmlhbS5hcHAuYnVpbGQudjEuTGlz",
-            "dEFwcExpbmtzUmVzcG9uc2USYgoNUmVtb3ZlQXBwTGluaxInLnZpYW0uYXBw",
-            "LmJ1aWxkLnYxLlJlbW92ZUFwcExpbmtSZXF1ZXN0GigudmlhbS5hcHAuYnVp",
-            "bGQudjEuUmVtb3ZlQXBwTGlua1Jlc3BvbnNlElAKB0xpbmtPcmcSIS52aWFt",
-            "LmFwcC5idWlsZC52MS5MaW5rT3JnUmVxdWVzdBoiLnZpYW0uYXBwLmJ1aWxk",
-            "LnYxLkxpbmtPcmdSZXNwb25zZRJWCglVbmxpbmtPcmcSIy52aWFtLmFwcC5i",
-            "dWlsZC52MS5VbmxpbmtPcmdSZXF1ZXN0GiQudmlhbS5hcHAuYnVpbGQudjEu",
-            "VW5saW5rT3JnUmVzcG9uc2VCqAEKFWNvbS52aWFtLmFwcC5idWlsZC52MUIK",
-            "QnVpbGRQcm90b1ABWhxnby52aWFtLmNvbS9hcGkvYXBwL2J1aWxkL3YxogID",
-            "VkFCqgIRVmlhbS5BcHAuQnVpbGQuVjHKAhFWaWFtXEFwcFxCdWlsZFxWMeIC",
-            "HVZpYW1cQXBwXEJ1aWxkXFYxXEdQQk1ldGFkYXRh6gIUVmlhbTo6QXBwOjpC",
-            "dWlsZDo6VjFiBnByb3RvMw=="));
+            "Gh5hcHAvcGFja2FnZXMvdjEvcGFja2FnZXMucHJvdG8aH2dvb2dsZS9wcm90",
+            "b2J1Zi90aW1lc3RhbXAucHJvdG8iywIKEVN0YXJ0QnVpbGRSZXF1ZXN0EhIK",
+            "BHJlcG8YASABKAlSBHJlcG8SFQoDcmVmGAIgASgJSABSA3JlZogBARIcCglw",
+            "bGF0Zm9ybXMYAyADKAlSCXBsYXRmb3JtcxIbCgltb2R1bGVfaWQYBCABKAlS",
+            "CG1vZHVsZUlkEiUKDm1vZHVsZV92ZXJzaW9uGAUgASgJUg1tb2R1bGVWZXJz",
+            "aW9uEhkKBXRva2VuGAYgASgJSAFSBXRva2VuiAEBEh0KB3dvcmtkaXIYByAB",
+            "KAlIAlIHd29ya2RpcogBARIbCgZkaXN0cm8YCCABKAlIA1IGZGlzdHJviAEB",
+            "Eh0KB2J1aWxkZXIYCSABKAlIBFIHYnVpbGRlcogBAUIGCgRfcmVmQggKBl90",
+            "b2tlbkIKCghfd29ya2RpckIJCgdfZGlzdHJvQgoKCF9idWlsZGVyIosBChJT",
+            "dGFydEJ1aWxkUmVzcG9uc2USGQoIYnVpbGRfaWQYASABKAlSB2J1aWxkSWQS",
+            "PQoYYnVpbGRlcl9mYWxsYmFja19tZXNzYWdlGAIgASgJSABSFmJ1aWxkZXJG",
+            "YWxsYmFja01lc3NhZ2WIAQFCGwoZX2J1aWxkZXJfZmFsbGJhY2tfbWVzc2Fn",
+            "ZSJHCg5HZXRMb2dzUmVxdWVzdBIZCghidWlsZF9pZBgBIAEoCVIHYnVpbGRJ",
+            "ZBIaCghwbGF0Zm9ybRgCIAEoCVIIcGxhdGZvcm0inQEKD1JlbG9hZEJ1aWxk",
+            "SW5mbxIaCghwbGF0Zm9ybRgBIAEoCVIIcGxhdGZvcm0SHQoHd29ya2RpchgC",
+            "IAEoCUgAUgd3b3JrZGlyiAEBEhsKCW1vZHVsZV9pZBgDIAEoCVIIbW9kdWxl",
+            "SWQSGwoGZGlzdHJvGAQgASgJSAFSBmRpc3Ryb4gBAUIKCghfd29ya2RpckIJ",
+            "CgdfZGlzdHJvIuABChdTdGFydFJlbG9hZEJ1aWxkUmVxdWVzdBJGCgdwYWNr",
+            "YWdlGAEgASgLMioudmlhbS5hcHAucGFja2FnZXMudjEuQ3JlYXRlUGFja2Fn",
+            "ZVJlcXVlc3RIAFIHcGFja2FnZRJDCgpidWlsZF9pbmZvGAIgASgLMiIudmlh",
+            "bS5hcHAuYnVpbGQudjEuUmVsb2FkQnVpbGRJbmZvSABSCWJ1aWxkSW5mbxId",
+            "CgdidWlsZGVyGAMgASgJSAFSB2J1aWxkZXKIAQFCDQoLY2xvdWRfYnVpbGRC",
+            "CgoIX2J1aWxkZXIikQEKGFN0YXJ0UmVsb2FkQnVpbGRSZXNwb25zZRIZCghi",
+            "dWlsZF9pZBgBIAEoCVIHYnVpbGRJZBI9ChhidWlsZGVyX2ZhbGxiYWNrX21l",
+            "c3NhZ2UYAiABKAlIAFIWYnVpbGRlckZhbGxiYWNrTWVzc2FnZYgBAUIbChlf",
+            "YnVpbGRlcl9mYWxsYmFja19tZXNzYWdlIqUBChVTb3VyY2VVcGxvYWRCdWls",
+            "ZEluZm8SHAoJcGxhdGZvcm1zGAEgAygJUglwbGF0Zm9ybXMSHQoHd29ya2Rp",
+            "chgCIAEoCUgAUgd3b3JrZGlyiAEBEhsKCW1vZHVsZV9pZBgDIAEoCVIIbW9k",
+            "dWxlSWQSGwoGZGlzdHJvGAQgASgJSAFSBmRpc3Ryb4gBAUIKCghfd29ya2Rp",
+            "ckIJCgdfZGlzdHJvIpMCCh1TdGFydFNvdXJjZVVwbG9hZEJ1aWxkUmVxdWVz",
+            "dBJGCgdwYWNrYWdlGAEgASgLMioudmlhbS5hcHAucGFja2FnZXMudjEuQ3Jl",
+            "YXRlUGFja2FnZVJlcXVlc3RIAFIHcGFja2FnZRJJCgpidWlsZF9pbmZvGAIg",
+            "ASgLMigudmlhbS5hcHAuYnVpbGQudjEuU291cmNlVXBsb2FkQnVpbGRJbmZv",
+            "SABSCWJ1aWxkSW5mbxIlCg5tb2R1bGVfdmVyc2lvbhgDIAEoCVINbW9kdWxl",
+            "VmVyc2lvbhIdCgdidWlsZGVyGAQgASgJSAFSB2J1aWxkZXKIAQFCDQoLY2xv",
+            "dWRfYnVpbGRCCgoIX2J1aWxkZXIilwEKHlN0YXJ0U291cmNlVXBsb2FkQnVp",
+            "bGRSZXNwb25zZRIZCghidWlsZF9pZBgBIAEoCVIHYnVpbGRJZBI9ChhidWls",
+            "ZGVyX2ZhbGxiYWNrX21lc3NhZ2UYAiABKAlIAFIWYnVpbGRlckZhbGxiYWNr",
+            "TWVzc2FnZYgBAUIbChlfYnVpbGRlcl9mYWxsYmFja19tZXNzYWdlIs0BChhT",
+            "dGFydFBhY2thZ2VCdWlsZFJlcXVlc3QSGwoJbW9kdWxlX2lkGAEgASgJUght",
+            "b2R1bGVJZBInCg9wYWNrYWdlX3ZlcnNpb24YAiABKAlSDnBhY2thZ2VWZXJz",
+            "aW9uEiUKDm1vZHVsZV92ZXJzaW9uGAMgASgJUg1tb2R1bGVWZXJzaW9uEhwK",
+            "CXBsYXRmb3JtcxgEIAMoCVIJcGxhdGZvcm1zEhsKBmRpc3RybxgFIAEoCUgA",
+            "UgZkaXN0cm+IAQFCCQoHX2Rpc3RybyI2ChlTdGFydFBhY2thZ2VCdWlsZFJl",
+            "c3BvbnNlEhkKCGJ1aWxkX2lkGAEgASgJUgdidWlsZElkIkQKD0dldExvZ3NS",
+            "ZXNwb25zZRIdCgpidWlsZF9zdGVwGAEgASgJUglidWlsZFN0ZXASEgoEZGF0",
+            "YRgCIAEoCVIEZGF0YSLHAgoHSm9iSW5mbxIZCghidWlsZF9pZBgBIAEoCVIH",
+            "YnVpbGRJZBIaCghwbGF0Zm9ybRgCIAEoCVIIcGxhdGZvcm0SGAoHdmVyc2lv",
+            "bhgDIAEoCVIHdmVyc2lvbhI0CgZzdGF0dXMYBCABKA4yHC52aWFtLmFwcC5i",
+            "dWlsZC52MS5Kb2JTdGF0dXNSBnN0YXR1cxI5CgpzdGFydF90aW1lGAUgASgL",
+            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcFIJc3RhcnRUaW1lEjoKCGVu",
+            "ZF90aW1lGAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEgAUgdl",
+            "bmRUaW1liAEBEiIKCmJ1aWxkX3N0ZXAYByABKAlIAVIJYnVpbGRTdGVwiAEB",
+            "QgsKCV9lbmRfdGltZUINCgtfYnVpbGRfc3RlcCKcAQoPTGlzdEpvYnNSZXF1",
+            "ZXN0EhsKCW1vZHVsZV9pZBgBIAEoCVIIbW9kdWxlSWQSKwoPbWF4X2pvYnNf",
+            "bGVuZ3RoGAIgASgFSABSDW1heEpvYnNMZW5ndGiIAQESHgoIYnVpbGRfaWQY",
+            "AyABKAlIAVIHYnVpbGRJZIgBAUISChBfbWF4X2pvYnNfbGVuZ3RoQgsKCV9i",
+            "dWlsZF9pZCJCChBMaXN0Sm9ic1Jlc3BvbnNlEi4KBGpvYnMYASADKAsyGi52",
+            "aWFtLmFwcC5idWlsZC52MS5Kb2JJbmZvUgRqb2JzIs8BCghSZXBvTGluaxIp",
+            "ChFvYXV0aF9hcHBfbGlua19pZBgBIAEoCVIOb2F1dGhBcHBMaW5rSWQSFQoG",
+            "b3JnX2lkGAIgASgJUgVvcmdJZBIhCgluYW1lc3BhY2UYAyABKAlIAFIJbmFt",
+            "ZXNwYWNliAEBEh8KC21vZHVsZV9uYW1lGAQgASgJUgptb2R1bGVOYW1lEhIK",
+            "BHJlcG8YBSABKAlSBHJlcG8SGwoJdmlhbV91c2VyGAYgASgJUgh2aWFtVXNl",
+            "ckIMCgpfbmFtZXNwYWNlIkIKD0xpbmtSZXBvUmVxdWVzdBIvCgRsaW5rGAEg",
+            "ASgLMhsudmlhbS5hcHAuYnVpbGQudjEuUmVwb0xpbmtSBGxpbmsiNAoQTGlu",
+            "a1JlcG9SZXNwb25zZRIgCgxyZXBvX2xpbmtfaWQYASABKAlSCnJlcG9MaW5r",
+            "SWQiNQoRVW5saW5rUmVwb1JlcXVlc3QSIAoMcmVwb19saW5rX2lkGAEgASgJ",
+            "UgpyZXBvTGlua0lkIhQKElVubGlua1JlcG9SZXNwb25zZSIWChRMaXN0UmVw",
+            "b0xpbmtzUmVxdWVzdCJKChVMaXN0UmVwb0xpbmtzUmVzcG9uc2USMQoFbGlu",
+            "a3MYASADKAsyGy52aWFtLmFwcC5idWlsZC52MS5SZXBvTGlua1IFbGlua3Mi",
+            "FQoTTGlzdEFwcExpbmtzUmVxdWVzdCKXAQoHQXBwTGluaxIpChFvYXV0aF9h",
+            "cHBfbGlua19pZBgBIAEoCVIOb2F1dGhBcHBMaW5rSWQSGwoJdmlhbV91c2Vy",
+            "GAIgASgJUgh2aWFtVXNlchIjCg1leHRlcm5hbF91c2VyGAMgASgJUgxleHRl",
+            "cm5hbFVzZXISHwoMb3JnX2lkX29yX25zGAQgAygJUglvcmdJZE9yTnMiSAoU",
+            "TGlzdEFwcExpbmtzUmVzcG9uc2USMAoFbGlua3MYASADKAsyGi52aWFtLmFw",
+            "cC5idWlsZC52MS5BcHBMaW5rUgVsaW5rcyJBChRSZW1vdmVBcHBMaW5rUmVx",
+            "dWVzdBIpChFvYXV0aF9hcHBfbGlua19pZBgBIAEoCVIOb2F1dGhBcHBMaW5r",
+            "SWQiFwoVUmVtb3ZlQXBwTGlua1Jlc3BvbnNlIlIKDkxpbmtPcmdSZXF1ZXN0",
+            "EikKEW9hdXRoX2FwcF9saW5rX2lkGAEgASgJUg5vYXV0aEFwcExpbmtJZBIV",
+            "CgZvcmdfaWQYAiABKAlSBW9yZ0lkIhEKD0xpbmtPcmdSZXNwb25zZSJUChBV",
+            "bmxpbmtPcmdSZXF1ZXN0EikKEW9hdXRoX2FwcF9saW5rX2lkGAEgASgJUg5v",
+            "YXV0aEFwcExpbmtJZBIVCgZvcmdfaWQYAiABKAlSBW9yZ0lkIhMKEVVubGlu",
+            "a09yZ1Jlc3BvbnNlKm8KCUpvYlN0YXR1cxIaChZKT0JfU1RBVFVTX1VOU1BF",
+            "Q0lGSUVEEAASGgoWSk9CX1NUQVRVU19JTl9QUk9HUkVTUxABEhUKEUpPQl9T",
+            "VEFUVVNfRkFJTEVEEAISEwoPSk9CX1NUQVRVU19ET05FEAMy9QkKDEJ1aWxk",
+            "U2VydmljZRJZCgpTdGFydEJ1aWxkEiQudmlhbS5hcHAuYnVpbGQudjEuU3Rh",
+            "cnRCdWlsZFJlcXVlc3QaJS52aWFtLmFwcC5idWlsZC52MS5TdGFydEJ1aWxk",
+            "UmVzcG9uc2USUgoHR2V0TG9ncxIhLnZpYW0uYXBwLmJ1aWxkLnYxLkdldExv",
+            "Z3NSZXF1ZXN0GiIudmlhbS5hcHAuYnVpbGQudjEuR2V0TG9nc1Jlc3BvbnNl",
+            "MAESUwoITGlzdEpvYnMSIi52aWFtLmFwcC5idWlsZC52MS5MaXN0Sm9ic1Jl",
+            "cXVlc3QaIy52aWFtLmFwcC5idWlsZC52MS5MaXN0Sm9ic1Jlc3BvbnNlElMK",
+            "CExpbmtSZXBvEiIudmlhbS5hcHAuYnVpbGQudjEuTGlua1JlcG9SZXF1ZXN0",
+            "GiMudmlhbS5hcHAuYnVpbGQudjEuTGlua1JlcG9SZXNwb25zZRJZCgpVbmxp",
+            "bmtSZXBvEiQudmlhbS5hcHAuYnVpbGQudjEuVW5saW5rUmVwb1JlcXVlc3Qa",
+            "JS52aWFtLmFwcC5idWlsZC52MS5VbmxpbmtSZXBvUmVzcG9uc2USYgoNTGlz",
+            "dFJlcG9MaW5rcxInLnZpYW0uYXBwLmJ1aWxkLnYxLkxpc3RSZXBvTGlua3NS",
+            "ZXF1ZXN0GigudmlhbS5hcHAuYnVpbGQudjEuTGlzdFJlcG9MaW5rc1Jlc3Bv",
+            "bnNlEl8KDExpc3RBcHBMaW5rcxImLnZpYW0uYXBwLmJ1aWxkLnYxLkxpc3RB",
+            "cHBMaW5rc1JlcXVlc3QaJy52aWFtLmFwcC5idWlsZC52MS5MaXN0QXBwTGlu",
+            "a3NSZXNwb25zZRJiCg1SZW1vdmVBcHBMaW5rEicudmlhbS5hcHAuYnVpbGQu",
+            "djEuUmVtb3ZlQXBwTGlua1JlcXVlc3QaKC52aWFtLmFwcC5idWlsZC52MS5S",
+            "ZW1vdmVBcHBMaW5rUmVzcG9uc2USUAoHTGlua09yZxIhLnZpYW0uYXBwLmJ1",
+            "aWxkLnYxLkxpbmtPcmdSZXF1ZXN0GiIudmlhbS5hcHAuYnVpbGQudjEuTGlu",
+            "a09yZ1Jlc3BvbnNlElYKCVVubGlua09yZxIjLnZpYW0uYXBwLmJ1aWxkLnYx",
+            "LlVubGlua09yZ1JlcXVlc3QaJC52aWFtLmFwcC5idWlsZC52MS5VbmxpbmtP",
+            "cmdSZXNwb25zZRJtChBTdGFydFJlbG9hZEJ1aWxkEioudmlhbS5hcHAuYnVp",
+            "bGQudjEuU3RhcnRSZWxvYWRCdWlsZFJlcXVlc3QaKy52aWFtLmFwcC5idWls",
+            "ZC52MS5TdGFydFJlbG9hZEJ1aWxkUmVzcG9uc2UoARJ/ChZTdGFydFNvdXJj",
+            "ZVVwbG9hZEJ1aWxkEjAudmlhbS5hcHAuYnVpbGQudjEuU3RhcnRTb3VyY2VV",
+            "cGxvYWRCdWlsZFJlcXVlc3QaMS52aWFtLmFwcC5idWlsZC52MS5TdGFydFNv",
+            "dXJjZVVwbG9hZEJ1aWxkUmVzcG9uc2UoARJuChFTdGFydFBhY2thZ2VCdWls",
+            "ZBIrLnZpYW0uYXBwLmJ1aWxkLnYxLlN0YXJ0UGFja2FnZUJ1aWxkUmVxdWVz",
+            "dBosLnZpYW0uYXBwLmJ1aWxkLnYxLlN0YXJ0UGFja2FnZUJ1aWxkUmVzcG9u",
+            "c2VCqAEKFWNvbS52aWFtLmFwcC5idWlsZC52MUIKQnVpbGRQcm90b1ABWhxn",
+            "by52aWFtLmNvbS9hcGkvYXBwL2J1aWxkL3YxogIDVkFCqgIRVmlhbS5BcHAu",
+            "QnVpbGQuVjHKAhFWaWFtXEFwcFxCdWlsZFxWMeICHVZpYW1cQXBwXEJ1aWxk",
+            "XFYxXEdQQk1ldGFkYXRh6gIUVmlhbTo6QXBwOjpCdWlsZDo6VjFiBnByb3Rv",
+            "Mw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Viam.App.Packages.V1.PackagesReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.App.Build.V1.JobStatus), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartBuildRequest), global::Viam.App.Build.V1.StartBuildRequest.Parser, new[]{ "Repo", "Ref", "Platforms", "ModuleId", "ModuleVersion", "Token", "Workdir" }, new[]{ "Ref", "Token", "Workdir" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartBuildResponse), global::Viam.App.Build.V1.StartBuildResponse.Parser, new[]{ "BuildId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartBuildRequest), global::Viam.App.Build.V1.StartBuildRequest.Parser, new[]{ "Repo", "Ref", "Platforms", "ModuleId", "ModuleVersion", "Token", "Workdir", "Distro", "Builder" }, new[]{ "Ref", "Token", "Workdir", "Distro", "Builder" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartBuildResponse), global::Viam.App.Build.V1.StartBuildResponse.Parser, new[]{ "BuildId", "BuilderFallbackMessage" }, new[]{ "BuilderFallbackMessage" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.GetLogsRequest), global::Viam.App.Build.V1.GetLogsRequest.Parser, new[]{ "BuildId", "Platform" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.ReloadBuildInfo), global::Viam.App.Build.V1.ReloadBuildInfo.Parser, new[]{ "Platform", "Workdir", "ModuleId", "Distro" }, new[]{ "Workdir", "Distro" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartReloadBuildRequest), global::Viam.App.Build.V1.StartReloadBuildRequest.Parser, new[]{ "Package", "BuildInfo", "Builder" }, new[]{ "CloudBuild", "Builder" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartReloadBuildResponse), global::Viam.App.Build.V1.StartReloadBuildResponse.Parser, new[]{ "BuildId", "BuilderFallbackMessage" }, new[]{ "BuilderFallbackMessage" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.SourceUploadBuildInfo), global::Viam.App.Build.V1.SourceUploadBuildInfo.Parser, new[]{ "Platforms", "Workdir", "ModuleId", "Distro" }, new[]{ "Workdir", "Distro" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartSourceUploadBuildRequest), global::Viam.App.Build.V1.StartSourceUploadBuildRequest.Parser, new[]{ "Package", "BuildInfo", "ModuleVersion", "Builder" }, new[]{ "CloudBuild", "Builder" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartSourceUploadBuildResponse), global::Viam.App.Build.V1.StartSourceUploadBuildResponse.Parser, new[]{ "BuildId", "BuilderFallbackMessage" }, new[]{ "BuilderFallbackMessage" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartPackageBuildRequest), global::Viam.App.Build.V1.StartPackageBuildRequest.Parser, new[]{ "ModuleId", "PackageVersion", "ModuleVersion", "Platforms", "Distro" }, new[]{ "Distro" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.StartPackageBuildResponse), global::Viam.App.Build.V1.StartPackageBuildResponse.Parser, new[]{ "BuildId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.GetLogsResponse), global::Viam.App.Build.V1.GetLogsResponse.Parser, new[]{ "BuildStep", "Data" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.JobInfo), global::Viam.App.Build.V1.JobInfo.Parser, new[]{ "BuildId", "Platform", "Version", "Status", "StartTime", "EndTime" }, new[]{ "EndTime" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.JobInfo), global::Viam.App.Build.V1.JobInfo.Parser, new[]{ "BuildId", "Platform", "Version", "Status", "StartTime", "EndTime", "BuildStep" }, new[]{ "EndTime", "BuildStep" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.ListJobsRequest), global::Viam.App.Build.V1.ListJobsRequest.Parser, new[]{ "ModuleId", "MaxJobsLength", "BuildId" }, new[]{ "MaxJobsLength", "BuildId" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.ListJobsResponse), global::Viam.App.Build.V1.ListJobsResponse.Parser, new[]{ "Jobs" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Viam.App.Build.V1.RepoLink), global::Viam.App.Build.V1.RepoLink.Parser, new[]{ "OauthAppLinkId", "OrgId", "Namespace", "ModuleName", "Repo", "ViamUser" }, new[]{ "Namespace" }, null, null, null),
@@ -132,9 +185,11 @@ namespace Viam.App.Build.V1 {
   #region Enums
   public enum JobStatus {
     [pbr::OriginalName("JOB_STATUS_UNSPECIFIED")] Unspecified = 0,
-    /// <summary>
-    /// IN_PROGRESS = pending or executing on cloud infra. Artifact has not been uploaded.
-    /// </summary>
+    /**
+     * <summary>
+     *  IN_PROGRESS = pending or executing on cloud infra. Artifact has not been uploaded.
+     * </summary>
+     */
     [pbr::OriginalName("JOB_STATUS_IN_PROGRESS")] InProgress = 1,
     [pbr::OriginalName("JOB_STATUS_FAILED")] Failed = 2,
     [pbr::OriginalName("JOB_STATUS_DONE")] Done = 3,
@@ -185,6 +240,8 @@ namespace Viam.App.Build.V1 {
       moduleVersion_ = other.moduleVersion_;
       token_ = other.token_;
       workdir_ = other.workdir_;
+      distro_ = other.distro_;
+      builder_ = other.builder_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -197,9 +254,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "repo" field.</summary>
     public const int RepoFieldNumber = 1;
     private string repo_ = "";
-    /// <summary>
-    /// repo to build
-    /// </summary>
+    /**
+     * <summary>
+     *  repo to build
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Repo {
@@ -214,9 +273,11 @@ namespace Viam.App.Build.V1 {
     private readonly static string RefDefaultValue = "";
 
     private string ref_;
-    /// <summary>
-    /// optional git ref; defaults to 'main'
-    /// </summary>
+    /**
+     * <summary>
+     *  optional git ref; defaults to 'main'
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Ref {
@@ -243,9 +304,11 @@ namespace Viam.App.Build.V1 {
     private static readonly pb::FieldCodec<string> _repeated_platforms_codec
         = pb::FieldCodec.ForString(26);
     private readonly pbc::RepeatedField<string> platforms_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// list of platforms to build
-    /// </summary>
+    /**
+     * <summary>
+     *  list of platforms to build
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> Platforms {
@@ -255,9 +318,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "module_id" field.</summary>
     public const int ModuleIdFieldNumber = 4;
     private string moduleId_ = "";
-    /// <summary>
-    /// module_id as prefix:name pair
-    /// </summary>
+    /**
+     * <summary>
+     *  module_id as prefix:name pair
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ModuleId {
@@ -270,10 +335,12 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "module_version" field.</summary>
     public const int ModuleVersionFieldNumber = 5;
     private string moduleVersion_ = "";
-    /// <summary>
-    /// version of the module to publish
-    /// must be valid semver2.0 string (ex: 1.2.3-rc0)
-    /// </summary>
+    /**
+     * <summary>
+     *  version of the module to publish
+     *  must be valid semver2.0 string (ex: 1.2.3-rc0)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ModuleVersion {
@@ -288,9 +355,11 @@ namespace Viam.App.Build.V1 {
     private readonly static string TokenDefaultValue = "";
 
     private string token_;
-    /// <summary>
-    /// checkout token. provide this for private repos
-    /// </summary>
+    /**
+     * <summary>
+     *  checkout token. provide this for private repos
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Token {
@@ -317,9 +386,11 @@ namespace Viam.App.Build.V1 {
     private readonly static string WorkdirDefaultValue = "";
 
     private string workdir_;
-    /// <summary>
-    /// optional working directory. defaults to repo root.
-    /// </summary>
+    /**
+     * <summary>
+     *  optional working directory. defaults to repo root.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Workdir {
@@ -339,6 +410,70 @@ namespace Viam.App.Build.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearWorkdir() {
       workdir_ = null;
+    }
+
+    /// <summary>Field number for the "distro" field.</summary>
+    public const int DistroFieldNumber = 8;
+    private readonly static string DistroDefaultValue = "";
+
+    private string distro_;
+    /**
+     * <summary>
+     *  optional distro for linux platforms.
+     *  must be bookworm for cpp module builds.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Distro {
+      get { return distro_ ?? DistroDefaultValue; }
+      set {
+        distro_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "distro" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasDistro {
+      get { return distro_ != null; }
+    }
+    /// <summary>Clears the value of the "distro" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearDistro() {
+      distro_ = null;
+    }
+
+    /// <summary>Field number for the "builder" field.</summary>
+    public const int BuilderFieldNumber = 9;
+    private readonly static string BuilderDefaultValue = "";
+
+    private string builder_;
+    /**
+     * <summary>
+     *  optional target builder. defaults to 'default'.
+     *  use 'viam-cloudbuild-test' to target the new Viam build service (org must be whitelisted).
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Builder {
+      get { return builder_ ?? BuilderDefaultValue; }
+      set {
+        builder_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "builder" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBuilder {
+      get { return builder_ != null; }
+    }
+    /// <summary>Clears the value of the "builder" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBuilder() {
+      builder_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -363,6 +498,8 @@ namespace Viam.App.Build.V1 {
       if (ModuleVersion != other.ModuleVersion) return false;
       if (Token != other.Token) return false;
       if (Workdir != other.Workdir) return false;
+      if (Distro != other.Distro) return false;
+      if (Builder != other.Builder) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -377,6 +514,8 @@ namespace Viam.App.Build.V1 {
       if (ModuleVersion.Length != 0) hash ^= ModuleVersion.GetHashCode();
       if (HasToken) hash ^= Token.GetHashCode();
       if (HasWorkdir) hash ^= Workdir.GetHashCode();
+      if (HasDistro) hash ^= Distro.GetHashCode();
+      if (HasBuilder) hash ^= Builder.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -420,6 +559,14 @@ namespace Viam.App.Build.V1 {
         output.WriteRawTag(58);
         output.WriteString(Workdir);
       }
+      if (HasDistro) {
+        output.WriteRawTag(66);
+        output.WriteString(Distro);
+      }
+      if (HasBuilder) {
+        output.WriteRawTag(74);
+        output.WriteString(Builder);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -455,6 +602,14 @@ namespace Viam.App.Build.V1 {
         output.WriteRawTag(58);
         output.WriteString(Workdir);
       }
+      if (HasDistro) {
+        output.WriteRawTag(66);
+        output.WriteString(Distro);
+      }
+      if (HasBuilder) {
+        output.WriteRawTag(74);
+        output.WriteString(Builder);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -483,6 +638,12 @@ namespace Viam.App.Build.V1 {
       }
       if (HasWorkdir) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Workdir);
+      }
+      if (HasDistro) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Distro);
+      }
+      if (HasBuilder) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Builder);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -514,6 +675,12 @@ namespace Viam.App.Build.V1 {
       }
       if (other.HasWorkdir) {
         Workdir = other.Workdir;
+      }
+      if (other.HasDistro) {
+        Distro = other.Distro;
+      }
+      if (other.HasBuilder) {
+        Builder = other.Builder;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -560,6 +727,14 @@ namespace Viam.App.Build.V1 {
           }
           case 58: {
             Workdir = input.ReadString();
+            break;
+          }
+          case 66: {
+            Distro = input.ReadString();
+            break;
+          }
+          case 74: {
+            Builder = input.ReadString();
             break;
           }
         }
@@ -609,6 +784,14 @@ namespace Viam.App.Build.V1 {
             Workdir = input.ReadString();
             break;
           }
+          case 66: {
+            Distro = input.ReadString();
+            break;
+          }
+          case 74: {
+            Builder = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -652,6 +835,7 @@ namespace Viam.App.Build.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public StartBuildResponse(StartBuildResponse other) : this() {
       buildId_ = other.buildId_;
+      builderFallbackMessage_ = other.builderFallbackMessage_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -673,6 +857,37 @@ namespace Viam.App.Build.V1 {
       }
     }
 
+    /// <summary>Field number for the "builder_fallback_message" field.</summary>
+    public const int BuilderFallbackMessageFieldNumber = 2;
+    private readonly static string BuilderFallbackMessageDefaultValue = "";
+
+    private string builderFallbackMessage_;
+    /**
+     * <summary>
+     *  present when the requested builder was unavailable for this org and the default builder was used instead.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BuilderFallbackMessage {
+      get { return builderFallbackMessage_ ?? BuilderFallbackMessageDefaultValue; }
+      set {
+        builderFallbackMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "builder_fallback_message" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBuilderFallbackMessage {
+      get { return builderFallbackMessage_ != null; }
+    }
+    /// <summary>Clears the value of the "builder_fallback_message" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBuilderFallbackMessage() {
+      builderFallbackMessage_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -689,6 +904,7 @@ namespace Viam.App.Build.V1 {
         return true;
       }
       if (BuildId != other.BuildId) return false;
+      if (BuilderFallbackMessage != other.BuilderFallbackMessage) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -697,6 +913,7 @@ namespace Viam.App.Build.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (BuildId.Length != 0) hash ^= BuildId.GetHashCode();
+      if (HasBuilderFallbackMessage) hash ^= BuilderFallbackMessage.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -719,6 +936,10 @@ namespace Viam.App.Build.V1 {
         output.WriteRawTag(10);
         output.WriteString(BuildId);
       }
+      if (HasBuilderFallbackMessage) {
+        output.WriteRawTag(18);
+        output.WriteString(BuilderFallbackMessage);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -733,6 +954,10 @@ namespace Viam.App.Build.V1 {
         output.WriteRawTag(10);
         output.WriteString(BuildId);
       }
+      if (HasBuilderFallbackMessage) {
+        output.WriteRawTag(18);
+        output.WriteString(BuilderFallbackMessage);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -745,6 +970,9 @@ namespace Viam.App.Build.V1 {
       int size = 0;
       if (BuildId.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(BuildId);
+      }
+      if (HasBuilderFallbackMessage) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BuilderFallbackMessage);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -760,6 +988,9 @@ namespace Viam.App.Build.V1 {
       }
       if (other.BuildId.Length != 0) {
         BuildId = other.BuildId;
+      }
+      if (other.HasBuilderFallbackMessage) {
+        BuilderFallbackMessage = other.BuilderFallbackMessage;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -784,6 +1015,10 @@ namespace Viam.App.Build.V1 {
             BuildId = input.ReadString();
             break;
           }
+          case 18: {
+            BuilderFallbackMessage = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -805,6 +1040,10 @@ namespace Viam.App.Build.V1 {
             break;
           case 10: {
             BuildId = input.ReadString();
+            break;
+          }
+          case 18: {
+            BuilderFallbackMessage = input.ReadString();
             break;
           }
         }
@@ -1049,11 +1288,2538 @@ namespace Viam.App.Build.V1 {
 
   }
 
-  /// <summary>
-  /// GetLogsResponse is a streaming endpoint that may have multiple messages that belong
-  /// to the same build_step if there are too many bytes to fit into a single gRPC
-  /// response.
-  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ReloadBuildInfo : pb::IMessage<ReloadBuildInfo>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ReloadBuildInfo> _parser = new pb::MessageParser<ReloadBuildInfo>(() => new ReloadBuildInfo());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ReloadBuildInfo> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[3]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReloadBuildInfo() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReloadBuildInfo(ReloadBuildInfo other) : this() {
+      platform_ = other.platform_;
+      workdir_ = other.workdir_;
+      moduleId_ = other.moduleId_;
+      distro_ = other.distro_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ReloadBuildInfo Clone() {
+      return new ReloadBuildInfo(this);
+    }
+
+    /// <summary>Field number for the "platform" field.</summary>
+    public const int PlatformFieldNumber = 1;
+    private string platform_ = "";
+    /**
+     * <summary>
+     *  platform to build the reload module for
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Platform {
+      get { return platform_; }
+      set {
+        platform_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "workdir" field.</summary>
+    public const int WorkdirFieldNumber = 2;
+    private readonly static string WorkdirDefaultValue = "";
+
+    private string workdir_;
+    /**
+     * <summary>
+     *  optional working directory. defaults to repo root
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Workdir {
+      get { return workdir_ ?? WorkdirDefaultValue; }
+      set {
+        workdir_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "workdir" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasWorkdir {
+      get { return workdir_ != null; }
+    }
+    /// <summary>Clears the value of the "workdir" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearWorkdir() {
+      workdir_ = null;
+    }
+
+    /// <summary>Field number for the "module_id" field.</summary>
+    public const int ModuleIdFieldNumber = 3;
+    private string moduleId_ = "";
+    /**
+     * <summary>
+     *  org ID for the module
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ModuleId {
+      get { return moduleId_; }
+      set {
+        moduleId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "distro" field.</summary>
+    public const int DistroFieldNumber = 4;
+    private readonly static string DistroDefaultValue = "";
+
+    private string distro_;
+    /**
+     * <summary>
+     *  optional distro for linux platforms.
+     *  must be bookworm for cpp module builds.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Distro {
+      get { return distro_ ?? DistroDefaultValue; }
+      set {
+        distro_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "distro" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasDistro {
+      get { return distro_ != null; }
+    }
+    /// <summary>Clears the value of the "distro" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearDistro() {
+      distro_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ReloadBuildInfo);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ReloadBuildInfo other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Platform != other.Platform) return false;
+      if (Workdir != other.Workdir) return false;
+      if (ModuleId != other.ModuleId) return false;
+      if (Distro != other.Distro) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Platform.Length != 0) hash ^= Platform.GetHashCode();
+      if (HasWorkdir) hash ^= Workdir.GetHashCode();
+      if (ModuleId.Length != 0) hash ^= ModuleId.GetHashCode();
+      if (HasDistro) hash ^= Distro.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Platform.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Platform);
+      }
+      if (HasWorkdir) {
+        output.WriteRawTag(18);
+        output.WriteString(Workdir);
+      }
+      if (ModuleId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleId);
+      }
+      if (HasDistro) {
+        output.WriteRawTag(34);
+        output.WriteString(Distro);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Platform.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Platform);
+      }
+      if (HasWorkdir) {
+        output.WriteRawTag(18);
+        output.WriteString(Workdir);
+      }
+      if (ModuleId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleId);
+      }
+      if (HasDistro) {
+        output.WriteRawTag(34);
+        output.WriteString(Distro);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Platform.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Platform);
+      }
+      if (HasWorkdir) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Workdir);
+      }
+      if (ModuleId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ModuleId);
+      }
+      if (HasDistro) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Distro);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ReloadBuildInfo other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Platform.Length != 0) {
+        Platform = other.Platform;
+      }
+      if (other.HasWorkdir) {
+        Workdir = other.Workdir;
+      }
+      if (other.ModuleId.Length != 0) {
+        ModuleId = other.ModuleId;
+      }
+      if (other.HasDistro) {
+        Distro = other.Distro;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Platform = input.ReadString();
+            break;
+          }
+          case 18: {
+            Workdir = input.ReadString();
+            break;
+          }
+          case 26: {
+            ModuleId = input.ReadString();
+            break;
+          }
+          case 34: {
+            Distro = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Platform = input.ReadString();
+            break;
+          }
+          case 18: {
+            Workdir = input.ReadString();
+            break;
+          }
+          case 26: {
+            ModuleId = input.ReadString();
+            break;
+          }
+          case 34: {
+            Distro = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartReloadBuildRequest : pb::IMessage<StartReloadBuildRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartReloadBuildRequest> _parser = new pb::MessageParser<StartReloadBuildRequest>(() => new StartReloadBuildRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartReloadBuildRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[4]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartReloadBuildRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartReloadBuildRequest(StartReloadBuildRequest other) : this() {
+      builder_ = other.builder_;
+      switch (other.CloudBuildCase) {
+        case CloudBuildOneofCase.Package:
+          Package = other.Package.Clone();
+          break;
+        case CloudBuildOneofCase.BuildInfo:
+          BuildInfo = other.BuildInfo.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartReloadBuildRequest Clone() {
+      return new StartReloadBuildRequest(this);
+    }
+
+    /// <summary>Field number for the "package" field.</summary>
+    public const int PackageFieldNumber = 1;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Packages.V1.CreatePackageRequest Package {
+      get { return cloudBuildCase_ == CloudBuildOneofCase.Package ? (global::Viam.App.Packages.V1.CreatePackageRequest) cloudBuild_ : null; }
+      set {
+        cloudBuild_ = value;
+        cloudBuildCase_ = value == null ? CloudBuildOneofCase.None : CloudBuildOneofCase.Package;
+      }
+    }
+
+    /// <summary>Field number for the "build_info" field.</summary>
+    public const int BuildInfoFieldNumber = 2;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Build.V1.ReloadBuildInfo BuildInfo {
+      get { return cloudBuildCase_ == CloudBuildOneofCase.BuildInfo ? (global::Viam.App.Build.V1.ReloadBuildInfo) cloudBuild_ : null; }
+      set {
+        cloudBuild_ = value;
+        cloudBuildCase_ = value == null ? CloudBuildOneofCase.None : CloudBuildOneofCase.BuildInfo;
+      }
+    }
+
+    /// <summary>Field number for the "builder" field.</summary>
+    public const int BuilderFieldNumber = 3;
+    private readonly static string BuilderDefaultValue = "";
+
+    private string builder_;
+    /**
+     * <summary>
+     *  optional target builder. defaults to 'default'.
+     *  use 'viam-cloudbuild-test' to target the new Viam build service (org must be whitelisted).
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Builder {
+      get { return builder_ ?? BuilderDefaultValue; }
+      set {
+        builder_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "builder" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBuilder {
+      get { return builder_ != null; }
+    }
+    /// <summary>Clears the value of the "builder" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBuilder() {
+      builder_ = null;
+    }
+
+    private object cloudBuild_;
+    /// <summary>Enum of possible cases for the "cloud_build" oneof.</summary>
+    public enum CloudBuildOneofCase {
+      None = 0,
+      Package = 1,
+      BuildInfo = 2,
+    }
+    private CloudBuildOneofCase cloudBuildCase_ = CloudBuildOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CloudBuildOneofCase CloudBuildCase {
+      get { return cloudBuildCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCloudBuild() {
+      cloudBuildCase_ = CloudBuildOneofCase.None;
+      cloudBuild_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartReloadBuildRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartReloadBuildRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(Package, other.Package)) return false;
+      if (!object.Equals(BuildInfo, other.BuildInfo)) return false;
+      if (Builder != other.Builder) return false;
+      if (CloudBuildCase != other.CloudBuildCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) hash ^= Package.GetHashCode();
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) hash ^= BuildInfo.GetHashCode();
+      if (HasBuilder) hash ^= Builder.GetHashCode();
+      hash ^= (int) cloudBuildCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Package);
+      }
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BuildInfo);
+      }
+      if (HasBuilder) {
+        output.WriteRawTag(26);
+        output.WriteString(Builder);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Package);
+      }
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BuildInfo);
+      }
+      if (HasBuilder) {
+        output.WriteRawTag(26);
+        output.WriteString(Builder);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Package);
+      }
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(BuildInfo);
+      }
+      if (HasBuilder) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Builder);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartReloadBuildRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasBuilder) {
+        Builder = other.Builder;
+      }
+      switch (other.CloudBuildCase) {
+        case CloudBuildOneofCase.Package:
+          if (Package == null) {
+            Package = new global::Viam.App.Packages.V1.CreatePackageRequest();
+          }
+          Package.MergeFrom(other.Package);
+          break;
+        case CloudBuildOneofCase.BuildInfo:
+          if (BuildInfo == null) {
+            BuildInfo = new global::Viam.App.Build.V1.ReloadBuildInfo();
+          }
+          BuildInfo.MergeFrom(other.BuildInfo);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            global::Viam.App.Packages.V1.CreatePackageRequest subBuilder = new global::Viam.App.Packages.V1.CreatePackageRequest();
+            if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+              subBuilder.MergeFrom(Package);
+            }
+            input.ReadMessage(subBuilder);
+            Package = subBuilder;
+            break;
+          }
+          case 18: {
+            global::Viam.App.Build.V1.ReloadBuildInfo subBuilder = new global::Viam.App.Build.V1.ReloadBuildInfo();
+            if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+              subBuilder.MergeFrom(BuildInfo);
+            }
+            input.ReadMessage(subBuilder);
+            BuildInfo = subBuilder;
+            break;
+          }
+          case 26: {
+            Builder = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            global::Viam.App.Packages.V1.CreatePackageRequest subBuilder = new global::Viam.App.Packages.V1.CreatePackageRequest();
+            if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+              subBuilder.MergeFrom(Package);
+            }
+            input.ReadMessage(subBuilder);
+            Package = subBuilder;
+            break;
+          }
+          case 18: {
+            global::Viam.App.Build.V1.ReloadBuildInfo subBuilder = new global::Viam.App.Build.V1.ReloadBuildInfo();
+            if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+              subBuilder.MergeFrom(BuildInfo);
+            }
+            input.ReadMessage(subBuilder);
+            BuildInfo = subBuilder;
+            break;
+          }
+          case 26: {
+            Builder = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartReloadBuildResponse : pb::IMessage<StartReloadBuildResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartReloadBuildResponse> _parser = new pb::MessageParser<StartReloadBuildResponse>(() => new StartReloadBuildResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartReloadBuildResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[5]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartReloadBuildResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartReloadBuildResponse(StartReloadBuildResponse other) : this() {
+      buildId_ = other.buildId_;
+      builderFallbackMessage_ = other.builderFallbackMessage_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartReloadBuildResponse Clone() {
+      return new StartReloadBuildResponse(this);
+    }
+
+    /// <summary>Field number for the "build_id" field.</summary>
+    public const int BuildIdFieldNumber = 1;
+    private string buildId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BuildId {
+      get { return buildId_; }
+      set {
+        buildId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "builder_fallback_message" field.</summary>
+    public const int BuilderFallbackMessageFieldNumber = 2;
+    private readonly static string BuilderFallbackMessageDefaultValue = "";
+
+    private string builderFallbackMessage_;
+    /**
+     * <summary>
+     *  present when the requested builder was unavailable for this org and the default builder was used instead.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BuilderFallbackMessage {
+      get { return builderFallbackMessage_ ?? BuilderFallbackMessageDefaultValue; }
+      set {
+        builderFallbackMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "builder_fallback_message" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBuilderFallbackMessage {
+      get { return builderFallbackMessage_ != null; }
+    }
+    /// <summary>Clears the value of the "builder_fallback_message" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBuilderFallbackMessage() {
+      builderFallbackMessage_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartReloadBuildResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartReloadBuildResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (BuildId != other.BuildId) return false;
+      if (BuilderFallbackMessage != other.BuilderFallbackMessage) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (BuildId.Length != 0) hash ^= BuildId.GetHashCode();
+      if (HasBuilderFallbackMessage) hash ^= BuilderFallbackMessage.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (BuildId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BuildId);
+      }
+      if (HasBuilderFallbackMessage) {
+        output.WriteRawTag(18);
+        output.WriteString(BuilderFallbackMessage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (BuildId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BuildId);
+      }
+      if (HasBuilderFallbackMessage) {
+        output.WriteRawTag(18);
+        output.WriteString(BuilderFallbackMessage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (BuildId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BuildId);
+      }
+      if (HasBuilderFallbackMessage) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BuilderFallbackMessage);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartReloadBuildResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.BuildId.Length != 0) {
+        BuildId = other.BuildId;
+      }
+      if (other.HasBuilderFallbackMessage) {
+        BuilderFallbackMessage = other.BuilderFallbackMessage;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            BuildId = input.ReadString();
+            break;
+          }
+          case 18: {
+            BuilderFallbackMessage = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            BuildId = input.ReadString();
+            break;
+          }
+          case 18: {
+            BuilderFallbackMessage = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SourceUploadBuildInfo : pb::IMessage<SourceUploadBuildInfo>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SourceUploadBuildInfo> _parser = new pb::MessageParser<SourceUploadBuildInfo>(() => new SourceUploadBuildInfo());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SourceUploadBuildInfo> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[6]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SourceUploadBuildInfo() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SourceUploadBuildInfo(SourceUploadBuildInfo other) : this() {
+      platforms_ = other.platforms_.Clone();
+      workdir_ = other.workdir_;
+      moduleId_ = other.moduleId_;
+      distro_ = other.distro_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SourceUploadBuildInfo Clone() {
+      return new SourceUploadBuildInfo(this);
+    }
+
+    /// <summary>Field number for the "platforms" field.</summary>
+    public const int PlatformsFieldNumber = 1;
+    private static readonly pb::FieldCodec<string> _repeated_platforms_codec
+        = pb::FieldCodec.ForString(10);
+    private readonly pbc::RepeatedField<string> platforms_ = new pbc::RepeatedField<string>();
+    /**
+     * <summary>
+     *  platforms to build the module for
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Platforms {
+      get { return platforms_; }
+    }
+
+    /// <summary>Field number for the "workdir" field.</summary>
+    public const int WorkdirFieldNumber = 2;
+    private readonly static string WorkdirDefaultValue = "";
+
+    private string workdir_;
+    /**
+     * <summary>
+     *  optional working directory. defaults to repo root.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Workdir {
+      get { return workdir_ ?? WorkdirDefaultValue; }
+      set {
+        workdir_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "workdir" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasWorkdir {
+      get { return workdir_ != null; }
+    }
+    /// <summary>Clears the value of the "workdir" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearWorkdir() {
+      workdir_ = null;
+    }
+
+    /// <summary>Field number for the "module_id" field.</summary>
+    public const int ModuleIdFieldNumber = 3;
+    private string moduleId_ = "";
+    /**
+     * <summary>
+     *  org id/namespace and module name
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ModuleId {
+      get { return moduleId_; }
+      set {
+        moduleId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "distro" field.</summary>
+    public const int DistroFieldNumber = 4;
+    private readonly static string DistroDefaultValue = "";
+
+    private string distro_;
+    /**
+     * <summary>
+     *  optional distro for linux platforms.
+     *  must be bookworm for cpp module builds.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Distro {
+      get { return distro_ ?? DistroDefaultValue; }
+      set {
+        distro_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "distro" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasDistro {
+      get { return distro_ != null; }
+    }
+    /// <summary>Clears the value of the "distro" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearDistro() {
+      distro_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SourceUploadBuildInfo);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SourceUploadBuildInfo other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!platforms_.Equals(other.platforms_)) return false;
+      if (Workdir != other.Workdir) return false;
+      if (ModuleId != other.ModuleId) return false;
+      if (Distro != other.Distro) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= platforms_.GetHashCode();
+      if (HasWorkdir) hash ^= Workdir.GetHashCode();
+      if (ModuleId.Length != 0) hash ^= ModuleId.GetHashCode();
+      if (HasDistro) hash ^= Distro.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      platforms_.WriteTo(output, _repeated_platforms_codec);
+      if (HasWorkdir) {
+        output.WriteRawTag(18);
+        output.WriteString(Workdir);
+      }
+      if (ModuleId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleId);
+      }
+      if (HasDistro) {
+        output.WriteRawTag(34);
+        output.WriteString(Distro);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      platforms_.WriteTo(ref output, _repeated_platforms_codec);
+      if (HasWorkdir) {
+        output.WriteRawTag(18);
+        output.WriteString(Workdir);
+      }
+      if (ModuleId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleId);
+      }
+      if (HasDistro) {
+        output.WriteRawTag(34);
+        output.WriteString(Distro);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += platforms_.CalculateSize(_repeated_platforms_codec);
+      if (HasWorkdir) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Workdir);
+      }
+      if (ModuleId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ModuleId);
+      }
+      if (HasDistro) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Distro);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SourceUploadBuildInfo other) {
+      if (other == null) {
+        return;
+      }
+      platforms_.Add(other.platforms_);
+      if (other.HasWorkdir) {
+        Workdir = other.Workdir;
+      }
+      if (other.ModuleId.Length != 0) {
+        ModuleId = other.ModuleId;
+      }
+      if (other.HasDistro) {
+        Distro = other.Distro;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            platforms_.AddEntriesFrom(input, _repeated_platforms_codec);
+            break;
+          }
+          case 18: {
+            Workdir = input.ReadString();
+            break;
+          }
+          case 26: {
+            ModuleId = input.ReadString();
+            break;
+          }
+          case 34: {
+            Distro = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            platforms_.AddEntriesFrom(ref input, _repeated_platforms_codec);
+            break;
+          }
+          case 18: {
+            Workdir = input.ReadString();
+            break;
+          }
+          case 26: {
+            ModuleId = input.ReadString();
+            break;
+          }
+          case 34: {
+            Distro = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartSourceUploadBuildRequest : pb::IMessage<StartSourceUploadBuildRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartSourceUploadBuildRequest> _parser = new pb::MessageParser<StartSourceUploadBuildRequest>(() => new StartSourceUploadBuildRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartSourceUploadBuildRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[7]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSourceUploadBuildRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSourceUploadBuildRequest(StartSourceUploadBuildRequest other) : this() {
+      moduleVersion_ = other.moduleVersion_;
+      builder_ = other.builder_;
+      switch (other.CloudBuildCase) {
+        case CloudBuildOneofCase.Package:
+          Package = other.Package.Clone();
+          break;
+        case CloudBuildOneofCase.BuildInfo:
+          BuildInfo = other.BuildInfo.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSourceUploadBuildRequest Clone() {
+      return new StartSourceUploadBuildRequest(this);
+    }
+
+    /// <summary>Field number for the "package" field.</summary>
+    public const int PackageFieldNumber = 1;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Packages.V1.CreatePackageRequest Package {
+      get { return cloudBuildCase_ == CloudBuildOneofCase.Package ? (global::Viam.App.Packages.V1.CreatePackageRequest) cloudBuild_ : null; }
+      set {
+        cloudBuild_ = value;
+        cloudBuildCase_ = value == null ? CloudBuildOneofCase.None : CloudBuildOneofCase.Package;
+      }
+    }
+
+    /// <summary>Field number for the "build_info" field.</summary>
+    public const int BuildInfoFieldNumber = 2;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Viam.App.Build.V1.SourceUploadBuildInfo BuildInfo {
+      get { return cloudBuildCase_ == CloudBuildOneofCase.BuildInfo ? (global::Viam.App.Build.V1.SourceUploadBuildInfo) cloudBuild_ : null; }
+      set {
+        cloudBuild_ = value;
+        cloudBuildCase_ = value == null ? CloudBuildOneofCase.None : CloudBuildOneofCase.BuildInfo;
+      }
+    }
+
+    /// <summary>Field number for the "module_version" field.</summary>
+    public const int ModuleVersionFieldNumber = 3;
+    private string moduleVersion_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ModuleVersion {
+      get { return moduleVersion_; }
+      set {
+        moduleVersion_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "builder" field.</summary>
+    public const int BuilderFieldNumber = 4;
+    private readonly static string BuilderDefaultValue = "";
+
+    private string builder_;
+    /**
+     * <summary>
+     *  optional target builder. defaults to 'default'.
+     *  use 'viam-cloudbuild-test' to target the new Viam build service (org must be whitelisted).
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Builder {
+      get { return builder_ ?? BuilderDefaultValue; }
+      set {
+        builder_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "builder" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBuilder {
+      get { return builder_ != null; }
+    }
+    /// <summary>Clears the value of the "builder" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBuilder() {
+      builder_ = null;
+    }
+
+    private object cloudBuild_;
+    /// <summary>Enum of possible cases for the "cloud_build" oneof.</summary>
+    public enum CloudBuildOneofCase {
+      None = 0,
+      Package = 1,
+      BuildInfo = 2,
+    }
+    private CloudBuildOneofCase cloudBuildCase_ = CloudBuildOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CloudBuildOneofCase CloudBuildCase {
+      get { return cloudBuildCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCloudBuild() {
+      cloudBuildCase_ = CloudBuildOneofCase.None;
+      cloudBuild_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartSourceUploadBuildRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartSourceUploadBuildRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(Package, other.Package)) return false;
+      if (!object.Equals(BuildInfo, other.BuildInfo)) return false;
+      if (ModuleVersion != other.ModuleVersion) return false;
+      if (Builder != other.Builder) return false;
+      if (CloudBuildCase != other.CloudBuildCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) hash ^= Package.GetHashCode();
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) hash ^= BuildInfo.GetHashCode();
+      if (ModuleVersion.Length != 0) hash ^= ModuleVersion.GetHashCode();
+      if (HasBuilder) hash ^= Builder.GetHashCode();
+      hash ^= (int) cloudBuildCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Package);
+      }
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BuildInfo);
+      }
+      if (ModuleVersion.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleVersion);
+      }
+      if (HasBuilder) {
+        output.WriteRawTag(34);
+        output.WriteString(Builder);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Package);
+      }
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+        output.WriteRawTag(18);
+        output.WriteMessage(BuildInfo);
+      }
+      if (ModuleVersion.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleVersion);
+      }
+      if (HasBuilder) {
+        output.WriteRawTag(34);
+        output.WriteString(Builder);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Package);
+      }
+      if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(BuildInfo);
+      }
+      if (ModuleVersion.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ModuleVersion);
+      }
+      if (HasBuilder) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Builder);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartSourceUploadBuildRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ModuleVersion.Length != 0) {
+        ModuleVersion = other.ModuleVersion;
+      }
+      if (other.HasBuilder) {
+        Builder = other.Builder;
+      }
+      switch (other.CloudBuildCase) {
+        case CloudBuildOneofCase.Package:
+          if (Package == null) {
+            Package = new global::Viam.App.Packages.V1.CreatePackageRequest();
+          }
+          Package.MergeFrom(other.Package);
+          break;
+        case CloudBuildOneofCase.BuildInfo:
+          if (BuildInfo == null) {
+            BuildInfo = new global::Viam.App.Build.V1.SourceUploadBuildInfo();
+          }
+          BuildInfo.MergeFrom(other.BuildInfo);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            global::Viam.App.Packages.V1.CreatePackageRequest subBuilder = new global::Viam.App.Packages.V1.CreatePackageRequest();
+            if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+              subBuilder.MergeFrom(Package);
+            }
+            input.ReadMessage(subBuilder);
+            Package = subBuilder;
+            break;
+          }
+          case 18: {
+            global::Viam.App.Build.V1.SourceUploadBuildInfo subBuilder = new global::Viam.App.Build.V1.SourceUploadBuildInfo();
+            if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+              subBuilder.MergeFrom(BuildInfo);
+            }
+            input.ReadMessage(subBuilder);
+            BuildInfo = subBuilder;
+            break;
+          }
+          case 26: {
+            ModuleVersion = input.ReadString();
+            break;
+          }
+          case 34: {
+            Builder = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            global::Viam.App.Packages.V1.CreatePackageRequest subBuilder = new global::Viam.App.Packages.V1.CreatePackageRequest();
+            if (cloudBuildCase_ == CloudBuildOneofCase.Package) {
+              subBuilder.MergeFrom(Package);
+            }
+            input.ReadMessage(subBuilder);
+            Package = subBuilder;
+            break;
+          }
+          case 18: {
+            global::Viam.App.Build.V1.SourceUploadBuildInfo subBuilder = new global::Viam.App.Build.V1.SourceUploadBuildInfo();
+            if (cloudBuildCase_ == CloudBuildOneofCase.BuildInfo) {
+              subBuilder.MergeFrom(BuildInfo);
+            }
+            input.ReadMessage(subBuilder);
+            BuildInfo = subBuilder;
+            break;
+          }
+          case 26: {
+            ModuleVersion = input.ReadString();
+            break;
+          }
+          case 34: {
+            Builder = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartSourceUploadBuildResponse : pb::IMessage<StartSourceUploadBuildResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartSourceUploadBuildResponse> _parser = new pb::MessageParser<StartSourceUploadBuildResponse>(() => new StartSourceUploadBuildResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartSourceUploadBuildResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSourceUploadBuildResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSourceUploadBuildResponse(StartSourceUploadBuildResponse other) : this() {
+      buildId_ = other.buildId_;
+      builderFallbackMessage_ = other.builderFallbackMessage_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartSourceUploadBuildResponse Clone() {
+      return new StartSourceUploadBuildResponse(this);
+    }
+
+    /// <summary>Field number for the "build_id" field.</summary>
+    public const int BuildIdFieldNumber = 1;
+    private string buildId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BuildId {
+      get { return buildId_; }
+      set {
+        buildId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "builder_fallback_message" field.</summary>
+    public const int BuilderFallbackMessageFieldNumber = 2;
+    private readonly static string BuilderFallbackMessageDefaultValue = "";
+
+    private string builderFallbackMessage_;
+    /**
+     * <summary>
+     *  present when the requested builder was unavailable for this org and the default builder was used instead.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BuilderFallbackMessage {
+      get { return builderFallbackMessage_ ?? BuilderFallbackMessageDefaultValue; }
+      set {
+        builderFallbackMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "builder_fallback_message" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBuilderFallbackMessage {
+      get { return builderFallbackMessage_ != null; }
+    }
+    /// <summary>Clears the value of the "builder_fallback_message" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBuilderFallbackMessage() {
+      builderFallbackMessage_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartSourceUploadBuildResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartSourceUploadBuildResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (BuildId != other.BuildId) return false;
+      if (BuilderFallbackMessage != other.BuilderFallbackMessage) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (BuildId.Length != 0) hash ^= BuildId.GetHashCode();
+      if (HasBuilderFallbackMessage) hash ^= BuilderFallbackMessage.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (BuildId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BuildId);
+      }
+      if (HasBuilderFallbackMessage) {
+        output.WriteRawTag(18);
+        output.WriteString(BuilderFallbackMessage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (BuildId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BuildId);
+      }
+      if (HasBuilderFallbackMessage) {
+        output.WriteRawTag(18);
+        output.WriteString(BuilderFallbackMessage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (BuildId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BuildId);
+      }
+      if (HasBuilderFallbackMessage) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BuilderFallbackMessage);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartSourceUploadBuildResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.BuildId.Length != 0) {
+        BuildId = other.BuildId;
+      }
+      if (other.HasBuilderFallbackMessage) {
+        BuilderFallbackMessage = other.BuilderFallbackMessage;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            BuildId = input.ReadString();
+            break;
+          }
+          case 18: {
+            BuilderFallbackMessage = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            BuildId = input.ReadString();
+            break;
+          }
+          case 18: {
+            BuilderFallbackMessage = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartPackageBuildRequest : pb::IMessage<StartPackageBuildRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartPackageBuildRequest> _parser = new pb::MessageParser<StartPackageBuildRequest>(() => new StartPackageBuildRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartPackageBuildRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[9]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartPackageBuildRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartPackageBuildRequest(StartPackageBuildRequest other) : this() {
+      moduleId_ = other.moduleId_;
+      packageVersion_ = other.packageVersion_;
+      moduleVersion_ = other.moduleVersion_;
+      platforms_ = other.platforms_.Clone();
+      distro_ = other.distro_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartPackageBuildRequest Clone() {
+      return new StartPackageBuildRequest(this);
+    }
+
+    /// <summary>Field number for the "module_id" field.</summary>
+    public const int ModuleIdFieldNumber = 1;
+    private string moduleId_ = "";
+    /**
+     * <summary>
+     *  module_id to build for
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ModuleId {
+      get { return moduleId_; }
+      set {
+        moduleId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "package_version" field.</summary>
+    public const int PackageVersionFieldNumber = 2;
+    private string packageVersion_ = "";
+    /**
+     * <summary>
+     *  the version of source code to build for
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PackageVersion {
+      get { return packageVersion_; }
+      set {
+        packageVersion_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "module_version" field.</summary>
+    public const int ModuleVersionFieldNumber = 3;
+    private string moduleVersion_ = "";
+    /**
+     * <summary>
+     *  version of the module to publish to the registry. must be valid semver2.0 string (ex: 1.2.3-rc0)
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ModuleVersion {
+      get { return moduleVersion_; }
+      set {
+        moduleVersion_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "platforms" field.</summary>
+    public const int PlatformsFieldNumber = 4;
+    private static readonly pb::FieldCodec<string> _repeated_platforms_codec
+        = pb::FieldCodec.ForString(34);
+    private readonly pbc::RepeatedField<string> platforms_ = new pbc::RepeatedField<string>();
+    /**
+     * <summary>
+     *  specify the platforms to build for (ex: linux/arm64)
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Platforms {
+      get { return platforms_; }
+    }
+
+    /// <summary>Field number for the "distro" field.</summary>
+    public const int DistroFieldNumber = 5;
+    private readonly static string DistroDefaultValue = "";
+
+    private string distro_;
+    /**
+     * <summary>
+     *  optional distro for linux platforms.
+     *  must be bookworm for cpp module builds.
+     * </summary>
+     */
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Distro {
+      get { return distro_ ?? DistroDefaultValue; }
+      set {
+        distro_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "distro" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasDistro {
+      get { return distro_ != null; }
+    }
+    /// <summary>Clears the value of the "distro" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearDistro() {
+      distro_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartPackageBuildRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartPackageBuildRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (ModuleId != other.ModuleId) return false;
+      if (PackageVersion != other.PackageVersion) return false;
+      if (ModuleVersion != other.ModuleVersion) return false;
+      if(!platforms_.Equals(other.platforms_)) return false;
+      if (Distro != other.Distro) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (ModuleId.Length != 0) hash ^= ModuleId.GetHashCode();
+      if (PackageVersion.Length != 0) hash ^= PackageVersion.GetHashCode();
+      if (ModuleVersion.Length != 0) hash ^= ModuleVersion.GetHashCode();
+      hash ^= platforms_.GetHashCode();
+      if (HasDistro) hash ^= Distro.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (ModuleId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ModuleId);
+      }
+      if (PackageVersion.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(PackageVersion);
+      }
+      if (ModuleVersion.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleVersion);
+      }
+      platforms_.WriteTo(output, _repeated_platforms_codec);
+      if (HasDistro) {
+        output.WriteRawTag(42);
+        output.WriteString(Distro);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (ModuleId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(ModuleId);
+      }
+      if (PackageVersion.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(PackageVersion);
+      }
+      if (ModuleVersion.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(ModuleVersion);
+      }
+      platforms_.WriteTo(ref output, _repeated_platforms_codec);
+      if (HasDistro) {
+        output.WriteRawTag(42);
+        output.WriteString(Distro);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (ModuleId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ModuleId);
+      }
+      if (PackageVersion.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PackageVersion);
+      }
+      if (ModuleVersion.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ModuleVersion);
+      }
+      size += platforms_.CalculateSize(_repeated_platforms_codec);
+      if (HasDistro) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Distro);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartPackageBuildRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.ModuleId.Length != 0) {
+        ModuleId = other.ModuleId;
+      }
+      if (other.PackageVersion.Length != 0) {
+        PackageVersion = other.PackageVersion;
+      }
+      if (other.ModuleVersion.Length != 0) {
+        ModuleVersion = other.ModuleVersion;
+      }
+      platforms_.Add(other.platforms_);
+      if (other.HasDistro) {
+        Distro = other.Distro;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ModuleId = input.ReadString();
+            break;
+          }
+          case 18: {
+            PackageVersion = input.ReadString();
+            break;
+          }
+          case 26: {
+            ModuleVersion = input.ReadString();
+            break;
+          }
+          case 34: {
+            platforms_.AddEntriesFrom(input, _repeated_platforms_codec);
+            break;
+          }
+          case 42: {
+            Distro = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ModuleId = input.ReadString();
+            break;
+          }
+          case 18: {
+            PackageVersion = input.ReadString();
+            break;
+          }
+          case 26: {
+            ModuleVersion = input.ReadString();
+            break;
+          }
+          case 34: {
+            platforms_.AddEntriesFrom(ref input, _repeated_platforms_codec);
+            break;
+          }
+          case 42: {
+            Distro = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class StartPackageBuildResponse : pb::IMessage<StartPackageBuildResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<StartPackageBuildResponse> _parser = new pb::MessageParser<StartPackageBuildResponse>(() => new StartPackageBuildResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<StartPackageBuildResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[10]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartPackageBuildResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartPackageBuildResponse(StartPackageBuildResponse other) : this() {
+      buildId_ = other.buildId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public StartPackageBuildResponse Clone() {
+      return new StartPackageBuildResponse(this);
+    }
+
+    /// <summary>Field number for the "build_id" field.</summary>
+    public const int BuildIdFieldNumber = 1;
+    private string buildId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BuildId {
+      get { return buildId_; }
+      set {
+        buildId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as StartPackageBuildResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(StartPackageBuildResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (BuildId != other.BuildId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (BuildId.Length != 0) hash ^= BuildId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (BuildId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BuildId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (BuildId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BuildId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (BuildId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BuildId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(StartPackageBuildResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.BuildId.Length != 0) {
+        BuildId = other.BuildId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            BuildId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            BuildId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /**
+   * <summary>
+   *  GetLogsResponse is a streaming endpoint that may have multiple messages that belong
+   *  to the same build_step if there are too many bytes to fit into a single gRPC
+   *  response.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetLogsResponse : pb::IMessage<GetLogsResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1069,7 +3835,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[3]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1115,9 +3881,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "data" field.</summary>
     public const int DataFieldNumber = 2;
     private string data_ = "";
-    /// <summary>
-    /// includes multiple lines delimited by \n\r
-    /// </summary>
+    /**
+     * <summary>
+     *  includes multiple lines delimited by \n\r
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Data {
@@ -1307,7 +4075,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[4]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1333,6 +4101,7 @@ namespace Viam.App.Build.V1 {
       status_ = other.status_;
       startTime_ = other.startTime_ != null ? other.startTime_.Clone() : null;
       endTime_ = other.endTime_ != null ? other.endTime_.Clone() : null;
+      buildStep_ = other.buildStep_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1414,6 +4183,32 @@ namespace Viam.App.Build.V1 {
       }
     }
 
+    /// <summary>Field number for the "build_step" field.</summary>
+    public const int BuildStepFieldNumber = 7;
+    private readonly static string BuildStepDefaultValue = "";
+
+    private string buildStep_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string BuildStep {
+      get { return buildStep_ ?? BuildStepDefaultValue; }
+      set {
+        buildStep_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "build_step" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasBuildStep {
+      get { return buildStep_ != null; }
+    }
+    /// <summary>Clears the value of the "build_step" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearBuildStep() {
+      buildStep_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1435,6 +4230,7 @@ namespace Viam.App.Build.V1 {
       if (Status != other.Status) return false;
       if (!object.Equals(StartTime, other.StartTime)) return false;
       if (!object.Equals(EndTime, other.EndTime)) return false;
+      if (BuildStep != other.BuildStep) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1448,6 +4244,7 @@ namespace Viam.App.Build.V1 {
       if (Status != global::Viam.App.Build.V1.JobStatus.Unspecified) hash ^= Status.GetHashCode();
       if (startTime_ != null) hash ^= StartTime.GetHashCode();
       if (endTime_ != null) hash ^= EndTime.GetHashCode();
+      if (HasBuildStep) hash ^= BuildStep.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1490,6 +4287,10 @@ namespace Viam.App.Build.V1 {
         output.WriteRawTag(50);
         output.WriteMessage(EndTime);
       }
+      if (HasBuildStep) {
+        output.WriteRawTag(58);
+        output.WriteString(BuildStep);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1524,6 +4325,10 @@ namespace Viam.App.Build.V1 {
         output.WriteRawTag(50);
         output.WriteMessage(EndTime);
       }
+      if (HasBuildStep) {
+        output.WriteRawTag(58);
+        output.WriteString(BuildStep);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1551,6 +4356,9 @@ namespace Viam.App.Build.V1 {
       }
       if (endTime_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(EndTime);
+      }
+      if (HasBuildStep) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BuildStep);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1587,6 +4395,9 @@ namespace Viam.App.Build.V1 {
           EndTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
         }
         EndTime.MergeFrom(other.EndTime);
+      }
+      if (other.HasBuildStep) {
+        BuildStep = other.BuildStep;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1635,6 +4446,10 @@ namespace Viam.App.Build.V1 {
               EndTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
             }
             input.ReadMessage(EndTime);
+            break;
+          }
+          case 58: {
+            BuildStep = input.ReadString();
             break;
           }
         }
@@ -1686,6 +4501,10 @@ namespace Viam.App.Build.V1 {
             input.ReadMessage(EndTime);
             break;
           }
+          case 58: {
+            BuildStep = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -1709,7 +4528,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[5]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1745,9 +4564,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "module_id" field.</summary>
     public const int ModuleIdFieldNumber = 1;
     private string moduleId_ = "";
-    /// <summary>
-    /// module_id as prefix:name pair
-    /// </summary>
+    /**
+     * <summary>
+     *  module_id as prefix:name pair
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ModuleId {
@@ -1762,10 +4583,12 @@ namespace Viam.App.Build.V1 {
     private readonly static int MaxJobsLengthDefaultValue = 0;
 
     private int maxJobsLength_;
-    /// <summary>
-    /// don't return more than max_jobs_length jobs
-    /// if not present, return all jobs.
-    /// </summary>
+    /**
+     * <summary>
+     *  don't return more than max_jobs_length jobs
+     *  if not present, return all jobs.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int MaxJobsLength {
@@ -1793,10 +4616,12 @@ namespace Viam.App.Build.V1 {
     private readonly static string BuildIdDefaultValue = "";
 
     private string buildId_;
-    /// <summary>
-    /// only return jobs that match this build id
-    /// if not present, return all jobs.
-    /// </summary>
+    /**
+     * <summary>
+     *  only return jobs that match this build id
+     *  if not present, return all jobs.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string BuildId {
@@ -2022,7 +4847,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[6]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2057,9 +4882,11 @@ namespace Viam.App.Build.V1 {
     private static readonly pb::FieldCodec<global::Viam.App.Build.V1.JobInfo> _repeated_jobs_codec
         = pb::FieldCodec.ForMessage(10, global::Viam.App.Build.V1.JobInfo.Parser);
     private readonly pbc::RepeatedField<global::Viam.App.Build.V1.JobInfo> jobs_ = new pbc::RepeatedField<global::Viam.App.Build.V1.JobInfo>();
-    /// <summary>
-    /// jobs is ordered by (build start time, alphabetical platform).
-    /// </summary>
+    /**
+     * <summary>
+     *  jobs is ordered by (build start time, alphabetical platform).
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Viam.App.Build.V1.JobInfo> Jobs {
@@ -2212,7 +5039,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[7]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2250,9 +5077,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "oauth_app_link_id" field.</summary>
     public const int OauthAppLinkIdFieldNumber = 1;
     private string oauthAppLinkId_ = "";
-    /// <summary>
-    /// viam internal ID which maps to an external oauth app
-    /// </summary>
+    /**
+     * <summary>
+     *  viam internal ID which maps to an external oauth app
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OauthAppLinkId {
@@ -2265,9 +5094,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "org_id" field.</summary>
     public const int OrgIdFieldNumber = 2;
     private string orgId_ = "";
-    /// <summary>
-    /// OrgID of the module
-    /// </summary>
+    /**
+     * <summary>
+     *  OrgID of the module
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OrgId {
@@ -2282,10 +5113,12 @@ namespace Viam.App.Build.V1 {
     private readonly static string NamespaceDefaultValue = "";
 
     private string namespace_;
-    /// <summary>
-    /// Public namespace of the module. This is for user display in ListRepoLinksResponse.
-    /// It is ignored in LinkRepoRequest.
-    /// </summary>
+    /**
+     * <summary>
+     *  Public namespace of the module. This is for user display in ListRepoLinksResponse.
+     *  It is ignored in LinkRepoRequest.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Namespace {
@@ -2310,9 +5143,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "module_name" field.</summary>
     public const int ModuleNameFieldNumber = 4;
     private string moduleName_ = "";
-    /// <summary>
-    /// name of the module (just the name, not the dotted org:name form)
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the module (just the name, not the dotted org:name form)
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ModuleName {
@@ -2325,9 +5160,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "repo" field.</summary>
     public const int RepoFieldNumber = 5;
     private string repo_ = "";
-    /// <summary>
-    /// git repo in owner/repository form
-    /// </summary>
+    /**
+     * <summary>
+     *  git repo in owner/repository form
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Repo {
@@ -2340,9 +5177,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "viam_user" field.</summary>
     public const int ViamUserFieldNumber = 6;
     private string viamUser_ = "";
-    /// <summary>
-    /// email of the viam user who created this
-    /// </summary>
+    /**
+     * <summary>
+     *  email of the viam user who created this
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ViamUser {
@@ -2628,7 +5467,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2835,7 +5674,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3033,7 +5872,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3231,7 +6070,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3392,7 +6231,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3553,7 +6392,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3740,7 +6579,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3886,9 +6725,11 @@ namespace Viam.App.Build.V1 {
 
   }
 
-  /// <summary>
-  /// represents a link between viam users / orgs and an external oauth app
-  /// </summary>
+  /**
+   * <summary>
+   *  represents a link between viam users / orgs and an external oauth app
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AppLink : pb::IMessage<AppLink>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3904,7 +6745,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3940,9 +6781,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "oauth_app_link_id" field.</summary>
     public const int OauthAppLinkIdFieldNumber = 1;
     private string oauthAppLinkId_ = "";
-    /// <summary>
-    /// viam internal ID which maps to an external oauth app
-    /// </summary>
+    /**
+     * <summary>
+     *  viam internal ID which maps to an external oauth app
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OauthAppLinkId {
@@ -3955,9 +6798,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "viam_user" field.</summary>
     public const int ViamUserFieldNumber = 2;
     private string viamUser_ = "";
-    /// <summary>
-    /// email of the viam user that owns this
-    /// </summary>
+    /**
+     * <summary>
+     *  email of the viam user that owns this
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ViamUser {
@@ -3970,9 +6815,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "external_user" field.</summary>
     public const int ExternalUserFieldNumber = 3;
     private string externalUser_ = "";
-    /// <summary>
-    /// username of the external user who created this
-    /// </summary>
+    /**
+     * <summary>
+     *  username of the external user who created this
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ExternalUser {
@@ -3987,9 +6834,11 @@ namespace Viam.App.Build.V1 {
     private static readonly pb::FieldCodec<string> _repeated_orgIdOrNs_codec
         = pb::FieldCodec.ForString(34);
     private readonly pbc::RepeatedField<string> orgIdOrNs_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// list of org public namespace (where available) or org UUIDs attached to the external app
-    /// </summary>
+    /**
+     * <summary>
+     *  list of org public namespace (where available) or org UUIDs attached to the external app
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> OrgIdOrNs {
@@ -4214,7 +7063,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4401,7 +7250,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4434,9 +7283,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "oauth_app_link_id" field.</summary>
     public const int OauthAppLinkIdFieldNumber = 1;
     private string oauthAppLinkId_ = "";
-    /// <summary>
-    /// viam internal ID which maps to an external oauth app
-    /// </summary>
+    /**
+     * <summary>
+     *  viam internal ID which maps to an external oauth app
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OauthAppLinkId {
@@ -4602,7 +7453,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4763,7 +7614,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4797,9 +7648,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "oauth_app_link_id" field.</summary>
     public const int OauthAppLinkIdFieldNumber = 1;
     private string oauthAppLinkId_ = "";
-    /// <summary>
-    /// viam internal ID which maps to an external oauth app
-    /// </summary>
+    /**
+     * <summary>
+     *  viam internal ID which maps to an external oauth app
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OauthAppLinkId {
@@ -5001,7 +7854,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5162,7 +8015,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5196,9 +8049,11 @@ namespace Viam.App.Build.V1 {
     /// <summary>Field number for the "oauth_app_link_id" field.</summary>
     public const int OauthAppLinkIdFieldNumber = 1;
     private string oauthAppLinkId_ = "";
-    /// <summary>
-    /// viam internal ID which maps to an external oauth app
-    /// </summary>
+    /**
+     * <summary>
+     *  viam internal ID which maps to an external oauth app
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OauthAppLinkId {
@@ -5400,7 +8255,7 @@ namespace Viam.App.Build.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Viam.App.Build.V1.BuildReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

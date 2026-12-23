@@ -203,9 +203,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "slam_version" field.</summary>
     public const int SlamVersionFieldNumber = 1;
     private string slamVersion_ = "";
-    /// <summary>
-    /// Version to use for slam, defaults stable
-    /// </summary>
+    /**
+     * <summary>
+     *  Version to use for slam, defaults stable
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string SlamVersion {
@@ -218,9 +220,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "viam_server_version" field.</summary>
     public const int ViamServerVersionFieldNumber = 2;
     private string viamServerVersion_ = "";
-    /// <summary>
-    /// Version to use for viam, defaults stable
-    /// </summary>
+    /**
+     * <summary>
+     *  Version to use for viam, defaults stable
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ViamServerVersion {
@@ -1069,9 +1073,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "type" field.</summary>
     public const int TypeFieldNumber = 2;
     private string type_ = "";
-    /// <summary>
-    /// type is the RDK component type
-    /// </summary>
+    /**
+     * <summary>
+     *  type is the RDK component type
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Type {
@@ -1343,9 +1349,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "end_time" field.</summary>
     public const int EndTimeFieldNumber = 2;
     private global::Google.Protobuf.WellKnownTypes.Timestamp endTime_;
-    /// <summary>
-    /// if no end_time specified cloud slam will be run using live sensors
-    /// </summary>
+    /**
+     * <summary>
+     *  if no end_time specified cloud slam will be run using live sensors
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp EndTime {
@@ -1784,9 +1792,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "robot_id" field.</summary>
     public const int RobotIdFieldNumber = 1;
     private string robotId_ = "";
-    /// <summary>
-    /// assumes only one active mapping session on a robot
-    /// </summary>
+    /**
+     * <summary>
+     *  assumes only one active mapping session on a robot
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string RobotId {
@@ -2382,9 +2392,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "map_url" field.</summary>
     public const int MapUrlFieldNumber = 1;
     private string mapUrl_ = "";
-    /// <summary>
-    /// url to the pointcloud map
-    /// </summary>
+    /**
+     * <summary>
+     *  url to the pointcloud map
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string MapUrl {
@@ -2397,9 +2409,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "pose" field.</summary>
     public const int PoseFieldNumber = 2;
     private global::Viam.Common.V1.Pose pose_;
-    /// <summary>
-    /// Current position within the SLAM Map
-    /// </summary>
+    /**
+     * <summary>
+     *  Current position within the SLAM Map
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.Common.V1.Pose Pose {
@@ -3904,9 +3918,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "org_id" field.</summary>
     public const int OrgIdFieldNumber = 1;
     private string orgId_ = "";
-    /// <summary>
-    /// org associated with the slam session
-    /// </summary>
+    /**
+     * <summary>
+     *  org associated with the slam session
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string OrgId {
@@ -3919,9 +3935,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "location_id" field.</summary>
     public const int LocationIdFieldNumber = 2;
     private string locationId_ = "";
-    /// <summary>
-    /// location associated with the slam session
-    /// </summary>
+    /**
+     * <summary>
+     *  location associated with the slam session
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string LocationId {
@@ -3934,9 +3952,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "robot_id" field.</summary>
     public const int RobotIdFieldNumber = 3;
     private string robotId_ = "";
-    /// <summary>
-    /// robot associated with slam session
-    /// </summary>
+    /**
+     * <summary>
+     *  robot associated with slam session
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string RobotId {
@@ -3949,9 +3969,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "time_start_submitted" field.</summary>
     public const int TimeStartSubmittedFieldNumber = 4;
     private global::Google.Protobuf.WellKnownTypes.Timestamp timeStartSubmitted_;
-    /// <summary>
-    /// time this document was created
-    /// </summary>
+    /**
+     * <summary>
+     *  time this document was created
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp TimeStartSubmitted {
@@ -3964,9 +3986,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "time_cloud_run_job_started" field.</summary>
     public const int TimeCloudRunJobStartedFieldNumber = 5;
     private global::Google.Protobuf.WellKnownTypes.Timestamp timeCloudRunJobStarted_;
-    /// <summary>
-    /// time the cloud run job started
-    /// </summary>
+    /**
+     * <summary>
+     *  time the cloud run job started
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp TimeCloudRunJobStarted {
@@ -3979,9 +4003,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "time_end_submitted" field.</summary>
     public const int TimeEndSubmittedFieldNumber = 6;
     private global::Google.Protobuf.WellKnownTypes.Timestamp timeEndSubmitted_;
-    /// <summary>
-    /// time StopSlamSession was called
-    /// </summary>
+    /**
+     * <summary>
+     *  time StopSlamSession was called
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp TimeEndSubmitted {
@@ -3994,9 +4020,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "time_cloud_run_job_ended" field.</summary>
     public const int TimeCloudRunJobEndedFieldNumber = 7;
     private global::Google.Protobuf.WellKnownTypes.Timestamp timeCloudRunJobEnded_;
-    /// <summary>
-    /// time the cloud run job ended
-    /// </summary>
+    /**
+     * <summary>
+     *  time the cloud run job ended
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Timestamp TimeCloudRunJobEnded {
@@ -4009,9 +4037,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "end_status" field.</summary>
     public const int EndStatusFieldNumber = 8;
     private global::Viam.App.Cloudslam.V1.EndStatus endStatus_ = global::Viam.App.Cloudslam.V1.EndStatus.Unspecified;
-    /// <summary>
-    /// enums that represent “success”, “failed”, etc
-    /// </summary>
+    /**
+     * <summary>
+     *  enums that represent “success”, “failed”, etc
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Viam.App.Cloudslam.V1.EndStatus EndStatus {
@@ -4024,9 +4054,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "cloud_run_job_id" field.</summary>
     public const int CloudRunJobIdFieldNumber = 9;
     private string cloudRunJobId_ = "";
-    /// <summary>
-    /// initially unset
-    /// </summary>
+    /**
+     * <summary>
+     *  initially unset
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string CloudRunJobId {
@@ -4039,9 +4071,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "viam_server_version" field.</summary>
     public const int ViamServerVersionFieldNumber = 10;
     private string viamServerVersion_ = "";
-    /// <summary>
-    /// version tag from request, defaults to stable
-    /// </summary>
+    /**
+     * <summary>
+     *  version tag from request, defaults to stable
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ViamServerVersion {
@@ -4054,9 +4088,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "map_name" field.</summary>
     public const int MapNameFieldNumber = 11;
     private string mapName_ = "";
-    /// <summary>
-    /// name of the map package
-    /// </summary>
+    /**
+     * <summary>
+     *  name of the map package
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string MapName {
@@ -4069,9 +4105,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "slam_version" field.</summary>
     public const int SlamVersionFieldNumber = 12;
     private string slamVersion_ = "";
-    /// <summary>
-    /// version tag from request, defaults to stable
-    /// </summary>
+    /**
+     * <summary>
+     *  version tag from request, defaults to stable
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string SlamVersion {
@@ -4084,9 +4122,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "config" field.</summary>
     public const int ConfigFieldNumber = 13;
     private string config_ = "";
-    /// <summary>
-    /// a robot config for a slam session
-    /// </summary>
+    /**
+     * <summary>
+     *  a robot config for a slam session
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Config {
@@ -4099,9 +4139,11 @@ namespace Viam.App.Cloudslam.V1 {
     /// <summary>Field number for the "error_msg" field.</summary>
     public const int ErrorMsgFieldNumber = 14;
     private string errorMsg_ = "";
-    /// <summary>
-    /// additional details on the end status if needed, such as errors
-    /// </summary>
+    /**
+     * <summary>
+     *  additional details on the end status if needed, such as errors
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string ErrorMsg {

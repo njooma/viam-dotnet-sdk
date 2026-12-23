@@ -47,7 +47,7 @@ namespace Viam.Service.Worldstatestore.V1 {
             "QU5TRk9STV9DSEFOR0VfVFlQRV9VTlNQRUNJRklFRBAAEh8KG1RSQU5TRk9S",
             "TV9DSEFOR0VfVFlQRV9BRERFRBABEiEKHVRSQU5TRk9STV9DSEFOR0VfVFlQ",
             "RV9SRU1PVkVEEAISIQodVFJBTlNGT1JNX0NIQU5HRV9UWVBFX1VQREFURUQQ",
-            "AzKMBQoWV29ybGRTdGF0ZVN0b3JlU2VydmljZRJ0CglMaXN0VVVJRHMSMS52",
+            "AzKfBgoWV29ybGRTdGF0ZVN0b3JlU2VydmljZRJ0CglMaXN0VVVJRHMSMS52",
             "aWFtLnNlcnZpY2Uud29ybGRzdGF0ZXN0b3JlLnYxLkxpc3RVVUlEc1JlcXVl",
             "c3QaMi52aWFtLnNlcnZpY2Uud29ybGRzdGF0ZXN0b3JlLnYxLkxpc3RVVUlE",
             "c1Jlc3BvbnNlIgASfQoMR2V0VHJhbnNmb3JtEjQudmlhbS5zZXJ2aWNlLndv",
@@ -61,13 +61,16 @@ namespace Viam.Service.Worldstatestore.V1 {
             "Zm9ybV9jaGFuZ2VzMAESkAEKCURvQ29tbWFuZBIgLnZpYW0uY29tbW9uLnYx",
             "LkRvQ29tbWFuZFJlcXVlc3QaIS52aWFtLmNvbW1vbi52MS5Eb0NvbW1hbmRS",
             "ZXNwb25zZSI+gtPkkwI4IjYvdmlhbS9hcGkvdjEvc2VydmljZS93b3JsZHN0",
-            "YXRlc3RvcmUve25hbWV9L2RvX2NvbW1hbmRChgIKI2NvbS52aWFtLnNlcnZp",
-            "Y2Uud29ybGRzdGF0ZXN0b3JlLnYxQhRXb3JsZFN0YXRlU3RvcmVQcm90b1AB",
-            "Wipnby52aWFtLmNvbS9hcGkvc2VydmljZS93b3JsZHN0YXRlc3RvcmUvdjGi",
-            "AgNWU1eqAh9WaWFtLlNlcnZpY2UuV29ybGRzdGF0ZXN0b3JlLlYxygIfVmlh",
-            "bVxTZXJ2aWNlXFdvcmxkc3RhdGVzdG9yZVxWMeICK1ZpYW1cU2VydmljZVxX",
-            "b3JsZHN0YXRlc3RvcmVcVjFcR1BCTWV0YWRhdGHqAiJWaWFtOjpTZXJ2aWNl",
-            "OjpXb3JsZHN0YXRlc3RvcmU6OlYxYgZwcm90bzM="));
+            "YXRlc3RvcmUve25hbWV9L2RvX2NvbW1hbmQSkAEKCUdldFN0YXR1cxIgLnZp",
+            "YW0uY29tbW9uLnYxLkdldFN0YXR1c1JlcXVlc3QaIS52aWFtLmNvbW1vbi52",
+            "MS5HZXRTdGF0dXNSZXNwb25zZSI+gtPkkwI4EjYvdmlhbS9hcGkvdjEvc2Vy",
+            "dmljZS93b3JsZHN0YXRlc3RvcmUve25hbWV9L2dldF9zdGF0dXNChgIKI2Nv",
+            "bS52aWFtLnNlcnZpY2Uud29ybGRzdGF0ZXN0b3JlLnYxQhRXb3JsZFN0YXRl",
+            "U3RvcmVQcm90b1ABWipnby52aWFtLmNvbS9hcGkvc2VydmljZS93b3JsZHN0",
+            "YXRlc3RvcmUvdjGiAgNWU1eqAh9WaWFtLlNlcnZpY2UuV29ybGRzdGF0ZXN0",
+            "b3JlLlYxygIfVmlhbVxTZXJ2aWNlXFdvcmxkc3RhdGVzdG9yZVxWMeICK1Zp",
+            "YW1cU2VydmljZVxXb3JsZHN0YXRlc3RvcmVcVjFcR1BCTWV0YWRhdGHqAiJW",
+            "aWFtOjpTZXJ2aWNlOjpXb3JsZHN0YXRlc3RvcmU6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Viam.Common.V1.CommonReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Viam.Service.Worldstatestore.V1.TransformChangeType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -142,9 +145,11 @@ namespace Viam.Service.Worldstatestore.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the world object store service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the world object store service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -157,9 +162,11 @@ namespace Viam.Service.Worldstatestore.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -580,9 +587,11 @@ namespace Viam.Service.Worldstatestore.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the world object store service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the world object store service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -607,9 +616,11 @@ namespace Viam.Service.Worldstatestore.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1073,9 +1084,11 @@ namespace Viam.Service.Worldstatestore.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// Name of the world object store service
-    /// </summary>
+    /**
+     * <summary>
+     *  Name of the world object store service
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1088,9 +1101,11 @@ namespace Viam.Service.Worldstatestore.V1 {
     /// <summary>Field number for the "extra" field.</summary>
     public const int ExtraFieldNumber = 99;
     private global::Google.Protobuf.WellKnownTypes.Struct extra_;
-    /// <summary>
-    /// Additional arguments to the method
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional arguments to the method
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.Struct Extra {
@@ -1348,11 +1363,13 @@ namespace Viam.Service.Worldstatestore.V1 {
     /// <summary>Field number for the "updated_fields" field.</summary>
     public const int UpdatedFieldsFieldNumber = 3;
     private global::Google.Protobuf.WellKnownTypes.FieldMask updatedFields_;
-    /// <summary>
-    /// The field mask of the transform that has changed, if any. For added transforms, this will be empty. For updated
-    /// transforms, this will be the fields that have changed. For removed transforms, this will be the transform's UUID
-    /// path.
-    /// </summary>
+    /**
+     * <summary>
+     *  The field mask of the transform that has changed, if any. For added transforms, this will be empty. For updated
+     *  transforms, this will be the fields that have changed. For removed transforms, this will be the transform's UUID
+     *  path.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Google.Protobuf.WellKnownTypes.FieldMask UpdatedFields {

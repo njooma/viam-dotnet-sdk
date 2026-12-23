@@ -77,9 +77,17 @@ namespace Viam.Service.Motion.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Service.Motion.V1.GetPlanResponse> __Marshaller_viam_service_motion_v1_GetPlanResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Motion.V1.GetPlanResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest> __Marshaller_viam_service_motion_v1_TempStreamArmJointPositionsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse> __Marshaller_viam_service_motion_v1_TempStreamArmJointPositionsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandRequest> __Marshaller_viam_common_v1_DoCommandRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Viam.Common.V1.DoCommandResponse> __Marshaller_viam_common_v1_DoCommandResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.DoCommandResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusRequest> __Marshaller_viam_common_v1_GetStatusRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Viam.Common.V1.GetStatusResponse> __Marshaller_viam_common_v1_GetStatusResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Viam.Common.V1.GetStatusResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Service.Motion.V1.MoveRequest, global::Viam.Service.Motion.V1.MoveResponse> __Method_Move = new grpc::Method<global::Viam.Service.Motion.V1.MoveRequest, global::Viam.Service.Motion.V1.MoveResponse>(
@@ -138,12 +146,28 @@ namespace Viam.Service.Motion.V1 {
         __Marshaller_viam_service_motion_v1_GetPlanResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest, global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse> __Method_TempStreamArmJointPositions = new grpc::Method<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest, global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse>(
+        grpc::MethodType.DuplexStreaming,
+        __ServiceName,
+        "TempStreamArmJointPositions",
+        __Marshaller_viam_service_motion_v1_TempStreamArmJointPositionsRequest,
+        __Marshaller_viam_service_motion_v1_TempStreamArmJointPositionsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse> __Method_DoCommand = new grpc::Method<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(
         grpc::MethodType.Unary,
         __ServiceName,
         "DoCommand",
         __Marshaller_viam_common_v1_DoCommandRequest,
         __Marshaller_viam_common_v1_DoCommandResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse> __Method_GetStatus = new grpc::Method<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetStatus",
+        __Marshaller_viam_common_v1_GetStatusRequest,
+        __Marshaller_viam_common_v1_GetStatusResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -243,6 +267,25 @@ namespace Viam.Service.Motion.V1 {
       }
 
       /// <summary>
+      /// Streams joint-space waypoints to an arm. The first message on the stream must
+      /// be an Init; every subsequent message must be a Targets batch. Closing the
+      /// request stream drains any buffered trajectory to the arm before ending the
+      /// call; canceling the call's context aborts the session immediately.
+      ///
+      /// This method and its associated types are named as Temp because this API is
+      /// under active development, and its current shape should not be depended on.
+      /// </summary>
+      /// <param name="requestStream">Used for reading requests from the client.</param>
+      /// <param name="responseStream">Used for sending responses back to the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>A task indicating completion of the handler.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task TempStreamArmJointPositions(grpc::IAsyncStreamReader<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest> requestStream, grpc::IServerStreamWriter<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse> responseStream, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
       /// DoCommand sends/receives arbitrary commands
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -250,6 +293,18 @@ namespace Viam.Service.Motion.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.DoCommandResponse> DoCommand(global::Viam.Common.V1.DoCommandRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Viam.Common.V1.GetStatusResponse> GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -624,6 +679,40 @@ namespace Viam.Service.Motion.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_GetPlan, null, options, request);
       }
       /// <summary>
+      /// Streams joint-space waypoints to an arm. The first message on the stream must
+      /// be an Init; every subsequent message must be a Targets batch. Closing the
+      /// request stream drains any buffered trajectory to the arm before ending the
+      /// call; canceling the call's context aborts the session immediately.
+      ///
+      /// This method and its associated types are named as Temp because this API is
+      /// under active development, and its current shape should not be depended on.
+      /// </summary>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncDuplexStreamingCall<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest, global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse> TempStreamArmJointPositions(grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return TempStreamArmJointPositions(new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Streams joint-space waypoints to an arm. The first message on the stream must
+      /// be an Init; every subsequent message must be a Targets batch. Closing the
+      /// request stream drains any buffered trajectory to the arm before ending the
+      /// call; canceling the call's context aborts the session immediately.
+      ///
+      /// This method and its associated types are named as Temp because this API is
+      /// under active development, and its current shape should not be depended on.
+      /// </summary>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncDuplexStreamingCall<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest, global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse> TempStreamArmJointPositions(grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncDuplexStreamingCall(__Method_TempStreamArmJointPositions, null, options);
+      }
+      /// <summary>
       /// DoCommand sends/receives arbitrary commands
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -671,6 +760,54 @@ namespace Viam.Service.Motion.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_DoCommand, null, options, request);
       }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatus(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Viam.Common.V1.GetStatusResponse GetStatus(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetStatus, null, options, request);
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetStatusAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// GetStatus returns the status of the resource
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Viam.Common.V1.GetStatusResponse> GetStatusAsync(global::Viam.Common.V1.GetStatusRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetStatus, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override MotionServiceClient NewInstance(ClientBaseConfiguration configuration)
@@ -692,7 +829,9 @@ namespace Viam.Service.Motion.V1 {
           .AddMethod(__Method_StopPlan, serviceImpl.StopPlan)
           .AddMethod(__Method_ListPlanStatuses, serviceImpl.ListPlanStatuses)
           .AddMethod(__Method_GetPlan, serviceImpl.GetPlan)
-          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand).Build();
+          .AddMethod(__Method_TempStreamArmJointPositions, serviceImpl.TempStreamArmJointPositions)
+          .AddMethod(__Method_DoCommand, serviceImpl.DoCommand)
+          .AddMethod(__Method_GetStatus, serviceImpl.GetStatus).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -709,7 +848,9 @@ namespace Viam.Service.Motion.V1 {
       serviceBinder.AddMethod(__Method_StopPlan, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Motion.V1.StopPlanRequest, global::Viam.Service.Motion.V1.StopPlanResponse>(serviceImpl.StopPlan));
       serviceBinder.AddMethod(__Method_ListPlanStatuses, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Motion.V1.ListPlanStatusesRequest, global::Viam.Service.Motion.V1.ListPlanStatusesResponse>(serviceImpl.ListPlanStatuses));
       serviceBinder.AddMethod(__Method_GetPlan, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Service.Motion.V1.GetPlanRequest, global::Viam.Service.Motion.V1.GetPlanResponse>(serviceImpl.GetPlan));
+      serviceBinder.AddMethod(__Method_TempStreamArmJointPositions, serviceImpl == null ? null : new grpc::DuplexStreamingServerMethod<global::Viam.Service.Motion.V1.TempStreamArmJointPositionsRequest, global::Viam.Service.Motion.V1.TempStreamArmJointPositionsResponse>(serviceImpl.TempStreamArmJointPositions));
       serviceBinder.AddMethod(__Method_DoCommand, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.DoCommandRequest, global::Viam.Common.V1.DoCommandResponse>(serviceImpl.DoCommand));
+      serviceBinder.AddMethod(__Method_GetStatus, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Viam.Common.V1.GetStatusRequest, global::Viam.Common.V1.GetStatusResponse>(serviceImpl.GetStatus));
     }
 
   }

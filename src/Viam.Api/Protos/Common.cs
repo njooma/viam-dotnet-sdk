@@ -68,11 +68,13 @@ namespace Opentelemetry.Proto.Common.V1 {
 
   }
   #region Messages
-  /// <summary>
-  /// Represents any type of attribute value. AnyValue may contain a
-  /// primitive value such as a string or integer or it may contain an arbitrary nested
-  /// object containing arrays, key-value lists and primitives.
-  /// </summary>
+  /**
+   * <summary>
+   *  Represents any type of attribute value. AnyValue may contain a
+   *  primitive value such as a string or integer or it may contain an arbitrary nested
+   *  object containing arrays, key-value lists and primitives.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AnyValue : pb::IMessage<AnyValue>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -637,10 +639,12 @@ namespace Opentelemetry.Proto.Common.V1 {
 
   }
 
-  /// <summary>
-  /// ArrayValue is a list of AnyValue messages. We need ArrayValue as a message
-  /// since oneof in AnyValue does not allow repeated fields.
-  /// </summary>
+  /**
+   * <summary>
+   *  ArrayValue is a list of AnyValue messages. We need ArrayValue as a message
+   *  since oneof in AnyValue does not allow repeated fields.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ArrayValue : pb::IMessage<ArrayValue>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -691,9 +695,11 @@ namespace Opentelemetry.Proto.Common.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.AnyValue> _repeated_values_codec
         = pb::FieldCodec.ForMessage(10, global::Opentelemetry.Proto.Common.V1.AnyValue.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.AnyValue> values_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.AnyValue>();
-    /// <summary>
-    /// Array of values. The array may be empty (contain 0 elements).
-    /// </summary>
+    /**
+     * <summary>
+     *  Array of values. The array may be empty (contain 0 elements).
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.AnyValue> Values {
@@ -831,13 +837,15 @@ namespace Opentelemetry.Proto.Common.V1 {
 
   }
 
-  /// <summary>
-  /// KeyValueList is a list of KeyValue messages. We need KeyValueList as a message
-  /// since `oneof` in AnyValue does not allow repeated fields. Everywhere else where we need
-  /// a list of KeyValue messages (e.g. in Span) we use `repeated KeyValue` directly to
-  /// avoid unnecessary extra wrapping (which slows down the protocol). The 2 approaches
-  /// are semantically equivalent.
-  /// </summary>
+  /**
+   * <summary>
+   *  KeyValueList is a list of KeyValue messages. We need KeyValueList as a message
+   *  since `oneof` in AnyValue does not allow repeated fields. Everywhere else where we need
+   *  a list of KeyValue messages (e.g. in Span) we use `repeated KeyValue` directly to
+   *  avoid unnecessary extra wrapping (which slows down the protocol). The 2 approaches
+   *  are semantically equivalent.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class KeyValueList : pb::IMessage<KeyValueList>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -888,14 +896,16 @@ namespace Opentelemetry.Proto.Common.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.KeyValue> _repeated_values_codec
         = pb::FieldCodec.ForMessage(10, global::Opentelemetry.Proto.Common.V1.KeyValue.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> values_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue>();
-    /// <summary>
-    /// A collection of key/value pairs of key-value pairs. The list may be empty (may
-    /// contain 0 elements).
-    ///
-    /// The keys MUST be unique (it is not allowed to have more than one
-    /// value with the same key).
-    /// The behavior of software that receives duplicated keys can be unpredictable.
-    /// </summary>
+    /**
+     * <summary>
+     *  A collection of key/value pairs of key-value pairs. The list may be empty (may
+     *  contain 0 elements).
+     * 
+     *  The keys MUST be unique (it is not allowed to have more than one
+     *  value with the same key).
+     *  The behavior of software that receives duplicated keys can be unpredictable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> Values {
@@ -1033,10 +1043,12 @@ namespace Opentelemetry.Proto.Common.V1 {
 
   }
 
-  /// <summary>
-  /// Represents a key-value pair that is used to store Span attributes, Link
-  /// attributes, etc.
-  /// </summary>
+  /**
+   * <summary>
+   *  Represents a key-value pair that is used to store Span attributes, Link
+   *  attributes, etc.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class KeyValue : pb::IMessage<KeyValue>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1086,9 +1098,11 @@ namespace Opentelemetry.Proto.Common.V1 {
     /// <summary>Field number for the "key" field.</summary>
     public const int KeyFieldNumber = 1;
     private string key_ = "";
-    /// <summary>
-    /// The key name of the pair.
-    /// </summary>
+    /**
+     * <summary>
+     *  The key name of the pair.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Key {
@@ -1101,9 +1115,11 @@ namespace Opentelemetry.Proto.Common.V1 {
     /// <summary>Field number for the "value" field.</summary>
     public const int ValueFieldNumber = 2;
     private global::Opentelemetry.Proto.Common.V1.AnyValue value_;
-    /// <summary>
-    /// The value of the pair.
-    /// </summary>
+    /**
+     * <summary>
+     *  The value of the pair.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::Opentelemetry.Proto.Common.V1.AnyValue Value {
@@ -1287,10 +1303,12 @@ namespace Opentelemetry.Proto.Common.V1 {
 
   }
 
-  /// <summary>
-  /// InstrumentationScope is a message representing the instrumentation scope information
-  /// such as the fully qualified name and version.
-  /// </summary>
+  /**
+   * <summary>
+   *  InstrumentationScope is a message representing the instrumentation scope information
+   *  such as the fully qualified name and version.
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class InstrumentationScope : pb::IMessage<InstrumentationScope>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1342,10 +1360,12 @@ namespace Opentelemetry.Proto.Common.V1 {
     /// <summary>Field number for the "name" field.</summary>
     public const int NameFieldNumber = 1;
     private string name_ = "";
-    /// <summary>
-    /// A name denoting the Instrumentation scope.
-    /// An empty instrumentation scope name means the name is unknown.
-    /// </summary>
+    /**
+     * <summary>
+     *  A name denoting the Instrumentation scope.
+     *  An empty instrumentation scope name means the name is unknown.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Name {
@@ -1358,10 +1378,12 @@ namespace Opentelemetry.Proto.Common.V1 {
     /// <summary>Field number for the "version" field.</summary>
     public const int VersionFieldNumber = 2;
     private string version_ = "";
-    /// <summary>
-    /// Defines the version of the instrumentation scope.
-    /// An empty instrumentation scope version means the version is unknown.
-    /// </summary>
+    /**
+     * <summary>
+     *  Defines the version of the instrumentation scope.
+     *  An empty instrumentation scope version means the version is unknown.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Version {
@@ -1376,12 +1398,14 @@ namespace Opentelemetry.Proto.Common.V1 {
     private static readonly pb::FieldCodec<global::Opentelemetry.Proto.Common.V1.KeyValue> _repeated_attributes_codec
         = pb::FieldCodec.ForMessage(26, global::Opentelemetry.Proto.Common.V1.KeyValue.Parser);
     private readonly pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> attributes_ = new pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue>();
-    /// <summary>
-    /// Additional attributes that describe the scope. [Optional].
-    /// Attribute keys MUST be unique (it is not allowed to have more than one
-    /// attribute with the same key).
-    /// The behavior of software that receives duplicated keys can be unpredictable.
-    /// </summary>
+    /**
+     * <summary>
+     *  Additional attributes that describe the scope. [Optional].
+     *  Attribute keys MUST be unique (it is not allowed to have more than one
+     *  attribute with the same key).
+     *  The behavior of software that receives duplicated keys can be unpredictable.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<global::Opentelemetry.Proto.Common.V1.KeyValue> Attributes {
@@ -1391,11 +1415,13 @@ namespace Opentelemetry.Proto.Common.V1 {
     /// <summary>Field number for the "dropped_attributes_count" field.</summary>
     public const int DroppedAttributesCountFieldNumber = 4;
     private uint droppedAttributesCount_;
-    /// <summary>
-    /// The number of attributes that were discarded. Attributes
-    /// can be discarded because their keys are too long or because there are too many
-    /// attributes. If this value is 0, then no attributes were dropped.
-    /// </summary>
+    /**
+     * <summary>
+     *  The number of attributes that were discarded. Attributes
+     *  can be discarded because their keys are too long or because there are too many
+     *  attributes. If this value is 0, then no attributes were dropped.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint DroppedAttributesCount {
@@ -1608,12 +1634,14 @@ namespace Opentelemetry.Proto.Common.V1 {
 
   }
 
-  /// <summary>
-  /// A reference to an Entity.
-  /// Entity represents an object of interest associated with produced telemetry: e.g spans, metrics, profiles, or logs.
-  ///
-  /// Status: [Development]
-  /// </summary>
+  /**
+   * <summary>
+   *  A reference to an Entity.
+   *  Entity represents an object of interest associated with produced telemetry: e.g spans, metrics, profiles, or logs.
+   * 
+   *  Status: [Development]
+   * </summary>
+   */
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class EntityRef : pb::IMessage<EntityRef>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -1665,18 +1693,20 @@ namespace Opentelemetry.Proto.Common.V1 {
     /// <summary>Field number for the "schema_url" field.</summary>
     public const int SchemaUrlFieldNumber = 1;
     private string schemaUrl_ = "";
-    /// <summary>
-    /// The Schema URL, if known. This is the identifier of the Schema that the entity data
-    /// is recorded in. To learn more about Schema URL see
-    /// https://opentelemetry.io/docs/specs/otel/schemas/#schema-url
-    ///
-    /// This schema_url applies to the data in this message and to the Resource attributes
-    /// referenced by id_keys and description_keys.
-    /// TODO: discuss if we are happy with this somewhat complicated definition of what
-    /// the schema_url applies to.
-    ///
-    /// This field obsoletes the schema_url field in ResourceMetrics/ResourceSpans/ResourceLogs.
-    /// </summary>
+    /**
+     * <summary>
+     *  The Schema URL, if known. This is the identifier of the Schema that the entity data
+     *  is recorded in. To learn more about Schema URL see
+     *  https://opentelemetry.io/docs/specs/otel/schemas/#schema-url
+     * 
+     *  This schema_url applies to the data in this message and to the Resource attributes
+     *  referenced by id_keys and description_keys.
+     *  TODO: discuss if we are happy with this somewhat complicated definition of what
+     *  the schema_url applies to.
+     * 
+     *  This field obsoletes the schema_url field in ResourceMetrics/ResourceSpans/ResourceLogs.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string SchemaUrl {
@@ -1689,11 +1719,13 @@ namespace Opentelemetry.Proto.Common.V1 {
     /// <summary>Field number for the "type" field.</summary>
     public const int TypeFieldNumber = 2;
     private string type_ = "";
-    /// <summary>
-    /// Defines the type of the entity. MUST not change during the lifetime of the entity.
-    /// For example: "service" or "host". This field is required and MUST not be empty
-    /// for valid entities.
-    /// </summary>
+    /**
+     * <summary>
+     *  Defines the type of the entity. MUST not change during the lifetime of the entity.
+     *  For example: "service" or "host". This field is required and MUST not be empty
+     *  for valid entities.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Type {
@@ -1708,11 +1740,13 @@ namespace Opentelemetry.Proto.Common.V1 {
     private static readonly pb::FieldCodec<string> _repeated_idKeys_codec
         = pb::FieldCodec.ForString(26);
     private readonly pbc::RepeatedField<string> idKeys_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// Attribute Keys that identify the entity.
-    /// MUST not change during the lifetime of the entity. The Id must contain at least one attribute.
-    /// These keys MUST exist in the containing {message}.attributes.
-    /// </summary>
+    /**
+     * <summary>
+     *  Attribute Keys that identify the entity.
+     *  MUST not change during the lifetime of the entity. The Id must contain at least one attribute.
+     *  These keys MUST exist in the containing {message}.attributes.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> IdKeys {
@@ -1724,12 +1758,14 @@ namespace Opentelemetry.Proto.Common.V1 {
     private static readonly pb::FieldCodec<string> _repeated_descriptionKeys_codec
         = pb::FieldCodec.ForString(34);
     private readonly pbc::RepeatedField<string> descriptionKeys_ = new pbc::RepeatedField<string>();
-    /// <summary>
-    /// Descriptive (non-identifying) attribute keys of the entity.
-    /// MAY change over the lifetime of the entity. MAY be empty.
-    /// These attribute keys are not part of entity's identity.
-    /// These keys MUST exist in the containing {message}.attributes.
-    /// </summary>
+    /**
+     * <summary>
+     *  Descriptive (non-identifying) attribute keys of the entity.
+     *  MAY change over the lifetime of the entity. MAY be empty.
+     *  These attribute keys are not part of entity's identity.
+     *  These keys MUST exist in the containing {message}.attributes.
+     * </summary>
+     */
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public pbc::RepeatedField<string> DescriptionKeys {

@@ -11,11 +11,10 @@ namespace Viam.Core.Resources
         string PrimaryOrgId,
         string LocationId,
         string MachineId,
-        string MachinePartId,
-        string? RobotPartId)
+        string MachinePartId)
     {
         public override string ToString() =>
-            $"{nameof(PrimaryOrgId)}:{PrimaryOrgId}, {nameof(LocationId)}:{LocationId}, {nameof(MachineId)}:{MachineId}, {nameof(MachinePartId)}:{MachinePartId}, {nameof(RobotPartId)}:{RobotPartId}";
+            $"{nameof(PrimaryOrgId)}:{PrimaryOrgId}, {nameof(LocationId)}:{LocationId}, {nameof(MachineId)}:{MachineId}, {nameof(MachinePartId)}:{MachinePartId}";
     }
 
     public record DistortionParameters(string model, double[] parameters)
@@ -131,15 +130,6 @@ namespace Viam.Core.Resources
                 _ => throw new ArgumentOutOfRangeException(nameof(name), name, "Unknown MimeType")
             };
 
-        public static MimeType FromGrpc(Format mimeType) => mimeType switch
-        {
-            Format.Unspecified => MimeType.Unspecified,
-            Format.Png => MimeType.Png,
-            Format.Jpeg => MimeType.Jpeg,
-            Format.RawDepth => MimeType.ViamRawDepth,
-            Format.RawRgba => MimeType.ViamRgba,
-            _ => throw new ArgumentOutOfRangeException(nameof(mimeType), mimeType, "Unknown MimeType")
-        };
 
         public static string ToGrpc(this MimeType mimeType) => mimeType switch
         {
@@ -153,15 +143,6 @@ namespace Viam.Core.Resources
             _ => throw new ArgumentOutOfRangeException(nameof(mimeType), mimeType, "Unknown MimeType")
         };
 
-        public static Format ToGrpcFormat(this MimeType mimeType) => mimeType switch
-        {
-            MimeType.Png => Format.Png,
-            MimeType.Jpeg => Format.Jpeg,
-            MimeType.ViamRawDepth => Format.RawDepth,
-            MimeType.ViamRgba => Format.RawRgba,
-            MimeType.Unspecified => Format.Unspecified,
-            _ => throw new ArgumentOutOfRangeException(nameof(mimeType), mimeType, "Unsupported image format")
-        };
     }
 
     public record ViamImage(
