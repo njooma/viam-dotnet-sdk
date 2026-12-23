@@ -29,48 +29,11 @@
 		<ProjectReference Include="..\Viam.Core\Viam.Core.csproj" />
 	</ItemGroup>
 	<ItemGroup>
-	</ItemGroup>
-	<ItemGroup>
-    <None Include="runtimes\win-x64\native\libviam_rust_utils.dll">
+		<!-- The libviam_rust_utils native library for each runtime, downloaded with `make update_rust_utils`. -->
+		<None Include="runtimes\**\libviam_rust_utils.so;runtimes\**\libviam_rust_utils.dylib;runtimes\**\libviam_rust_utils.dll">
 			<Pack>true</Pack>
-			<PackagePath>runtimes\win-x64\native\</PackagePath>
-			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
-		</None>
-
-		<None Include="runtimes\linux-x64\native\libviam_rust_utils.so">
-			<Pack>true</Pack>
-			<PackagePath>runtimes\linux-x64\native\</PackagePath>
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-		</None>
-
-		<None Include="runtimes\linux-arm64\native\libviam_rust_utils.so">
-			<Pack>true</Pack>
-			<PackagePath>runtimes\linux-arm64\native\</PackagePath>
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-		</None>
-
-		<None Include="runtimes\linux-musl-x64\native\libviam_rust_utils.so">
-			<Pack>true</Pack>
-			<PackagePath>runtimes\linux-musl-x64\native\</PackagePath>
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-		</None>
-
-		<None Include="runtimes\linux-musl-arm64\native\libviam_rust_utils.so">
-			<Pack>true</Pack>
-			<PackagePath>runtimes\linux-musl-arm64\native\</PackagePath>
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-		</None>
-
-		<None Include="runtimes\osx-arm64\native\libviam_rust_utils.dylib">
-			<Pack>true</Pack>
-			<PackagePath>runtimes\osx-arm64\native\</PackagePath>
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-		</None>
-
-		<None Include="runtimes\osx-x64\native\libviam_rust_utils.dylib">
-			<Pack>true</Pack>
-			<PackagePath>runtimes\osx-x64\native\</PackagePath>
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+			<PackagePath>runtimes\</PackagePath>
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</None>
 	</ItemGroup>
 </Project>
