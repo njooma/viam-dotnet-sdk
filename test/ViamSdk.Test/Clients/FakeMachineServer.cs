@@ -1,5 +1,7 @@
 using System.Collections.Concurrent;
 using System.Net;
+using System.Runtime.CompilerServices;
+using Google.Protobuf;
 using Google.Protobuf.WellKnownTypes;
 using Grpc.Core;
 using Microsoft.AspNetCore.Builder;
@@ -33,6 +35,15 @@ namespace Viam.Core.Test.Clients
         [
             new() { Namespace = "rdk", Type = "component", Subtype = "motor", Name = "m1" }
         ];
+
+        /// <summary>The last request each recording RobotService method received, keyed by method name.</summary>
+        public ConcurrentDictionary<string, IMessage> RobotRequests { get; } = new();
+
+        /// <summary>The response a recording RobotService method returns, keyed by method name. Defaults to empty.</summary>
+        public ConcurrentDictionary<string, IMessage> RobotResponses { get; } = new();
+
+        /// <summary>The error a recording RobotService method throws, keyed by method name.</summary>
+        public ConcurrentDictionary<string, RpcException> RobotErrors { get; } = new();
     }
 
     internal sealed class FakeRobotService(FakeMachineState state) : RobotService.RobotServiceBase
@@ -63,6 +74,47 @@ namespace Viam.Core.Test.Clients
             Interlocked.Increment(ref state.HeartbeatCalls);
             return Task.FromResult(new SendSessionHeartbeatResponse());
         }
+
+        private Task<TResponse> Record<TResponse>(IMessage request, [CallerMemberName] string method = "")
+            where TResponse : IMessage, new()
+        {
+            state.RobotRequests[method] = request;
+            if (state.RobotErrors.TryGetValue(method, out var error))
+                throw error;
+            return Task.FromResult(state.RobotResponses.TryGetValue(method, out var response)
+                ? (TResponse)response
+                : new TResponse());
+        }
+
+        public override Task<StopAllResponse> StopAll(StopAllRequest request, ServerCallContext context) =>
+            Record<StopAllResponse>(request);
+
+        public override Task<LogResponse> Log(LogRequest request, ServerCallContext context) =>
+            Record<LogResponse>(request);
+
+        public override Task<TransformPoseResponse> TransformPose(TransformPoseRequest request,
+            ServerCallContext context) => Record<TransformPoseResponse>(request);
+
+        public override Task<GetPoseResponse> GetPose(GetPoseRequest request, ServerCallContext context) =>
+            Record<GetPoseResponse>(request);
+
+        public override Task<GetModelsFromModulesResponse> GetModelsFromModules(GetModelsFromModulesRequest request,
+            ServerCallContext context) => Record<GetModelsFromModulesResponse>(request);
+
+        public override Task<GetMachineStatusResponse> GetMachineStatus(GetMachineStatusRequest request,
+            ServerCallContext context) => Record<GetMachineStatusResponse>(request);
+
+        public override Task<GetVersionResponse> GetVersion(GetVersionRequest request, ServerCallContext context) =>
+            Record<GetVersionResponse>(request);
+
+        public override Task<ShutdownResponse> Shutdown(ShutdownRequest request, ServerCallContext context) =>
+            Record<ShutdownResponse>(request);
+
+        public override Task<RestartModuleResponse> RestartModule(RestartModuleRequest request,
+            ServerCallContext context) => Record<RestartModuleResponse>(request);
+
+        public override Task<UploadDataFromPathResponse> UploadDataFromPath(UploadDataFromPathRequest request,
+            ServerCallContext context) => Record<UploadDataFromPathResponse>(request);
     }
 
     internal sealed class FakeMotorService(FakeMachineState state) : MotorService.MotorServiceBase

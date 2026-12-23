@@ -22,6 +22,7 @@ using Viam.Core.Resources;
 using Viam.Core.Utils;
 using Viam.Robot.V1;
 using GetStatusRequest = Viam.Robot.V1.GetStatusRequest;
+using UploadMetadata = Viam.App.Datasync.V1.UploadMetadata;
 
 namespace Viam.Core.Clients
 {
@@ -461,14 +462,19 @@ namespace Viam.Core.Clients
         }
 
         public async Task<PoseInFrame> TransformPoseAsync(string destination, PoseInFrame source,
-            Transform[] supplementalTransforms, TimeSpan? timeout = null, CancellationToken cancellationToken = default)
+            Transform[]? supplementalTransforms = null, TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
         {
             Logger.LogMethodInvocationStart(parameters: [destination, source, supplementalTransforms]);
             ThrowIfDisposed();
             try
             {
                 var request = new TransformPoseRequest() { Destination = destination, Source = source };
-                request.SupplementalTransforms.AddRange(supplementalTransforms);
+                if (supplementalTransforms != null)
+                {
+                    request.SupplementalTransforms.AddRange(supplementalTransforms);
+                }
+
                 var result = await _robotServiceClient.TransformPoseAsync(request,
                         deadline: timeout.ToDeadline(),
                         cancellationToken: cancellationToken)
@@ -650,7 +656,7 @@ namespace Viam.Core.Clients
             {
                 var request = new LogRequest();
                 request.Logs.AddRange(logs);
-                await _robotServiceClient.LogAsync(request, cancellationToken: ct);
+                await _robotServiceClient.LogAsync(request, cancellationToken: ct).ConfigureAwait(false);
                 Logger.LogMethodInvocationSuccess();
             }
             catch (Exception ex)
@@ -679,6 +685,250 @@ namespace Viam.Core.Clients
 
                 Logger.LogMethodInvocationSuccess(results: metadata);
                 return metadata;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task StopAllAsync(IReadOnlyDictionary<ViamResourceName, Struct> extra, TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            ArgumentNullException.ThrowIfNull(extra);
+            await StopAllAsync(
+                    extra.Select(x => new StopExtraParameters { Name = x.Key.ToResourceName(), Params = x.Value })
+                        .ToArray(),
+                    timeout,
+                    cancellationToken)
+                .ConfigureAwait(false);
+        }
+
+        public async Task LogAsync(string loggerName, string level, DateTimeOffset time, string message,
+            string? stack = null, TimeSpan? timeout = null, CancellationToken cancellationToken = default)
+        {
+            Logger.LogMethodInvocationStart(parameters: [loggerName, level]);
+            ThrowIfDisposed();
+            try
+            {
+                var request = new LogRequest();
+                request.Logs.Add(new LogEntry
+                {
+                    LoggerName = loggerName,
+                    Level = level,
+                    Time = Timestamp.FromDateTimeOffset(time),
+                    Message = message,
+                    Stack = stack ?? string.Empty
+                });
+
+                await _robotServiceClient.LogAsync(request,
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                Logger.LogMethodInvocationSuccess();
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task<PoseInFrame> GetPoseAsync(string componentName, string destinationFrame = "",
+            Transform[]? supplementalTransforms = null, Struct? extra = null, TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            Logger.LogMethodInvocationStart(parameters: [componentName, destinationFrame, supplementalTransforms]);
+            ThrowIfDisposed();
+            try
+            {
+                var request = new GetPoseRequest
+                {
+                    ComponentName = componentName,
+                    DestinationFrame = destinationFrame,
+                    Extra = extra
+                };
+                if (supplementalTransforms != null)
+                {
+                    request.SupplementalTransforms.AddRange(supplementalTransforms);
+                }
+
+                var result = await _robotServiceClient.GetPoseAsync(request,
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                Logger.LogMethodInvocationSuccess(results: result.Pose);
+                return result.Pose;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task<ModuleModel[]> GetModelsFromModulesAsync(TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            Logger.LogMethodInvocationStart();
+            ThrowIfDisposed();
+            try
+            {
+                var result = await _robotServiceClient.GetModelsFromModulesAsync(new GetModelsFromModulesRequest(),
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                Logger.LogMethodInvocationSuccess(results: result.Models.Count);
+                return result.Models.ToArray();
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task<MachineStatus> GetMachineStatusAsync(TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            Logger.LogMethodInvocationStart();
+            ThrowIfDisposed();
+            try
+            {
+                var result = await _robotServiceClient.GetMachineStatusAsync(new GetMachineStatusRequest(),
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                var status = MachineStatus.FromProto(result);
+                Logger.LogMethodInvocationSuccess(results: status.State);
+                return status;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task<MachineVersion> GetVersionAsync(TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            Logger.LogMethodInvocationStart();
+            ThrowIfDisposed();
+            try
+            {
+                var result = await _robotServiceClient.GetVersionAsync(new GetVersionRequest(),
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                var version = MachineVersion.FromProto(result);
+                Logger.LogMethodInvocationSuccess(results: version);
+                return version;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task ShutdownAsync(TimeSpan? timeout = null, CancellationToken cancellationToken = default)
+        {
+            Logger.LogMethodInvocationStart();
+            ThrowIfDisposed();
+            try
+            {
+                await _robotServiceClient.ShutdownAsync(new ShutdownRequest(),
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                Logger.LogInformation("Machine shutdown successful");
+                Logger.LogMethodInvocationSuccess();
+            }
+            catch (RpcException ex) when (ex.StatusCode is StatusCode.Internal or StatusCode.Unknown)
+            {
+                // The machine can shut down before its response is sent, which surfaces as one of these statuses.
+                Logger.LogInformation("Machine shutdown successful");
+                Logger.LogMethodInvocationSuccess();
+            }
+            catch (RpcException ex) when (ex.StatusCode == StatusCode.Unavailable)
+            {
+                Logger.LogWarning("Server unavailable, likely due to successful machine shutdown");
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+            catch (RpcException ex) when (ex.StatusCode == StatusCode.DeadlineExceeded)
+            {
+                Logger.LogWarning("Request timed out; machine shutdown may still be successful");
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task RestartModuleAsync(string? moduleId = null, string? moduleName = null,
+            TimeSpan? timeout = null, CancellationToken cancellationToken = default)
+        {
+            var hasId = !string.IsNullOrEmpty(moduleId);
+            var hasName = !string.IsNullOrEmpty(moduleName);
+            if (hasId == hasName)
+            {
+                throw new ArgumentException($"Specify exactly one of {nameof(moduleId)} and {nameof(moduleName)}");
+            }
+
+            Logger.LogMethodInvocationStart(parameters: [moduleId, moduleName]);
+            ThrowIfDisposed();
+            try
+            {
+                var request = hasId
+                    ? new RestartModuleRequest { ModuleId = moduleId }
+                    : new RestartModuleRequest { ModuleName = moduleName };
+                await _robotServiceClient.RestartModuleAsync(request,
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                Logger.LogMethodInvocationSuccess();
+            }
+            catch (Exception ex)
+            {
+                Logger.LogMethodInvocationFailure(ex);
+                throw;
+            }
+        }
+
+        public async Task<UploadDataFromPathResponse> UploadDataFromPathAsync(string path,
+            UploadMetadata? uploadMetadata = null, Struct? extra = null, TimeSpan? timeout = null,
+            CancellationToken cancellationToken = default)
+        {
+            Logger.LogMethodInvocationStart(parameters: path);
+            ThrowIfDisposed();
+            try
+            {
+                var request = new UploadDataFromPathRequest
+                {
+                    Path = path,
+                    UploadMetadata = uploadMetadata,
+                    Extra = extra
+                };
+                var result = await _robotServiceClient.UploadDataFromPathAsync(request,
+                        deadline: timeout.ToDeadline(),
+                        cancellationToken: cancellationToken)
+                    .ConfigureAwait(false);
+
+                Logger.LogMethodInvocationSuccess(results: [result.FilesUploaded, result.FilesFailed]);
+                return result;
             }
             catch (Exception ex)
             {
